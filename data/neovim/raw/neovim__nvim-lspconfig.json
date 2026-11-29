@@ -1,15 +1,15 @@
 {
   "slug": "neovim/nvim-lspconfig",
-  "fetched_at": "2026-11-28T12:20:36.003398712Z",
+  "fetched_at": "2026-11-29T12:29:02.306510780Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 14025,
+    "stars": 14026,
     "forks": 2508,
     "description": "Quickstart configs for Nvim LSP",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-11-25T21:48:52Z",
-    "commits_90d": 56,
+    "commits_90d": 55,
     "releases_365d": 8,
     "median_issue_close_days": 2.6352430555555557,
     "median_pr_close_days": 0.6171296296296296,
@@ -27,6 +27,6 @@
     "readme_len": 9629
   },
   "slow_fetched_at": "2026-11-16T11:59:45.890047338Z",
-  "commits_etag": "\"060eb35613d96a9c18d490f53f53024c69904430f30babb536d1fd55034e03b0\"",
-  "releases_etag": "\"f9806843002211186a382ecdac5d1c66d3f8d5d5e29481c38e7afb87cb39017a\""
+  "commits_etag": "\"c8c7522e519377b9c23588ec92e83135a9c285da4628894fc8dea8c3a56b9e40\"",
+  "releases_etag": "\"60100bc0aca9d511ddbce8c18d52c19375c7e325f6a54afafb5bc7706128672a\""
 }

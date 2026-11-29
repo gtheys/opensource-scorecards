@@ -1,10 +1,10 @@
 {
   "slug": "brenton-leighton/multiple-cursors.nvim",
-  "fetched_at": "2026-11-28T11:53:03.800059838Z",
+  "fetched_at": "2026-11-29T12:02:31.739900980Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 429,
+    "stars": 428,
     "forks": 17,
     "description": "A multi-cursor plugin for Neovim that works in normal, insert/replace, or visual modes, and with almost every command",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 26529
   },
   "slow_fetched_at": "2026-11-13T11:09:48.519522567Z",
-  "commits_etag": "\"80448c7a2104a980cf4d7d2c044834e46403b8c90381d2c9a558eea0855a9e81\"",
-  "releases_etag": "\"080124d5d9b13a5612b8a3ffcdb79f99a2dfc22886a7cf2391d4a659fc7801c0\""
+  "commits_etag": "\"db9d5af81c56e40b212496694fbda5fab10155948e087cb0940fc1a6369b59b8\"",
+  "releases_etag": "\"754b350f5396b728bc2717108c07d66885aba5b5727abe0e0f87f7c9700d448a\""
 }

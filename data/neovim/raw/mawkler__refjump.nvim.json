@@ -1,12 +1,12 @@
 {
   "slug": "mawkler/refjump.nvim",
-  "fetched_at": "2026-11-28T12:15:44.675126448Z",
+  "fetched_at": "2026-11-29T12:24:22.834997631Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 61,
+    "stars": 62,
     "forks": 2,
-    "description": "Jump to next/previous LSP reference for item under cursor with ]r/[r",
+    "description": "Jump to next/previous LSP reference for item under cursor with ]r/[r in Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2025-12-23T20:45:07Z",
     "commits_90d": 0,
@@ -27,6 +27,6 @@
     "readme_len": 2373
   },
   "slow_fetched_at": "2026-11-15T11:20:44.480995235Z",
-  "commits_etag": "\"88b35f4ea855d5fa4ffabb395ade3f6bf6cd63294bac3114cd3cf1db835ed45c\"",
-  "releases_etag": "\"59e3ac7754bdda702e8baef983057dfac028d88c5fdd11caa6fd5683ba4d5f19\""
+  "commits_etag": "\"ed8519165fc17777b1ebd06b84804f16126a9741835f9535ab78f19e0a64f6b5\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }

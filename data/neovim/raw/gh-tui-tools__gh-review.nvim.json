@@ -1,6 +1,6 @@
 {
   "slug": "gh-tui-tools/gh-review.nvim",
-  "fetched_at": "2026-11-28T12:03:59.412882192Z",
+  "fetched_at": "2026-11-29T12:13:00.106975488Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 6,
     "description": "🤔 Review GitHub PRs in Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-11-04T15:04:28Z",
-    "commits_90d": 7,
+    "last_commit_at": "2026-11-29T07:01:36Z",
+    "commits_90d": 22,
     "releases_365d": 0,
-    "median_issue_close_days": 1.8790162037037037,
-    "median_pr_close_days": 11.679050925925926,
-    "open_issues": 3,
-    "closed_issues_sampled": 5,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.5806451612903226,
+    "median_issue_close_days": 3.2993171296296295,
+    "median_pr_close_days": 10.709606481481481,
+    "open_issues": 0,
+    "closed_issues_sampled": 6,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "sideshowbarker",
       "account_created_at": "2010-02-03T01:32:44Z",
@@ -27,6 +27,6 @@
     "readme_len": 12607
   },
   "slow_fetched_at": "2026-11-13T11:25:46.130497091Z",
-  "commits_etag": "\"2411ab876e22f278116349b392c651cf6596763acaf2e5062bec49751e55e03c\"",
-  "releases_etag": "\"59e3ac7754bdda702e8baef983057dfac028d88c5fdd11caa6fd5683ba4d5f19\""
+  "commits_etag": "\"b9e7feddfba3c8bcd538740cf0b2590c45f0c12abadbce73ad8c737bde89e67e\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }

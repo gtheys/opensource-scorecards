@@ -1,22 +1,22 @@
 {
   "slug": "alexvzyl/nordic.nvim",
-  "fetched_at": "2026-11-28T11:49:39.765372665Z",
+  "fetched_at": "2026-11-29T11:59:17.043590767Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1078,
+    "stars": 1081,
     "forks": 70,
     "description": "🌒  Nord for Neovim, but warmer and darker.  Supports a variety of plugins and other platforms.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-03T11:23:25Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-28T18:54:21Z",
+    "commits_90d": 1,
     "releases_365d": 1,
-    "median_issue_close_days": 120.11199652777778,
-    "median_pr_close_days": 35.42038194444444,
+    "median_issue_close_days": 120.5638425925926,
+    "median_pr_close_days": 38.04710648148148,
     "open_issues": 5,
-    "closed_issues_sampled": 18,
+    "closed_issues_sampled": 17,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.6,
+    "top_author_commit_share": 0.6363636363636364,
     "top_author": {
       "login": "DOD-101",
       "account_created_at": "2023-04-26T18:05:40Z",
@@ -27,6 +27,6 @@
     "readme_len": 7091
   },
   "slow_fetched_at": "2026-11-13T11:05:02.251621558Z",
-  "commits_etag": "\"0fc2b569f05b1618909056923110ce9cca0e3bedd8f20479870fb565c529e8fb\"",
-  "releases_etag": "\"a53925908994249711b59ef700a154e71862159826ef3742a33dbd4debb20137\""
+  "commits_etag": "\"a624bf96f6cae5f07c4bcc90a4c8055bbbb8fe865d7e6507aa060b99bfa68528\"",
+  "releases_etag": "\"f2c892cf6ed7ee7577a73024b7c8ad6191caf9993f68a7881ad1987c84e388c5\""
 }

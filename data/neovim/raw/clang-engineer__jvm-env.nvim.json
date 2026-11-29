@@ -1,6 +1,6 @@
 {
   "slug": "clang-engineer/jvm-env.nvim",
-  "fetched_at": "2026-11-28T11:55:37.248622085Z",
+  "fetched_at": "2026-11-29T12:04:58.990017378Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Auto-detect installed JDKs into Neovim env vars (separate jdtls / Gradle JDKs)",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-11T23:26:43Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-11-28T13:01:48Z",
+    "commits_90d": 8,
     "releases_365d": 2,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 8526
   },
   "slow_fetched_at": "2026-11-13T11:13:13.166847146Z",
-  "commits_etag": "\"2b3850da79c89908f574af5c83c9a96ceeec572a5ce055aea90f341fa8431a9a\"",
-  "releases_etag": "\"a486f91dc1b645c3c9697cbb6c8d2b6d1c8e3393f53e70cd24452f391526cb97\""
+  "commits_etag": "\"2bc15c8a744313027832ba0edefa31e6c6facfa4a6ab39cdec23ec15a9a41cd7\"",
+  "releases_etag": "\"b187bfd24f1a3bb94f245e1a35c23e2826c4d9492c8a2edabd35ff6f754ab17c\""
 }

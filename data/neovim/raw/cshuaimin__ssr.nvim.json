@@ -1,11 +1,11 @@
 {
   "slug": "cshuaimin/ssr.nvim",
-  "fetched_at": "2026-11-27T12:30:33.868073998Z",
+  "fetched_at": "2026-11-29T12:06:07.919897520Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1010,
-    "forks": 12,
+    "stars": 1011,
+    "forks": 13,
     "description": "Treesitter based structural search and replace plugin for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-13T07:32:38Z",
@@ -27,6 +27,6 @@
     "readme_len": 2122
   },
   "slow_fetched_at": "2026-11-13T11:14:50.672523251Z",
-  "commits_etag": "\"c9cc2f6748cf3fcf947041ad0ecfa6b139c0e884aa2e5a8600f209050c2ab4b8\"",
-  "releases_etag": "\"b3f677ec8dc33fbe5733cec2d7ab93227b43d921ba1ffde58057ea7eb75ef7aa\""
+  "commits_etag": "\"f7dfc55a4da86608250df16c87dd7d5fae06afbdb6e50cd991dd5947e95e1e7b\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }

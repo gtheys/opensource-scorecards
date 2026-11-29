@@ -545,6 +545,7 @@ repos:
   - j-cowsert/classlayout.nvim
   - j-hui/fidget.nvim
   - j-morano/buffer_manager.nvim
+  - j4flmao/themeforge_nvim
   - jackmort/chatgpt.nvim
   - jaimeibanezrivera/zj-theme
   - jaitd/fieldguide.nvim
@@ -922,7 +923,6 @@ repos:
   - notomo/cmdbuf.nvim
   - notomo/gesture.nvim
   - ntbbloodbath/doom-one.nvim
-  - ntbbloodbath/galaxyline.nvim
   - ntbbloodbath/nvenv
   - ntk148v/lauds
   - ntk148v/slack.nvim
@@ -1337,6 +1337,7 @@ repos:
   - utilyre/barbecue.nvim
   - valenyala/cmp-forge-remappings
   - verf/deepwhite.nvim
+  - veryspecificaccount/gliter.nvim
   - vidocqh/auto-indent.nvim
   - vidocqh/data-viewer.nvim
   - vidocqh/lsp-lens.nvim

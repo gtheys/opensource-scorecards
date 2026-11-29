@@ -1,6 +1,6 @@
 {
   "slug": "martuscellifaria/ahoicpp.nvim",
-  "fetched_at": "2026-11-28T12:15:22.243663924Z",
+  "fetched_at": "2026-11-29T12:24:00.954019029Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "AhoiTools C++ Project Scaffolding plugin for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-19T20:42:10Z",
-    "commits_90d": 12,
+    "commits_90d": 11,
     "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0015625,
@@ -27,6 +27,6 @@
     "readme_len": 9743
   },
   "slow_fetched_at": "2026-11-14T10:55:03.548131859Z",
-  "commits_etag": "\"2949181e602b2d51651f5715327526e71d48274285b126fb3af072f2884f7f1d\"",
-  "releases_etag": "\"874ad450b0f4717298ec93e4770648f604a79a2fc1535d325dc9ef84212719c6\""
+  "commits_etag": "\"8feef9d1fdefbf4bfaf58e292ad8ce1284110659f061fa148048faa8f3a55476\"",
+  "releases_etag": "\"429061474caf1192cba11a6af570be7ce6e2920b055c4111dc1c975f79827d20\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "iwe-org/iwe.nvim",
-  "fetched_at": "2026-11-28T12:07:03.358485741Z",
+  "fetched_at": "2026-11-29T12:15:53.891646711Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 54,
+    "stars": 55,
     "forks": 2,
     "description": "Neovim plugin for IWE — markdown notes with LSP: search, backlinks, extract/inline refactoring, knowledge-graph navigation",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 11333
   },
   "slow_fetched_at": "2026-11-13T11:29:57.131444100Z",
-  "commits_etag": "\"fc69b879893b22e2ecc5a0f124cd365d686302fe5c277d4fbf3c67e58c2fe161\"",
-  "releases_etag": "\"59e3ac7754bdda702e8baef983057dfac028d88c5fdd11caa6fd5683ba4d5f19\""
+  "commits_etag": "\"13a6d1ea859b4f4bb588ff8a7c92ad01603adf532c66f29bf99cf1fdfdf14937\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }

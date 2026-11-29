@@ -1,10 +1,10 @@
 {
   "slug": "hat0uma/csvview.nvim",
-  "fetched_at": "2026-11-28T12:04:54.387974704Z",
+  "fetched_at": "2026-11-29T12:13:51.452701573Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 714,
+    "stars": 716,
     "forks": 20,
     "description": "A Neovim plugin for CSV file editing.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 13967
   },
   "slow_fetched_at": "2026-11-13T11:27:00.523965432Z",
-  "commits_etag": "\"6633adb110352b2e3dc75994f74673606617bf1bf33be9eeeef01076a5f82635\"",
-  "releases_etag": "\"d15d5c8d86b72210b5d460e30b94bbdc10843df0f9100b3f8ca7f9caed0416b4\""
+  "commits_etag": "\"fb20bee7bcb6a9257d07c324435ba93a3023c3f3d9cbc46b4bdb94ce7725e394\"",
+  "releases_etag": "\"ab69077ce18425fb74792589c357853903876344c71c84d827254d3de7b8f9f1\""
 }

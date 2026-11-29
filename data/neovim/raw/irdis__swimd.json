@@ -1,10 +1,10 @@
 {
   "slug": "irdis/swimd",
-  "fetched_at": "2026-11-28T12:06:41.497319271Z",
+  "fetched_at": "2026-11-29T12:15:33.095898805Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "description": "A fuzzy search Neovim plugin with Smith Waterman algo in C and SIMD ",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 2501
   },
   "slow_fetched_at": "2026-11-24T14:13:11.181315790Z",
-  "commits_etag": "\"3f1c8cde1e1aa4a5495948c4f8908174753b7aabb8c56806baa39d13f3042748\"",
-  "releases_etag": "\"59e3ac7754bdda702e8baef983057dfac028d88c5fdd11caa6fd5683ba4d5f19\""
+  "commits_etag": "\"f51d719e946729179573dec55f1ab915ae620e2df06d18bcef5fd0f49f21e8a8\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }

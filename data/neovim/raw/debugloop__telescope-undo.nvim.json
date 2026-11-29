@@ -1,10 +1,10 @@
 {
   "slug": "debugloop/telescope-undo.nvim",
-  "fetched_at": "2026-11-28T11:58:09.706275677Z",
+  "fetched_at": "2026-11-29T12:07:23.622123363Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 788,
+    "stars": 787,
     "forks": 13,
     "description": "A telescope extension to view and search your undo tree 🌴",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 8290
   },
   "slow_fetched_at": "2026-11-13T11:17:10.435304754Z",
-  "commits_etag": "\"15ffe533e2f2ae38c940dd9ec3ffb064e78d28c5ff1bee842da206332297ad6f\"",
-  "releases_etag": "\"59e3ac7754bdda702e8baef983057dfac028d88c5fdd11caa6fd5683ba4d5f19\""
+  "commits_etag": "\"9f256502ccfcd94a787a00cf9b04a9b84b25547064fcc3fdcd5abb165f4bd7be\"",
+  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
 }
