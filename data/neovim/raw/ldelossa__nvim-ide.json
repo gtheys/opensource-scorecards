@@ -1,10 +1,10 @@
 {
   "slug": "ldelossa/nvim-ide",
-  "fetched_at": "2026-11-29T12:20:52.070511316Z",
+  "fetched_at": "2026-11-30T14:12:02.920192347Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 875,
+    "stars": 876,
     "forks": 32,
     "description": "A full featured IDE layer for Neovim. Heavily inspired by VSCode.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 6185
   },
   "slow_fetched_at": "2026-11-14T10:51:16.335295736Z",
-  "commits_etag": "\"c91ab21f5eaff5f0f6ac1c0dfd84b543f1dc0b6ebeb5d548114edd60150772aa\"",
-  "releases_etag": "\"17e7bfa7c111cfc88a82ef01e71cc93440953ae42ccd3bb93170ef8b0f009c89\""
+  "commits_etag": "\"acbd4e1029f1260ea9b205c40ec4e3f3cd03bf38ce998a6c88e47ce1913059f4\"",
+  "releases_etag": "\"7b0abbbcc41f22f82d592c78991a352f616d41970f3016c77eb9df2c6f14ef44\""
 }

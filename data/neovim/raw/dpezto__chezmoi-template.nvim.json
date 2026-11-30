@@ -1,10 +1,10 @@
 {
   "slug": "dpezto/chezmoi-template.nvim",
-  "fetched_at": "2026-11-29T12:08:27.607963512Z",
+  "fetched_at": "2026-11-30T13:55:57.562397252Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 14,
+    "stars": 15,
     "forks": 0,
     "description": "Neovim integration for chezmoi templates: treesitter injection, format-through-template, live preview, diagnostics, completion, picker, transparent encryption",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 24739
   },
   "slow_fetched_at": "2026-11-13T11:18:48.515808482Z",
-  "commits_etag": "\"fbe723bb12945be57f262de6de8bad01c91fa16077037739aeb1c2843b89b4ca\"",
-  "releases_etag": "\"72b464ce06037f668b4fcc200274558c79be2e102612d05ac05e6a548f32fd49\""
+  "commits_etag": "\"be8e7e40eed3ae9e1b0a42cf0f03db7d0e1ad977cbd594d62f0e060776b67b4b\"",
+  "releases_etag": "\"43ea14130553ab134abb68e5c3c0004a6e552984951e4fe27d7358f920f1b7b7\""
 }

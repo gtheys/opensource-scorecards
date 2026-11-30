@@ -1,10 +1,10 @@
 {
   "slug": "0x101-cyber-security/netlock-rmm",
-  "fetched_at": "2026-11-29T12:29:30.842637085Z",
+  "fetched_at": "2026-11-30T14:24:43.189646391Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 416,
+    "stars": 418,
     "forks": 50,
     "description": "The open-core RMM from Germany",
     "license_spdx": "AGPL-3.0",
@@ -13,7 +13,7 @@
     "releases_365d": 13,
     "median_issue_close_days": 25.37282986111111,
     "median_pr_close_days": null,
-    "open_issues": 452,
+    "open_issues": 456,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 25844
   },
   "slow_fetched_at": "2026-11-13T11:30:39.522242024Z",
-  "commits_etag": "\"b7f22824a2c854149ced5fbf6fe3bfa898ffe120f1aa54fc2eadc0e7dbc01044\"",
-  "releases_etag": "\"53e5951cc25891415dd0404b2714579c3395d1037aae9c5afb26e50db555f2c7\""
+  "commits_etag": "\"9e11b9588b58cef30b9f98af0d04f2b3f9a7526ef9e33cfd90449a6bc302951c\"",
+  "releases_etag": "\"54281039225b4ba46ee68c37712a8413f8e07324b22808e93d00e1585e4986f6\""
 }

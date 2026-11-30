@@ -1,10 +1,10 @@
 {
   "slug": "mistricky/codesnap.nvim",
-  "fetched_at": "2026-11-29T12:26:01.498909271Z",
+  "fetched_at": "2026-11-30T14:19:07.717389317Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 923,
+    "stars": 924,
     "forks": 40,
     "description": "📸 Snapshot plugin with rich features that can make pretty code snapshots for Neovim",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 19281
   },
   "slow_fetched_at": "2026-11-15T11:22:42.318217172Z",
-  "commits_etag": "\"64a0f6f9a41d48ff1b41cb22f147abf6eee880398456228751e30f064de511dd\"",
-  "releases_etag": "\"e6075106d51ed3f2a4db95d8b8a7e262840901136d5a31ea4ff36329740ddcee\""
+  "commits_etag": "\"d9cf00b6154e0152cf96b7e007d07e40ee232e4fd206e4ad81ee64bd6ff6ed04\"",
+  "releases_etag": "\"eb884407d10141ba090f389df1a6cae0dce0476273bc49d851830a333978590a\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "hrsh7th/nvim-cmp",
-  "fetched_at": "2026-11-29T12:14:41.123503481Z",
+  "fetched_at": "2026-11-30T14:04:00.483577144Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9531,
-    "forks": 441,
+    "stars": 9539,
+    "forks": 442,
     "description": "A completion plugin for neovim coded in Lua.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-05T10:06:21Z",
@@ -27,6 +27,6 @@
     "readme_len": 5029
   },
   "slow_fetched_at": "2026-11-13T11:28:17.009809647Z",
-  "commits_etag": "\"7f5a2357e550b34287b82ba3d313fd906ec5004cb820569ee52b798b34fc9d35\"",
-  "releases_etag": "\"aae37b693247c1db59220620e3b8cc332198120be20bc53d50049dfebe199840\""
+  "commits_etag": "\"1fcc7c2c02f2829bd9a6c4d829cd8605401c10e3454962cff295128c0ce51fda\"",
+  "releases_etag": "\"abf5751f6a710ccbe98a6b6d16ad4de5f3a32d5a4889bd70399b794c227a4029\""
 }

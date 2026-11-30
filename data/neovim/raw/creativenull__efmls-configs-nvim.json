@@ -1,6 +1,6 @@
 {
   "slug": "creativenull/efmls-configs-nvim",
-  "fetched_at": "2026-11-29T12:05:42.391071609Z",
+  "fetched_at": "2026-11-30T13:52:31.407445320Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "An unofficial collection of linters and formatters configured for efm-langserver for neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-01T02:30:08Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 4,
     "median_issue_close_days": 4.089027777777778,
     "median_pr_close_days": 0.5764699074074074,
@@ -27,6 +27,6 @@
     "readme_len": 6894
   },
   "slow_fetched_at": "2026-11-13T11:14:11.557482237Z",
-  "commits_etag": "\"bd5a79f135d1d8751ec44f60a63133e9817e2e5cecb4c31b64843217815e51ea\"",
-  "releases_etag": "\"bd71207b9e319179f68fd2d61e2a045719e3c48880b564724223211acbde30e9\""
+  "commits_etag": "\"93d400afdea1ceba50a03b85a6c56ef9d0408534a491efae445241615a2ed54b\"",
+  "releases_etag": "\"1848301931c8c55547d54bd742c339f766f56435083de8cd6509714d0a2c0674\""
 }

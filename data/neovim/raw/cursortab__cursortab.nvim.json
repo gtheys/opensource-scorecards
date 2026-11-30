@@ -1,10 +1,10 @@
 {
   "slug": "cursortab/cursortab.nvim",
-  "fetched_at": "2026-11-29T12:06:14.001943749Z",
+  "fetched_at": "2026-11-30T13:53:12.265135337Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 267,
+    "stars": 268,
     "forks": 27,
     "description": "Neovim edit completion plugin",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 23503
   },
   "slow_fetched_at": "2026-11-13T11:15:03.907678903Z",
-  "commits_etag": "\"d604d049f5ac6ea1a739a2652dc23db232a19ef3d6d796f859770019b4ae25da\"",
-  "releases_etag": "\"64ca77f54f8c033a7d2f15687659e8380e4242f11a2da93624235d17ff43c786\""
+  "commits_etag": "\"d0f3eb62932c437987925af556d055022a9899b86cd454c067f037dc930f8940\"",
+  "releases_etag": "\"c67a0076a19d317cbc6354ff0fb7b10b134c08f9b9448b87dd77ef0f587331a1\""
 }

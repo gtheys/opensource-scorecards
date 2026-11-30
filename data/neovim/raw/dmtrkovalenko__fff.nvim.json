@@ -1,15 +1,15 @@
 {
   "slug": "dmtrkovalenko/fff.nvim",
-  "fetched_at": "2026-11-29T12:08:04.102062709Z",
+  "fetched_at": "2026-11-30T13:55:29.447241493Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 11289,
-    "forks": 484,
+    "stars": 11291,
+    "forks": 483,
     "description": "The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-23T01:42:09Z",
-    "commits_90d": 96,
+    "commits_90d": 95,
     "releases_365d": 100,
     "median_issue_close_days": 13.623136574074074,
     "median_pr_close_days": 2.213553240740741,
@@ -27,6 +27,6 @@
     "readme_len": 53728
   },
   "slow_fetched_at": "2026-11-13T11:18:14.844802385Z",
-  "commits_etag": "\"ad8a82a231b51b4a885297339d8a3e756c3f5d4421aff0ba0bb6303f73735505\"",
-  "releases_etag": "\"b3794e7e06d2bcca927f56b4aecc688e8a66cdcd8f16340c24656f80324029a4\""
+  "commits_etag": "\"dad032aa4f953904f243cd6e28ec886a04509c6706700ca7345307a8246b5ccb\"",
+  "releases_etag": "\"3a2de4449ca6372e0da1f36388375820e3375f05f332f6214ff852e508cdd338\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "3rd/image.nvim",
-  "fetched_at": "2026-11-29T11:57:23.472730463Z",
+  "fetched_at": "2026-11-30T13:41:32.813398122Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 57.34282407407407,
     "median_pr_close_days": 5.517210648148148,
-    "open_issues": 74,
+    "open_issues": 77,
     "closed_issues_sampled": 31,
     "contributors_12mo": 7,
     "top_author_commit_share": 0.75,
@@ -27,6 +27,6 @@
     "readme_len": 20327
   },
   "slow_fetched_at": "2026-11-13T11:02:03.674067968Z",
-  "commits_etag": "\"5209891f5f168d3a45e62e620cd83a9428da019f338f325dbf4f2c27da5ea392\"",
-  "releases_etag": "\"ff70e5521509c695910747fffe6a8794d207ca0389d6d30601f3f737abe91423\""
+  "commits_etag": "\"b9896abbfc73a3f41519f5c67794091dae5a0c4057c1ff81d4a8b531e3eba0cc\"",
+  "releases_etag": "\"c917d0f22360fa099f396d665a75602f90bce81c57889221a68aeead47a6e551\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "mikavilpas/blink-ripgrep.nvim",
-  "fetched_at": "2026-11-29T12:25:22.127512539Z",
+  "fetched_at": "2026-11-30T14:18:13.985476603Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-11-13T11:27:57Z",
     "commits_90d": 12,
     "releases_365d": 7,
-    "median_issue_close_days": 1.494560185185185,
-    "median_pr_close_days": 0.0017824074074074075,
+    "median_issue_close_days": 1.9157407407407407,
+    "median_pr_close_days": 0.0017766203703703702,
     "open_issues": 1,
-    "closed_issues_sampled": 3,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 13222
   },
   "slow_fetched_at": "2026-11-15T11:21:56.893324734Z",
-  "commits_etag": "\"6f14e7ffc0eb9cbc199bb0b109b3d1b84be4bde8772e54a10e5738f845ad5311\"",
-  "releases_etag": "\"4b83cc69e16454881e98f7b511e14d7ae752718054537be246cc14a4a68b0438\""
+  "commits_etag": "\"0a9bfb25e738a9758f41fc9646e4f1653d734892ed79a47c28487f9bdec15ced\"",
+  "releases_etag": "\"b5723230cd67c5bb879dbe149ea793817f371ff026e1b99ab8c5d930dbf21d37\""
 }

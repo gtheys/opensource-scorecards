@@ -1,6 +1,6 @@
 {
   "slug": "drkjeff16/boolean-toggle.nvim",
-  "fetched_at": "2026-11-29T12:08:31.912482574Z",
+  "fetched_at": "2026-11-30T13:56:02.900484740Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Toggle between boolean values under your cursor.",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-11-04T02:41:00Z",
-    "commits_90d": 15,
+    "commits_90d": 8,
     "releases_365d": 8,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 5090
   },
   "slow_fetched_at": "2026-11-13T11:18:56.277007074Z",
-  "commits_etag": "\"a434eb759bb1b1e13ef02177c2298b78c351c0616b4c4a14c9c142c3bb8292d5\"",
-  "releases_etag": "\"4f88a2819bd027e0be3e3665ad9375bac918c3ac3ff1b93bee1d13cc66ad57f6\""
+  "commits_etag": "\"95689040238033d8e001040be76330636bedd7cb75180e99dd0cee7ab2bbd8fd\"",
+  "releases_etag": "\"24662f9ce1029fb25ec308ee6b6d90b8bd52fa01985d6871d9ad0ac13aea5115\""
 }

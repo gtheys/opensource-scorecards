@@ -1,6 +1,6 @@
 {
   "slug": "birdeehub/lze",
-  "fetched_at": "2026-11-29T12:02:05.989596646Z",
+  "fetched_at": "2026-11-30T13:47:53.985257892Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 4,
     "median_issue_close_days": 10.895196759259258,
     "median_pr_close_days": 0.379375,
-    "open_issues": 1,
+    "open_issues": 2,
     "closed_issues_sampled": 1,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 27880
   },
   "slow_fetched_at": "2026-11-13T11:09:14.948621544Z",
-  "commits_etag": "\"a84b011a5a8c79bb82f39b76fa7b06a6e60040342d6441b1bb79e983ae6ee27e\"",
-  "releases_etag": "\"0a411e2eedfd4d2f9ea297953aced131ea525cc24ff5c664c52eee971ca13966\""
+  "commits_etag": "\"c4c922d74635a0f7ed8f7d898c13c5216194af4446b7e20ae32c90d3e3dece6a\"",
+  "releases_etag": "\"c7c63f355998fbd9c40a24917611c8d29d49d44d1aed3dfe2a0415e0ea5cb8a4\""
 }
