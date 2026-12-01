@@ -1,20 +1,20 @@
 {
   "slug": "emrearmagan/atlas.nvim",
-  "fetched_at": "2026-11-30T13:57:28.426207141Z",
+  "fetched_at": "2026-12-01T21:23:23.284327452Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 427,
-    "forks": 29,
+    "stars": 428,
+    "forks": 30,
     "description": "Review pull requests and manage issues across GitHub, GitLab, Bitbucket and Jira directly in Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-29T12:54:12Z",
     "commits_90d": 154,
     "releases_365d": 50,
-    "median_issue_close_days": 56.70538194444445,
+    "median_issue_close_days": 12.961747685185186,
     "median_pr_close_days": 0.33786458333333336,
-    "open_issues": 22,
-    "closed_issues_sampled": 2,
+    "open_issues": 24,
+    "closed_issues_sampled": 4,
     "contributors_12mo": 13,
     "top_author_commit_share": 0.9486803519061584,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 36489
   },
   "slow_fetched_at": "2026-11-13T11:20:53.498587623Z",
-  "commits_etag": "\"02271a78d4fc65943eb3bf8fc2df960a78f7b572e5d3f5da78ba325af8585f99\"",
-  "releases_etag": "\"3a39485afd68c387a2d5bad0293c98d5f1cd05852296aaf1a8bc942f646a030c\""
+  "commits_etag": "\"8deff4ea3e32dd576ae9a342afcddc5a5d5768068b914b422254eb9947071769\"",
+  "releases_etag": "\"6447c532d63522c2e2718b26e470f4b1442edadb22370740912bcb604a1c7bdf\""
 }

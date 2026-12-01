@@ -1,10 +1,10 @@
 {
   "slug": "fnune/recall.nvim",
-  "fetched_at": "2026-11-30T13:59:12.048277265Z",
+  "fetched_at": "2026-12-01T21:25:18.161545468Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 94,
+    "stars": 95,
     "forks": 6,
     "description": "Recall refines the use of Neovim marks by focusing on global marks, streamlining their usage and enhancing their visibility and navigability.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 9247
   },
   "slow_fetched_at": "2026-11-13T11:23:02.653546146Z",
-  "commits_etag": "\"aca262ee53639cb4c7d6324cdf9cfaafd777d9897b995f91a8ec8b36c6e25bac\"",
-  "releases_etag": "\"7b0abbbcc41f22f82d592c78991a352f616d41970f3016c77eb9df2c6f14ef44\""
+  "commits_etag": "\"4025bc5df20124dc0970552ecbb3198283cc0ad679e91e5bc3c1f08effb92c0b\"",
+  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
 }

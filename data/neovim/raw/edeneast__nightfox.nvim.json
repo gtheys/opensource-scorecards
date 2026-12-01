@@ -1,10 +1,10 @@
 {
   "slug": "edeneast/nightfox.nvim",
-  "fetched_at": "2026-11-30T13:57:02.958614915Z",
+  "fetched_at": "2026-12-01T21:22:49.485539907Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4104,
+    "stars": 4106,
     "forks": 174,
     "description": "🦊A highly customizable theme for vim and neovim with support for lsp, treesitter and a variety of plugins.",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "jackson2608",
-      "account_created_at": "2016-09-22T16:45:38Z",
-      "other_repos_star_sum": 0
+      "login": "meichuanyi",
+      "account_created_at": "2018-01-03T06:56:47Z",
+      "other_repos_star_sum": 1
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 25229
   },
   "slow_fetched_at": "2026-11-13T11:20:18.952825340Z",
-  "commits_etag": "\"f02c4a16d769b71daab070ba13ef829a780c281f8499102d94d88c8533ae0c81\"",
-  "releases_etag": "\"47b49f36f5eeab1ee602571921d96268fb0e0b988f432ddc162defa8949a969d\""
+  "commits_etag": "\"8e61dc7f4ac8aa26a774d55907e72572a5616480d895dfd82f984dcd767eb87a\"",
+  "releases_etag": "\"4b3cbf57e860d7108eb39e3429e20d3a9996ec95cd34182cd3877585ff4e451b\""
 }

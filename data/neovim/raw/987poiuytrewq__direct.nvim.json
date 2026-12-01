@@ -1,0 +1,32 @@
+{
+  "slug": "987poiuytrewq/direct.nvim",
+  "fetched_at": "2026-12-01T21:05:05.962891667Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Editable directory listings in Neovim with inline trees, filesystem undo/redo, and built-in Git integration.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-30T12:21:28Z",
+    "commits_90d": 540,
+    "releases_365d": 5,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.013877314814814815,
+    "open_issues": 1,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.8228571428571428,
+    "top_author": {
+      "login": "987poiuytrewq",
+      "account_created_at": "2013-03-05T18:56:45Z",
+      "other_repos_star_sum": 3
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 21966
+  },
+  "slow_fetched_at": "2026-12-01T21:05:05.962891667Z",
+  "commits_etag": "\"cd263b87c2898dee19b69f53997003e8849be8433304ea54f7f4cad9ee2d0269\"",
+  "releases_etag": "\"7d922ca36a93de45789c22eba0ba13fbf870fed41f8aeb93a580c94dbbe29ad2\""
+}

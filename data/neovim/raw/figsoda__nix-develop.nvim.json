@@ -1,6 +1,6 @@
 {
   "slug": "figsoda/nix-develop.nvim",
-  "fetched_at": "2026-11-30T13:58:45.908177956Z",
+  "fetched_at": "2026-12-01T21:24:47.946163631Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Run `nix develop` without restarting neovim",
     "license_spdx": "MPL-2.0",
     "last_commit_at": "2026-09-01T23:51:56Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.11138888888888888,
     "median_pr_close_days": 3.254675925925926,
@@ -27,6 +27,6 @@
     "readme_len": 453
   },
   "slow_fetched_at": "2026-11-13T11:22:31.912199654Z",
-  "commits_etag": "\"0f30483a5fbfd8968e9e364367507c2874a3e62ef9a41ddf116d3bea60ae8eee\"",
-  "releases_etag": "\"7b0abbbcc41f22f82d592c78991a352f616d41970f3016c77eb9df2c6f14ef44\""
+  "commits_etag": "\"28c703011a9b456582243d1fa15d743b501bc56a97a34a18397a655703fcf05d\"",
+  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
 }

@@ -1,21 +1,21 @@
 {
   "slug": "0cv/herdr-mobile-relay",
-  "fetched_at": "2026-11-29T12:29:35.603181492Z",
+  "fetched_at": "2026-12-01T21:49:38.028560898Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 393,
-    "forks": 56,
+    "stars": 395,
+    "forks": 57,
     "description": "Approve and monitor Herdr agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-11-27T17:26:13Z",
+    "last_commit_at": "2026-11-30T14:22:14Z",
     "commits_90d": 1000,
     "releases_365d": 100,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.08526041666666667,
-    "open_issues": 7,
+    "median_pr_close_days": 0.06402199074074075,
+    "open_issues": 5,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 10,
+    "contributors_12mo": 11,
     "top_author_commit_share": 0.9528112449799196,
     "top_author": {
       "login": "0cv",
@@ -27,6 +27,6 @@
     "readme_len": 0
   },
   "slow_fetched_at": "2026-11-13T11:30:44.192692290Z",
-  "commits_etag": "\"00381e249fd8e048d0392fc09941e80a3d9a5023d7195eb9737b0d3908ba283a\"",
-  "releases_etag": "\"0a840c7dac01a31018cb0e9f45f8a9ab6064edde4066c692ca4b22032945c4c2\""
+  "commits_etag": "\"a7382f8ac4fd8f116a2ff0fe00284bbed3244df547ab5107904a0edbd6a58a1a\"",
+  "releases_etag": "\"db3fda1923b9c582b3b0da1f2b7385f667203fa0e441939d1940e2da3ebd1b74\""
 }

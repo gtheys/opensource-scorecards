@@ -1,10 +1,10 @@
 {
   "slug": "javanoo6/intellij-formatter.nvim",
-  "fetched_at": "2026-11-30T14:06:24.753120133Z",
+  "fetched_at": "2026-12-01T21:32:45.395759341Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "description": "IntelliJ-powered formatting with EditorConfig and Java cleanup through conform.nvim",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 9042
   },
   "slow_fetched_at": "2026-11-14T10:45:55.597171034Z",
-  "commits_etag": "\"bdc7eb3f77bc6c7ee18445f930d51ab012fde43fa129297432cc37cab003a83f\"",
-  "releases_etag": "\"3684e68feed84dd14aa60d0c6464e78c300ea1047aae9392dd8fbf33df639ef9\""
+  "commits_etag": "\"7a2f9ab58835da4ebb60dd6f2baa73c4d8db17745384144a362bf5fd29d1c420\"",
+  "releases_etag": "\"13749da7fb0461bfa594aee8b112046d1b109b3ad768852dca6185097021a489\""
 }

@@ -1,19 +1,19 @@
 {
   "slug": "m00qek/plugin-template.nvim",
-  "fetched_at": "2026-11-30T14:15:24.719065244Z",
+  "fetched_at": "2026-12-01T21:41:39.890344847Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 137,
-    "forks": 12,
+    "forks": 11,
     "description": "A template to create Neovim plugins written in Lua",
     "license_spdx": null,
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.35847222222222225,
-    "open_issues": 2,
+    "median_pr_close_days": 4.851875,
+    "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 2159
   },
   "slow_fetched_at": "2026-11-14T10:54:19.586390116Z",
-  "commits_etag": "\"0c23c9813ec068e10f9199c91b5fd523f53462b03d26953ccb736893d865d835\"",
-  "releases_etag": "\"7b0abbbcc41f22f82d592c78991a352f616d41970f3016c77eb9df2c6f14ef44\""
+  "commits_etag": "\"2df4678cc08b8b6ec9a27ebe61867dc36e6cd19bcf1c576e4c8ef3ecc55b3933\"",
+  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
 }

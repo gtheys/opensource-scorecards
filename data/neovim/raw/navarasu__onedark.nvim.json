@@ -1,32 +1,32 @@
 {
   "slug": "navarasu/onedark.nvim",
-  "fetched_at": "2026-11-30T14:23:16.714540573Z",
+  "fetched_at": "2026-12-01T21:48:32.367262750Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2019,
+    "stars": 2020,
     "forks": 178,
     "description": "One dark and light colorscheme for neovim >= 0.5.0 written in lua based on Atom's One Dark and Light theme. Additionally, it comes with 5 color variant styles",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-13T10:10:07Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-01T10:35:00Z",
+    "commits_90d": 9,
     "releases_365d": 0,
-    "median_issue_close_days": 103.17662615740741,
-    "median_pr_close_days": 10.865387731481482,
-    "open_issues": 55,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "median_issue_close_days": 210.39042824074073,
+    "median_pr_close_days": 31.069027777777777,
+    "open_issues": 52,
+    "closed_issues_sampled": 27,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.8181818181818182,
     "top_author": {
-      "login": "kebiBGit",
-      "account_created_at": "2024-06-20T13:22:47Z",
-      "other_repos_star_sum": 7
+      "login": "navarasu",
+      "account_created_at": "2016-06-25T20:13:15Z",
+      "other_repos_star_sum": 2141
     },
     "has_ci": false,
     "has_tests": true,
     "readme_len": 9251
   },
   "slow_fetched_at": "2026-11-16T11:58:55.291613025Z",
-  "commits_etag": "\"d3dc36c5b12665d3a7d84968b69f8efb1e7bc72043fc99b782cf8ad2c48ceb4e\"",
-  "releases_etag": "\"bf97f74d364df536675a7e642e92b5adf0d2396a71d924c4c971db69a8c0b67b\""
+  "commits_etag": "\"23f737f71cb8e5170297b9b1868963d6d108d9d4b33547488b31abf20207a957\"",
+  "releases_etag": "\"5402e1604c799efc3954dfdb416042eb480153e28af8575bc8852fd120485258\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "mfussenegger/nvim-jdtls",
-  "fetched_at": "2026-11-30T14:17:34.262417603Z",
+  "fetched_at": "2026-12-01T21:43:35.979519605Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1497,
-    "forks": 81,
+    "forks": 82,
     "description": "MIRROR of: https://codeberg.org/mfussenegger/nvim-jdtls",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-05-20T11:58:02Z",
@@ -16,7 +16,7 @@
     "open_issues": 4,
     "closed_issues_sampled": 33,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.75,
+    "top_author_commit_share": 0.7142857142857143,
     "top_author": {
       "login": "mfussenegger",
       "account_created_at": "2008-12-06T13:38:00Z",
@@ -27,6 +27,6 @@
     "readme_len": 18426
   },
   "slow_fetched_at": "2026-11-15T11:21:22.860955684Z",
-  "commits_etag": "\"bea7eeca8a4124535ff85633cee0da8b223c66162a593ea16ca371c98264b648\"",
-  "releases_etag": "\"deef50bda617bdc3a3d3b8cdaaebc46cb14f91eb628ec0fa6b7eac74c724b6e5\""
+  "commits_etag": "\"6d09a7d1ac9d280c33197f715d4368a07defbcaa61990326041668c9f5196747\"",
+  "releases_etag": "\"4b9661e032b910dcb826640b33f4cfb4a6d07ed0232a5e5652518e8d6b3d90ca\""
 }

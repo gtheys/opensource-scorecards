@@ -1,10 +1,10 @@
 {
   "slug": "hinell/lsp-timeout.nvim",
-  "fetched_at": "2026-11-30T14:03:26.877163168Z",
+  "fetched_at": "2026-12-01T21:29:38.253416617Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 230,
+    "stars": 231,
     "forks": 10,
     "description": "Automatically start/stop LSP servers, keeps RAM usage low",
     "license_spdx": "NOASSERTION",
@@ -23,6 +23,6 @@
     "readme_len": 2519
   },
   "slow_fetched_at": "2026-11-13T11:27:38.843191708Z",
-  "commits_etag": "\"17a9ab2130a99aa816efbd24903c68af2b344a1ac7c2bb951cb200ca70373465\"",
-  "releases_etag": "\"b912ec6ad6c3a86a51aad8c094ce787b9ee05349a7b2da00d796c45fff21dde0\""
+  "commits_etag": "\"45700c37e366579d1750a731dd789f4e535af3dff21067624d4f3d4146eef712\"",
+  "releases_etag": "\"0efd67a33e12652169dbe2e26723dd0f8793a75c447fe0546be39444f5d5c6dd\""
 }

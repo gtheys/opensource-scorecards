@@ -1,6 +1,6 @@
 {
   "slug": "csessh/aoc.nvim",
-  "fetched_at": "2026-11-30T13:53:01.452286200Z",
+  "fetched_at": "2026-12-01T21:17:36.229982667Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 0,
     "description": "Neovim's Christmas Elf who fetches puzzle input",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-01T08:34:44Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 16.408819444444443,
     "median_pr_close_days": 4.762517361111111,
     "open_issues": 0,
     "closed_issues_sampled": 4,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "csessh",
-      "account_created_at": "2013-08-06T06:44:41Z",
-      "other_repos_star_sum": 50
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5199
   },
   "slow_fetched_at": "2026-11-13T11:14:46.216042359Z",
-  "commits_etag": "\"290b7576566da2065e50a92240dc2a76c305e3880faf68c6d02dadbc10e7062d\"",
-  "releases_etag": "\"d9e304386924937a977adbc33149c22deb13a6f17657bd2b5beae3dd2fe6f8c9\""
+  "commits_etag": "\"d0a2d7873185395e6aa679b090b603e5b729dd71150ba0aa606356b9d42925c3\"",
+  "releases_etag": "\"0a3dfc3f4e2712d1701c73ed3568441a5c9fe4d97b56fe54c1fe1a0ea825d4cb\""
 }

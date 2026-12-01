@@ -1,6 +1,6 @@
 {
   "slug": "joryeugene/dadbod-grip.nvim",
-  "fetched_at": "2026-11-30T14:07:46.892093208Z",
+  "fetched_at": "2026-12-01T21:34:07.484079728Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Dadbod Grip turns database tables into editable Vim buffers, with schema browsing, staged mutations, generated SQL, relationship navigation, and cross-database federation inside Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-03T14:21:17Z",
-    "commits_90d": 170,
+    "commits_90d": 169,
     "releases_365d": 44,
     "median_issue_close_days": 7.541574074074074,
     "median_pr_close_days": 0.003703703703703704,
@@ -27,6 +27,6 @@
     "readme_len": 14718
   },
   "slow_fetched_at": "2026-11-14T10:47:11.727195465Z",
-  "commits_etag": "\"e54e9c0c9b02889d93a0becacc2346647f5520fc95b1716a84b621f659242e41\"",
-  "releases_etag": "\"053a727f4bdf266660ebef3b83bd3c0ab9012e46f13a67e87d0a89755e0a2a77\""
+  "commits_etag": "\"95a3f2988aa59327e7c180244be63b9864da23a3529d6a928dfeb9b9c7922e40\"",
+  "releases_etag": "\"269f23f49c9a342d702737c57c7d2ba9df86c2292adc6b8791f0621bbfc487e2\""
 }

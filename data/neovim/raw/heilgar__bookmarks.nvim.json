@@ -1,10 +1,10 @@
 {
   "slug": "heilgar/bookmarks.nvim",
-  "fetched_at": "2026-11-30T14:03:16.099019985Z",
+  "fetched_at": "2026-12-01T21:29:29.294964271Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 30,
+    "stars": 31,
     "forks": 2,
     "description": "A Neovim plugin for managing line bookmarks with Telescope integration and SQLite storage. Mark, organize, and quickly navigate between important locations in your codebase.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 10187
   },
   "slow_fetched_at": "2026-11-13T11:27:26.598972076Z",
-  "commits_etag": "\"c978d11456955489b6b723754961605ab304c69c7443feb68a32f9db4b7cdc1f\"",
-  "releases_etag": "\"fb62b08488f4e02fac25cf29b9389a8791a93fc5812e67d1ae2ad15108c2d58b\""
+  "commits_etag": "\"fad88050ff791a9ca08368bf6fb3091a0ebe00a8043b085f723fe27c3519ef58\"",
+  "releases_etag": "\"911e6256a31a4718e8e944165c392d17cd1d6ddc4ddf31b1e437fe2a1b1a35b7\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "jvgrootveld/telescope-zoxide",
-  "fetched_at": "2026-11-30T14:08:54.968905889Z",
+  "fetched_at": "2026-12-01T21:35:10.321995573Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 371,
+    "stars": 372,
     "forks": 21,
     "description": "An extension for telescope.nvim that allows you operate zoxide within Neovim.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 5902
   },
   "slow_fetched_at": "2026-11-14T10:48:12.800195962Z",
-  "commits_etag": "\"2ae9821609bbcce469def833b235654e2707dd9048ffd90c82fe9938b29fa5c1\"",
-  "releases_etag": "\"f30cf50f8517649d4bcd562c18625d2fbe4b5834fa84567e42f006bc67dc9b55\""
+  "commits_etag": "\"3c798e592ae35f344741bf8ce16002f44b5b23d63c08cd784ae8f8a69e34b235\"",
+  "releases_etag": "\"2aed2c55499d062a873e511a83e86fcaad69dd7309506856a20f5b8ee0fbb258\""
 }

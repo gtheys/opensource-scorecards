@@ -1,6 +1,6 @@
 {
   "slug": "hakonharnes/img-clip.nvim",
-  "fetched_at": "2026-11-30T14:02:35.897903327Z",
+  "fetched_at": "2026-12-01T21:28:47.331240589Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Embed images into any markup language, like LaTeX, Markdown or Typst",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-02T15:46:52Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 1.1143402777777778,
     "median_pr_close_days": 0.0021180555555555558,
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "riodelphino",
-      "account_created_at": "2017-06-12T14:41:08Z",
-      "other_repos_star_sum": 49
+      "login": "khaneliman",
+      "account_created_at": "2012-05-25T16:46:20Z",
+      "other_repos_star_sum": 718
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 22831
   },
   "slow_fetched_at": "2026-11-13T11:26:42.981157471Z",
-  "commits_etag": "\"7f8f93791d1f2d17e2d18c1f7ff902aad7b25c5b61ae39e7dc5d17ba0e357efe\"",
-  "releases_etag": "\"2503c3229aeb84e3a1930c58cc4e91e4b6b40c2ed4c2bb316f556d651a58de32\""
+  "commits_etag": "\"ff73b6de392371ea8311b89b9afd30085c08bcfdcccd56aa9f59567e90891e98\"",
+  "releases_etag": "\"265a09667a928478c873c9f23ff647f0328565ba9eca8cb82d87c0646ffa749e\""
 }
