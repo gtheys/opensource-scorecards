@@ -1,6 +1,6 @@
 {
   "slug": "creativenull/efmls-configs-nvim",
-  "fetched_at": "2026-12-01T21:16:58.408023986Z",
+  "fetched_at": "2026-12-03T02:28:57.171857922Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.5764699074074074,
     "open_issues": 1,
     "closed_issues_sampled": 13,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.5454545454545454,
     "top_author": {
       "login": "creativenull",
       "account_created_at": "2013-03-04T18:33:30Z",
@@ -27,6 +27,6 @@
     "readme_len": 6894
   },
   "slow_fetched_at": "2026-11-13T11:14:11.557482237Z",
-  "commits_etag": "\"e695c128fda064d7b957487bd1f7cc2350f5627b1e04d535ba5e392f35cb8b61\"",
-  "releases_etag": "\"008beae3901a5d164a5cd6805087c2290a494f466bc30855627e7cc061a74402\""
+  "commits_etag": "\"d2b3039938c567d2332773f12d5611e59b2075140f95b939b1c70135eac68462\"",
+  "releases_etag": "\"7395c3fc2d629bebb1bad9462c82a1e88b84dbd352f14ba8bfa53cb65b68c70f\""
 }

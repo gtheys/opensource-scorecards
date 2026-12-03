@@ -1,6 +1,6 @@
 {
   "slug": "nagato-yuzuru/bang.nvim",
-  "fetched_at": "2026-12-01T21:48:18.063821171Z",
+  "fetched_at": "2026-12-03T02:59:17.593194149Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Pipe a selection, motion, or text object through a shell command",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-09T03:29:39Z",
-    "commits_90d": 40,
+    "commits_90d": 29,
     "releases_365d": 3,
     "median_issue_close_days": 0.025248842592592594,
     "median_pr_close_days": 0.00947337962962963,
@@ -27,6 +27,6 @@
     "readme_len": 3883
   },
   "slow_fetched_at": "2026-11-16T11:58:39.426560398Z",
-  "commits_etag": "\"2f689f5e54535e6aaa335d778ee9e8c7f0247212eecd630c91cda8b80dfac56b\"",
-  "releases_etag": "\"6cd977ce4b9de1686c1ba4a21e05900c7215c50ee2c4eccc74706bff9c18b37b\""
+  "commits_etag": "\"0966af8e045d6fc9df255f08b90164b799eb29e2b891ebf2969cb5d5748283f2\"",
+  "releases_etag": "\"ee4457a77e0494d44860770889365b4cb49e34682904b750cffdaf4a0944b165\""
 }

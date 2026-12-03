@@ -1,6 +1,6 @@
 {
   "slug": "doehnert/laravel-log-watcher.nvim",
-  "fetched_at": "2026-12-01T21:21:23.677381923Z",
+  "fetched_at": "2026-12-03T02:32:34.194810785Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim plugin: watch a Laravel app's storage/logs/laravel.log and notify on new writes",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-03T05:53:05Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 5933
   },
   "slow_fetched_at": "2026-11-13T11:18:42.056073413Z",
-  "commits_etag": "\"11757f52b06409ce6657ae8fe8718cdb7bc744c6e8e8dd3198656f0102f94b0c\"",
-  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
+  "commits_etag": "\"2f8c21b138945133a9cc83ed6ef7559bf6d9b74a8dd093e7daa7bf732f2ff6b4\"",
+  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
 }

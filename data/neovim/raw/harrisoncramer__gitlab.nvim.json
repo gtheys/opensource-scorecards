@@ -1,6 +1,6 @@
 {
   "slug": "harrisoncramer/gitlab.nvim",
-  "fetched_at": "2026-12-01T21:28:55.158379602Z",
+  "fetched_at": "2026-12-03T02:39:44.163952333Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-10-14T04:31:46Z",
     "commits_90d": 7,
     "releases_365d": 5,
-    "median_issue_close_days": 23.38777199074074,
-    "median_pr_close_days": 0.9072685185185185,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.003125,
     "open_issues": 19,
-    "closed_issues_sampled": 14,
+    "closed_issues_sampled": 0,
     "contributors_12mo": 11,
     "top_author_commit_share": 0.5684210526315789,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 15214
   },
   "slow_fetched_at": "2026-11-13T11:26:51.120621790Z",
-  "commits_etag": "\"7116a9ba37163fea066914e075d61d1152554559cefd94d38c77eadbc01ffac9\"",
-  "releases_etag": "\"2eca36a4196a3f7b563af1b47df0aff8b3b9a2ce072e725488c6aa05e4b1718b\""
+  "commits_etag": "\"876dd1cb1b1aa48df22a5fb21d29ad69d98ac8e708c4754250f98acca402c462\"",
+  "releases_etag": "\"0302738826ba67d8a8a80b20f46483d9081aec8ec79b4c1b898861c3dc73b33f\""
 }

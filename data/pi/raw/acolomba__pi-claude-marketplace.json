@@ -1,6 +1,6 @@
 {
   "slug": "acolomba/pi-claude-marketplace",
-  "fetched_at": "2026-12-01T21:49:25.779701357Z",
+  "fetched_at": "2026-12-03T03:00:28.841627055Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Access Claude plugin marketplaces from Pi Coding Agent.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-01T20:54:38Z",
-    "commits_90d": 84,
+    "commits_90d": 83,
     "releases_365d": 45,
     "median_issue_close_days": 14.446197916666666,
     "median_pr_close_days": 0.22741898148148149,
@@ -27,6 +27,6 @@
     "readme_len": 25730
   },
   "slow_fetched_at": "2026-11-13T11:30:34.197066975Z",
-  "commits_etag": "\"4f08fad9cd3392f6cd9cedecea96f650b0a00a6a12a2c39f921efdf2d52c5541\"",
-  "releases_etag": "\"1a86d662d7c36fbcf6648912a720f44c1beafe75a0089d67852309438fb14c92\""
+  "commits_etag": "\"c0ea3c899f04d5092025b4532a5808d68da935ca1c1af768b3b9411cbd553ea9\"",
+  "releases_etag": "\"af2de0a96c14efa11f76aac53ea55170a718beee633f95f25f1f69851846dce2\""
 }

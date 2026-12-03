@@ -1,22 +1,22 @@
 {
   "slug": "lukas-reineke/indent-blankline.nvim",
-  "fetched_at": "2026-12-01T21:40:44.797902764Z",
+  "fetched_at": "2026-12-03T02:52:11.802750328Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5011,
+    "stars": 5014,
     "forks": 126,
     "description": "Indent guides  for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-25T13:12:11Z",
-    "commits_90d": 8,
-    "releases_365d": 5,
-    "median_issue_close_days": 1.210949074074074,
-    "median_pr_close_days": 0.0024189814814814816,
+    "last_commit_at": "2026-12-02T12:31:39Z",
+    "commits_90d": 7,
+    "releases_365d": 6,
+    "median_issue_close_days": 1.1426793981481482,
+    "median_pr_close_days": 0.0016203703703703703,
     "open_issues": 26,
-    "closed_issues_sampled": 35,
+    "closed_issues_sampled": 32,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.5555555555555556,
+    "top_author_commit_share": 0.6923076923076923,
     "top_author": {
       "login": "lukas-reineke",
       "account_created_at": "2015-06-15T18:44:44Z",
@@ -27,6 +27,6 @@
     "readme_len": 5110
   },
   "slow_fetched_at": "2026-11-14T10:53:31.004072640Z",
-  "commits_etag": "\"924d5842c88ccad9aa38dd06a070c5bf9df8e82ce6843fa1c54830657edf48ac\"",
-  "releases_etag": "\"ede99c3d92727dde5e90970dbc851052517e7e9f075d2a998dcf7c4353665205\""
+  "commits_etag": "\"934cd7e3753014053d71d3a0dc741dbd100cd0d5d4ae94ef143a8d75af2022ad\"",
+  "releases_etag": "\"98bdbde7f81a20fd8ffeba429793b666614ade0f5ebee9147583d760a1e0a0d3\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "folke/lazy.nvim",
-  "fetched_at": "2026-12-01T21:25:28.519763926Z",
+  "fetched_at": "2026-12-03T02:36:05.178361146Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 21827,
-    "forks": 656,
+    "stars": 21842,
+    "forks": 658,
     "description": "💤 A modern plugin manager for Neovim",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 37.78289351851852,
     "median_pr_close_days": 64.72118055555555,
-    "open_issues": 76,
+    "open_issues": 77,
     "closed_issues_sampled": 39,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 3696
   },
   "slow_fetched_at": "2026-11-13T11:23:14.191188359Z",
-  "commits_etag": "\"7903370f6d4ac68c9ee6d2e8f4b9b5fb55840dfa6bab1007b3afdf0449bc60e8\"",
-  "releases_etag": "\"71f625f8145b6ab5c253fa8ca68024e9325e5da4cb980ec066495142b89a6d84\""
+  "commits_etag": "\"d32777ed0d64ca9713e62e3ac5daad93c69fe75ebf4688460abb6fa4638102b1\"",
+  "releases_etag": "\"2196a4adc1ce5aab3e10a50483a3fb62a467b5ce05163f9363329e2648773f47\""
 }

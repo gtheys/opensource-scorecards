@@ -1,11 +1,11 @@
 {
   "slug": "lunarvim/lunarvim",
-  "fetched_at": "2026-12-01T21:41:19.054820571Z",
+  "fetched_at": "2026-12-03T02:52:43.698878745Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 19236,
-    "forks": 1479,
+    "stars": 19239,
+    "forks": 1481,
     "description": "🌙 LunarVim is an IDE layer for Neovim. Completely free and community driven.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 65.64655092592592,
     "median_pr_close_days": 362.09726273148146,
-    "open_issues": 33,
+    "open_issues": 34,
     "closed_issues_sampled": 42,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 4407
   },
   "slow_fetched_at": "2026-11-14T10:53:59.642909835Z",
-  "commits_etag": "\"b61f192718553190726c0464bf52f7982b312aed69318a543c1d956b57618283\"",
-  "releases_etag": "\"357589d727364e0f7459e922ff7a862d9bc5c9bb21615ab381b0dd95c189453b\""
+  "commits_etag": "\"7d832671e34e763699ec7f3d5bc27bdee17320435ba373df1c649ff4395e31e8\"",
+  "releases_etag": "\"1523113e661e217d2d3d5c70ddf0b003f3bf2acb06ab4274c6faecb0c3f5e20d\""
 }

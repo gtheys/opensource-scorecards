@@ -1,11 +1,11 @@
 {
   "slug": "l3mon4d3/luasnip",
-  "fetched_at": "2026-12-01T21:37:54.614592927Z",
+  "fetched_at": "2026-12-03T02:49:25.273797556Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4484,
-    "forks": 270,
+    "stars": 4495,
+    "forks": 271,
     "description": "Snippet Engine for Neovim written in Lua.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-05-19T20:57:46Z",
@@ -27,6 +27,6 @@
     "readme_len": 13009
   },
   "slow_fetched_at": "2026-11-14T10:50:52.408238106Z",
-  "commits_etag": "\"e0b2c04cbc23865c75f27d274a9a0a338c53a62af00b10900258083d82aec4db\"",
-  "releases_etag": "\"a600705fb4a26a2085bce2590d59f5e84477a67724e2be6c41da3df679e8b43d\""
+  "commits_etag": "\"560a364d7a2b56eacb036c30e6358be948a50f55119920a79fe8da8b930a0379\"",
+  "releases_etag": "\"9453e64cb648882dbfabd46f24042a162d2fbfc2935fb512f3a857edf75911fe\""
 }

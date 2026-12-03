@@ -1,10 +1,10 @@
 {
   "slug": "goolord/alpha-nvim",
-  "fetched_at": "2026-12-01T21:28:16.340371599Z",
+  "fetched_at": "2026-12-03T02:39:06.544798538Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2421,
+    "stars": 2424,
     "forks": 131,
     "description": "a lua powered greeter like vim-startify / dashboard-nvim",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 12.14550925925926,
     "median_pr_close_days": 12.82986111111111,
-    "open_issues": 34,
+    "open_issues": 35,
     "closed_issues_sampled": 29,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9565217391304348,
@@ -27,6 +27,6 @@
     "readme_len": 4410
   },
   "slow_fetched_at": "2026-11-13T11:26:09.639492051Z",
-  "commits_etag": "\"47a94abe9aa492f66b824b4854b7b558d0753b639d27f689fb4bac567cca7f9b\"",
-  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
+  "commits_etag": "\"105afb87b7479f57a0bd80d86e14bc008ccbf10fde550460a4ea0931e1f058c1\"",
+  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "hiphish/rainbow-delimiters.nvim",
-  "fetched_at": "2026-12-01T21:29:41.410266012Z",
+  "fetched_at": "2026-12-03T02:40:33.734074146Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Rainbow delimiters for Neovim with Tree-sitter",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-10-27T20:19:38Z",
-    "commits_90d": 21,
+    "commits_90d": 8,
     "releases_365d": 0,
     "median_issue_close_days": 15.350885416666667,
     "median_pr_close_days": 8.382488425925926,
@@ -27,6 +27,6 @@
     "readme_len": 8392
   },
   "slow_fetched_at": "2026-11-13T11:27:43.165673395Z",
-  "commits_etag": "\"5b991b3480cac649f0eb5389655c699f7d6e62b93a7fe101e7cab9ee2539e7ea\"",
-  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
+  "commits_etag": "\"c5fab2561830ceb90aeb841a9ee86e8dc1293e7dda71347197bd15e4fcdbe6cc\"",
+  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
 }

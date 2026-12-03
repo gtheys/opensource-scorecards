@@ -1,20 +1,20 @@
 {
   "slug": "mistgc/sshdev.nvim",
-  "fetched_at": "2026-12-01T21:45:05.601619239Z",
+  "fetched_at": "2026-12-03T02:56:19.589195920Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "description": null,
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-01T10:45:58Z",
-    "commits_90d": 29,
+    "last_commit_at": "2026-12-02T16:43:51Z",
+    "commits_90d": 47,
     "releases_365d": 0,
-    "median_issue_close_days": null,
+    "median_issue_close_days": 1.7417476851851852,
     "median_pr_close_days": null,
-    "open_issues": 2,
-    "closed_issues_sampled": 0,
+    "open_issues": 1,
+    "closed_issues_sampled": 1,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 42702
   },
   "slow_fetched_at": "2026-11-25T13:34:30.254078388Z",
-  "commits_etag": "\"f011406da21f631da185b842937649232d94ee54d95bb1157124d6f868e4d45f\"",
-  "releases_etag": "\"7f6d95e3f5fcfdf6ec7c29666610ae40cedce45db0b82825f5caeae4de4c31f4\""
+  "commits_etag": "\"d3c350e49c88657da3ade665a62600b86dd1e82cddc298047437763a9079a323\"",
+  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
 }

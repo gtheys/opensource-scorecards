@@ -1,10 +1,10 @@
 {
   "slug": "al1-ce/just.nvim",
-  "fetched_at": "2026-12-01T21:07:13.627772442Z",
+  "fetched_at": "2026-12-03T02:19:59.503411130Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 50,
+    "stars": 51,
     "forks": 4,
     "description": "Just task runner for neovim",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 4465
   },
   "slow_fetched_at": "2026-11-13T11:04:28.739667846Z",
-  "commits_etag": "\"e0a7c8265818f5bdec22664b918160a3e62a0f47bc8cd297eb8c960154b8874e\"",
-  "releases_etag": "\"54c56ca07967609bf24bf21c92064377f8b58d4df2298cc4a1ded202698c4be1\""
+  "commits_etag": "\"a68aacb57c5e61fdfa691896a70e3df1d3fa35f6a776d726da0e1cff5f7397f9\"",
+  "releases_etag": "\"2c25f6d6534e77ff806b68ab9c9343b29ab68c8173812e19e146e6e965f2ddeb\""
 }

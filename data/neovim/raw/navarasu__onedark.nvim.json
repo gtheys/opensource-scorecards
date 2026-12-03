@@ -1,22 +1,22 @@
 {
   "slug": "navarasu/onedark.nvim",
-  "fetched_at": "2026-12-01T21:48:32.367262750Z",
+  "fetched_at": "2026-12-03T02:59:29.247709984Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2020,
     "forks": 178,
-    "description": "One dark and light colorscheme for neovim >= 0.5.0 written in lua based on Atom's One Dark and Light theme. Additionally, it comes with 5 color variant styles",
+    "description": "One Dark & Light colorscheme for Neovim in Lua, inspired by Atom. 6 dark styles, each with a light version, plus themes for Ghostty, kitty, Alacritty, WezTerm, iTerm2, tmux and more.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-01T10:35:00Z",
-    "commits_90d": 9,
-    "releases_365d": 0,
+    "last_commit_at": "2026-12-02T12:40:00Z",
+    "commits_90d": 22,
+    "releases_365d": 2,
     "median_issue_close_days": 210.39042824074073,
     "median_pr_close_days": 31.069027777777777,
     "open_issues": 52,
     "closed_issues_sampled": 27,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.8181818181818182,
+    "top_author_commit_share": 0.9166666666666666,
     "top_author": {
       "login": "navarasu",
       "account_created_at": "2016-06-25T20:13:15Z",
@@ -27,6 +27,6 @@
     "readme_len": 9251
   },
   "slow_fetched_at": "2026-11-16T11:58:55.291613025Z",
-  "commits_etag": "\"23f737f71cb8e5170297b9b1868963d6d108d9d4b33547488b31abf20207a957\"",
-  "releases_etag": "\"5402e1604c799efc3954dfdb416042eb480153e28af8575bc8852fd120485258\""
+  "commits_etag": "\"84dd6179be016da8dfaf29dd3a4fa4bad15095372f229c08a153cdfdd8491157\"",
+  "releases_etag": "\"f2f63af0618d383c558019da89c71c151c698ac2ffe9aee9a129b5521299ff98\""
 }

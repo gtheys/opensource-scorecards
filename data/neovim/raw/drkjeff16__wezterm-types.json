@@ -1,11 +1,11 @@
 {
   "slug": "drkjeff16/wezterm-types",
-  "fetched_at": "2026-12-01T21:21:57.692029201Z",
+  "fetched_at": "2026-12-03T02:33:02.768624290Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 230,
-    "forks": 30,
+    "forks": 29,
     "description": "WezTerm Lua config types for LuaLS, with Neovim and VSCode support. Also supperts various WezTerm plugins.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-22T19:42:02Z",
@@ -27,6 +27,6 @@
     "readme_len": 44358
   },
   "slow_fetched_at": "2026-11-13T11:19:20.714373785Z",
-  "commits_etag": "\"07797990ed7b9eb80f19d8051f2fa6cea4dbdbfc79ca3932413bae0fa5e8921f\"",
-  "releases_etag": "\"d78feff931fabb194c2a1b138ceae5d198ae8dd80a0b8225381c32588f3ca7ab\""
+  "commits_etag": "\"9e3c96cbe92f46f403334f8d7c13a4769939813776e5c958f9b7054afe711a5a\"",
+  "releases_etag": "\"c7ec61cf9462431fbe7389b37e96557ced10fb48798ba7491f51785703a172c5\""
 }

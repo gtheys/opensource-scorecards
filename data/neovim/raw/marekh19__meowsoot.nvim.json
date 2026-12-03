@@ -1,6 +1,6 @@
 {
   "slug": "marekh19/meowsoot.nvim",
-  "fetched_at": "2026-12-01T21:42:15.102756117Z",
+  "fetched_at": "2026-12-03T02:53:34.910561071Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 11,
     "median_issue_close_days": 1.5483506944444445,
     "median_pr_close_days": 0.002181712962962963,
-    "open_issues": 2,
+    "open_issues": 3,
     "closed_issues_sampled": 4,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 20489
   },
   "slow_fetched_at": "2026-11-14T10:54:49.534341901Z",
-  "commits_etag": "\"43c692d22072133a4254f206edaf087022ac12af89603abe7f9a1eb3a5f5289a\"",
-  "releases_etag": "\"1c6fadc7a5bced48dd2eac0fa02769b97add5effb1915f1e3702f0de6764defb\""
+  "commits_etag": "\"b00b81a1be230228f970bd2cad3adb8d6f18936dbe56c1480ec88fbf6c2cb2d3\"",
+  "releases_etag": "\"d418a96565a280785f79abe8ddb50f68487b72ca718ce5e35ff11487a86a5213\""
 }

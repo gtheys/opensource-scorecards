@@ -1,10 +1,10 @@
 {
   "slug": "bronzowl/codux.nvim",
-  "fetched_at": "2026-12-01T21:12:24.781816Z",
+  "fetched_at": "2026-12-03T02:25:02.645867784Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 11,
+    "stars": 10,
     "forks": 0,
     "description": "Persistent AI workflows for Neovim. OpenAI Codex and xAI Grok integration for Neovim with persistent sessions, workspaces and token monitoring.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 21089
   },
   "slow_fetched_at": "2026-11-13T11:10:02.247719947Z",
-  "commits_etag": "\"fc61ae60dbe4b58471ce44f7d67b0629a738b378566e4232cece3d9d87bb449f\"",
-  "releases_etag": "\"e385201db7d69b0991b74b0f6ecec81f04bb45218bd32176d25464e14c714f0b\""
+  "commits_etag": "\"92dcfac0bad1762b1fbbf069de6bbff7ba2f1c164303396ded012f2f3c15b402\"",
+  "releases_etag": "\"a7cdd517d53a1ba57ec1ce81680f82d7f6fdd16d2e617695dab1cf0a72894a05\""
 }

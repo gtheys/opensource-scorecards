@@ -1,6 +1,6 @@
 {
   "slug": "hadishahpuri/nvimlaunch",
-  "fetched_at": "2026-12-01T21:28:45.465174309Z",
+  "fetched_at": "2026-12-03T02:39:37.204811564Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A lightweight Neovim plugin that lets you define, run, and manage multiple project-specific commands directly from your editor. By creating a .nvimlaunch file in your project root",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-03T17:59:15Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 2,
     "median_issue_close_days": 44.84130787037037,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 11416
   },
   "slow_fetched_at": "2026-11-13T11:26:41.069210813Z",
-  "commits_etag": "\"a4e7182e98a086495c8c25667ea5090796d44f6d56e70f9355e527eeb1cb12f5\"",
-  "releases_etag": "\"4fc87787a5c590c86028cb1c8f38905f8d82b446821d81807340d03f0a8e70d2\""
+  "commits_etag": "\"53b88f82729396b0378f4720ecb79237bac14deb0170b0aab52367da29574968\"",
+  "releases_etag": "\"f0023740f5449eac0bb0b1fb0f510d80da5a332ba5edc51a0669f77d2c6194df\""
 }
