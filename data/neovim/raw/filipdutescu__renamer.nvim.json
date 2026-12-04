@@ -1,10 +1,10 @@
 {
   "slug": "filipdutescu/renamer.nvim",
-  "fetched_at": "2026-12-03T02:35:32.630411608Z",
+  "fetched_at": "2026-12-04T04:33:34.743019753Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 318,
+    "stars": 319,
     "forks": 12,
     "description": "VS Code-like renaming UI for Neovim, writen in Lua.",
     "license_spdx": "Apache-2.0",
@@ -23,6 +23,6 @@
     "readme_len": 9234
   },
   "slow_fetched_at": "2026-11-13T11:22:37.646116034Z",
-  "commits_etag": "\"b7da3196472de9130dbafe3afd3d6ece7f0534aa720fee87d8eecc508f31b34a\"",
-  "releases_etag": "\"50b778b2eefa09ba242b802a53cafdd97574200102df24c09f374029b51dea7b\""
+  "commits_etag": "\"6d33a720ce883d44237edee9e92a3f923d6b781eb238cc9c78f3dfe908283a93\"",
+  "releases_etag": "\"e42665ccaed5ec0fb04fca02e0dcfceea6fd57e8aba1c0f0513e7e652e5c6880\""
 }

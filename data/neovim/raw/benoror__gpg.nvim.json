@@ -1,6 +1,6 @@
 {
   "slug": "benoror/gpg.nvim",
-  "fetched_at": "2026-12-03T02:23:56.826683113Z",
+  "fetched_at": "2026-12-04T04:23:33.751766738Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Edit GPG encrypted files symmetrically in NeoVIM",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-04T21:31:57Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 2,
     "median_issue_close_days": 15.465011574074074,
     "median_pr_close_days": 0.13002314814814814,
@@ -27,6 +27,6 @@
     "readme_len": 5454
   },
   "slow_fetched_at": "2026-11-13T11:08:52.842407147Z",
-  "commits_etag": "\"abbb744df83866a0a3009fe0b428eacf2505dd4de469dc2d19ce354fd3737d88\"",
-  "releases_etag": "\"3c4fd4e21cf9bf45d67fb1a27a8b9424bc1b22519398b720bdc53880d8284818\""
+  "commits_etag": "\"86c0466ba3791eb9b0a331e239e637c85e1127097f7e533de0397f75f26329e1\"",
+  "releases_etag": "\"44c203c13a3ced7cc396cec5d53f9522ca9602f746488451f0759a059537251e\""
 }

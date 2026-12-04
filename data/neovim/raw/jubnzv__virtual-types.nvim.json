@@ -1,10 +1,10 @@
 {
   "slug": "jubnzv/virtual-types.nvim",
-  "fetched_at": "2026-12-03T02:45:57.758213848Z",
+  "fetched_at": "2026-12-04T04:41:33.904369256Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 419,
+    "stars": 420,
     "forks": 3,
     "description": "Neovim plugin that shows type annotations as virtual text",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 809
   },
   "slow_fetched_at": "2026-11-14T10:47:41.502580416Z",
-  "commits_etag": "\"fd5571b3810bff630a1293c419c71f3f7a1d963ab397706eb75a4045ca7f8daf\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"8021a8feff028fe643f1a5052645b8092f8917f6dd94bb26ec3324314a1412d0\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

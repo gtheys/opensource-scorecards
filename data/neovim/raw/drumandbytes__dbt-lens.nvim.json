@@ -1,6 +1,6 @@
 {
   "slug": "drumandbytes/dbt-lens.nvim",
-  "fetched_at": "2026-12-03T02:33:15.923150387Z",
+  "fetched_at": "2026-12-04T04:31:30.489908444Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Neovim plugin for dbt Core: run/test/build, go to ref/source/macro, lineage, compiled SQL",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-23T16:04:15Z",
-    "commits_90d": 14,
+    "last_commit_at": "2026-12-03T14:13:45Z",
+    "commits_90d": 15,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0025810185185185185,
@@ -27,6 +27,6 @@
     "readme_len": 9745
   },
   "slow_fetched_at": "2026-11-27T12:33:45.825150604Z",
-  "commits_etag": "\"832f606d91347ed612fc931606d32b2990bd8e19f8d34e7267e1080b08274894\"",
-  "releases_etag": "\"bd52134674545e4c1ddeb89bf5c2ae59ebb6a7cef60bfae729c191999fe1baf9\""
+  "commits_etag": "\"4cf7c2e01091a1bdbfef195c6daece6a7ea4c9379eb7b1d264071da318a6969e\"",
+  "releases_etag": "\"8d75cbc0c5b70dfd4ff794d0f934495f434988cb238106d5e46ba0ebddd2b91b\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "meanderingprogrammer/render-markdown.nvim",
-  "fetched_at": "2026-12-03T02:54:32.500109990Z",
+  "fetched_at": "2026-12-04T04:49:11.688692798Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5300,
-    "forks": 161,
+    "stars": 5305,
+    "forks": 162,
     "description": "Improve viewing Markdown in Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-02T05:36:12Z",
@@ -13,10 +13,10 @@
     "releases_365d": 5,
     "median_issue_close_days": 6.805046296296296,
     "median_pr_close_days": 28.51388888888889,
-    "open_issues": 14,
+    "open_issues": 15,
     "closed_issues_sampled": 27,
     "contributors_12mo": 8,
-    "top_author_commit_share": 0.9195402298850575,
+    "top_author_commit_share": 0.9186046511627907,
     "top_author": {
       "login": "MeanderingProgrammer",
       "account_created_at": "2019-07-06T04:41:49Z",
@@ -27,6 +27,6 @@
     "readme_len": 90782
   },
   "slow_fetched_at": "2026-11-15T11:21:02.380489536Z",
-  "commits_etag": "\"de5c7fc39e23b91e237251b4852ed1cb02e8486a667f023127fb997cf4a16588\"",
-  "releases_etag": "\"20eba5db87233a0e33733679fe0c8fba0684aa2348bd39e072b1b4defe5089ff\""
+  "commits_etag": "\"4458d94c7a15eb37319a9be624e28a0d0aa351e36bba5776bbd0fa45ab4f0317\"",
+  "releases_etag": "\"32e4654f760a48d4b15a00b42129b6fe27ecd5b89618b54f344df50b1f6c7a0f\""
 }

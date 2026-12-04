@@ -1,10 +1,10 @@
 {
   "slug": "gbprod/yanky.nvim",
-  "fetched_at": "2026-12-03T02:37:50.007701434Z",
+  "fetched_at": "2026-12-04T04:35:24.676535424Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1294,
+    "stars": 1295,
     "forks": 31,
     "description": "Improved Yank and Put functionalities for Neovim",
     "license_spdx": "WTFPL",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 59.88913773148148,
     "median_pr_close_days": 0.42660879629629633,
-    "open_issues": 35,
+    "open_issues": 36,
     "closed_issues_sampled": 28,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.6111111111111112,
@@ -27,6 +27,6 @@
     "readme_len": 27396
   },
   "slow_fetched_at": "2026-11-13T11:24:59.078848093Z",
-  "commits_etag": "\"53815430cfe700490058da3cf7b81a3e002d4bca4866350d57bda41a39c93bd9\"",
-  "releases_etag": "\"c394ab891627b1768b3bcb992a86527fe8b81bb9799f122e6853f24f8b5b81bb\""
+  "commits_etag": "\"26628b4142f295d63af900ed4aeb0b634bc41f0892317cb2ad3bcd0388fb1406\"",
+  "releases_etag": "\"b544792a49d196fe070385fc39409e3ce456505c67f8af5a57b9b13a85cd9705\""
 }

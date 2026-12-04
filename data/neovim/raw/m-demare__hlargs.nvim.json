@@ -1,10 +1,10 @@
 {
   "slug": "m-demare/hlargs.nvim",
-  "fetched_at": "2026-12-03T02:52:59.343075673Z",
+  "fetched_at": "2026-12-04T04:47:40.043390024Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 570,
+    "stars": 571,
     "forks": 14,
     "description": "Highlight arguments' definitions and usages, using Treesitter",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 7641
   },
   "slow_fetched_at": "2026-11-14T10:54:17.076733318Z",
-  "commits_etag": "\"6907a98a9702a569508ec78893eaa5c911b61871b8b5edbc3c19f97324a2593a\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"7abad55ac09502fd87ac1f967cddb1ca98cf511df972ea88be571f115163d7e7\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

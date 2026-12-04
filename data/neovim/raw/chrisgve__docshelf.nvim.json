@@ -1,10 +1,10 @@
 {
   "slug": "chrisgve/docshelf.nvim",
-  "fetched_at": "2026-12-03T02:27:26.884801222Z",
+  "fetched_at": "2026-12-04T04:26:34.418679523Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "description": "Offline API documentation inside Neovim — devdocs.io, Hackage, docs.rs, Sphinx sites, pkg.go.dev and DocC (Apple) docs, read and grepped as plain text",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 39517
   },
   "slow_fetched_at": "2026-11-13T11:12:34.942885412Z",
-  "commits_etag": "\"a21b5a9f7513c6decd9416ade004796df9e33b2a6954fe6b6d1e2c8e599051c4\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"2b56c276e84aa46de2da0588073ea755a07f9e2d094d6646cdaba73fa57e548d\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

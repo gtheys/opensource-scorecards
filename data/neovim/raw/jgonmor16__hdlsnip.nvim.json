@@ -1,6 +1,6 @@
 {
   "slug": "jgonmor16/hdlsnip.nvim",
-  "fetched_at": "2026-12-03T02:44:54.379323174Z",
+  "fetched_at": "2026-12-04T04:40:42.242381102Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Parameterised VHDL templates for Neovim — entities, FSMs, CDC, AXI4-Lite and testbenches, rendered from Lua rather than pasted.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-25T23:28:15Z",
-    "commits_90d": 141,
+    "commits_90d": 116,
     "releases_365d": 5,
     "median_issue_close_days": 1.5642361111111112,
     "median_pr_close_days": 0.0004976851851851852,
@@ -27,6 +27,6 @@
     "readme_len": 15974
   },
   "slow_fetched_at": "2026-11-14T10:46:41.476980892Z",
-  "commits_etag": "\"ebb16e21a5f41ddb733370d2797557db8c1ddc750f3d11a18dde16bdb5ff8a99\"",
-  "releases_etag": "\"21d524825407766fae9d391b2430af23d288d8325645d2c6d105842531a65473\""
+  "commits_etag": "\"156627b2ea73f50092535944dd9fbef7ee7d5bfc950232c7eab0e6a0c32515e8\"",
+  "releases_etag": "\"5fed54b87449066cbdbeb4409c6ef912395640f9830ff3e1a290f3252a61ef91\""
 }

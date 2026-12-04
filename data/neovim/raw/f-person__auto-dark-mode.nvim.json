@@ -1,10 +1,10 @@
 {
   "slug": "f-person/auto-dark-mode.nvim",
-  "fetched_at": "2026-12-03T02:35:04.150250282Z",
+  "fetched_at": "2026-12-04T04:33:08.563112874Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 512,
+    "stars": 513,
     "forks": 36,
     "description": "A Neovim plugin for macOS, Linux & Windows that automatically changes the editor appearance based on system settings.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 3844
   },
   "slow_fetched_at": "2026-11-13T11:21:59.068465448Z",
-  "commits_etag": "\"ec4d043b359719d0fb84d924e567d636c7f3b3d93848cc9da3eac8991571e45b\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"d0fd96e4d74b0c6b82d76a632dee812eb7a3877ce577f531f95752d3b7bd87b0\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

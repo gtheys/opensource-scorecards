@@ -1,6 +1,6 @@
 {
   "slug": "lfscamargo/nvim.setup",
-  "fetched_at": "2026-12-03T02:50:48.979940281Z",
+  "fetched_at": "2026-12-04T04:45:43.037619203Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,9 +8,9 @@
     "forks": 0,
     "description": "A portable Neovim config that puts your files, editor, and AI chats in one window. Extensible, allowing you to manage, themes, extensions, settings",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-23T23:17:03Z",
-    "commits_90d": 170,
-    "releases_365d": 7,
+    "last_commit_at": "2026-12-03T21:26:05Z",
+    "commits_90d": 177,
+    "releases_365d": 8,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0009953703703703704,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 27270
   },
   "slow_fetched_at": "2026-11-14T10:52:11.160634369Z",
-  "commits_etag": "\"e5723279429c6602eb20a21961d5f400d9e4355b5e41af8a32c4a2d2f177bc9b\"",
-  "releases_etag": "\"1c01a1acf417ccd839df0c0990ced2fa603da8c83b8ad3bcba582d267c483d7d\""
+  "commits_etag": "\"d0ca1fce9f764cfc01266691dae066a4bc7e0234fb135ec3f8c3037f3ff791ea\"",
+  "releases_etag": "\"5375e69f65b2680edc8677e765ebdc4dcd1973cabac42ab37117c2a32454eb1f\""
 }

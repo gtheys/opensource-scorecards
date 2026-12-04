@@ -1,0 +1,28 @@
+{
+  "slug": "ga2631/csvsql.nvim",
+  "fetched_at": "2026-12-04T04:35:06.937175496Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 3,
+    "forks": 0,
+    "description": "Read-only, live-updating CSV/TSV SQL table viewer for Neovim powered by DuckDB",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-26T12:33:39Z",
+    "commits_90d": 17,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 7530
+  },
+  "slow_fetched_at": "2026-12-04T04:35:06.937175496Z",
+  "commits_etag": "\"b72fab0551afe180432e9c3b1b08b028d02129eb6a45aa0fcc4e9118ae83a609\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+}

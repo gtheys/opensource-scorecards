@@ -1,10 +1,10 @@
 {
   "slug": "jmbuhr/otter.nvim",
-  "fetched_at": "2026-12-03T02:45:14.814362577Z",
+  "fetched_at": "2026-12-04T04:40:59.105189077Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 911,
+    "stars": 910,
     "forks": 42,
     "description": "Just ask an otter! 🦦",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 11,
     "median_issue_close_days": 9.82335648148148,
     "median_pr_close_days": 0.11413194444444444,
-    "open_issues": 23,
+    "open_issues": 24,
     "closed_issues_sampled": 21,
     "contributors_12mo": 10,
     "top_author_commit_share": 0.4117647058823529,
@@ -27,6 +27,6 @@
     "readme_len": 13800
   },
   "slow_fetched_at": "2026-11-14T10:46:59.572425848Z",
-  "commits_etag": "\"b30bda134762c650d432ef64883021bb525de63574b97e7ebe0c9e341df7b574\"",
-  "releases_etag": "\"d56343d54e94d527b62f43f7c0b7877980bce88387a73fec5db668156a6a9a0b\""
+  "commits_etag": "\"d26561892b04afadaba37cafa972e8be03f6713caf78557e93b33ae17059f754\"",
+  "releases_etag": "\"936ae8d74fb7403fcf0d8a541f329f03569f464d1697e742308004f32995094b\""
 }

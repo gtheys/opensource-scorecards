@@ -1,6 +1,6 @@
 {
   "slug": "gamjagoon/earlgrey.nvim",
-  "fetched_at": "2026-12-03T02:37:29.155162370Z",
+  "fetched_at": "2026-12-04T04:35:11.572269844Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "A focused Neovim configuration with agent notifications, per-language LSP controls, and cross-platform installers.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-04T07:11:34Z",
-    "commits_90d": 27,
+    "last_commit_at": "2026-12-03T16:48:19Z",
+    "commits_90d": 28,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 4624
   },
   "slow_fetched_at": "2026-11-13T11:24:42.880260080Z",
-  "commits_etag": "\"0935a2e20153351b86b31ce65fd0ae5d5ee4a47fef28e1c5023e99a5bd7eb214\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"3bedc25328b09f9fa6bfc2f7b4e22d5bfeccc5a4d1da48ce161cf523097cef5a\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

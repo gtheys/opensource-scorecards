@@ -1,6 +1,6 @@
 {
   "slug": "0x101-cyber-security/netlock-rmm",
-  "fetched_at": "2026-12-03T03:00:35.121625357Z",
+  "fetched_at": "2026-12-04T04:55:30.658390777Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 13,
     "median_issue_close_days": 25.37282986111111,
     "median_pr_close_days": null,
-    "open_issues": 469,
+    "open_issues": 476,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 25844
   },
   "slow_fetched_at": "2026-11-13T11:30:39.522242024Z",
-  "commits_etag": "\"e39fc3f9a6c9bb817ddac3ac23a5127102ec0b483f7fe93dedb9e8bab36950e8\"",
-  "releases_etag": "\"2be0111b794177dd913e40925909bde9037baf6ea1f811e1b03f298fc1b99da5\""
+  "commits_etag": "\"6b122614534cdaa801c3dc236f37da08599f65a3409ecaa380b8ca8cb32f1705\"",
+  "releases_etag": "\"c158a9997d92169de980e69fcfdbe76f765bab84578cd81b23399b383ba01416\""
 }

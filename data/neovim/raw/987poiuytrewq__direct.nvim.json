@@ -1,22 +1,22 @@
 {
   "slug": "987poiuytrewq/direct.nvim",
-  "fetched_at": "2026-12-03T02:18:01.029559619Z",
+  "fetched_at": "2026-12-04T04:18:27.050561159Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2,
     "forks": 0,
-    "description": "Editable directory listings in Neovim with inline trees, filesystem undo/redo, and built-in Git integration.",
+    "description": "Neovim file manager: organise files as fast as you edit text, and undo, even after saving. Bulk renames and moves, recoverable deletes, built-in Git.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-02T23:18:25Z",
-    "commits_90d": 551,
-    "releases_365d": 5,
+    "last_commit_at": "2026-12-03T16:20:47Z",
+    "commits_90d": 561,
+    "releases_365d": 6,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.013877314814814815,
-    "open_issues": 3,
+    "median_pr_close_days": 0.016197916666666666,
+    "open_issues": 2,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8258426966292135,
+    "top_author_commit_share": 0.8306010928961749,
     "top_author": {
       "login": "987poiuytrewq",
       "account_created_at": "2013-03-05T18:56:45Z",
@@ -27,6 +27,6 @@
     "readme_len": 21966
   },
   "slow_fetched_at": "2026-12-01T21:05:05.962891667Z",
-  "commits_etag": "\"7bc1227d47b913ca2a841d1ac3d49bc02d7e1a5d5f3c3eb4a34a3b3f60ba6933\"",
-  "releases_etag": "\"350f26dbc20fcace2d26c0e37fd9b53d48aed67625c91dd8046baa7e7f1b9123\""
+  "commits_etag": "\"c0c9438a5bafc462790c300b783e02d7eac2ae28806b5eb2b3c8821c5a688059\"",
+  "releases_etag": "\"7090ba72d28e5c40a9c02b03c02cc45c30ee93bde79a89cc3f03eaaf057567b5\""
 }

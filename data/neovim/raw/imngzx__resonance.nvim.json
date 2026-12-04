@@ -1,16 +1,16 @@
 {
   "slug": "imngzx/resonance.nvim",
-  "fetched_at": "2026-12-03T02:41:56.920410909Z",
+  "fetched_at": "2026-12-04T04:38:28.597430082Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 22,
+    "stars": 23,
     "forks": 0,
     "description": "An actual optimized `vim.pack` wrapper that loves `vim.pack`",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-03T01:22:15Z",
-    "commits_90d": 245,
-    "releases_365d": 8,
+    "last_commit_at": "2026-12-04T01:40:40Z",
+    "commits_90d": 249,
+    "releases_365d": 9,
     "median_issue_close_days": 1.5277604166666667,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 9630
   },
   "slow_fetched_at": "2026-11-13T11:29:00.963240634Z",
-  "commits_etag": "\"74a6a052b5be647b32f1307191a549b14a096f82655bc5f904ba8cb0d59b9f87\"",
-  "releases_etag": "\"78cb5aba312f218b19dde1e0b5b9445a7a1ab0a319c19b0ba48084537d9f8f84\""
+  "commits_etag": "\"5e738a655865fd670bdb1e40a5443ba222fa030b52aca599140ebf6e3553a053\"",
+  "releases_etag": "\"cc1bdd86ff3ddc514b8752ad692072a9edc6614d3f4ec90c4313f415b3456c0d\""
 }

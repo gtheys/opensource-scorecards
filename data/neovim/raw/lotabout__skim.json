@@ -1,18 +1,18 @@
 {
   "slug": "lotabout/skim",
-  "fetched_at": "2026-12-03T02:51:50.424612041Z",
+  "fetched_at": "2026-12-04T04:46:38.392327100Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7029,
-    "forks": 264,
+    "stars": 7030,
+    "forks": 265,
     "description": "Fuzzy Finder in rust!",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-29T22:26:05Z",
-    "commits_90d": 28,
+    "commits_90d": 26,
     "releases_365d": 93,
     "median_issue_close_days": 0.8648553240740742,
-    "median_pr_close_days": 0.4616840277777778,
+    "median_pr_close_days": 0.4486979166666667,
     "open_issues": 8,
     "closed_issues_sampled": 12,
     "contributors_12mo": 27,
@@ -27,6 +27,6 @@
     "readme_len": 33093
   },
   "slow_fetched_at": "2026-11-14T10:53:09.102120360Z",
-  "commits_etag": "\"6888a241b50d28f5972f6fcb634ab9e5fe07a929745bd2e0537e92fb96036ea8\"",
-  "releases_etag": "\"b1bae42acfc6435372c8006c2cebb26114816a1eecfa08513d4823a13b43053d\""
+  "commits_etag": "\"ab3cc7c56831b921b72b1d121b36e8f334d607cf798e40af189798124bd5657e\"",
+  "releases_etag": "\"004c53cdda3d9ba886522b3ee79d4f2f2f2d18b7b0800d54dc368b0320cf97e9\""
 }

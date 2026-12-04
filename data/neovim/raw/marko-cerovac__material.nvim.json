@@ -1,10 +1,10 @@
 {
   "slug": "marko-cerovac/material.nvim",
-  "fetched_at": "2026-12-03T02:53:40.796778238Z",
+  "fetched_at": "2026-12-04T04:48:19.693958617Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1094,
+    "stars": 1095,
     "forks": 137,
     "description": ":trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more plugins",
     "license_spdx": "GPL-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 11237
   },
   "slow_fetched_at": "2026-11-14T10:54:56.249957972Z",
-  "commits_etag": "\"93ba62554e8ef8d4050afe663cbe3bb15568452c642f39f069f0d58d7d8ba447\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"40f4767eb856d37c537158ef0190fe68c5fb9bdb38c9de518c718712b56d1ebd\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }

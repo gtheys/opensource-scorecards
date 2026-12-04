@@ -1,10 +1,10 @@
 {
   "slug": "dcampos/nvim-snippy",
-  "fetched_at": "2026-12-03T02:31:11.898557718Z",
+  "fetched_at": "2026-12-04T04:29:45.726676548Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 340,
+    "stars": 341,
     "forks": 20,
     "description": "Snippet plugin for Neovim written in Lua",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 6101
   },
   "slow_fetched_at": "2026-11-13T11:17:05.805619180Z",
-  "commits_etag": "\"a833d83a3f4afbc493147d24bfbaf21194d31126b21a4ceb1f059ee71d4b6672\"",
-  "releases_etag": "\"92b6364c9141362ca0cabac39192a052b9076c6a0e4bf6b82655efb9355730dc\""
+  "commits_etag": "\"741a510cba5828eccbf5b664c1c6206a9efeb118341b26b753d8682a0dd417da\"",
+  "releases_etag": "\"0d4ce82f127753356b1b229033347aa27645390618cf947d1393b9140866fbb1\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "ldelossa/gh.nvim",
-  "fetched_at": "2026-12-03T02:49:47.142798239Z",
+  "fetched_at": "2026-12-04T04:44:49.945755213Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 651,
+    "stars": 652,
     "forks": 31,
     "description": "A fully featured GitHub integration for performing code reviews in Neovim.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 9227
   },
   "slow_fetched_at": "2026-11-14T10:51:13.418446736Z",
-  "commits_etag": "\"a8e6019a3b6fc212551d4e760416bc9a659a8215ca7110bb209e285332f7d7e1\"",
-  "releases_etag": "\"2d4d7029c7824be7987ccc8fe5ac3d054923b55670fecd400b86e646f4f1d453\""
+  "commits_etag": "\"62ff2d1c230518822895df6004711977a7b5678ab027627f1dedaeaf2cf293ac\"",
+  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
 }
