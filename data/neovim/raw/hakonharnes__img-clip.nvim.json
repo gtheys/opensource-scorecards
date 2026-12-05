@@ -1,10 +1,10 @@
 {
   "slug": "hakonharnes/img-clip.nvim",
-  "fetched_at": "2026-12-04T04:36:44.344503995Z",
+  "fetched_at": "2026-12-05T12:14:06.465941208Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 950,
+    "stars": 951,
     "forks": 43,
     "description": "Embed images into any markup language, like LaTeX, Markdown or Typst",
     "license_spdx": "MIT",
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.0021180555555555558,
     "open_issues": 16,
     "closed_issues_sampled": 15,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.3333333333333333,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "khaneliman",
       "account_created_at": "2012-05-25T16:46:20Z",
@@ -27,6 +27,6 @@
     "readme_len": 22831
   },
   "slow_fetched_at": "2026-11-13T11:26:42.981157471Z",
-  "commits_etag": "\"6762c1811e91779254ac79a2cdae1c7a9691f3ad8bdac2c3fbacf6821487472f\"",
-  "releases_etag": "\"b1c99d708bace5c6a43dd230bb8c402c18d8364c95cbf5baef0a20a1ca1cb75c\""
+  "commits_etag": "\"073da11d9fc1138fd0bce86a384cb6d5b69cdbdd3306bb991f856fbed2655d30\"",
+  "releases_etag": "\"42cadc26a7a5452639b1b0010e7fb7d92753df3369e7761ad52fb7cb512444c3\""
 }

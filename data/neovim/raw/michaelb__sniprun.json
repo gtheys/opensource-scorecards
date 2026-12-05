@@ -1,10 +1,10 @@
 {
   "slug": "michaelb/sniprun",
-  "fetched_at": "2026-12-04T04:49:59.688385430Z",
+  "fetched_at": "2026-12-05T12:25:08.341947444Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1716,
+    "stars": 1718,
     "forks": 53,
     "description": "A neovim plugin to run lines/blocs of code (independently of the rest of the file), supporting multiples languages",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 6068
   },
   "slow_fetched_at": "2026-11-15T11:21:44.932611610Z",
-  "commits_etag": "\"e7d0314ce0e98c91178e6958735b40de627d9a087ff1f23f242cda53ff7c4e2e\"",
-  "releases_etag": "\"b4fdb58c16260f4cae79b59e1f79685f1700ed0f21ed4df27f9c116cd27523b3\""
+  "commits_etag": "\"85a5a088e073c856e21dec6c6764f4e1a0c82a9638e5954068976ed7d361abfc\"",
+  "releases_etag": "\"82e9433f86eb7f6c39b63ff313ad6d71d65eb11d52f8844edae4a7f169dce9fd\""
 }

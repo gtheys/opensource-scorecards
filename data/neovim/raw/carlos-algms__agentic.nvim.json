@@ -1,6 +1,6 @@
 {
   "slug": "carlos-algms/agentic.nvim",
-  "fetched_at": "2026-12-04T04:24:48.842026336Z",
+  "fetched_at": "2026-12-05T12:03:54.559768337Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-11-08T18:44:26Z",
     "commits_90d": 9,
     "releases_365d": 0,
-    "median_issue_close_days": 56.16445601851852,
-    "median_pr_close_days": 0.038622685185185184,
-    "open_issues": 13,
-    "closed_issues_sampled": 11,
+    "median_issue_close_days": 56.14195023148149,
+    "median_pr_close_days": 0.04348958333333333,
+    "open_issues": 12,
+    "closed_issues_sampled": 12,
     "contributors_12mo": 18,
     "top_author_commit_share": 0.8530805687203792,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 64105
   },
   "slow_fetched_at": "2026-11-13T11:10:27.497938762Z",
-  "commits_etag": "\"03f8a88f6f58c64fe49d12d77baafbcc622dd6ed38c5b99f89b9db94c9787a2d\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"8de6cf68736b7b8d55efffa85bc0a330f43dc03d95e7c7bd48dadd8dea028af7\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

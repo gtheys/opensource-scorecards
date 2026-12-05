@@ -1,10 +1,10 @@
 {
   "slug": "dimtion/guttermarks.nvim",
-  "fetched_at": "2026-12-04T04:30:10.380364895Z",
+  "fetched_at": "2026-12-05T12:08:30.513040577Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 57,
+    "stars": 58,
     "forks": 7,
     "description": "Neovim plugin to display Marks in the gutter",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 6302
   },
   "slow_fetched_at": "2026-11-13T11:17:43.728614145Z",
-  "commits_etag": "\"2d30c2a9e2d1527880653b14ff2cb45fbdd975c1a1e94f5506cd32ac58bf0ff4\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"a5e60987fe52ac7d5ce9a80e07e2a2773b3c7d58ec04aa8fe40651584aea6412\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

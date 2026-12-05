@@ -1,6 +1,6 @@
 {
   "slug": "evwilson/spelunk.nvim",
-  "fetched_at": "2026-12-04T04:33:03.993683349Z",
+  "fetched_at": "2026-12-05T12:10:58.993231848Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,17 +16,17 @@
     "open_issues": 0,
     "closed_issues_sampled": 18,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "EvWilson",
-      "account_created_at": "2016-05-21T18:33:22Z",
-      "other_repos_star_sum": 207
+      "login": "Hanwn",
+      "account_created_at": "2017-07-28T09:27:51Z",
+      "other_repos_star_sum": 68
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6572
   },
   "slow_fetched_at": "2026-11-13T11:21:52.467343997Z",
-  "commits_etag": "\"81383778bd23c4c285b5ff9c34d23b1d8799761249b060039384070be3b169e9\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"bcfd63d34a642c0f8c5b956a49b80bf74905b80da052abf1ee7bb82cca9767e9\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

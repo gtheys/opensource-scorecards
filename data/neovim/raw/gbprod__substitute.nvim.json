@@ -1,6 +1,6 @@
 {
   "slug": "gbprod/substitute.nvim",
-  "fetched_at": "2026-12-04T04:35:22.492923912Z",
+  "fetched_at": "2026-12-05T12:12:56.443789678Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,9 +11,9 @@
     "last_commit_at": "2026-02-17T10:40:44Z",
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 28.650787037037038,
+    "median_issue_close_days": 55.504375,
     "median_pr_close_days": 0.07773148148148148,
-    "open_issues": 7,
+    "open_issues": 6,
     "closed_issues_sampled": 27,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 14476
   },
   "slow_fetched_at": "2026-11-13T11:24:56.449710300Z",
-  "commits_etag": "\"b00637f716c89df3d35ddd4649b67da7802dc73a9648ca1e735c68a8f7cca8a8\"",
-  "releases_etag": "\"8a915920c3fa57833c5b5ba1dce11e718e2324cbefb44f02c70670cd09d2341d\""
+  "commits_etag": "\"fe53a909c62f5c9022b91bdcf353f2f9c7d1c575a8c1d6d0be776e2a4d309376\"",
+  "releases_etag": "\"b60f6c7b2544f7887d67366fcb5a71d34818df0795d33008ed1d240a695da969\""
 }

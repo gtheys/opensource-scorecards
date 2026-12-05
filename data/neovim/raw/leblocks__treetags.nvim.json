@@ -1,6 +1,6 @@
 {
   "slug": "leblocks/treetags.nvim",
-  "fetched_at": "2026-12-04T04:45:00.748040011Z",
+  "fetched_at": "2026-12-05T12:21:05.066583502Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-12-03T22:29:42Z",
     "commits_90d": 95,
     "releases_365d": 3,
-    "median_issue_close_days": 5.97005787037037,
+    "median_issue_close_days": 5.424265046296297,
     "median_pr_close_days": 0.9722569444444444,
-    "open_issues": 3,
-    "closed_issues_sampled": 5,
+    "open_issues": 2,
+    "closed_issues_sampled": 6,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 14536
   },
   "slow_fetched_at": "2026-11-15T11:17:24.172871807Z",
-  "commits_etag": "\"31e1b3055108aa89bcc20e88f7570dc751f3afe58e00f8b2e3e7bfd1423daabe\"",
-  "releases_etag": "\"b4bfbc0971b1884093b477937005293fdb8dccfcd97f46b94ba047fa63717492\""
+  "commits_etag": "\"6895e8d6fb6ac3a7d47ac58ad6023106d3e65900ccfd03703c1f5242e2ab7e45\"",
+  "releases_etag": "\"947ddf9ac0f55b137b2981d4d317eac18057870e59a09e376d65fc20834bc3ff\""
 }

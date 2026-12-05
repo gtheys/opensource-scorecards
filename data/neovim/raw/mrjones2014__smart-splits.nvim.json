@@ -1,6 +1,6 @@
 {
   "slug": "mrjones2014/smart-splits.nvim",
-  "fetched_at": "2026-12-04T04:53:21.722921358Z",
+  "fetched_at": "2026-12-05T12:27:33.854293077Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-11-09T18:08:13Z",
     "commits_90d": 52,
     "releases_365d": 3,
-    "median_issue_close_days": 31.96337384259259,
-    "median_pr_close_days": 0.0037847222222222223,
+    "median_issue_close_days": 31.648680555555554,
+    "median_pr_close_days": 0.0028356481481481483,
     "open_issues": 0,
-    "closed_issues_sampled": 18,
+    "closed_issues_sampled": 17,
     "contributors_12mo": 9,
     "top_author_commit_share": 0.8291139240506329,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 21491
   },
   "slow_fetched_at": "2026-11-15T11:24:41.429927624Z",
-  "commits_etag": "\"4eabf068495433e546b0cde254915b51647fdd7871d6b00cdc9e2c6d177da220\"",
-  "releases_etag": "\"45c58340fc14d0e50ddc2ff0a67793f929021ab85929a2b7640184c34530fdfc\""
+  "commits_etag": "\"20777049315a22906fe321e0bd062f53ae5cb6c6a422fb62930c28ee69794b7c\"",
+  "releases_etag": "\"8c9c6b4a1cd2d8d66ec6256e17045f526335cb555bec5283d2bd1a5f93b51df9\""
 }

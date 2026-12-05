@@ -1,10 +1,10 @@
 {
   "slug": "bradley101/nvim-remote-ssh",
-  "fetched_at": "2026-12-04T04:24:12.638102306Z",
+  "fetched_at": "2026-12-05T12:03:23.187120760Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "description": "Work on remote machines from your local Neovim, like VS Code Remote-SSH: your config stays local; files, search and language servers run on the server.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 11879
   },
   "slow_fetched_at": "2026-11-19T11:48:03.806515649Z",
-  "commits_etag": "\"54cbd80bf7a0826a2bc77794e22133357efdae0c29c857a79d89bfa3586f5732\"",
-  "releases_etag": "\"b1d4cfe96f18ba082efa59daa69b83cd2d1d256ced9aa6c9ddf3589d021f53f1\""
+  "commits_etag": "\"5c4d475811bf3d0c79b1e3b3ead851eefe0a0273c2d55b7f0d6dd14ce792a0a2\"",
+  "releases_etag": "\"f9bbb6048e55e1df8fc96c4b06716f075d1c37acd560e0ad65cab743849536b1\""
 }

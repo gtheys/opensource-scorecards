@@ -1,10 +1,10 @@
 {
   "slug": "hackorum/vapournvim",
-  "fetched_at": "2026-12-04T04:36:39.600884932Z",
+  "fetched_at": "2026-12-05T12:14:02.142005627Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 560,
+    "stars": 559,
     "forks": 47,
     "description": "A NeoVim config for THE ULTIMATE vim IDE-like experience.",
     "license_spdx": "GPL-3.0",
@@ -23,6 +23,6 @@
     "readme_len": 3152
   },
   "slow_fetched_at": "2026-11-13T11:26:36.553790944Z",
-  "commits_etag": "\"a1ea5378ff11699d9b61f63cdf28303f914a26cbf07be8be5944c9223cbffb73\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"27eefff2b38028fd701d2d37c444847791e2cb878dd1338ca5b2b189c8523307\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

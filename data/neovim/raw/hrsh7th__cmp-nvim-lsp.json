@@ -1,10 +1,10 @@
 {
   "slug": "hrsh7th/cmp-nvim-lsp",
-  "fetched_at": "2026-12-04T04:37:47.566051753Z",
+  "fetched_at": "2026-12-05T12:14:59.463681264Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1504,
+    "stars": 1505,
     "forks": 74,
     "description": "nvim-cmp source for neovim builtin LSP client",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 2001
   },
   "slow_fetched_at": "2026-11-13T11:28:06.820786121Z",
-  "commits_etag": "\"0e0e0121bebe033e3dddf964ecd8a8caef20173aaf08b051f9c4e0ad0235047d\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"df1eac45148cbcd63936b2c7ac0bf73510cd29674df44c45def6abf62d3db773\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

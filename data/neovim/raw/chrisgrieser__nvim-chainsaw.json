@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/nvim-chainsaw",
-  "fetched_at": "2026-12-04T04:25:39.999682905Z",
+  "fetched_at": "2026-12-05T12:04:39.194482473Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Smart and customizable creation of logs.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-06T06:27:03Z",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.4112037037037037,
     "median_pr_close_days": 0.01721064814814815,
     "open_issues": 0,
     "closed_issues_sampled": 13,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9761904761904762,
+    "top_author_commit_share": 0.975609756097561,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 20996
   },
   "slow_fetched_at": "2026-11-13T11:11:30.822790531Z",
-  "commits_etag": "\"bb60b7fa81b6152644160235e2980a3a6a487cef5001068c52d55b0d2d68eb13\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"ac8cabb1f51714b8b121972a1644bf494e0d77ab6e90398e26dab136b666b6d2\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "mluders/comfy-line-numbers.nvim",
-  "fetched_at": "2026-12-04T04:51:36.468408904Z",
+  "fetched_at": "2026-12-05T12:26:17.661600063Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 145,
+    "stars": 146,
     "forks": 17,
     "description": "A Neovim plugin that makes vertical motions more comfortable",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "armagidon-exception",
-      "account_created_at": "2018-08-13T18:11:41Z",
-      "other_repos_star_sum": 14
+      "login": "mluders",
+      "account_created_at": "2014-06-10T17:31:39Z",
+      "other_repos_star_sum": 150
     },
     "has_ci": false,
     "has_tests": true,
     "readme_len": 2603
   },
   "slow_fetched_at": "2026-11-15T11:23:09.506026761Z",
-  "commits_etag": "\"e3e9ce334b7c1796d922f54fdcae62a8c1465bf0a0a8d4e6acf709d8f3ccee3e\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"e426b1936c66f21073ef262d625903a5bbc9c51a3e664960dca4b4063d9c97fe\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "lewis6991/gitsigns.nvim",
-  "fetched_at": "2026-12-04T04:45:17.722849038Z",
+  "fetched_at": "2026-12-05T12:21:19.416403840Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7307,
-    "forks": 312,
+    "stars": 7332,
+    "forks": 313,
     "description": "Git integration for buffers",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-02T14:17:36Z",
-    "commits_90d": 51,
+    "last_commit_at": "2026-12-04T12:21:30Z",
+    "commits_90d": 52,
     "releases_365d": 2,
-    "median_issue_close_days": 1.2897800925925926,
-    "median_pr_close_days": 2.2712499999999998,
+    "median_issue_close_days": 1.4,
+    "median_pr_close_days": 1.565810185185185,
     "open_issues": 32,
-    "closed_issues_sampled": 44,
+    "closed_issues_sampled": 43,
     "contributors_12mo": 21,
-    "top_author_commit_share": 0.8157894736842105,
+    "top_author_commit_share": 0.8169934640522876,
     "top_author": {
       "login": "lewis6991",
       "account_created_at": "2014-06-16T15:50:05Z",
@@ -27,6 +27,6 @@
     "readme_len": 10571
   },
   "slow_fetched_at": "2026-11-14T10:51:43.013007881Z",
-  "commits_etag": "\"e1cb37682e566012bda6f3c32fed3a0d157b827df25faa0b1b60c42f40f0eb6b\"",
-  "releases_etag": "\"f2e727235c6b554fbf224636d811baafa6a0a75501c3850f84191527e80ede20\""
+  "commits_etag": "\"bccd83c6d4467121d6568bf26e0b9cd5d59c1398290a492024f607ee5d63ae4d\"",
+  "releases_etag": "\"2413d8f7e575a0acff32c50f050eb6e9d4659182f4f789c9a9b91f555b567360\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "f-person/git-blame.nvim",
-  "fetched_at": "2026-12-04T04:33:10.674601909Z",
+  "fetched_at": "2026-12-05T12:11:05.380824761Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1112,
+    "stars": 1113,
     "forks": 53,
     "description": "Git Blame plugin for Neovim written in Lua",
     "license_spdx": "GPL-3.0",
@@ -23,6 +23,6 @@
     "readme_len": 12755
   },
   "slow_fetched_at": "2026-11-13T11:22:01.904263441Z",
-  "commits_etag": "\"7ba6d5a0c5ae6cb7727a05853da5b0006d079448e4087a1a10b029b0eea9a394\"",
-  "releases_etag": "\"6e29a0731a00c366c03653a532dff7e8151c255da50dab3f738f8ee009cba29e\""
+  "commits_etag": "\"c33a4a3c34ea175e7a80d110000c17c52d19fa9922a29292255891e2394c19a7\"",
+  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
 }
