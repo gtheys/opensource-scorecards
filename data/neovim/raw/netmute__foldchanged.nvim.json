@@ -1,10 +1,10 @@
 {
   "slug": "netmute/foldchanged.nvim",
-  "fetched_at": "2026-12-05T12:28:59.106427638Z",
+  "fetched_at": "2026-12-06T12:28:29.754938793Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "description": "Adds a `FoldChanged` User event",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 308
   },
   "slow_fetched_at": "2026-11-16T11:59:54.320355189Z",
-  "commits_etag": "\"44b6a8e49156602a633b76f62042218cb14e7f5b5f0221fc1d3718add0f97c6c\"",
-  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
+  "commits_etag": "\"d00bf1af9ac18a2e7c84531bce263ea31d7c27fbc18505e808ea4e98dbd8fc0e\"",
+  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
 }

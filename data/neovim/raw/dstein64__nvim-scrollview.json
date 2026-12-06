@@ -1,10 +1,10 @@
 {
   "slug": "dstein64/nvim-scrollview",
-  "fetched_at": "2026-12-05T12:09:45.808759481Z",
+  "fetched_at": "2026-12-06T12:07:57.681758070Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 706,
+    "stars": 707,
     "forks": 14,
     "description": "A Neovim plugin that displays interactive vertical scrollbars and signs.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8338
   },
   "slow_fetched_at": "2026-11-13T11:19:41.996448416Z",
-  "commits_etag": "\"819e53186113d5700b65960bfd07ed2b9ccf2aae71fa67874983902cb2c96801\"",
-  "releases_etag": "\"8c0aff095b4351f70b0cb37fcd9c2e474981d3824f6a1540e3968cfc034b5b30\""
+  "commits_etag": "\"4b4b14efb74f89204099ec401e8fc212a3d1e704806e89df86eafa7d08333384\"",
+  "releases_etag": "\"9ac198b441f6dc1503802e31b67759b89a845ed03dddb40414200682ce97ac1f\""
 }

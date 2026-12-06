@@ -1,6 +1,6 @@
 {
   "slug": "7kill/copybara.nvim",
-  "fetched_at": "2026-12-05T11:58:24.507101471Z",
+  "fetched_at": "2026-12-06T11:55:30.280833535Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Copy file, line and selection references to the clipboard",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-06T14:04:08Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 2899
   },
   "slow_fetched_at": "2026-11-13T11:02:26.530781627Z",
-  "commits_etag": "\"a367c5dc73615f3e6363d1a88d20677f0021d51ccd0c70454a2488343a35a5ed\"",
-  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
+  "commits_etag": "\"0dcc5692e08059e93b0ae9960263fb47ad7900c90144a6c6c92ea326426c95c0\"",
+  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
 }

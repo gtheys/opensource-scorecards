@@ -1,15 +1,15 @@
 {
   "slug": "julian/lean.nvim",
-  "fetched_at": "2026-12-05T12:18:14.293820353Z",
+  "fetched_at": "2026-12-06T12:17:01.281091059Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 647,
+    "stars": 648,
     "forks": 65,
     "description": "Neovim support for the Lean theorem prover",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-29T05:12:11Z",
-    "commits_90d": 64,
+    "commits_90d": 61,
     "releases_365d": 1,
     "median_issue_close_days": 7.928333333333334,
     "median_pr_close_days": 1.7606134259259258,
@@ -27,6 +27,6 @@
     "readme_len": 6073
   },
   "slow_fetched_at": "2026-11-14T10:47:45.127681469Z",
-  "commits_etag": "\"e22d512e007667f5fa8b34bb4d1b3c8376a8a4add4776f2a5e79b7a9f75f6776\"",
-  "releases_etag": "\"43534de4d1cf7b695fa704d6b1455951ad684e7509483ddf7da2354fe250c832\""
+  "commits_etag": "\"c5f0a4bf736ef6980d786147a5c30e46a0cb7b12981e1321708d45a9787907b4\"",
+  "releases_etag": "\"6e8815da96e87e70fb7a2729da06d9f64b844975a8b8cea83c94a42673a85c36\""
 }

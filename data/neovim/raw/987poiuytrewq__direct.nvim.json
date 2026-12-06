@@ -1,6 +1,6 @@
 {
   "slug": "987poiuytrewq/direct.nvim",
-  "fetched_at": "2026-12-05T11:58:25.436692632Z",
+  "fetched_at": "2026-12-06T11:55:31.308204269Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 0,
     "description": "Neovim file manager: organise files as fast as you edit text, and undo, even after saving. Bulk renames and moves, recoverable deletes, built-in Git.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-03T16:20:47Z",
-    "commits_90d": 561,
+    "last_commit_at": "2026-12-05T17:21:07Z",
+    "commits_90d": 564,
     "releases_365d": 6,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.016197916666666666,
-    "open_issues": 2,
+    "median_pr_close_days": 0.015827546296296298,
+    "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8306010928961749,
+    "top_author_commit_share": 0.8319783197831978,
     "top_author": {
       "login": "987poiuytrewq",
       "account_created_at": "2013-03-05T18:56:45Z",
@@ -27,6 +27,6 @@
     "readme_len": 21966
   },
   "slow_fetched_at": "2026-12-01T21:05:05.962891667Z",
-  "commits_etag": "\"113bb272b299fabb9833b13f6488aac966fba0713e73fce01075e1b789788f6b\"",
-  "releases_etag": "\"e5c8e6834269fbee6f0d8c34c971bb69bf879278c8ac4745d2ae968ff8158d10\""
+  "commits_etag": "\"1a9b7a7c165bcb6651cb3b92a6ad359beebfe69f9062b0c16b0548c7858a4c6c\"",
+  "releases_etag": "\"a695dafc6027399f9e42ea8bbae7655bdbd49a31cb67a73a5494462c0821cee3\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "jpwol/thorn.nvim",
-  "fetched_at": "2026-12-05T12:18:03.347579962Z",
+  "fetched_at": "2026-12-06T12:16:49.515710304Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-18T07:47:32Z",
     "commits_90d": 6,
-    "releases_365d": 11,
+    "releases_365d": 10,
     "median_issue_close_days": 0.34319444444444447,
     "median_pr_close_days": 0.001724537037037037,
     "open_issues": 0,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.8888888888888888,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.92,
     "top_author": {
       "login": "jpwol",
       "account_created_at": "2021-10-05T21:58:20Z",
@@ -27,6 +27,6 @@
     "readme_len": 10162
   },
   "slow_fetched_at": "2026-11-14T10:47:27.030587387Z",
-  "commits_etag": "\"6d6c0b4823f4046ba6fc9c6190587ee14ea280b6bee8618c1a29495aa1ce4448\"",
-  "releases_etag": "\"6cc46e8f919e594dbfcf1709da718712665834709fae688c667fa0321e49a6ee\""
+  "commits_etag": "\"0c2ef0f305cfd8038c91fed97deb40826daec5e91be9cf932554158e1352c804\"",
+  "releases_etag": "\"4e0387009600d972c86e20808a9c6016035358f0ebdc78c377b942cffdc4773d\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "karnull/switchboard.nvim",
-  "fetched_at": "2026-12-05T12:18:53.376007656Z",
+  "fetched_at": "2026-12-06T12:17:42.305099803Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 3,
     "description": "one keybind - different (project specific) commands",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-08-16T01:18:07Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-06T11:49:24Z",
+    "commits_90d": 3,
     "releases_365d": 1,
     "median_issue_close_days": 0.9729050925925926,
-    "median_pr_close_days": 0.20226851851851851,
+    "median_pr_close_days": 0.17829861111111112,
     "open_issues": 0,
     "closed_issues_sampled": 1,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9444444444444444,
+    "top_author_commit_share": 0.9473684210526315,
     "top_author": {
       "login": "karnull",
       "account_created_at": "2021-11-24T20:36:23Z",
@@ -27,6 +27,6 @@
     "readme_len": 4851
   },
   "slow_fetched_at": "2026-11-14T10:48:32.385454488Z",
-  "commits_etag": "\"ee99df1dd6a667d3e1f154963cd3a42fa5afceea43685cc8486023cdcfacf9a6\"",
-  "releases_etag": "\"d72530adb5f58e039d6c1c5cde4318e4d13a8d394a7804860fd9270b588bc1f9\""
+  "commits_etag": "\"93eee9ce1bd00de77d0641a92e375a5cef6c66cd38035a47058b9391c9676bbe\"",
+  "releases_etag": "\"c3eadba2d2ae1e63728e454cc5ef06d6f889a223e6dc7019935a15de6eb37870\""
 }

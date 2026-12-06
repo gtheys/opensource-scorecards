@@ -1,10 +1,10 @@
 {
   "slug": "abstract-ide/abstract-cs",
-  "fetched_at": "2026-12-05T11:58:54.379022813Z",
+  "fetched_at": "2026-12-06T11:56:07.412574885Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 122,
+    "stars": 121,
     "forks": 10,
     "description": "Colorscheme for (neo)vim written in lua, specially made for roshnivim with Tree-sitter support.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2523
   },
   "slow_fetched_at": "2026-11-13T11:03:02.798257106Z",
-  "commits_etag": "\"4be1e954500d2764f0d85a8852501192bcabd659b47d05d38645fb713c9d6cf9\"",
-  "releases_etag": "\"0eb0b2857b81e89332e94c04e7fed30c9b1b5f1409f7444e0ee978712040cf1c\""
+  "commits_etag": "\"c7a73a80332bda7abd256ec8b36a36880ac0d6389af00923f41d9d3b5fa94657\"",
+  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
 }

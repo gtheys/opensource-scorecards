@@ -1,6 +1,6 @@
 {
   "slug": "kdheepak/panvimdoc",
-  "fetched_at": "2026-12-05T12:19:08.741858999Z",
+  "fetched_at": "2026-12-06T12:17:59.830795627Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 22,
     "description": "Write documentation in pandoc markdown. Generate documentation in vimdoc.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-02T19:16:26Z",
-    "commits_90d": 33,
+    "last_commit_at": "2026-12-06T01:57:51Z",
+    "commits_90d": 34,
     "releases_365d": 4,
     "median_issue_close_days": 2.0183738425925926,
-    "median_pr_close_days": 0.19234374999999998,
+    "median_pr_close_days": 0.23267939814814814,
     "open_issues": 6,
     "closed_issues_sampled": 12,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.8918918918918919,
+    "top_author_commit_share": 0.8947368421052632,
     "top_author": {
       "login": "kdheepak",
       "account_created_at": "2012-06-03T21:05:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 16149
   },
   "slow_fetched_at": "2026-11-14T10:48:52.319138052Z",
-  "commits_etag": "\"88dbfbd85fcc105fd54ffc23f7956440031ba39d0c8132cd012edeb5ea790f6c\"",
-  "releases_etag": "\"2b94c4faee89b6a378e7a42c8350b1de7ada6881bc9c734a1221fba2e92239f5\""
+  "commits_etag": "\"dc0f84048ba3395e7560080fcf80e24bb9bcb9423890b083f955dc5959913583\"",
+  "releases_etag": "\"256dde619c4de10ad209181f515c412ff5abd8591ffa12ffba45013978750d6c\""
 }

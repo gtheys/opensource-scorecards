@@ -1,6 +1,6 @@
 {
   "slug": "jameswolensky/marker-groups.nvim",
-  "fetched_at": "2026-12-05T12:16:39.317016373Z",
+  "fetched_at": "2026-12-06T12:15:23.133666114Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 129.03594907407407,
     "median_pr_close_days": 0.00837962962962963,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 3,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 8439
   },
   "slow_fetched_at": "2026-11-14T10:45:40.132962015Z",
-  "commits_etag": "\"5f4483d1e4b909c0d71a01b7b7a5f016b608b00710dbe600ff509f797688a8ca\"",
-  "releases_etag": "\"491df61065d2d6e28ad047e66305da5bbe1fda7a813a35cb5c728dba1a52370a\""
+  "commits_etag": "\"d5261608cf53fd0b426dbf3522e141c740f9cc62701f6680cfae18ae2c48cd40\"",
+  "releases_etag": "\"016234b83266641fa5d27065b0842fcdd4f24eb7044901dcc5be2ddffed8d45a\""
 }
