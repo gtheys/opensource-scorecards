@@ -1,10 +1,10 @@
 {
   "slug": "gbprod/substitute.nvim",
-  "fetched_at": "2026-12-06T12:11:23.268316388Z",
+  "fetched_at": "2026-12-07T13:46:13.132815637Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 739,
+    "stars": 738,
     "forks": 9,
     "description": "Neovim plugin introducing a new operators motions to quickly replace and exchange text.",
     "license_spdx": "WTFPL",
@@ -27,6 +27,6 @@
     "readme_len": 14476
   },
   "slow_fetched_at": "2026-11-13T11:24:56.449710300Z",
-  "commits_etag": "\"799ac51d37a3b2cc485f1074a7b608148a117e55e46b2123f79ce7ab54e8857b\"",
-  "releases_etag": "\"78d6b0a5dceec671128a20efd4b169f2b9dbeff9f92dd3cf5e353a6cb45f3ba4\""
+  "commits_etag": "\"28d233de32702c3f2accb58f8ec4861e536bf838bdbf8c52f68e7b3045f97e6f\"",
+  "releases_etag": "\"82b90aa4b04b17c3925e5349125755abd4b98cfeca30a98f08f6eccebfe68d9b\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "heilgar/nvim-http-client",
-  "fetched_at": "2026-12-06T12:13:09.883959641Z",
+  "fetched_at": "2026-12-07T13:48:30.061380074Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 26,
+    "stars": 25,
     "forks": 5,
     "description": "Easy to use HTTP client plugin for neovim.  Same syntax as IntelliJ HTTP client  ",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "kojidev",
-      "account_created_at": "2016-03-06T22:00:43Z",
-      "other_repos_star_sum": 0
+      "login": "HiMyNameIsIlNano",
+      "account_created_at": "2015-01-18T16:24:09Z",
+      "other_repos_star_sum": 18
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9870
   },
   "slow_fetched_at": "2026-11-13T11:27:30.666516096Z",
-  "commits_etag": "\"54a4a7fdd404dea8e5b6b158198bfb40bbb232479584c7fd507638f078ffb3ee\"",
-  "releases_etag": "\"3046088d608164cce9a795c430661a8820b8d0c87a21f6397bbeba02112044e5\""
+  "commits_etag": "\"eb7fbc50e9302994d2048a2b4e924d98d345777d3e5dba6f229e9d27c2af0421\"",
+  "releases_etag": "\"d8e21109e70e89176da5ec93316f0ecf356e30f21f1cc600239873a3649d87e6\""
 }

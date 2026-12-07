@@ -1,10 +1,10 @@
 {
   "slug": "bfredl/nvim-miniyank",
-  "fetched_at": "2026-12-06T12:00:18.665332444Z",
+  "fetched_at": "2026-12-07T13:32:21.569922492Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 240,
+    "stars": 239,
     "forks": 14,
     "description": "killring-alike plugin for neovim and vim 8 with no default mappings",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 3255
   },
   "slow_fetched_at": "2026-11-13T11:08:56.980598392Z",
-  "commits_etag": "\"2721c20672728c3038e33bfbfe021fa562fd1be38d0bcd3304f126c363f05875\"",
-  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
+  "commits_etag": "\"41b0c2963ef9ba61bb3df7f7ccb76ca4591211364ba6b3121f632514ef15fe6b\"",
+  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
 }

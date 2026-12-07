@@ -1,10 +1,10 @@
 {
   "slug": "folke/lazydev.nvim",
-  "fetched_at": "2026-12-06T12:10:16.825274530Z",
+  "fetched_at": "2026-12-07T13:44:46.843678844Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1593,
+    "stars": 1592,
     "forks": 48,
     "description": "Faster LuaLS setup for Neovim",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 6113
   },
   "slow_fetched_at": "2026-11-13T11:23:23.461746702Z",
-  "commits_etag": "\"2c08b2841732e882f8a9d5f6bcfc05cbe8e7879f6179da2645abdbe1a6b3ab11\"",
-  "releases_etag": "\"81f77f3c1a8711aed2240244a59fac6e7edc988a9836e973170c65ae80b21020\""
+  "commits_etag": "\"5a59c65141d7c60047329c95b122c72b9be5d36795bb0368075fc363b9fee6e8\"",
+  "releases_etag": "\"57a3dc6bc829d9280bf54ceddf79ce6d320485b263489a77fbecbdabe1c6424f\""
 }

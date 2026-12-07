@@ -1,10 +1,10 @@
 {
   "slug": "monaqa/dial.nvim",
-  "fetched_at": "2026-12-06T12:25:51.422907198Z",
+  "fetched_at": "2026-12-07T14:05:02.995926618Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1116,
+    "stars": 1117,
     "forks": 24,
     "description": "enhanced increment/decrement plugin for Neovim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 16180
   },
   "slow_fetched_at": "2026-11-15T11:23:27.016344124Z",
-  "commits_etag": "\"2565a77d26c52e2b448c89e3637c9024456f99ef00ba0b99821a7d8bd651f260\"",
-  "releases_etag": "\"331aea419de0ced44703d139197b9fd15744c1ddff2491fc6c22bd448cdbd1b7\""
+  "commits_etag": "\"28a4a3e5dc5e161b7ec85c90d20bd11b5fad575c924371b07da7db50bbc01f37\"",
+  "releases_etag": "\"2aa0f56d716651d074fa4206db12080ae271c239b3773e3892bbe715aaa4e7b8\""
 }

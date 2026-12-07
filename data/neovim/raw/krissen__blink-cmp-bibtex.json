@@ -1,6 +1,6 @@
 {
   "slug": "krissen/blink-cmp-bibtex",
-  "fetched_at": "2026-12-06T12:19:21.496814638Z",
+  "fetched_at": "2026-12-07T13:56:32.178184501Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A lightweight BibTeX citation source for Blink completion.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-08T12:03:10Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 6,
     "median_issue_close_days": 0.9075925925925925,
     "median_pr_close_days": 0.017193287037037035,
@@ -27,6 +27,6 @@
     "readme_len": 32488
   },
   "slow_fetched_at": "2026-11-14T10:50:31.867171016Z",
-  "commits_etag": "\"ac50678e04e96d92dc5f5bee399579690bac6c9b8f195aa0b0c0e7944a6a1bea\"",
-  "releases_etag": "\"fc10bc4e10714f0d7698d7beafd95212b399243e384081e7a74c9721a2f1bdd2\""
+  "commits_etag": "\"9cd5335ce934de4813c5b46538d48f0a6c827bb1c2665b20f24cd26692147896\"",
+  "releases_etag": "\"477c189fe9a6fbce385d6acc63f614c02e24596e7f2c4775734b4a76bbeaa543\""
 }

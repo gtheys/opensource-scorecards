@@ -1,11 +1,11 @@
 {
   "slug": "3rd/image.nvim",
-  "fetched_at": "2026-12-06T11:55:14.844746931Z",
+  "fetched_at": "2026-12-07T13:26:15.132933592Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2122,
-    "forks": 116,
+    "stars": 2123,
+    "forks": 117,
     "description": "🖼️ Bringing images to Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-04T21:04:19Z",
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 57.34282407407407,
     "median_pr_close_days": 5.517210648148148,
-    "open_issues": 77,
+    "open_issues": 78,
     "closed_issues_sampled": 31,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.7714285714285715,
@@ -27,6 +27,6 @@
     "readme_len": 20327
   },
   "slow_fetched_at": "2026-11-13T11:02:03.674067968Z",
-  "commits_etag": "\"67d331698be5b2198c7ff1cd1efd68f5964df4f35f4e5912da439a763c939f9a\"",
-  "releases_etag": "\"b2729e6aa6ca069d40df5a467b3d389054146edd537d3aa3b67b858f5a69628a\""
+  "commits_etag": "\"0f7f820eac78e57aabbb539bde560de783e33cef533eb5d72c4ca45dc52b1613\"",
+  "releases_etag": "\"0257575d8f9b33694c75b017e022b0be0a057e7aff9e9d099bdd955258151c17\""
 }

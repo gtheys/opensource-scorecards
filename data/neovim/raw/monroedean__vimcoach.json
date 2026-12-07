@@ -1,6 +1,6 @@
 {
   "slug": "monroedean/vimcoach",
-  "fetched_at": "2026-12-06T12:25:57.178737792Z",
+  "fetched_at": "2026-12-07T14:05:11.104910537Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Watches how you edit and shows shorter Vim motions in Neovim and VS Code (vscode-neovim & VSCodeVim)",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-30T21:04:28Z",
-    "commits_90d": 17,
+    "last_commit_at": "2026-12-07T01:40:30Z",
+    "commits_90d": 18,
     "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 3090
   },
   "slow_fetched_at": "2026-11-30T14:20:20.635897644Z",
-  "commits_etag": "\"17bfbac195f4ddfa7a326895956be3956d41bd7d2e67fc22c1f68e817da62c4a\"",
-  "releases_etag": "\"6858eb8dbf1bf56fcec83b1b882d06e4c261c45d8eb4c56383039dd43924705b\""
+  "commits_etag": "\"573019e4c3b3fe02167ee613cf31183ede35eefebd15371789594b138c475bcc\"",
+  "releases_etag": "\"f520731e25f8f2534f1ebc2cbd7a76d39dcf6b435418d910a6d9bb765732e4de\""
 }

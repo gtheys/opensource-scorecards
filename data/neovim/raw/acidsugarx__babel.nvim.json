@@ -1,6 +1,6 @@
 {
   "slug": "acidsugarx/babel.nvim",
-  "fetched_at": "2026-12-06T11:56:10.110587437Z",
+  "fetched_at": "2026-12-07T13:27:17.269700941Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-03T13:28:56Z",
     "commits_90d": 0,
-    "releases_365d": 4,
+    "releases_365d": 2,
     "median_issue_close_days": 29.225127314814817,
     "median_pr_close_days": 22.145399305555557,
     "open_issues": 0,
     "closed_issues_sampled": 5,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9473684210526315,
+    "top_author_commit_share": 0.8333333333333334,
     "top_author": {
       "login": "acidsugarx",
       "account_created_at": "2019-12-15T09:14:11Z",
@@ -27,6 +27,6 @@
     "readme_len": 14179
   },
   "slow_fetched_at": "2026-11-13T11:03:06.800527048Z",
-  "commits_etag": "\"0c307b7bd2fa1db52fdccc4c552b7257a48376bf09e01cf75d5a694f5604ddf7\"",
-  "releases_etag": "\"34ef4e308d46b229ebbb089fd605797098aa2cb295504b2b79b1fc37588350bc\""
+  "commits_etag": "\"9f4449db5b81773e01575306b1b306b910b46227e2c39b52e8430862d5938d96\"",
+  "releases_etag": "\"9825c099d3a7afb94d3924d8b512882b194515246b05a8e4af71ed9780b30429\""
 }

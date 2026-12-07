@@ -1,0 +1,32 @@
+{
+  "slug": "jo4086/snippet-picker.nvim",
+  "fetched_at": "2026-12-07T13:52:51.180783080Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 2,
+    "forks": 0,
+    "description": "A Neovim snippet picker powered by LuaSnip and Snacks.nvim",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-12-01T17:34:47Z",
+    "commits_90d": 6,
+    "releases_365d": 1,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.0008391203703703704,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "jo4086",
+      "account_created_at": "2024-10-10T00:35:26Z",
+      "other_repos_star_sum": 2
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 4163
+  },
+  "slow_fetched_at": "2026-12-07T13:52:51.180783080Z",
+  "commits_etag": "\"cbb357a622d208a4345939dd54e981751762263b1efa0c783aaf9c66e15dd7ba\"",
+  "releases_etag": "\"90e2dc8a981fecacdd6edd4df503aac43c7b5dd249123fe7dbcce6685e32e0fd\""
+}

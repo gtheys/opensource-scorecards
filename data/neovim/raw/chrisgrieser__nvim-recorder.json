@@ -1,10 +1,10 @@
 {
   "slug": "chrisgrieser/nvim-recorder",
-  "fetched_at": "2026-12-06T12:02:43.104976053Z",
+  "fetched_at": "2026-12-07T13:35:08.695594833Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 292,
+    "stars": 291,
     "forks": 12,
     "description": "Enhance the usage of macros in Neovim.",
     "license_spdx": "MIT",
@@ -16,7 +16,7 @@
     "open_issues": 0,
     "closed_issues_sampled": 18,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9583333333333334,
+    "top_author_commit_share": 0.9565217391304348,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 11560
   },
   "slow_fetched_at": "2026-11-13T11:11:59.901841660Z",
-  "commits_etag": "\"26fd17166c0f099e8c69d12af7436b5fef289c2f267e9c3ea3085e8103116f71\"",
-  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
+  "commits_etag": "\"64f48646253e9eeabf559c7213455785a003621604a0506a43d06ce17109a81b\"",
+  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
 }

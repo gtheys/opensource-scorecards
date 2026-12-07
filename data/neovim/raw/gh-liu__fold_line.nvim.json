@@ -1,6 +1,6 @@
 {
   "slug": "gh-liu/fold_line.nvim",
-  "fetched_at": "2026-12-06T12:11:55.958808431Z",
+  "fetched_at": "2026-12-07T13:46:53.779606438Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Lines indicating code folds.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-06T05:29:01Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-07T05:59:40Z",
+    "commits_90d": 5,
     "releases_365d": 0,
     "median_issue_close_days": 1.6424537037037037,
     "median_pr_close_days": 0.05455439814814815,
@@ -27,6 +27,6 @@
     "readme_len": 3130
   },
   "slow_fetched_at": "2026-11-13T11:25:41.840144192Z",
-  "commits_etag": "\"4d94f1c6fde72ebeaea590f96d5452e74fc4cffed95f4e23f84e5cb75d29ba89\"",
-  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
+  "commits_etag": "\"402dad97950f2a642cbed4abbd6d439bb7712f1c512b63880dbb5a54d39a1a6f\"",
+  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "fildo7525/pretty_hover",
-  "fetched_at": "2026-12-06T12:09:41.999544964Z",
+  "fetched_at": "2026-12-07T13:44:03.938602980Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 251,
+    "stars": 250,
     "forks": 6,
     "description": "A small and customizable Neovim plugin for pretty printing the hover information from LSP servers",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8507
   },
   "slow_fetched_at": "2026-11-13T11:22:34.042231530Z",
-  "commits_etag": "\"d0b7aea34413ca73768bb45858977200bf0be66e9b9dac0dd48a5e00dcb5016c\"",
-  "releases_etag": "\"cb3830809235e64de5ad048bec3c6199b7f83977c5ddd4f743240369c3245434\""
+  "commits_etag": "\"76b5ad44773d3f322f3cb1ca7e821f800655bbcb66bef0c2cde58ecebf11487f\"",
+  "releases_etag": "\"f9ac2c3751c33b14f718907283641d9a892c155f269e0db75ba60922d7dd6b6e\""
 }

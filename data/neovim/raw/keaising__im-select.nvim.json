@@ -1,11 +1,11 @@
 {
   "slug": "keaising/im-select.nvim",
-  "fetched_at": "2026-12-06T12:18:04.466764210Z",
+  "fetched_at": "2026-12-07T13:54:53.045425124Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 371,
-    "forks": 40,
+    "forks": 39,
     "description": "Switch Input Method automatically depends on Neovim's edit mode ",
     "license_spdx": "MIT",
     "last_commit_at": "2026-03-18T22:24:56Z",
@@ -27,6 +27,6 @@
     "readme_len": 4656
   },
   "slow_fetched_at": "2026-11-14T10:48:57.492022200Z",
-  "commits_etag": "\"5826002bd171f692bdd5a22b67585f3fde52e0354321b7a20910206f735e4782\"",
-  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
+  "commits_etag": "\"268469a32f4402bde40a48c40e4a05a20197eedf0d0596940519cf09de745c8c\"",
+  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
 }

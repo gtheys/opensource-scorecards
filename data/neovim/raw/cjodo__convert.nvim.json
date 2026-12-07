@@ -1,6 +1,6 @@
 {
   "slug": "cjodo/convert.nvim",
-  "fetched_at": "2026-12-06T12:03:37.191642191Z",
+  "fetched_at": "2026-12-07T13:36:12.680459Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 1,
     "description": "A Neovim plugin to help with css unit, and number conversions.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-01-16T05:51:14Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-06T13:09:38Z",
+    "commits_90d": 5,
     "releases_365d": 0,
     "median_issue_close_days": 5.514618055555555,
-    "median_pr_close_days": 0.0011226851851851851,
+    "median_pr_close_days": 0.0010474537037037037,
     "open_issues": 0,
     "closed_issues_sampled": 3,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 3155
   },
   "slow_fetched_at": "2026-11-13T11:13:03.915347609Z",
-  "commits_etag": "\"83b583cdfc7b035d393758fd68d1955a3cc80c1619d12833e9e589f98ee83e5c\"",
-  "releases_etag": "\"48162815ce34180b2eb10e18bbb03fa398b008a7dd507efe389756f793707b49\""
+  "commits_etag": "\"5d1b01c5f60e535f8f0154632a00debd58314b1dd3c0007e1628a45a6922cf52\"",
+  "releases_etag": "\"7bdc7285b19acb907fa62b6cd2cdf9d65501dc9397999b33cc10baaaef9d982a\""
 }

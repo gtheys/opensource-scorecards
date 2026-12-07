@@ -1,6 +1,6 @@
 {
   "slug": "hat0uma/prelive.nvim",
-  "fetched_at": "2026-12-06T12:12:52.435039536Z",
+  "fetched_at": "2026-12-07T13:48:06.946825532Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,21 +8,25 @@
     "forks": 1,
     "description": "A simple luv-based development server with live reloading for Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": null,
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-07T12:49:38Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 2.095497685185185,
-    "median_pr_close_days": 1.0586284722222223,
+    "median_pr_close_days": 0.028923611111111112,
     "open_issues": 0,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 0,
-    "top_author_commit_share": 0.0,
-    "top_author": null,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "hat0uma",
+      "account_created_at": "2019-09-19T16:11:24Z",
+      "other_repos_star_sum": 751
+    },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5365
   },
   "slow_fetched_at": "2026-11-13T11:27:05.800950767Z",
-  "commits_etag": "\"195ce94f6d9375a7fcd376ee67f640ad07df70ac9d2dce50cdb5902abcd32a50\"",
-  "releases_etag": "\"e83e73878e134a7c626f491168d5e20aa1cc8c5d214941ecd11c0d6c0d15bb12\""
+  "commits_etag": "\"2c2f83b8a0378fb4e3b7f391b41d5e65d0969f670813a45e8cebf2e2c4fab61a\"",
+  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
 }
