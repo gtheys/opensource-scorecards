@@ -1,10 +1,10 @@
 {
   "slug": "mfussenegger/nvim-treehopper",
-  "fetched_at": "2026-12-07T14:02:51.876838088Z",
+  "fetched_at": "2026-12-08T15:04:16.363494994Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 467,
+    "stars": 466,
     "forks": 17,
     "description": "Region selection with hints on the AST nodes of a document powered by treesitter",
     "license_spdx": "GPL-3.0",
@@ -23,6 +23,6 @@
     "readme_len": 1954
   },
   "slow_fetched_at": "2026-11-15T11:21:30.727765110Z",
-  "commits_etag": "\"842d0a96dea780d59b786bad7ecf80feb74b35d8216c28060cb760d805abd882\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"244818145d997745762c05de850f89f6b83ff105e6712cfb5adcf3623f777fc2\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

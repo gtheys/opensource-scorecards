@@ -1,10 +1,10 @@
 {
   "slug": "acksld/nvim-trevj.lua",
-  "fetched_at": "2026-12-07T13:27:25.267672600Z",
+  "fetched_at": "2026-12-08T14:28:13.062343089Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 167,
+    "stars": 166,
     "forks": 9,
     "description": "Nvim-plugin for doing the opposite of join-line (J) of arguments, powered by treesitter",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 3886
   },
   "slow_fetched_at": "2026-11-13T11:03:16.569194692Z",
-  "commits_etag": "\"5da64f160c6e46f798fbf268b43cfdaeb7584dae69d4696e7d2024bfa19df848\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"4394df27c188e19324093fe0e11f4b288a386203a3d5f998ca5224dc1c69e9bb\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

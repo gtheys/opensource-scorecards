@@ -1,11 +1,11 @@
 {
   "slug": "eraserhd/parinfer-rust",
-  "fetched_at": "2026-12-07T13:42:54.479632164Z",
+  "fetched_at": "2026-12-08T14:43:40.749268003Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 635,
-    "forks": 56,
+    "forks": 55,
     "description": "A Rust port of parinfer.",
     "license_spdx": "ISC",
     "last_commit_at": "2026-08-15T18:09:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 5866
   },
   "slow_fetched_at": "2026-11-13T11:21:07.133611328Z",
-  "commits_etag": "\"ce397373bb9a06475fa49b3d7a5b621734f8dfb5031deff3efb8935732ce38ac\"",
-  "releases_etag": "\"b1f1dd7bc67e23b2333dd8661ec2ebeb32e2ba6a3006087b68651deda46b0c88\""
+  "commits_etag": "\"0030587f4547ff22b999ff32a09e97f4a0d3157872e2fb17df875aaf5484be28\"",
+  "releases_etag": "\"fb68c7a29c70792d77d2199bd089ac456b3ca7badf0f694b1938f8b9501d1f50\""
 }

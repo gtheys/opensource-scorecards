@@ -1,10 +1,10 @@
 {
   "slug": "carlos-algms/agentic.nvim",
-  "fetched_at": "2026-12-07T13:33:43.897845825Z",
+  "fetched_at": "2026-12-08T14:34:42.875751974Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 671,
+    "stars": 672,
     "forks": 67,
     "description": "Agentic Chat Interface directly in Neovim with ACP providers from Claude-Code, Gemini, Codex, OpenCode, and Cursor-agent",
     "license_spdx": "MIT",
@@ -12,7 +12,7 @@
     "commits_90d": 9,
     "releases_365d": 0,
     "median_issue_close_days": 56.14195023148149,
-    "median_pr_close_days": 0.04348958333333333,
+    "median_pr_close_days": 0.05285879629629629,
     "open_issues": 13,
     "closed_issues_sampled": 12,
     "contributors_12mo": 18,
@@ -27,6 +27,6 @@
     "readme_len": 64105
   },
   "slow_fetched_at": "2026-11-13T11:10:27.497938762Z",
-  "commits_etag": "\"ac0ff43da9a49d84c0efe0e64d11d7d44f914de592b7be23477b7b4d5599d180\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"448f2f8db8456a7a7b25bed85bb18fb14fa390c2d2c5e1442a1778af55e65632\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "ghillb/cybu.nvim",
-  "fetched_at": "2026-12-07T13:46:59.179800896Z",
+  "fetched_at": "2026-12-08T14:47:52.232688866Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 326,
+    "stars": 325,
     "forks": 9,
     "description": "Neovim plugin that offers context when cycling buffers in the form of a customizable notification window.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 7967
   },
   "slow_fetched_at": "2026-11-13T11:25:48.225691242Z",
-  "commits_etag": "\"b9a2cd2038ce9442ab7bb428bf95b3bb8ebc795e8c412accec4a1acd853a133d\"",
-  "releases_etag": "\"7e05790ab6a5e29f9f096883330d80355e22e34f8611727a11d28fe500e9b1d7\""
+  "commits_etag": "\"8dcb4d16b5c53a8ffa13f298e64555adcaa2b3d821ec50a45696f21202c4f779\"",
+  "releases_etag": "\"ccd5a799599a738c5c331400664cabc3014f8b892ab1ce9542fc4dff9c3f03d3\""
 }

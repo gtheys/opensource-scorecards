@@ -1,10 +1,10 @@
 {
   "slug": "everviolet/nvim",
-  "fetched_at": "2026-12-07T13:43:24.174442164Z",
+  "fetched_at": "2026-12-08T14:44:10.542949175Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 687,
+    "stars": 686,
     "forks": 12,
     "description": ":rose: a comfy neovim colorscheme for cozy morning coding.",
     "license_spdx": "EUPL-1.2",
@@ -16,7 +16,7 @@
     "open_issues": 1,
     "closed_issues_sampled": 15,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.9259259259259259,
+    "top_author_commit_share": 0.9245283018867925,
     "top_author": {
       "login": "comfysage",
       "account_created_at": "2020-07-06T15:54:31Z",
@@ -27,6 +27,6 @@
     "readme_len": 7433
   },
   "slow_fetched_at": "2026-11-13T11:21:43.454642560Z",
-  "commits_etag": "\"bc3196869d024575a21327e67059d108e271cd6be53a0fbbe50d703e1264f073\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"63f51ef2bd751aa753e34089d8a2172043f79a7824ac62ba53022257c05a78e6\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

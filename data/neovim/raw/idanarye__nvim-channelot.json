@@ -1,10 +1,10 @@
 {
   "slug": "idanarye/nvim-channelot",
-  "fetched_at": "2026-12-07T13:49:37.476286676Z",
+  "fetched_at": "2026-12-08T14:50:28.890667187Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8,
+    "stars": 7,
     "forks": 0,
     "description": "Operate Neovim jobs from Lua coroutines",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 1706
   },
   "slow_fetched_at": "2026-11-13T11:28:45.006676357Z",
-  "commits_etag": "\"97ab8c604d9cae81f976ab15976e7508ea315ce42d8be38bb715731faf91d6a3\"",
-  "releases_etag": "\"009f588507a673e9ac38eae3e1cc897833e73ea459a7b0c5c2940861b8cf4894\""
+  "commits_etag": "\"a577b4bc54b5cadb2ab3fefc59057ee7900fae819f95f6aa9aed21dcdc842d64\"",
+  "releases_etag": "\"4eb4e93b6f41838d46ec02c3d4f15ac08dfb3ede6d9131c275e916134198c67f\""
 }

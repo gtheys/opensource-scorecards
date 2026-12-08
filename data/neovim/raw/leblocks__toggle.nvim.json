@@ -1,10 +1,10 @@
 {
   "slug": "leblocks/toggle.nvim",
-  "fetched_at": "2026-12-07T13:57:25.842408340Z",
+  "fetched_at": "2026-12-08T14:58:16.589305572Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 15,
+    "stars": 14,
     "forks": 0,
     "description": "A Neovim plugin to toggle words under the cursor to their counterpart (e.g., true → false, public → protected → private).",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 4500
   },
   "slow_fetched_at": "2026-11-14T10:51:23.325027808Z",
-  "commits_etag": "\"fbc8dede1cc53a666dc097472b9a0e026aa92c7b82cd987af0fa97786cc6d931\"",
-  "releases_etag": "\"027aab8a4f44db84f847a6ff8b1a894ec758434019ca16b07e929a63e2f257ea\""
+  "commits_etag": "\"5ba41d3aa0e1fb158e90b3979f82b26c5f382be0bd8bfde2c65b6d3fd48275c9\"",
+  "releases_etag": "\"987cfea5e92f5c1c0dd43507f9224899df89cfdbc30f52b0d540e5ab17e436cb\""
 }

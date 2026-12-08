@@ -1,10 +1,10 @@
 {
   "slug": "dense-analysis/neural",
-  "fetched_at": "2026-12-07T13:39:43.093497218Z",
+  "fetched_at": "2026-12-08T14:40:41.018346649Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 504,
+    "stars": 503,
     "forks": 19,
     "description": "AI Vim/Neovim code generation plugin (OpenAI, ChatGPT, and more)",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 7400
   },
   "slow_fetched_at": "2026-11-13T11:17:21.199037990Z",
-  "commits_etag": "\"85f5df082a58b306b9c0d7f7793a0fee4a77e74411d0df3f8c7e47fb41ed6ca7\"",
-  "releases_etag": "\"55b9b6eaa72e10240f4419f878eed9ded97baa809e6fdc116685539b2ecc196f\""
+  "commits_etag": "\"1ac78ec1d7f3ef93057c1778fe620721f221e8370e62b57dd7e358a9f0ec117f\"",
+  "releases_etag": "\"41e2a3001ca54a6a2efffc8bd31814a413f27d3a6397bf5a776e51cc2f08bbef\""
 }

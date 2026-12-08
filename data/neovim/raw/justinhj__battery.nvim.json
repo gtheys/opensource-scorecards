@@ -1,10 +1,10 @@
 {
   "slug": "justinhj/battery.nvim",
-  "fetched_at": "2026-12-07T13:53:58.627261907Z",
+  "fetched_at": "2026-12-08T14:54:53.158197495Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 77,
+    "stars": 76,
     "forks": 12,
     "description": "Neovim plugin to detect and view battery information",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8691
   },
   "slow_fetched_at": "2026-11-14T10:48:06.333116198Z",
-  "commits_etag": "\"eca5b2e0715aedd3b6cc13f4204a31972dd3d5c65d72abfa22efd951029f03d2\"",
-  "releases_etag": "\"d5083f02c64eeb7c5a4a305a8661c3495ff034ca5459ef23e9bc762ac8cb2150\""
+  "commits_etag": "\"283a78878f295c1b433ae3d47a852275429eb2e23cb07e7903be0b2e2341f16c\"",
+  "releases_etag": "\"1c4cd4f543147e1bb0313e86270b93b7705bcc52e4d78ee51f5441cf3d0ff79e\""
 }

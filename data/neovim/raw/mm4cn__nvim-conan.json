@@ -1,6 +1,6 @@
 {
   "slug": "mm4cn/nvim-conan",
-  "fetched_at": "2026-12-07T14:04:47.128934704Z",
+  "fetched_at": "2026-12-08T15:06:16.462765511Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Conan: C/C++ package manager wrapper written in Lua for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-03T22:38:37Z",
-    "commits_90d": 30,
+    "commits_90d": 19,
     "releases_365d": 9,
     "median_issue_close_days": 1.7102199074074074,
     "median_pr_close_days": 0.0020833333333333333,
@@ -27,6 +27,6 @@
     "readme_len": 6655
   },
   "slow_fetched_at": "2026-11-15T11:23:12.524873149Z",
-  "commits_etag": "\"f70fc9c162c379ce9e9eeab6bebba8d9116d89a8c542633aed8c5831a1c87eb4\"",
-  "releases_etag": "\"84200519a3560e802784f3350fbe231489e334138bdfa5820fba8aaea49a9a47\""
+  "commits_etag": "\"0ec902502c482ca259b841a12cdd46cfaba8631387f4b531066376aa6ba42ee6\"",
+  "releases_etag": "\"071d7433115db21cbcf0a5ed45eb3e8ab9200059d7d89ec68eece62a0d3528c2\""
 }

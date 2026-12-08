@@ -1,10 +1,10 @@
 {
   "slug": "folke/twilight.nvim",
-  "fetched_at": "2026-12-07T13:45:25.976747943Z",
+  "fetched_at": "2026-12-08T14:46:20.660267328Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1546,
+    "stars": 1545,
     "forks": 29,
     "description": "🌅  Twilight is a Lua plugin for Neovim 0.5 that dims inactive portions of the code you're editing using TreeSitter.",
     "license_spdx": "Apache-2.0",
@@ -23,6 +23,6 @@
     "readme_len": 2209
   },
   "slow_fetched_at": "2026-11-13T11:24:06.468774840Z",
-  "commits_etag": "\"b6e353e7d633c7c839898922e36d64e6a3ed39efe5e1a2c43d458bec11a4042a\"",
-  "releases_etag": "\"51d0c83ba3370eee9a083994b843882f5226d8cf22241e18fd41981b63c5343b\""
+  "commits_etag": "\"0233978117fd5a05daa4903a4a3f65acbe32f283fc571e7cd0646202cc728f81\"",
+  "releases_etag": "\"1b49eb4d1ef56176ea6c1b854af36713b64839c2ecc5dc09d190b79bc90463b0\""
 }

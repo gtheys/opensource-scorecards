@@ -1,10 +1,10 @@
 {
   "slug": "mrcjkb/haskell-snippets.nvim",
-  "fetched_at": "2026-12-07T14:05:50.053003031Z",
+  "fetched_at": "2026-12-08T15:07:20.080121810Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 35,
+    "stars": 34,
     "forks": 2,
     "description": "My collection of Haskell snippets for LuaSnip. Powered by tree-sitter and LSP. ",
     "license_spdx": "GPL-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 8314
   },
   "slow_fetched_at": "2026-11-15T11:24:07.729195383Z",
-  "commits_etag": "\"bb9c38a3ad597bc5ab96adb7a47c791634aa02ac1e9fb3560710a1d8d7bf52ae\"",
-  "releases_etag": "\"095cabfc7cd5c157c127308348b7f04639026c469b7df57559a4257be4db8702\""
+  "commits_etag": "\"1ffc1b64b85fd704e938b7bc71573cca3f84f22b79df8a36aac864b0c212f658\"",
+  "releases_etag": "\"ac85af3a7738ac6a436d7566849523412dd3a2ce0fdad79804a0ea3b2c133c82\""
 }

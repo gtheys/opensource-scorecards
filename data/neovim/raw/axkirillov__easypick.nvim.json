@@ -1,10 +1,10 @@
 {
   "slug": "axkirillov/easypick.nvim",
-  "fetched_at": "2026-12-07T13:30:48.256311540Z",
+  "fetched_at": "2026-12-08T14:31:45.822025839Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 409,
+    "stars": 408,
     "forks": 8,
     "description": "A neovim plugin that lets you easily create Telescope pickers from arbitrary console commands",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2958
   },
   "slow_fetched_at": "2026-11-13T11:07:07.866449240Z",
-  "commits_etag": "\"c8815fbec05fee7042794641e5c36ad8549fede1a5ca53637b7a6c069bf246b6\"",
-  "releases_etag": "\"15f99611e8a2470becbd16816d897a377bbe930dbc7f730da3d6f9e30c655003\""
+  "commits_etag": "\"b0dfd2bdfe550cd2c4f43f5140ca0966666ea1580179fd16f5df3aa3c6c03c0b\"",
+  "releases_etag": "\"7c18a9c780c0aa87dbd5dbc0edc51a530c0e3821fdb67b1d636698ba516c121d\""
 }

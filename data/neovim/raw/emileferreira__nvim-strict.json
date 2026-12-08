@@ -1,10 +1,10 @@
 {
   "slug": "emileferreira/nvim-strict",
-  "fetched_at": "2026-12-07T13:42:38.786562062Z",
+  "fetched_at": "2026-12-08T14:43:26.294846210Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 41,
+    "stars": 40,
     "forks": 2,
     "description": "Strict, native code style formatting plugin for Neovim. Expose deep nesting, overlong lines, trailing whitespace, trailing empty lines, todos and inconsistent indentation.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4326
   },
   "slow_fetched_at": "2026-11-13T11:20:48.443075461Z",
-  "commits_etag": "\"928992f358802ad7466fe38c43b7af859670eb2519ff6fa64189681f6acb8678\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"506b03f8966db89bb11cf1e033774f1b8776e8ea52eb578f1a6fb34bd6f1c016\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

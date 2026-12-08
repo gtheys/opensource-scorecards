@@ -1,10 +1,10 @@
 {
   "slug": "krady21/compiler-explorer.nvim",
-  "fetched_at": "2026-12-07T13:56:27.844452769Z",
+  "fetched_at": "2026-12-08T14:57:21.356353151Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 198,
+    "stars": 197,
     "forks": 11,
     "description": "Run compilers and inspect assembly directly from Neovim with the help of https://godbolt.org",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 6286
   },
   "slow_fetched_at": "2026-11-14T10:50:29.587972182Z",
-  "commits_etag": "\"eb7b561e3e3cfcdc174b7dc94bb228bcd816e278c02ec99f8a5d9a54ca9ca5a5\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"82dbbcac73d862a9821d32d1b5145d7f1e59935218ce771a22337870e6fda422\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

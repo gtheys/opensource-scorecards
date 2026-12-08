@@ -1,10 +1,10 @@
 {
   "slug": "creativenull/diagnosticls-configs-nvim",
-  "fetched_at": "2026-12-07T13:37:11.323378311Z",
+  "fetched_at": "2026-12-08T14:38:14.274394760Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 94,
+    "stars": 93,
     "forks": 7,
     "description": "An unofficial collection of linters and formatters configured for diagnostic-languageserver for neovim.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 6862
   },
   "slow_fetched_at": "2026-11-13T11:14:08.437008970Z",
-  "commits_etag": "\"ab937edf2a89c398e0223b50eb24e1b0f6f582526259c0a276b6cccb92366cfb\"",
-  "releases_etag": "\"3af18721c25c7cef4fa9c40d9dcac1b3f84b9257b9504976cc3bc7b2fb24cf68\""
+  "commits_etag": "\"71bdc210b86c59390e59942b1c62326b048f5f622c7b7ae1609e2c5f9a89049a\"",
+  "releases_etag": "\"7378d260435fcc9c73892b379385667f663d98aa8f09ee7b66b3474a445214d6\""
 }

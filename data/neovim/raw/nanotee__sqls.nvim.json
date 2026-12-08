@@ -1,10 +1,10 @@
 {
   "slug": "nanotee/sqls.nvim",
-  "fetched_at": "2026-12-07T14:07:30.136123504Z",
+  "fetched_at": "2026-12-08T15:09:00.464811676Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 258,
+    "stars": 257,
     "forks": 16,
     "description": "Neovim plugin for sqls that leverages the built-in LSP client",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 864
   },
   "slow_fetched_at": "2026-11-16T11:58:42.444427029Z",
-  "commits_etag": "\"dcc2f0f85d6b2075e2b3c613dae1bfa29162cf5531b3308a16d24afd35854e45\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"2cc8bccefca1b64a3e921021a36d9cbb1a5c7886274c7de0a74d835f57db012b\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

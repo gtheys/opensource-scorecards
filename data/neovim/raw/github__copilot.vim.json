@@ -1,11 +1,11 @@
 {
   "slug": "github/copilot.vim",
-  "fetched_at": "2026-12-07T13:47:08.615491540Z",
+  "fetched_at": "2026-12-08T14:48:02.144754608Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 11727,
-    "forks": 853,
+    "stars": 11725,
+    "forks": 854,
     "description": "Neovim plugin for GitHub Copilot",
     "license_spdx": "NOASSERTION",
     "last_commit_at": "2026-01-09T20:49:17Z",
@@ -27,6 +27,6 @@
     "readme_len": 2292
   },
   "slow_fetched_at": "2026-11-13T11:25:57.611865050Z",
-  "commits_etag": "\"c8cfd364d7de8c81852e5c07137373ac65b212013afd0180847b0dd3a50e9481\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"5cb358cefa3b7b701450ed96baea901009f076c3098c7079d5d2828c2e47aa80\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

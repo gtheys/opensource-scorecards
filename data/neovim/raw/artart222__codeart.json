@@ -1,10 +1,10 @@
 {
   "slug": "artart222/codeart",
-  "fetched_at": "2026-12-07T13:30:00.417230693Z",
+  "fetched_at": "2026-12-08T14:30:57.536288202Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 904,
+    "stars": 903,
     "forks": 33,
     "description": "Use NeoVim as general purpose IDE",
     "license_spdx": "GPL-3.0",
@@ -13,7 +13,7 @@
     "releases_365d": 13,
     "median_issue_close_days": 12.999814814814815,
     "median_pr_close_days": 0.08350694444444444,
-    "open_issues": 0,
+    "open_issues": 2,
     "closed_issues_sampled": 29,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 7535
   },
   "slow_fetched_at": "2026-11-13T11:06:19.937956959Z",
-  "commits_etag": "\"52830f3a3f36f2b32fb99e147c0f75af8e60bcb38c683d83fd49b09ed00cf3b5\"",
-  "releases_etag": "\"f95b780e549cf44bd691dc5ab96379381a6b7ab55983df0915b7dd2319b8cdc6\""
+  "commits_etag": "\"0d8387c8ebad35ba44ea5f4a2c2fc4a57ea87635c1dd743c76a666f57fb61089\"",
+  "releases_etag": "\"bc958a3afe64397f497d1e83493af710a1f6e99d629a7730153fa6c187d1a512\""
 }

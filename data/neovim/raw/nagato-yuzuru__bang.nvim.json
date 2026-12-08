@@ -1,19 +1,19 @@
 {
   "slug": "nagato-yuzuru/bang.nvim",
-  "fetched_at": "2026-12-07T14:07:27.612414277Z",
+  "fetched_at": "2026-12-08T15:08:58.313372925Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 10,
-    "forks": 0,
+    "forks": 1,
     "description": "Pipe a selection, motion, or text object through a shell command",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-09T03:29:39Z",
-    "commits_90d": 19,
+    "commits_90d": 7,
     "releases_365d": 3,
     "median_issue_close_days": 0.025248842592592594,
     "median_pr_close_days": 0.008275462962962964,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 10,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 3883
   },
   "slow_fetched_at": "2026-11-16T11:58:39.426560398Z",
-  "commits_etag": "\"ef002157176cea02e23bf2ab2305193e51a832b3ab3bad52134fa0d4a9bbd726\"",
-  "releases_etag": "\"8d2bf0625a2b15f6381def0c9393bd316f9a8c8f1a0ed2d070362a6e5d34ec0b\""
+  "commits_etag": "\"f254bc9252cf7cc36ba07b763ddab73667f77085a86fab8327f6cb9b59f92a26\"",
+  "releases_etag": "\"ee4aef1444ca3e230d093b95abaab5b90fb35d20c93d9856fc9fb967ed2d8352\""
 }

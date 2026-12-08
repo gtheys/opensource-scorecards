@@ -1,10 +1,10 @@
 {
   "slug": "kkew3/jieba.vim",
-  "fetched_at": "2026-12-07T13:55:53.186490346Z",
+  "fetched_at": "2026-12-08T14:56:45.653827428Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 67,
+    "stars": 68,
     "forks": 6,
     "description": "基于 jieba 的 Vim/Nvim 按词跳转插件",
     "license_spdx": "Apache-2.0",
@@ -13,7 +13,7 @@
     "releases_365d": 8,
     "median_issue_close_days": 10.568032407407408,
     "median_pr_close_days": 0.07453125,
-    "open_issues": 3,
+    "open_issues": 4,
     "closed_issues_sampled": 10,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.9892857142857143,
@@ -27,6 +27,6 @@
     "readme_len": 10946
   },
   "slow_fetched_at": "2026-11-14T10:49:55.638063122Z",
-  "commits_etag": "\"69672040df2796a4da7426d4a5e2a079ac156f3cc8f3e6801f94e9a7bab2893f\"",
-  "releases_etag": "\"ef63863807c910cf931c0abff81b91c47a4fc581b7d665d88e3fcee332da750f\""
+  "commits_etag": "\"9b95baf0ced6864b035ef2e49ed9b0eb98165170a1f7867dda2668c3497f1b81\"",
+  "releases_etag": "\"b9b91021b63d3c20869c319ef38a10608cf0eb9a1db198e79cc16662b450e387\""
 }

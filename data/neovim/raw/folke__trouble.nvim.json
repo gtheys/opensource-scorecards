@@ -1,28 +1,32 @@
 {
   "slug": "folke/trouble.nvim",
-  "fetched_at": "2026-12-07T13:45:20.357751660Z",
+  "fetched_at": "2026-12-08T14:46:12.776650868Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7041,
+    "stars": 7058,
     "forks": 219,
     "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": null,
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-08T12:03:57Z",
+    "commits_90d": 3,
     "releases_365d": 0,
     "median_issue_close_days": 38.45216435185185,
     "median_pr_close_days": 17.82613425925926,
     "open_issues": 20,
     "closed_issues_sampled": 46,
-    "contributors_12mo": 0,
-    "top_author_commit_share": 0.0,
-    "top_author": null,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "folke",
+      "account_created_at": "2010-05-31T14:14:10Z",
+      "other_repos_star_sum": 42602
+    },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 23697
   },
   "slow_fetched_at": "2026-11-13T11:24:00.145727567Z",
-  "commits_etag": "\"53cd50a70b069376e25c4db95ca51673acac0c50866c19bd2442ac848dbfa1a7\"",
-  "releases_etag": "\"08e8f47e74b3d5882c9674d95f054d1fd967129fa3093f771e9cac24687c48bd\""
+  "commits_etag": "\"ca1d17de11d4f6db8ca3d761e903106295cf256bc1aa0cc3d9ba87f2ba3cf306\"",
+  "releases_etag": "\"bc2178273887f9249d5c988085f82832547037ab9906a536c17022efc40250de\""
 }

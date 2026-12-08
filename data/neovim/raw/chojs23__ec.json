@@ -1,6 +1,6 @@
 {
   "slug": "chojs23/ec",
-  "fetched_at": "2026-12-07T13:34:28.152943993Z",
+  "fetched_at": "2026-12-08T14:35:30.669605801Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Terminal-native 3-way git mergetool and diff viewer",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-21T11:13:23Z",
-    "commits_90d": 17,
+    "commits_90d": 8,
     "releases_365d": 14,
     "median_issue_close_days": 1.8723090277777779,
     "median_pr_close_days": 0.0021875,
@@ -27,6 +27,6 @@
     "readme_len": 12202
   },
   "slow_fetched_at": "2026-11-13T11:11:16.404603365Z",
-  "commits_etag": "\"2ee72bfd4535eca753c9ee4bed03f96ed79507dc232922639a60463845f81eae\"",
-  "releases_etag": "\"06818508316abcc3e0787cffad3f221a4676b92ae4b2eb24bbe986a9342dbe1c\""
+  "commits_etag": "\"2dbeee26f86def04c46b426e2efbd2535eca4d44ac38ac31d9b83bbf2903ecad\"",
+  "releases_etag": "\"b75b8f7b202d869919fd8e23809f656313c9ab332cbcb9a6e776ce5465ddfb10\""
 }

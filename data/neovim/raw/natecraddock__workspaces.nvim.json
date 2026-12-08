@@ -1,10 +1,10 @@
 {
   "slug": "natecraddock/workspaces.nvim",
-  "fetched_at": "2026-12-07T14:07:38.100768546Z",
+  "fetched_at": "2026-12-08T15:09:08.247760818Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 369,
+    "stars": 368,
     "forks": 16,
     "description": "a simple plugin to manage workspace directories in neovim",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 8829
   },
   "slow_fetched_at": "2026-11-16T11:58:52.479323934Z",
-  "commits_etag": "\"55a42c814c3f7ed6472fd0c27f8f422ea9c7601777dea265026b1d2fa77d8b8c\"",
-  "releases_etag": "\"e3c8597fd2c46e234a52f3f74e2603e0e37f0df624fe8aa37edc0bdbf3b55b34\""
+  "commits_etag": "\"e483c472e6eb8bbcb8c08742e650273339da12234ac5aef24de02b1754425ccd\"",
+  "releases_etag": "\"1bdaa77af787eb3a683f26a8cc3cbaaf8d9d39b8e4f6210a22731874c1ace83c\""
 }

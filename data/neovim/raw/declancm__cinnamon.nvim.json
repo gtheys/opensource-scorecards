@@ -1,10 +1,10 @@
 {
   "slug": "declancm/cinnamon.nvim",
-  "fetched_at": "2026-12-07T13:39:37.763176279Z",
+  "fetched_at": "2026-12-08T14:40:35.755259978Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 397,
+    "stars": 396,
     "forks": 7,
     "description": "Smooth scrolling for ANY command 🤯. A Neovim plugin written in Lua!",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 6228
   },
   "slow_fetched_at": "2026-11-13T11:17:13.206602744Z",
-  "commits_etag": "\"4e118c2321a9bb7531e38999cc9f0739d0e86e30615aee385d8e1b6fc4f869b9\"",
-  "releases_etag": "\"3c7230cad943b400b92c0b573cd6704018ef2ac7bd22037f577457ad8accbf32\""
+  "commits_etag": "\"98968e8208f9e33bcdb709c7889785a1fc67604b973dc6830f2b3fe1f4139f15\"",
+  "releases_etag": "\"44a8f9e65437943382e2424cfb8719632338f874eb97fcad3703a9e680590f52\""
 }

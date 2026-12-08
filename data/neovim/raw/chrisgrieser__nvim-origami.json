@@ -1,10 +1,10 @@
 {
   "slug": "chrisgrieser/nvim-origami",
-  "fetched_at": "2026-12-07T13:34:59.401799685Z",
+  "fetched_at": "2026-12-08T14:36:02.645157715Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 538,
+    "stars": 537,
     "forks": 16,
     "description": "Fold with relentless elegance. A collection of quality-of-life features related to folding.",
     "license_spdx": "MIT",
@@ -16,7 +16,7 @@
     "open_issues": 3,
     "closed_issues_sampled": 24,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.8571428571428571,
+    "top_author_commit_share": 0.85,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 6222
   },
   "slow_fetched_at": "2026-11-13T11:11:50.480410895Z",
-  "commits_etag": "\"136afd1cf64dc0a17184ccc3d4dce1f7b3b8df5e422d94adf7278c8890fa83e4\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"f97ee09dabf42e96a870c4675705b0e4af7ef78d00f536896fa6222fb1c997fd\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

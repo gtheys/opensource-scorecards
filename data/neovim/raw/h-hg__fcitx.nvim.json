@@ -1,10 +1,10 @@
 {
   "slug": "h-hg/fcitx.nvim",
-  "fetched_at": "2026-12-07T13:47:40.356491158Z",
+  "fetched_at": "2026-12-08T14:48:34.654352811Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 109,
+    "stars": 108,
     "forks": 14,
     "description": "A Neovim plugin writing in Lua to switch and restore fcitx state for each buffer.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 918
   },
   "slow_fetched_at": "2026-11-13T11:26:34.429192995Z",
-  "commits_etag": "\"ecce39731790bf673fc9b08baceef62340864526af38ee448170dd2e6d4c056b\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"c409addd551ac10022196eebf4ccca4ec4268a9d0be23cd77863ec7d229fe190\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

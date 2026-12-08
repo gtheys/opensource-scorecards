@@ -1,6 +1,6 @@
 {
   "slug": "ilyasyoy/obs.nvim",
-  "fetched_at": "2026-12-07T13:49:46.717237856Z",
+  "fetched_at": "2026-12-08T14:50:38.774305414Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Obsidian-like Neovim plugin.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-08T19:14:42Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 170.41843171296296,
     "median_pr_close_days": 0.8693055555555556,
     "open_issues": 0,
     "closed_issues_sampled": 14,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9777777777777777,
+    "top_author_commit_share": 0.9767441860465116,
     "top_author": {
       "login": "IlyasYOY",
       "account_created_at": "2016-04-25T18:06:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 10817
   },
   "slow_fetched_at": "2026-11-13T11:28:54.350630664Z",
-  "commits_etag": "\"d671f16d94d60631613540645acbe8169c2a23bf35452700e5f1504f13a4d198\"",
-  "releases_etag": "\"8e678e684768a25a529e5c6aa16de0d651a759183c321da787a2e48feec9677c\""
+  "commits_etag": "\"1e425802cb9745601ea0987961fe8b74ef78ec0847851b138889228836edee0b\"",
+  "releases_etag": "\"d4cde7638c29fea781703bc2be5b9c93eb7f723b99790407ec6b4c20ecf3ece6\""
 }

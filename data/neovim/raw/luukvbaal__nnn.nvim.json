@@ -1,6 +1,6 @@
 {
   "slug": "luukvbaal/nnn.nvim",
-  "fetched_at": "2026-12-07T14:00:24.079000409Z",
+  "fetched_at": "2026-12-08T15:01:33.212769481Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 0.7831134259259259,
-    "median_pr_close_days": 0.13976851851851851,
+    "median_issue_close_days": 0.7487210648148148,
+    "median_pr_close_days": null,
     "open_issues": 1,
-    "closed_issues_sampled": 39,
+    "closed_issues_sampled": 40,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
@@ -23,6 +23,6 @@
     "readme_len": 7935
   },
   "slow_fetched_at": "2026-11-14T10:54:08.769997517Z",
-  "commits_etag": "\"aa1ff907595a9632c27fc058cf5f3e9ac63e81aebf3725a06a753f3d34fd06a8\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"2ccae7018d6ac1d4fc8df913ff03d72ff9e41ed4c9bca63ffafb57d63c45877c\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

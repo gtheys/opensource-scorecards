@@ -1,6 +1,6 @@
 {
   "slug": "cursortab/cursortab.nvim",
-  "fetched_at": "2026-12-07T13:37:55.988507070Z",
+  "fetched_at": "2026-12-08T14:38:59.630241803Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 44,
     "median_issue_close_days": 1.6359548611111112,
     "median_pr_close_days": 0.18886574074074075,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 20,
     "contributors_12mo": 14,
     "top_author_commit_share": 0.9254658385093167,
@@ -27,6 +27,6 @@
     "readme_len": 23503
   },
   "slow_fetched_at": "2026-11-13T11:15:03.907678903Z",
-  "commits_etag": "\"930892201da12341d7879c4d6e97c1b0025cca94f3a15a4ac947fded595d873a\"",
-  "releases_etag": "\"ed5dc07983eac344e678bb162dbd01e3bd61de794d941514317cd0bc305c9945\""
+  "commits_etag": "\"fc0dc1e39a485ba6819c2734f4ac98eacb76ec76c10dc006cb4fcabc537f5c72\"",
+  "releases_etag": "\"3f8a795f9c7d9de263fbae41b2581f2dee8a26f67a46d0eaa9b4719d191292a1\""
 }

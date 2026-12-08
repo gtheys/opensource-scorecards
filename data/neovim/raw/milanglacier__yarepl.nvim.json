@@ -1,10 +1,10 @@
 {
   "slug": "milanglacier/yarepl.nvim",
-  "fetched_at": "2026-12-07T14:03:53.267791940Z",
+  "fetched_at": "2026-12-08T15:05:19.105139890Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 253,
+    "stars": 252,
     "forks": 7,
     "description": "Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. AI CLI integration for Aider  and OpenAI Codex. Picker support, project-level configs, code cell text objects, and native dot-repeat.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 50457
   },
   "slow_fetched_at": "2026-11-15T11:22:22.877293246Z",
-  "commits_etag": "\"e8ed4662594669f22441486b5333ecab611f8296fdd42a4cd944ae47c3aa78b2\"",
-  "releases_etag": "\"2960ebfc0d9437d546ee4be6793205fefb974079c94704a53f5f4899575d6d50\""
+  "commits_etag": "\"b2e3e6480514a7de50d1cd186eab1095473ae103db477c91d9f0a3bfee91fcc0\"",
+  "releases_etag": "\"cfa5dedef5671729fd8c3ffaa178821cf69eee154ee34c8f5ce2ca18e5e426f9\""
 }

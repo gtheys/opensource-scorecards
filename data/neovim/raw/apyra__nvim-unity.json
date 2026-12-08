@@ -1,11 +1,11 @@
 {
   "slug": "apyra/nvim-unity",
-  "fetched_at": "2026-12-07T13:29:52.409395956Z",
+  "fetched_at": "2026-12-08T14:30:49.862874863Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 129,
-    "forks": 23,
+    "stars": 130,
+    "forks": 24,
     "description": "Use Neovim as the default code editor for Unity — with .csproj generation, OmniSharp support and LSP-ready workflow.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-04-01T15:02:58Z",
@@ -27,6 +27,6 @@
     "readme_len": 9527
   },
   "slow_fetched_at": "2026-11-13T11:06:10.831397417Z",
-  "commits_etag": "\"4a494c7f2af93a0ba7d24eec86baf36c0968d94b895192f0e416bd7574c0871d\"",
-  "releases_etag": "\"79c7cca621eaa4030ad90c9d335cbba0c9687042dc51aa49407ebd93ac112cae\""
+  "commits_etag": "\"b0c15334a2a8821a33f679592501559a8497da4ab346005ccdffd3086311b197\"",
+  "releases_etag": "\"1cc9c693790da0b73507847122d1d174e48f78523506488bfa9c8022f60f671e\""
 }

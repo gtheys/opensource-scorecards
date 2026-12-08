@@ -1,22 +1,22 @@
 {
   "slug": "jceb/jiejie.nvim",
-  "fetched_at": "2026-12-07T13:51:53.090240048Z",
+  "fetched_at": "2026-12-08T14:52:49.381945900Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 93,
+    "stars": 94,
     "forks": 2,
     "description": "Neovim frontend for Jujutsu in the style of vim-fugitive",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-04T14:34:23Z",
-    "commits_90d": 57,
+    "last_commit_at": "2026-12-08T11:48:13Z",
+    "commits_90d": 58,
     "releases_365d": 0,
     "median_issue_close_days": 20.22394675925926,
     "median_pr_close_days": 0.5447743055555556,
     "open_issues": 0,
     "closed_issues_sampled": 5,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9935483870967742,
+    "top_author_commit_share": 0.9935691318327974,
     "top_author": {
       "login": "jceb",
       "account_created_at": "2009-07-04T07:49:12Z",
@@ -27,6 +27,6 @@
     "readme_len": 7536
   },
   "slow_fetched_at": "2026-11-14T10:46:11.858831350Z",
-  "commits_etag": "\"4a402a48a94b51d55b726adb7beae830d72c3a571ea9c6294aececc15bb467cc\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"b42e3a86010455bce44bbf7660f533834c7857f0848ac4190af662b3b45348e8\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

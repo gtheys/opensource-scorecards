@@ -1,10 +1,10 @@
 {
   "slug": "darazaki/indent-o-matic",
-  "fetched_at": "2026-12-07T13:38:58.184428997Z",
+  "fetched_at": "2026-12-08T14:39:56.865503474Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 212,
+    "stars": 211,
     "forks": 13,
     "description": "Dumb automatic fast indentation detection for Neovim written in Lua",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 3460
   },
   "slow_fetched_at": "2026-11-13T11:16:25.175153352Z",
-  "commits_etag": "\"742e1680c5312a8d49c0b7c8f548add8b1e430d030668be263b36ac291f688e2\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"e803ee28dcada78e67159804bed6ece86026373d30ca320e5fdee9ea264b6cf2\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

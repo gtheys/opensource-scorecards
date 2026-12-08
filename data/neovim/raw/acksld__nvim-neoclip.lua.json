@@ -1,10 +1,10 @@
 {
   "slug": "acksld/nvim-neoclip.lua",
-  "fetched_at": "2026-12-07T13:27:22.597654309Z",
+  "fetched_at": "2026-12-08T14:28:10.404541106Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1127,
+    "stars": 1126,
     "forks": 26,
     "description": "Clipboard manager neovim plugin with telescope integration",
     "license_spdx": null,
@@ -23,6 +23,6 @@
     "readme_len": 17639
   },
   "slow_fetched_at": "2026-11-13T11:03:13.608699046Z",
-  "commits_etag": "\"3d34b5891f7ffbeab08aa161d9950a37ab30294dd7c20e6fec8aee1ad4825b8e\"",
-  "releases_etag": "\"d8eabd51f2065468013808328e9f9f48830994529423eb8e632d32a41c5a6cb0\""
+  "commits_etag": "\"20fbeb08724ffd6ee34e2f5bfe1b92bcca29e078fd5c4bed843baf87c21fd3bf\"",
+  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
 }

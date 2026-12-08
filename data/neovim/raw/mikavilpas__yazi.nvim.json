@@ -1,18 +1,18 @@
 {
   "slug": "mikavilpas/yazi.nvim",
-  "fetched_at": "2026-12-07T14:03:31.380328332Z",
+  "fetched_at": "2026-12-08T15:04:55.820327497Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1909,
+    "stars": 1911,
     "forks": 60,
     "description": "A Neovim Plugin for the yazi terminal file manager",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-03T15:25:43Z",
-    "commits_90d": 14,
+    "commits_90d": 13,
     "releases_365d": 20,
     "median_issue_close_days": 80.18730324074075,
-    "median_pr_close_days": 0.0026967592592592594,
+    "median_pr_close_days": 0.0025694444444444445,
     "open_issues": 4,
     "closed_issues_sampled": 1,
     "contributors_12mo": 6,
@@ -27,6 +27,6 @@
     "readme_len": 16939
   },
   "slow_fetched_at": "2026-11-15T11:22:04.544010571Z",
-  "commits_etag": "\"17558f5ff57aa6b24476d731b0024151f9362b79fe909ab65688f4ff96e7c44d\"",
-  "releases_etag": "\"f89ff472e3330cee7657e74a870b20fbe79c5d3a8894de1fdc770bd46ab67b9e\""
+  "commits_etag": "\"8073400c2e297f73b00d87491314fb68eeb7fb747d6d0445343f2e411c9cbc05\"",
+  "releases_etag": "\"e0a90404d52f737b8770ac68d4c372311a105e4c74b6b04008d868b186262395\""
 }
