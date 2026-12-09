@@ -1,6 +1,6 @@
 {
   "slug": "ms-jpq/coq_nvim",
-  "fetched_at": "2026-12-08T15:08:25.857873871Z",
+  "fetched_at": "2026-12-09T17:31:20.404153480Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 7.6019097222222225,
     "median_pr_close_days": 0.2389236111111111,
-    "open_issues": 191,
+    "open_issues": 192,
     "closed_issues_sampled": 27,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.9967948717948718,
@@ -27,6 +27,6 @@
     "readme_len": 11950
   },
   "slow_fetched_at": "2026-11-16T11:57:56.123016044Z",
-  "commits_etag": "\"63fcef2f0edd5d7afb4c76015c1e9887bf54fc1073f591224cca66f24d2fd598\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"d52cc3a32035bb7ebacdf1395369b8639094f060cd351436fbcc5745d4c13fc2\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

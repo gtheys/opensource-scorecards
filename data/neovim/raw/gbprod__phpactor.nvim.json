@@ -1,10 +1,10 @@
 {
   "slug": "gbprod/phpactor.nvim",
-  "fetched_at": "2026-12-08T14:47:01.248165214Z",
+  "fetched_at": "2026-12-09T17:09:04.929107934Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 96,
+    "stars": 95,
     "forks": 9,
     "description": "Lua version of the Phpactor vim plugin to take advantage of the latest Neovim features",
     "license_spdx": "WTFPL",
@@ -27,6 +27,6 @@
     "readme_len": 3582
   },
   "slow_fetched_at": "2026-11-13T11:24:52.221750336Z",
-  "commits_etag": "\"7263dcf62d618f86b4872a9debda9ed1f3be30bd4fcf41362012c934d8c16b2b\"",
-  "releases_etag": "\"01234cc7b54c3b1b02e57eca0269e210370005801505d4508eb7871e4a321382\""
+  "commits_etag": "\"73756239d1f44290d02c560b9e12a2c56c992fe5ecc0addbf7947f975ecbea08\"",
+  "releases_etag": "\"72079fba57a16fecc1563b811b018a0ad956fad881668725e557511ee01d315f\""
 }

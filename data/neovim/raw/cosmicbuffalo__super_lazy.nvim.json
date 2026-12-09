@@ -1,6 +1,6 @@
 {
   "slug": "cosmicbuffalo/super_lazy.nvim",
-  "fetched_at": "2026-12-08T14:37:54.775079779Z",
+  "fetched_at": "2026-12-09T16:57:22.402911838Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-02-09T21:40:51Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-09T16:53:54Z",
+    "commits_90d": 2,
     "releases_365d": 5,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0010532407407407407,
+    "median_pr_close_days": 0.0025405092592592593,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 6792
   },
   "slow_fetched_at": "2026-11-13T11:13:48.648376449Z",
-  "commits_etag": "\"a4490d5b628e0b6f8893c8c298909eecee19fc2195bf15f8f49b367a77f1ae33\"",
-  "releases_etag": "\"17fd231fec08009d3f6965e09307f5e80571763a5f6c0f0cb328e07b6e1b158b\""
+  "commits_etag": "\"c7fc1c1a90f2ff5d2d2cacfe339c46492df59320311b08327c512b175ce4b94b\"",
+  "releases_etag": "\"e987159c7949091b4c13e09c42930ceeacab38c902a841732b3e5c233e1385b8\""
 }

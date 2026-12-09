@@ -1,15 +1,15 @@
 {
   "slug": "mrcjkb/rustaceanvim",
-  "fetched_at": "2026-12-08T15:07:42.060644134Z",
+  "fetched_at": "2026-12-09T17:30:33.869105079Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3190,
+    "stars": 3189,
     "forks": 136,
     "description": "🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-11-27T00:25:40Z",
-    "commits_90d": 66,
+    "commits_90d": 65,
     "releases_365d": 29,
     "median_issue_close_days": 0.10908564814814815,
     "median_pr_close_days": 0.0022569444444444442,
@@ -27,6 +27,6 @@
     "readme_len": 31617
   },
   "slow_fetched_at": "2026-11-15T11:24:22.332974615Z",
-  "commits_etag": "\"9704c7c36cc117d4d4d3bbdd8c1e4c05b2dafce9a18593c5780b71edba1a8a31\"",
-  "releases_etag": "\"065e6dd555acd62ea033eeadcbae80109a06ccdd2a390a185858fab28ab8bb0f\""
+  "commits_etag": "\"ad277419fac938459adb54bfffa725b3cef613453111d15dc2880cca867d60f3\"",
+  "releases_etag": "\"f757ba5765b3205b89affc5d8af6b08351520d0c792219f156f88e2c7461c0c5\""
 }

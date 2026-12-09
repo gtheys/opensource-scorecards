@@ -1,10 +1,10 @@
 {
   "slug": "kylechui/nvim-surround",
-  "fetched_at": "2026-12-08T14:57:41.396522610Z",
+  "fetched_at": "2026-12-09T17:20:52.535308010Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4327,
+    "stars": 4326,
     "forks": 81,
     "description": "Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4530
   },
   "slow_fetched_at": "2026-11-14T10:50:49.049847020Z",
-  "commits_etag": "\"0bc715b35bdee21d27c30e155395b9f0156a9b78a08c380150b0c05f08ac4db4\"",
-  "releases_etag": "\"a469699435e24d6cbf0f6390aaab2595c1de31bf7a078d3ba8758de60de7ae33\""
+  "commits_etag": "\"7d9a360be8a5df251c494f8acde739aeff935fa4bbe4bff7f43c8b078a4f5836\"",
+  "releases_etag": "\"cbb8bd05b1213282f3352b4f0c60b5f8b85bc7e6192cc892a386fa88e198f73f\""
 }

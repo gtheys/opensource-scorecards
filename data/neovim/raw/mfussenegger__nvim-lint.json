@@ -1,10 +1,10 @@
 {
   "slug": "mfussenegger/nvim-lint",
-  "fetched_at": "2026-12-08T15:04:10.901609754Z",
+  "fetched_at": "2026-12-09T17:27:05.814956919Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2793,
+    "stars": 2792,
     "forks": 309,
     "description": "Mirror of: https://codeberg.org/mfussenegger/nvim-lint An asynchronous linter plugin for Neovim complementary to the built-in Language Server Protocol support.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 33168
   },
   "slow_fetched_at": "2026-11-15T11:21:26.071866809Z",
-  "commits_etag": "\"4e6ce72d88bbfa22578d01adea788a572aee2b73c5685b081d7d8f034d137c68\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"c90620cca303c91b33dc7378c5206060f2acde78f6e38804ed87d446987421b6\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

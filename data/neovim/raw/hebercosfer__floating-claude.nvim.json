@@ -1,6 +1,6 @@
 {
   "slug": "hebercosfer/floating-claude.nvim",
-  "fetched_at": "2026-12-08T14:49:12.779506583Z",
+  "fetched_at": "2026-12-09T17:11:29.689666059Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "A floating-window terminal provider for [claudecode.nvim] improving the workflow for those who read (and write) the code.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-08T13:05:42Z",
-    "commits_90d": 57,
-    "releases_365d": 9,
+    "last_commit_at": "2026-12-09T11:17:14Z",
+    "commits_90d": 61,
+    "releases_365d": 10,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.004021990740740741,
+    "median_pr_close_days": 0.003946759259259259,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 33226
   },
   "slow_fetched_at": "2026-11-13T11:27:16.793699501Z",
-  "commits_etag": "\"3dbbe7a4418a2f09de6adbf86b6ac86f38ed9536b05c5e967517b278805735ef\"",
-  "releases_etag": "\"9bb0ead499ef0109c1e9558c5d610d7ba0db04177344d723eb1cab0b4b5612d7\""
+  "commits_etag": "\"41ed2f0f891ce1f6e2cbfd46eb689b48d413f63cd74313961e9c9c7b3ad4bbfe\"",
+  "releases_etag": "\"d3967163d8c120dd36912505ffd0be934637126ab513f2e1e7dd3f8f1773614b\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "navasvarela/vimdojo",
-  "fetched_at": "2026-12-08T15:09:14.371779704Z",
+  "fetched_at": "2026-12-09T17:32:11.075726412Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "description": "A Vim puzzle game in real Neovim: learn motions, workflows and your own init.lua, scored on keystrokes against par. Daily challenge in the browser.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 5218
   },
   "slow_fetched_at": "2026-11-16T11:59:02.307561509Z",
-  "commits_etag": "\"7a3129cc6238d49f99f42af623b0aefdfeaa0b1caf99ed7d0c7f16f4df3653e4\"",
-  "releases_etag": "\"98a176b883a96c28b1cf58bfba429928125a767e438fe58de734e8d5e1989276\""
+  "commits_etag": "\"ae2b893235e7092bfd0f4dbb80e5b3e23f04cf82550d3723670f56bacf1b5698\"",
+  "releases_etag": "\"5857023fab0ea5bc47a0488b1abb77d355e9bec66c361a6e6e376ed465f0dadb\""
 }

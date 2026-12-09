@@ -1,10 +1,10 @@
 {
   "slug": "kiddos/gemini.nvim",
-  "fetched_at": "2026-12-08T14:56:16.460685626Z",
+  "fetched_at": "2026-12-09T17:19:14.444115102Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 261,
+    "stars": 262,
     "forks": 30,
     "description": "gemini bindings for Neovim",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 6710
   },
   "slow_fetched_at": "2026-11-14T10:49:25.437699074Z",
-  "commits_etag": "\"3ce1383dd1d79838e3b3c4b5e801e9ed8bcd554e3d884f0fbaff01f4b52c3b0f\"",
-  "releases_etag": "\"77859fdfa85973dffd9cd59cfba7ec43f87efd92e0c2eed7729c8f279fe34fee\""
+  "commits_etag": "\"45bf2af97d1a29ccac1f6246b49676fc4c851684f8d4256e0ae1ce140666d7b7\"",
+  "releases_etag": "\"df3d7ed583603e0905e5c6506be35892ff98b09f4ad2bcdb9dc04a8092a48c8b\""
 }

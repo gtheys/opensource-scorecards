@@ -1,6 +1,6 @@
 {
   "slug": "letieu/jira.nvim",
-  "fetched_at": "2026-12-08T14:58:34.613666333Z",
+  "fetched_at": "2026-12-09T17:21:50.750606319Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 21,
     "median_issue_close_days": 15.655972222222223,
     "median_pr_close_days": 0.006273148148148148,
-    "open_issues": 2,
+    "open_issues": 4,
     "closed_issues_sampled": 14,
     "contributors_12mo": 9,
     "top_author_commit_share": 0.8580645161290322,
@@ -27,6 +27,6 @@
     "readme_len": 7878
   },
   "slow_fetched_at": "2026-11-14T10:51:40.258368543Z",
-  "commits_etag": "\"059f65505a8e8ce735f2fc2f73430c954f93219af096140bf631799576eb1c0a\"",
-  "releases_etag": "\"e5b0ab12aed085c876b6b46e80066a533ce0184cdaad397e86d70422dc253cc9\""
+  "commits_etag": "\"b637a3fd77970bb44ab0b7004dc287e1a7d491055a2691ad9ef4fd552410d24f\"",
+  "releases_etag": "\"16794cfff4dd30d23330f7d82fb85e17534bb52f540f45faa015f78e7a0854dc\""
 }

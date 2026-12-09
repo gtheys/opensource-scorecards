@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/nvim-puppeteer",
-  "fetched_at": "2026-12-08T14:36:09.206251005Z",
+  "fetched_at": "2026-12-09T16:55:08.662947904Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Automatically convert strings to f-strings or template strings and back.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-09T18:38:45Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.10618055555555556,
     "median_pr_close_days": 0.042199074074074076,
     "open_issues": 1,
     "closed_issues_sampled": 16,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9473684210526315,
+    "top_author_commit_share": 0.9444444444444444,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 4811
   },
   "slow_fetched_at": "2026-11-13T11:11:56.940705321Z",
-  "commits_etag": "\"ffa938459ec5d5fc632d1b462bbee7902c569fd9f0c70b1a2e7c91428b584d97\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"87cd847f6146034671b1c23197096f7e93979871f6aa134d04b4f61b6085c0bf\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

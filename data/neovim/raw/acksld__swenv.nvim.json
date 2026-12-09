@@ -1,10 +1,10 @@
 {
   "slug": "acksld/swenv.nvim",
-  "fetched_at": "2026-12-08T14:28:15.000049192Z",
+  "fetched_at": "2026-12-09T16:46:22.674099374Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 250,
+    "stars": 249,
     "forks": 32,
     "description": "Tiny plugin to quickly switch python virtual environments from within neovim without restarting.",
     "license_spdx": null,
@@ -23,6 +23,6 @@
     "readme_len": 4964
   },
   "slow_fetched_at": "2026-11-13T11:03:19.235588815Z",
-  "commits_etag": "\"4c2a87379e0de830402d4c3b807579841d29dee1f587f3bc5b85bb6ba4b74ebf\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"ba5d0787bb0c4a004ca413e688d6a1f50319c71d47e220ff46764581497460b6\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

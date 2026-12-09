@@ -1,6 +1,6 @@
 {
   "slug": "minhyeoky/tmux-oil.nvim",
-  "fetched_at": "2026-12-08T15:05:26.230405374Z",
+  "fetched_at": "2026-12-09T17:28:21.699833839Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 0,
     "description": "Edit your tmux windows like text.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-28T05:11:22Z",
-    "commits_90d": 91,
+    "last_commit_at": "2026-12-08T16:54:29Z",
+    "commits_90d": 94,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.014074074074074074,
+    "median_pr_close_days": 0.014045138888888888,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.6923076923076923,
+    "top_author_commit_share": 0.6914893617021277,
     "top_author": {
       "login": "minhyeoky-ai",
       "account_created_at": "2026-07-15T13:57:47Z",
@@ -27,6 +27,6 @@
     "readme_len": 11603
   },
   "slow_fetched_at": "2026-11-15T11:22:31.602805078Z",
-  "commits_etag": "\"ca5493979e8c8e69c63ad8ca00bc7aa19f714c05c9010afe3366b1be287b5188\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"cf1e513d28e3e4609dcd6cb424544691be91f89518ce6b4d101ae5f6daa8e836\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "gautambatra/perforated.nvim",
-  "fetched_at": "2026-12-08T14:46:54.510530489Z",
+  "fetched_at": "2026-12-09T17:08:55.686582349Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Perforce (Helix Core) plugin for Neovim: file/changelist operations, diffs, gutter signs, a P4V-style client view, annotate, time-lapse,  shelve/submit/resolve. Pure Lua, async.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-04T12:39:08Z",
-    "commits_90d": 253,
+    "last_commit_at": "2026-12-09T02:19:19Z",
+    "commits_90d": 254,
     "releases_365d": 2,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 23559
   },
   "slow_fetched_at": "2026-12-01T21:26:55.924238592Z",
-  "commits_etag": "\"82b65b876c464b1161bf387742e39417b56ad71b0d9a5daa9533808f51667225\"",
-  "releases_etag": "\"12b72b34f19f338a8c5f1464f9b590159df5408fe4366fa3e9c12702359f5fcb\""
+  "commits_etag": "\"4316b5881587fe17ee352a0eb663cff3904706efe3a3d375d7d0daad6a7b9599\"",
+  "releases_etag": "\"18320f00f6c41b654c2137dedd875fbc6cc45c7ae886aeb9068710196648d877\""
 }

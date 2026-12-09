@@ -1,18 +1,18 @@
 {
   "slug": "lukaspietzschmann/telescope-tabs",
-  "fetched_at": "2026-12-08T15:00:48.732401009Z",
+  "fetched_at": "2026-12-09T17:24:03.153068552Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 285,
-    "forks": 11,
+    "stars": 284,
+    "forks": 10,
     "description": "Fly through your tabs in NeoVim ✈️",
     "license_spdx": "BSD-3-Clause",
     "last_commit_at": "2026-04-04T13:30:30Z",
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.48574074074074075,
-    "median_pr_close_days": 0.6550578703703703,
+    "median_pr_close_days": 0.5053703703703704,
     "open_issues": 1,
     "closed_issues_sampled": 18,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 4249
   },
   "slow_fetched_at": "2026-11-14T10:53:38.097911010Z",
-  "commits_etag": "\"22da4a7c01c69b7b1d6669342a134672446d967761c4d888830da1eb033bdc76\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"c831681a08cd36280ad2bad4bae840d394cefae1444eb006065879d98652af2b\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

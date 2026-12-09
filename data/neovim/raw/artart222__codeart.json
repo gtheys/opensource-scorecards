@@ -1,22 +1,22 @@
 {
   "slug": "artart222/codeart",
-  "fetched_at": "2026-12-08T14:30:57.536288202Z",
+  "fetched_at": "2026-12-09T16:49:19.911088984Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 903,
+    "stars": 904,
     "forks": 33,
     "description": "Use NeoVim as general purpose IDE",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-06T20:57:56Z",
-    "commits_90d": 247,
-    "releases_365d": 13,
-    "median_issue_close_days": 12.999814814814815,
-    "median_pr_close_days": 0.08350694444444444,
-    "open_issues": 2,
-    "closed_issues_sampled": 29,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "last_commit_at": "2026-12-09T09:35:51Z",
+    "commits_90d": 278,
+    "releases_365d": 17,
+    "median_issue_close_days": 10.343923611111112,
+    "median_pr_close_days": 0.06744791666666666,
+    "open_issues": 1,
+    "closed_issues_sampled": 24,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9967637540453075,
     "top_author": {
       "login": "artart222",
       "account_created_at": "2019-09-19T20:48:22Z",
@@ -27,6 +27,6 @@
     "readme_len": 7535
   },
   "slow_fetched_at": "2026-11-13T11:06:19.937956959Z",
-  "commits_etag": "\"0d8387c8ebad35ba44ea5f4a2c2fc4a57ea87635c1dd743c76a666f57fb61089\"",
-  "releases_etag": "\"bc958a3afe64397f497d1e83493af710a1f6e99d629a7730153fa6c187d1a512\""
+  "commits_etag": "\"7e3426c3f94199bce288c9a5c28fa031e41c66dbdab006492f252039efcb9569\"",
+  "releases_etag": "\"add23136277730e386a50f82d71160c4e434141cacafa02b8adb83bd4bea0f1c\""
 }

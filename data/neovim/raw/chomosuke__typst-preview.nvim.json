@@ -1,10 +1,10 @@
 {
   "slug": "chomosuke/typst-preview.nvim",
-  "fetched_at": "2026-12-08T14:35:37.499117570Z",
+  "fetched_at": "2026-12-09T16:54:29.693275032Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1034,
+    "stars": 1036,
     "forks": 63,
     "description": "Low latency typst preview for Neovim",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 6819
   },
   "slow_fetched_at": "2026-11-13T11:11:24.195856835Z",
-  "commits_etag": "\"95522cb19a33885cebc5c9a89d760e8a662262e5ee25d798a93d8e2677fd0b9a\"",
-  "releases_etag": "\"55d603bb83d04bc57557eb18d174de03c76f4c9a8e483a68271b49c859004cc3\""
+  "commits_etag": "\"1e05718edfbf81c3c22985d5b618c5678fcae2b9571db8ec6878fc54d3829ae0\"",
+  "releases_etag": "\"f5d85eff1eacadcb8b16cfe69cafb57d70c86f2e537e76c170fba62c8dc7b4ca\""
 }

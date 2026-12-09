@@ -1,11 +1,11 @@
 {
   "slug": "m4xshen/autoclose.nvim",
-  "fetched_at": "2026-12-08T15:02:01.900038575Z",
+  "fetched_at": "2026-12-09T17:25:02.788503198Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 650,
-    "forks": 23,
+    "forks": 24,
     "description": "A minimalist Neovim plugin that auto pairs & closes brackets",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-13T08:12:59Z",
@@ -27,6 +27,6 @@
     "readme_len": 6542
   },
   "slow_fetched_at": "2026-11-14T10:54:27.555254391Z",
-  "commits_etag": "\"6fd01da1d79ed711c29d003f6ded48644fdcc6fbe2844672edad2f682b787e4b\"",
-  "releases_etag": "\"4e988b609782836c0e9ec3f464ab01506cd20eaffc8e1f5f54e6a746b4af53e4\""
+  "commits_etag": "\"4ce05379e3253e3941957b6fcc2f8ad2ea5b7ac68c7ff6f279df6dcfc9b8021a\"",
+  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
 }

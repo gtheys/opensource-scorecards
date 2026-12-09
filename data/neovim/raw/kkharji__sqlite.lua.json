@@ -1,10 +1,10 @@
 {
   "slug": "kkharji/sqlite.lua",
-  "fetched_at": "2026-12-08T14:56:53.836476704Z",
+  "fetched_at": "2026-12-09T17:19:58.630425004Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 571,
+    "stars": 572,
     "forks": 32,
     "description": "SQLite LuaJIT binding with a very simple api.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2682
   },
   "slow_fetched_at": "2026-11-14T10:50:01.486815900Z",
-  "commits_etag": "\"b82c2cbebc96e2cff7add5570642e074142db167f504d011c2f27484ef99a42e\"",
-  "releases_etag": "\"08ccbc2e9102cf25d698f9ae807701cb00f5ebaf624caba0d480801898ffa0f5\""
+  "commits_etag": "\"4a9a2a134b3ded4a55c5282e22be34679b7f1dac8f5b10c80543abfcf3e002b1\"",
+  "releases_etag": "\"f885b88a9afc95099913bdc679045f7a075c0bd3bc52bb32969a428f5e080392\""
 }
