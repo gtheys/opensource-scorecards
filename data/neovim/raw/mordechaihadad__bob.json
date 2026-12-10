@@ -1,10 +1,10 @@
 {
   "slug": "mordechaihadad/bob",
-  "fetched_at": "2026-12-09T17:29:35.048417492Z",
+  "fetched_at": "2026-12-10T18:50:20.981096725Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2157,
+    "stars": 2158,
     "forks": 65,
     "description": "A version manager for neovim",
     "license_spdx": "MIT",
@@ -16,7 +16,7 @@
     "open_issues": 9,
     "closed_issues_sampled": 37,
     "contributors_12mo": 6,
-    "top_author_commit_share": 0.9323308270676691,
+    "top_author_commit_share": 0.9393939393939394,
     "top_author": {
       "login": "MordechaiHadad",
       "account_created_at": "2017-11-10T12:43:50Z",
@@ -27,6 +27,6 @@
     "readme_len": 19001
   },
   "slow_fetched_at": "2026-11-15T11:23:33.718936245Z",
-  "commits_etag": "\"72196a13e20335f171f0b72f49b2dc9a0f7c6d7df124bd23bb06be4537fa2690\"",
-  "releases_etag": "\"76d2a073a1c6ed9d81bb47c9b1430dc8358c39244507fbea521cd34b05242677\""
+  "commits_etag": "\"65aef9cef262e91581b75483755c03abc398961a39c45c4c00c7ca2ddfc1d189\"",
+  "releases_etag": "\"bb9c17f930285ce6af7ea73e6082d333e6cc03b9ac9579c502f523acd9ad8467\""
 }

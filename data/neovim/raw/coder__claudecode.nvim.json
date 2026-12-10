@@ -1,11 +1,11 @@
 {
   "slug": "coder/claudecode.nvim",
-  "fetched_at": "2026-12-09T16:56:50.703740881Z",
+  "fetched_at": "2026-12-10T18:21:32.534995871Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3179,
-    "forks": 227,
+    "stars": 3178,
+    "forks": 228,
     "description": "🧩 Claude Code Neovim IDE Extension",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-03T09:55:49Z",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.17403935185185185,
-    "open_issues": 77,
+    "open_issues": 79,
     "closed_issues_sampled": 0,
     "contributors_12mo": 11,
     "top_author_commit_share": 0.9646643109540636,
@@ -27,6 +27,6 @@
     "readme_len": 59712
   },
   "slow_fetched_at": "2026-11-13T11:13:23.225089620Z",
-  "commits_etag": "\"2d8b0bd653782882006021a7e8bc5bfbb094541515ddb096cf3f06672e47808d\"",
-  "releases_etag": "\"e19e251ff9b0b4faa5023a27eaa3b94a4811a35e44acc09b851eaa0efdceadc1\""
+  "commits_etag": "\"165c76a304dd212d46fe334a0edcfc4fe1f1600abd05248cb202bb84b69ea529\"",
+  "releases_etag": "\"f4400db55f8d8ede7485d7845ca51ee679a4bed1546868982d56c61ff2f432b6\""
 }

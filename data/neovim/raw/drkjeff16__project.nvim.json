@@ -1,6 +1,6 @@
 {
   "slug": "drkjeff16/project.nvim",
-  "fetched_at": "2026-12-09T17:03:17.360653286Z",
+  "fetched_at": "2026-12-10T18:26:03.900265902Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Actively maintained fork of ahmedkhalf/project.nvim. Detects and chdirs to the project root, with its own UI, provides lualine component, supports oil.nvim, includes pickers for telescope, snacks, fzf-lua, and picker.nvim.",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-12-08T21:00:43Z",
-    "commits_90d": 99,
+    "commits_90d": 97,
     "releases_365d": 67,
     "median_issue_close_days": 0.4213078703703704,
     "median_pr_close_days": 0.07791666666666666,
     "open_issues": 2,
     "closed_issues_sampled": 17,
     "contributors_12mo": 6,
-    "top_author_commit_share": 0.9834087481146304,
+    "top_author_commit_share": 0.9833080424886191,
     "top_author": {
       "login": "DrKJeff16",
       "account_created_at": "2020-09-29T00:05:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 34141
   },
   "slow_fetched_at": "2026-11-13T11:19:07.717870640Z",
-  "commits_etag": "\"8328636b9996463933de2c09c8670ce177c82a6439c559cd360c8fe8de437f8d\"",
-  "releases_etag": "\"c4a5464bc95c6439f968bc21af70902990883411816a6c7c98a0c312d741f813\""
+  "commits_etag": "\"82f6770e51e6038654a41fd3b8535bf29eb8ba4ef3bf98757e120e031bb50fda\"",
+  "releases_etag": "\"b6f4488332d2bf9e5f760d51db6ba59eaf81788c6c58f4e5d811f0a2165782b8\""
 }

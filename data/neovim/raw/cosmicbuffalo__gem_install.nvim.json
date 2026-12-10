@@ -1,6 +1,6 @@
 {
   "slug": "cosmicbuffalo/gem_install.nvim",
-  "fetched_at": "2026-12-09T16:57:18.371821938Z",
+  "fetched_at": "2026-12-10T18:21:53.948785921Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "Install gems from inside neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-08T21:16:46Z",
-    "commits_90d": 7,
-    "releases_365d": 0,
+    "last_commit_at": "2026-12-09T18:27:08Z",
+    "commits_90d": 9,
+    "releases_365d": 1,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.09054976851851852,
+    "median_pr_close_days": 0.010335648148148148,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 2036
   },
   "slow_fetched_at": "2026-11-13T11:13:45.041120050Z",
-  "commits_etag": "\"5c8ffc2f3158f6396a838243a329a1caabe8ae378a72e38cd3edbe8bb6384d9e\"",
-  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
+  "commits_etag": "\"1fbef77cada3d80fd0ba6d31aca42259ee4c4cb99449073b60d1d61f0b5d30a7\"",
+  "releases_etag": "\"6dad765d23b5d3b269e50c2beda4ca47a46564878f3b512d08de9df5794eaae8\""
 }

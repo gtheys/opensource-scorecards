@@ -1,6 +1,6 @@
 {
   "slug": "drumandbytes/dbt-lens.nvim",
-  "fetched_at": "2026-12-09T17:03:48.991579785Z",
+  "fetched_at": "2026-12-10T18:26:29.111034247Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,7 +12,7 @@
     "commits_90d": 16,
     "releases_365d": 1,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0025810185185185185,
+    "median_pr_close_days": 0.0017766203703703702,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 9745
   },
   "slow_fetched_at": "2026-11-27T12:33:45.825150604Z",
-  "commits_etag": "\"3ccc8e3cbbd5256ce87902fadae3c9aaec81f7c010af7882fac0cacd6de8a343\"",
-  "releases_etag": "\"62624c427de174c6aa37adde00437f4f5219873badbf6870bd0807dab2cffa16\""
+  "commits_etag": "\"971e032bdbefe9a7daed0a56c5afac2d24dd9748249aa4cc405b55d61e9e6a55\"",
+  "releases_etag": "\"f2ac95817913056786a00755ecad74986c376c0bc54a145af7fc52c5b5137f70\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "coffebar/neovim-project",
-  "fetched_at": "2026-12-09T16:56:58.466836416Z",
+  "fetched_at": "2026-12-10T18:21:36.882774997Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "aidan-dubs",
-      "account_created_at": "2020-05-24T22:14:08Z",
-      "other_repos_star_sum": 0
+      "login": "coffebar",
+      "account_created_at": "2012-12-21T18:04:37Z",
+      "other_repos_star_sum": 1072
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11619
   },
   "slow_fetched_at": "2026-11-13T11:13:27.745058823Z",
-  "commits_etag": "\"5c56445bf378b6c22a9ee3895a8de1670b16f87d2972a2f285c8ed18f3f2b59c\"",
-  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
+  "commits_etag": "\"5a3ec277405f07a7c43f087f397eed8501d8e781a6a8d50fad376fc9335a95fa\"",
+  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
 }

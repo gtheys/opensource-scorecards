@@ -1,6 +1,6 @@
 {
   "slug": "idanarye/nvim-moonicipal",
-  "fetched_at": "2026-12-09T17:12:59.748985790Z",
+  "fetched_at": "2026-12-10T18:34:51.854011293Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,21 +8,25 @@
     "forks": 0,
     "description": "Task runner with focus on rapidly changing personal tasks",
     "license_spdx": "MIT",
-    "last_commit_at": null,
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-10T15:27:18Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 5.151817129629629,
     "open_issues": 1,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 0,
-    "top_author_commit_share": 0.0,
-    "top_author": null,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "idanarye",
+      "account_created_at": "2011-10-24T20:37:13Z",
+      "other_repos_star_sum": 2345
+    },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6002
   },
   "slow_fetched_at": "2026-11-13T11:28:47.116070267Z",
-  "commits_etag": "\"960df242cc77ffce9cfe4e081826313aa5a9d36557ee6d91132cea84da7b385e\"",
-  "releases_etag": "\"72ed3eb97f045cb0f90e27f03928d1f124b47e2e68fc27b8bc6e690fc088b627\""
+  "commits_etag": "\"e143d5ebc65c79dfd0348e54ab2e9e5e8e9854cfe22b444c19cd0139b00a3bb9\"",
+  "releases_etag": "\"bea8b8c005699f2324f19f6601f4a5effc52a7bc3af84fe0452f062bf0e727dd\""
 }

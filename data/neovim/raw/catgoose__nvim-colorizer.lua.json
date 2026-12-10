@@ -1,11 +1,11 @@
 {
   "slug": "catgoose/nvim-colorizer.lua",
-  "fetched_at": "2026-12-09T16:53:33.051273898Z",
+  "fetched_at": "2026-12-10T18:18:58.425009603Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1134,
-    "forks": 54,
+    "forks": 55,
     "description": "The fastest Neovim colorizer",
     "license_spdx": "NOASSERTION",
     "last_commit_at": "2026-07-14T13:06:04Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 246.32837962962964,
     "median_pr_close_days": 0.0008564814814814815,
-    "open_issues": 7,
+    "open_issues": 8,
     "closed_issues_sampled": 21,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.9148936170212766,
@@ -27,6 +27,6 @@
     "readme_len": 22460
   },
   "slow_fetched_at": "2026-11-13T11:10:32.831055635Z",
-  "commits_etag": "\"52c27b73016fcb7276dae5b425539f55d7bf5b0591a24fe00a6fb9dae0739b54\"",
-  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
+  "commits_etag": "\"3b4bbc3ae4cc5afe26a8cfd4a8add09827d9fe4ba287fe701eb94b4ac44c46f4\"",
+  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "j-cowsert/classlayout.nvim",
-  "fetched_at": "2026-12-09T17:14:15.491919567Z",
+  "fetched_at": "2026-12-10T18:36:13.888109934Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim plugin to visualize C/C++ class/struct memory layouts using clang",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-11T03:04:19Z",
-    "commits_90d": 4,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 14.234525462962964,
     "median_pr_close_days": 1.073125,
@@ -27,6 +27,6 @@
     "readme_len": 1248
   },
   "slow_fetched_at": "2026-11-13T11:29:59.239025406Z",
-  "commits_etag": "\"13b9492cd0523d7badda75c79a28a78dfb38dc63866c3e21ae5c943204b186a3\"",
-  "releases_etag": "\"403320c3fb07af2f0a152c5239591bf516e649b07c005a8951265a585ae9ff27\""
+  "commits_etag": "\"a5a6eb8cc5187c6033356f47b1ff7096967d1696d53199c22af56896a4be54ea\"",
+  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
 }

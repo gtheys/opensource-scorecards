@@ -1,6 +1,6 @@
 {
   "slug": "francescoderme/tuna.nvim",
-  "fetched_at": "2026-12-09T17:08:37.384116620Z",
+  "fetched_at": "2026-12-10T18:30:39.721309639Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 2,
     "description": "Neovim plugin for competitive programming 🐟",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-30T09:08:12Z",
-    "commits_90d": 141,
+    "last_commit_at": "2026-12-10T17:19:23Z",
+    "commits_90d": 142,
     "releases_365d": 3,
     "median_issue_close_days": 0.7761226851851852,
     "median_pr_close_days": 0.35983796296296294,
     "open_issues": 0,
     "closed_issues_sampled": 8,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9951456310679612,
+    "top_author_commit_share": 0.9951690821256038,
     "top_author": {
       "login": "FrancescoDerme",
       "account_created_at": "2020-10-29T20:11:26Z",
@@ -27,6 +27,6 @@
     "readme_len": 17810
   },
   "slow_fetched_at": "2026-11-13T11:24:26.995506175Z",
-  "commits_etag": "\"aaee5f88da40ba33d2248c50343dc3cd70c38ffcd1ad0a326c603d269f673637\"",
-  "releases_etag": "\"d6c2ac0fa831b0de5c514fb7a759cd6919e0976a88965c269acb126c9627c7be\""
+  "commits_etag": "\"49b9dff0d4cd4608c5e670150a7be6513bab9e95077d935ddc304ddf7deaa55d\"",
+  "releases_etag": "\"5a378331f4110de47bfaa0e26fa02d317238b3ef2c63a440b23b8ee72560bf02\""
 }

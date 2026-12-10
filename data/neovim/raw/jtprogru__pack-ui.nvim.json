@@ -1,10 +1,10 @@
 {
   "slug": "jtprogru/pack-ui.nvim",
-  "fetched_at": "2026-12-09T17:17:08.979506169Z",
+  "fetched_at": "2026-12-10T18:39:10.549530100Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 41,
+    "stars": 40,
     "forks": 2,
     "description": "Floating-window UI for Neovim's built-in vim.pack plugin manager — status overview and mark-driven, pointwise updates (Neovim 0.12+)",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 5766
   },
   "slow_fetched_at": "2026-11-14T10:47:34.664817749Z",
-  "commits_etag": "\"d87238dcc9c766c2fb68c4f7f5be5657e3da546c4126a30b4a1f4a01bd264aa5\"",
-  "releases_etag": "\"83810a7e486dff61baeec2dec973da40a535a626d247acb6ae7783414e7bad5e\""
+  "commits_etag": "\"00c059fe340f65768b6d85d4bc51ccc6c16fcd8dfa74748e3026c01ee8a68d24\"",
+  "releases_etag": "\"a93af074bddd763851899f65745316821f69a26bcee58dd9416284c66514caf6\""
 }

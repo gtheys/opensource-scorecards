@@ -1,11 +1,11 @@
 {
   "slug": "alessandropietrobelli/dotnet-tree.nvim",
-  "fetched_at": "2026-12-09T16:47:44.488345184Z",
+  "fetched_at": "2026-12-10T18:13:50.126482039Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 24,
-    "forks": 0,
+    "forks": 1,
     "description": "A .NET solution explorer for Neovim, as a neo-tree source",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-11-17T10:26:37Z",
@@ -27,6 +27,6 @@
     "readme_len": 15153
   },
   "slow_fetched_at": "2026-11-13T11:04:41.897562209Z",
-  "commits_etag": "\"bb4eafa7b49832369a01d9feb703520f51fd8fc4a3619a80eb0bdf55486a3da4\"",
-  "releases_etag": "\"573e9df59da0448f7b136bf9af29d4b48adc48e2d2223a1540df4d74a6e99711\""
+  "commits_etag": "\"41f64c9c82bf8100562cdc770ee512c16c5088454f83fad8465a665fc57659a6\"",
+  "releases_etag": "\"1f58492e4696339d3d8613f96b4ca02eaa330ec88ef2ccd0ab029f350b4765ee\""
 }

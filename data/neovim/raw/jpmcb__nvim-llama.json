@@ -1,10 +1,10 @@
 {
   "slug": "jpmcb/nvim-llama",
-  "fetched_at": "2026-12-09T17:16:57.942521852Z",
+  "fetched_at": "2026-12-10T18:39:00.235442929Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 271,
+    "stars": 270,
     "forks": 9,
     "description": "🦙 Ollama interfaces for Neovim",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2774
   },
   "slow_fetched_at": "2026-11-14T10:47:25.452238847Z",
-  "commits_etag": "\"1517edd6bcf612b4e1fdc9b0dea724b892bdd0fc63f3d0a3f24617951b2143cd\"",
-  "releases_etag": "\"9405f379b4f5b616192f1cf0e4607728454eabeed9283b52d5cd48712c6220cc\""
+  "commits_etag": "\"d034f95a6853027098fe2e955602ace8ef708bc7f4a5a6ffb6f0430963de0b4a\"",
+  "releases_etag": "\"34e81be7f3852cb959defc1aa54c46d9612faf2cd7282bbfbe7fd77a71d94c93\""
 }

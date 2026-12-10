@@ -1,6 +1,6 @@
 {
   "slug": "dpezto/chezmoi-template.nvim",
-  "fetched_at": "2026-12-09T17:02:57.266259085Z",
+  "fetched_at": "2026-12-10T18:25:48.603727570Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 12,
     "median_issue_close_days": 5.304074074074074,
     "median_pr_close_days": 0.0031886574074074074,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 24739
   },
   "slow_fetched_at": "2026-11-13T11:18:48.515808482Z",
-  "commits_etag": "\"bf8f497cc972ea0b0adb342434474b0b9e1062aeed3e10c1c45cc92fc08da835\"",
-  "releases_etag": "\"cbc7eac9b81d75ec26a2f533bbc89d44c4db2cff045adc689b3b5cff57b05bab\""
+  "commits_etag": "\"e0b348063799a190104807ad07868fb485bdebddae1b5fee4c100714c7e0b61f\"",
+  "releases_etag": "\"6fe9807e65eaf8a051c657ab030e1c6f82814fb6d90f5bfd6ea49238827e8f65\""
 }
