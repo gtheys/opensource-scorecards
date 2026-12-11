@@ -1,22 +1,22 @@
 {
   "slug": "nvim-neotest/neotest",
-  "fetched_at": "2026-11-03T11:42:19.924451018Z",
+  "fetched_at": "2026-12-11T20:17:42.117884234Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3117,
-    "forks": 187,
+    "stars": 3125,
+    "forks": 189,
     "description": "An extensible framework for interacting with tests within NeoVim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-16T15:42:22Z",
-    "commits_90d": 1,
-    "releases_365d": 17,
+    "commits_90d": 0,
+    "releases_365d": 14,
     "median_issue_close_days": 60.23086805555556,
     "median_pr_close_days": 13.048981481481482,
-    "open_issues": 104,
+    "open_issues": 110,
     "closed_issues_sampled": 12,
-    "contributors_12mo": 30,
-    "top_author_commit_share": 0.13043478260869565,
+    "contributors_12mo": 27,
+    "top_author_commit_share": 0.13953488372093023,
     "top_author": {
       "login": "rcarriga",
       "account_created_at": "2016-11-29T16:08:19Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 17783
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:17:42.117884234Z",
+  "commits_etag": "\"a9189c0c4648812d172bff784fb6bb340925c047aeb6d48d15e915bcf79ecfe7\"",
+  "releases_etag": "\"778dac32da6333d9041f104efc3e251c1f85779a9b1a21be5b79c81c3901a17d\""
 }

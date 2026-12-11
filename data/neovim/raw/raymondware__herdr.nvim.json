@@ -1,18 +1,18 @@
 {
   "slug": "raymondware/herdr.nvim",
-  "fetched_at": "2026-11-03T11:49:31.476776577Z",
+  "fetched_at": "2026-12-11T20:25:55.232216655Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4,
+    "stars": 7,
     "forks": 0,
-    "description": "Floating terminal and agent-state visibility for herdr, the agent multiplexer: status float, lualine component, background polling",
+    "description": "Neovim plugin for Herdr: floating TUI, live AI-agent status, workspace views, background polling, and Lualine integration.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-27T17:33:35Z",
+    "last_commit_at": "2026-11-06T23:09:10Z",
     "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": null,
+    "median_pr_close_days": 0.0024421296296296296,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": true,
-    "readme_len": 21388
-  }
+    "readme_len": 22920
+  },
+  "slow_fetched_at": "2026-12-11T20:25:55.232216655Z",
+  "commits_etag": "\"9999d49527d998823a49defb427233d42d51b1baf72cdb21c261353f83af16d0\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

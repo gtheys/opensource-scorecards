@@ -1,6 +1,6 @@
 {
   "slug": "rodrigoscc/nurl.nvim",
-  "fetched_at": "2026-11-03T11:51:20.457028174Z",
+  "fetched_at": "2026-12-11T20:27:52.212822291Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,7 +10,7 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-04T08:08:29Z",
     "commits_90d": 89,
-    "releases_365d": 14,
+    "releases_365d": 11,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.3041261574074074,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 40771
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:52.212822291Z",
+  "commits_etag": "\"7810306f74d602bec8b631dd7f66baf4b0e291634b9ea450a222c047f0ccce3e\"",
+  "releases_etag": "\"f75ccb6abef2080990d750ff812c4c47d19daaca44353216116b6c42e1d5be52\""
 }

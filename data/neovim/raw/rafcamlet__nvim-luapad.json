@@ -1,10 +1,10 @@
 {
   "slug": "rafcamlet/nvim-luapad",
-  "fetched_at": "2026-11-03T11:48:26.675294176Z",
+  "fetched_at": "2026-12-11T20:24:40.031721914Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 689,
+    "stars": 690,
     "forks": 6,
     "description": "Interactive real time neovim scratchpad for embedded lua engine - type and watch!",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 11099
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:40.031721914Z",
+  "commits_etag": "\"160034d9641da5c7a290495310fe06f0e730154da311c5025d466af9fc6d5a55\"",
+  "releases_etag": "\"56601e1a2763f53d26133664463ea7c97f79df267cb5d441d532de4bc9479688\""
 }

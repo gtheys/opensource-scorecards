@@ -1,11 +1,11 @@
 {
   "slug": "rcarriga/nvim-dap-ui",
-  "fetched_at": "2026-11-03T11:49:36.308503332Z",
+  "fetched_at": "2026-12-11T20:26:00.039282878Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3390,
-    "forks": 127,
+    "stars": 3403,
+    "forks": 131,
     "description": "A UI for nvim-dap",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-14T06:51:07Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 12.690381944444445,
     "median_pr_close_days": 23.831157407407407,
-    "open_issues": 113,
+    "open_issues": 115,
     "closed_issues_sampled": 29,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.42857142857142855,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6722
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:00.039282878Z",
+  "commits_etag": "\"108046e4e62c4e137f2937636229463bf111f1070cefdbfa4a62be9d251192da\"",
+  "releases_etag": "\"76acabf806891741ca46fcc5ded77ce265ad734b9b265d676efbed5d277265c0\""
 }

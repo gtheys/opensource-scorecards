@@ -1,6 +1,6 @@
 {
   "slug": "nkakouros-original/numbers.nvim",
-  "fetched_at": "2026-11-03T11:40:34.344378769Z",
+  "fetched_at": "2026-12-11T20:15:51.240426686Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2134
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:51.240426686Z",
+  "commits_etag": "\"5a9409f0fde22163fa93aaef6f3a9c526ec7ed4250ccd9fce045ac4444b8ddb8\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

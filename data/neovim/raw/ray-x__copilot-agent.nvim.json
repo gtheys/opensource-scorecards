@@ -1,6 +1,6 @@
 {
   "slug": "ray-x/copilot-agent.nvim",
-  "fetched_at": "2026-11-03T11:49:06.596101918Z",
+  "fetched_at": "2026-12-11T20:25:20.630488540Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 63699
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:20.630488540Z",
+  "commits_etag": "\"cc30642e0eb64ca0515852fe43afacf39b5b5ae8d23861b4d05bcc31ed9a6f28\"",
+  "releases_etag": "\"cd9585da0a60882a0f93b520f99852608bb3d1ecb0218dcac02fe47f0255e146\""
 }

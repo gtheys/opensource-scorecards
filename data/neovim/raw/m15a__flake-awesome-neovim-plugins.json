@@ -1,10 +1,10 @@
 {
   "slug": "m15a/flake-awesome-neovim-plugins",
-  "fetched_at": "2026-12-10T18:46:12.331618441Z",
+  "fetched_at": "2026-12-11T20:07:16.005330179Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 65,
+    "stars": 66,
     "forks": 11,
     "description": "A Nix flake providing the Awesome Neovim plugins",
     "license_spdx": "BSD-3-Clause",
@@ -27,6 +27,6 @@
     "readme_len": 3359
   },
   "slow_fetched_at": "2026-11-14T10:54:21.091843300Z",
-  "commits_etag": "\"35f51b86a133a7016e7f7a8d27f372d14dac765c8e38f4a0f735bbc701f077b5\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"9b2340fb199a287db4442c31571ced8b22dd3939f77235abb0ff3b108bb847f2\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "pewpewnor/dove.nvim",
-  "fetched_at": "2026-11-03T11:46:17.268778997Z",
+  "fetched_at": "2026-12-11T20:22:24.410243156Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 14752
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:24.410243156Z",
+  "commits_etag": "\"0fd4cd853a9bcd98782a7b4c2e8ce0a90674576a6fff770e63efb80c74ec5c7e\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "niuiic/divider.nvim",
-  "fetched_at": "2026-11-03T11:39:56.186168062Z",
+  "fetched_at": "2026-12-11T20:15:11.385288794Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 30,
+    "stars": 29,
     "forks": 0,
     "description": "Divider line for neovim",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3156
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:11.385288794Z",
+  "commits_etag": "\"2893c815a32c54db9be3c07bed6468dd659aa9cde49c20564afe365766cec141\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

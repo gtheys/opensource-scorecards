@@ -1,6 +1,6 @@
 {
   "slug": "niuiic/cp-image.nvim",
-  "fetched_at": "2026-11-03T11:39:52.512819172Z",
+  "fetched_at": "2026-12-11T20:15:06.794983737Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1247
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:06.794983737Z",
+  "commits_etag": "\"208ae575b1753a34f89908e1ada2aeb2a884bc2de78d9b35c90e60a47630e0b6\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

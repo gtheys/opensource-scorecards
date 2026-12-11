@@ -1,11 +1,11 @@
 {
   "slug": "rktjmp/lush.nvim",
-  "fetched_at": "2026-11-03T11:50:45.052774579Z",
+  "fetched_at": "2026-12-11T20:27:09.119933149Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1785,
-    "forks": 48,
+    "stars": 1786,
+    "forks": 49,
     "description": "Create Neovim themes with real-time feedback, export anywhere.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3059
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:09.119933149Z",
+  "commits_etag": "\"2bad1a6d5064572a54b56c1ecf829ecaa6caac87543b20d562a2663e11ffb55a\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

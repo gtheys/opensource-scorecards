@@ -1,10 +1,10 @@
 {
   "slug": "rockyzhang24/arctic.nvim",
-  "fetched_at": "2026-11-03T11:51:18.278400162Z",
+  "fetched_at": "2026-12-11T20:27:49.828159305Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 219,
+    "stars": 217,
     "forks": 28,
     "description": "Neovim color schemes ported from VSCode Dark+ and Dark Modern with Treesitter and semantic token highlighting",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2449
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:49.828159305Z",
+  "commits_etag": "\"95ffe8556b45e22e887d0c406708ca6f11552ba47a210ec7d3d4fbee25880194\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

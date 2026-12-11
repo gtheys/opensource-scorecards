@@ -1,6 +1,6 @@
 {
   "slug": "philosofonusus/ecolog.nvim",
-  "fetched_at": "2026-11-03T11:46:29.465404725Z",
+  "fetched_at": "2026-12-11T20:22:35.882928083Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 100968
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:35.882928083Z",
+  "commits_etag": "\"059eddfb13392f54c4e38790b9c32a4f2ac3180da76d2f44275f0767d116aa96\"",
+  "releases_etag": "\"4bb8c44202f8c0c4df93e61f0a0fb955fe6123e7fbc52eae6c2a1366700f6a5f\""
 }

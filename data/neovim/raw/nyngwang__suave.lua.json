@@ -1,6 +1,6 @@
 {
   "slug": "nyngwang/suave.lua",
-  "fetched_at": "2026-11-03T11:43:51.305733735Z",
+  "fetched_at": "2026-12-11T20:19:49.026791292Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3754
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:49.026791292Z",
+  "commits_etag": "\"5fc96b151c058c6f269190beed4325ef17da59638498c9c4ec1472d93d61c36d\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

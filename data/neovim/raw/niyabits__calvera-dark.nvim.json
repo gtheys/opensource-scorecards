@@ -1,10 +1,10 @@
 {
   "slug": "niyabits/calvera-dark.nvim",
-  "fetched_at": "2026-11-03T11:40:28.730210023Z",
+  "fetched_at": "2026-12-11T20:15:46.566283620Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 159,
+    "stars": 158,
     "forks": 7,
     "description": "Calvera Dark Colorscheme for Neovim written in Lua with built-in support for native LSP, TreeSitter and many more plugins",
     "license_spdx": "GPL-2.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7082
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:46.566283620Z",
+  "commits_etag": "\"84fd9bbff286039b5e0a862c53ad1e5cfbca4ad2efa79d538d460e2f9beecc53\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

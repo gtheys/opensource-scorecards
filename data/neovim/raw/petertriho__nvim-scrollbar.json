@@ -1,29 +1,32 @@
 {
   "slug": "petertriho/nvim-scrollbar",
-  "fetched_at": "2026-11-03T11:46:13.364392065Z",
+  "fetched_at": "2026-12-11T20:22:19.905961719Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1073,
-    "forks": 24,
+    "stars": 1080,
+    "forks": 26,
     "description": "Extensible Neovim Scrollbar",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-19T11:04:49Z",
-    "commits_90d": 1,
-    "releases_365d": 1,
-    "median_issue_close_days": 1.5166550925925926,
-    "median_pr_close_days": 0.7828472222222222,
-    "open_issues": 32,
-    "closed_issues_sampled": 35,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "last_commit_at": "2026-11-24T09:18:44Z",
+    "commits_90d": 179,
+    "releases_365d": 2,
+    "median_issue_close_days": 1179.2566782407407,
+    "median_pr_close_days": 0.006221064814814815,
+    "open_issues": 5,
+    "closed_issues_sampled": 32,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "kanghyki",
-      "account_created_at": "2021-11-20T07:45:41Z",
-      "other_repos_star_sum": 3
+      "login": "petertriho",
+      "account_created_at": "2014-04-27T13:06:39Z",
+      "other_repos_star_sum": 1573
     },
     "has_ci": true,
-    "has_tests": false,
-    "readme_len": 9271
-  }
+    "has_tests": true,
+    "readme_len": 8006
+  },
+  "slow_fetched_at": "2026-12-11T20:22:19.905961719Z",
+  "commits_etag": "\"a18cb0590b5a0da85ee7e8f679b6df264074ff8ebb361ab0e263a2811b8db794\"",
+  "releases_etag": "\"b450c9dd0cc18336d2c4a677eb9af527e0dbe1de9a997fbc17739eb6b71a5a20\""
 }

@@ -1,12 +1,12 @@
 {
   "slug": "raymondware/focusmode.nvim",
-  "fetched_at": "2026-11-03T11:49:28.102748373Z",
+  "fetched_at": "2026-12-11T20:25:53.094941365Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3,
     "forks": 0,
-    "description": "A Pomodoro and deep-work timer that lives inside Neovim. Structured focus/break intervals, distraction blocking, session stats, and a dashboard.",
+    "description": "Pomodoro and deep-work timer for Neovim with distraction blocking, persistent session stats, focus modes, and a dashboard.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-30T05:55:31Z",
     "commits_90d": 0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7398
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:53.094941365Z",
+  "commits_etag": "\"da97800da68a0f9270b46c4e56f1d365118d895c62abdbc4d611173e6db255a9\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

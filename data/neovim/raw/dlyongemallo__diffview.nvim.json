@@ -1,22 +1,22 @@
 {
   "slug": "dlyongemallo/diffview.nvim",
-  "fetched_at": "2026-12-10T18:25:02.048434817Z",
+  "fetched_at": "2026-12-11T19:47:55.377671059Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 403,
+    "stars": 407,
     "forks": 40,
     "description": "Single tabpage interface for easily cycling through diffs for all modified files for any git rev (actively maintained fork).",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-12-10T05:38:17Z",
-    "commits_90d": 66,
-    "releases_365d": 15,
-    "median_issue_close_days": 19.310324074074074,
-    "median_pr_close_days": 0.03616898148148148,
-    "open_issues": 10,
-    "closed_issues_sampled": 7,
+    "last_commit_at": "2026-12-11T01:17:49Z",
+    "commits_90d": 87,
+    "releases_365d": 16,
+    "median_issue_close_days": 19.318622685185183,
+    "median_pr_close_days": 0.03958912037037037,
+    "open_issues": 8,
+    "closed_issues_sampled": 8,
     "contributors_12mo": 29,
-    "top_author_commit_share": 0.9191685912240185,
+    "top_author_commit_share": 0.9229074889867841,
     "top_author": {
       "login": "dlyongemallo",
       "account_created_at": "2014-10-15T08:16:45Z",
@@ -27,6 +27,6 @@
     "readme_len": 8744
   },
   "slow_fetched_at": "2026-11-13T11:17:55.236397421Z",
-  "commits_etag": "\"6fee91303f68728ffa868755e349f88bc52c158c42af63d52e568e2fc9eeaee3\"",
-  "releases_etag": "\"a075c302a01fc06a7277bff998f4e7e8911b857159517cbbd0412337b3452b8c\""
+  "commits_etag": "\"60c81eba9cba00603805e2cde7d7219364c13caddb7e8c5403323046573743bb\"",
+  "releases_etag": "\"4133743940c3520e6af9b8c655e697d27d173d7b371333f8a9ddc34c6f5fe46e\""
 }

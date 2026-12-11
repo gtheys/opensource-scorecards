@@ -1,22 +1,22 @@
 {
   "slug": "oxy2dev/markview.nvim",
-  "fetched_at": "2026-11-03T11:45:50.550421062Z",
+  "fetched_at": "2026-12-11T20:21:55.393159323Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3679,
-    "forks": 113,
+    "stars": 3722,
+    "forks": 114,
     "description": "A hackable markdown, Typst, latex, html(inline) & Asciidoc previewer for Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-10-31T16:09:42Z",
-    "commits_90d": 8,
+    "last_commit_at": "2026-12-02T05:02:58Z",
+    "commits_90d": 12,
     "releases_365d": 5,
-    "median_issue_close_days": 0.1173900462962963,
-    "median_pr_close_days": 0.06410300925925927,
-    "open_issues": 7,
+    "median_issue_close_days": 0.03648148148148148,
+    "median_pr_close_days": 0.13467013888888887,
+    "open_issues": 9,
     "closed_issues_sampled": 26,
-    "contributors_12mo": 17,
-    "top_author_commit_share": 0.8711340206185567,
+    "contributors_12mo": 14,
+    "top_author_commit_share": 0.8597560975609756,
     "top_author": {
       "login": "OXY2DEV",
       "account_created_at": "2023-01-18T04:51:04Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 20565
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:55.393159323Z",
+  "commits_etag": "\"ea7b3e053982fc3df9b95f00f2c494ed421a9be15bac57ac6b96d59b9c3c3a22\"",
+  "releases_etag": "\"421ef2e9ed79ce9302c8020741a87fdc5bbc87dd1b9edb29a3819c9129d13b6c\""
 }

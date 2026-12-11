@@ -1,11 +1,11 @@
 {
   "slug": "rafcamlet/tabline-framework.nvim",
-  "fetched_at": "2026-11-03T11:48:29.528553327Z",
+  "fetched_at": "2026-12-11T20:24:42.511415950Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 102,
-    "forks": 8,
+    "forks": 7,
     "description": "User-friendly framework for building your dream tabline in a few lines of code.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 12740
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:42.511415950Z",
+  "commits_etag": "\"85e3704bafa0fe0f9569c16e958f4a84485200064f9506ce146d879887493a12\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

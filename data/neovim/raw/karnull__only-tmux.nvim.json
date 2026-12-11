@@ -1,11 +1,11 @@
 {
   "slug": "karnull/only-tmux.nvim",
-  "fetched_at": "2026-12-10T18:40:09.610697084Z",
+  "fetched_at": "2026-12-11T20:01:41.636719601Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 16,
-    "forks": 1,
+    "forks": 2,
     "description": "have a keybind in nvim for :only that also works for tmux panes",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-06-13T10:11:46Z",
@@ -27,6 +27,6 @@
     "readme_len": 1117
   },
   "slow_fetched_at": "2026-11-14T10:48:30.704274198Z",
-  "commits_etag": "\"0530a1cfdaaccf57d8f72ebdf82985921aedd5933d7b04b74744b8cc577018d1\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"df4b5969276669903d104d5ee38fd088ff2519caf6e7460a7c3dfb6ce8cb7e89\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

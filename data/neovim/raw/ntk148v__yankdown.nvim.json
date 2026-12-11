@@ -1,6 +1,6 @@
 {
   "slug": "ntk148v/yankdown.nvim",
-  "fetched_at": "2026-11-03T11:41:25.922894088Z",
+  "fetched_at": "2026-12-11T20:16:29.821498027Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Smart paste for Markdown in Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-25T07:50:48Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 2,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.007858796296296296,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9580
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:29.821498027Z",
+  "commits_etag": "\"4d340dfcdb737eb5f417cd7518afa77d84cf6c5c8f136aa30ed3307203399871\"",
+  "releases_etag": "\"82ce2d4a1c677ef4746b4016b939d055f61a746a53014a262eaae6441afcf930\""
 }

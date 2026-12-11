@@ -1,6 +1,6 @@
 {
   "slug": "overflow/fs-review.nvim",
-  "fetched_at": "2026-11-03T11:45:24.206240909Z",
+  "fetched_at": "2026-12-11T20:21:29.887341313Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Filesystem and OpenCode review panel for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-27T12:00:38Z",
-    "commits_90d": 5,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 14110
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:29.887341313Z",
+  "commits_etag": "\"c878712429ad776f5b3c4c210d0af01f02e23e5e4643668b03394589dc39351e\"",
+  "releases_etag": "\"075ff738348443e22517f284b600b70ab125097522862df7578b57161b03ec2b\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "ajeetdsouza/zoxide",
-  "fetched_at": "2026-12-10T18:13:19.102094261Z",
+  "fetched_at": "2026-12-11T19:36:17.695334005Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 41122,
-    "forks": 1051,
+    "stars": 41140,
+    "forks": 1053,
     "description": "A smarter cd command. Supports all major shells.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-03T10:14:44Z",
@@ -13,7 +13,7 @@
     "releases_365d": 3,
     "median_issue_close_days": 12.59736111111111,
     "median_pr_close_days": 3.06474537037037,
-    "open_issues": 167,
+    "open_issues": 170,
     "closed_issues_sampled": 7,
     "contributors_12mo": 29,
     "top_author_commit_share": 0.5679012345679012,
@@ -27,6 +27,6 @@
     "readme_len": 23511
   },
   "slow_fetched_at": "2026-11-13T11:04:05.703725243Z",
-  "commits_etag": "\"76ae92bd7b8c0efe062d5099b9dbe5da78395e192cf91417b936efa7937ad7f2\"",
-  "releases_etag": "\"02cb12a3cfa084cddac98b7cab78bf45bef46779fc49ab4a9e6ff7a47fd2e5fd\""
+  "commits_etag": "\"4a6dbecb55155cc608a9f060f28208cdbb9ecdd23794ab019d0171da5b88d9fa\"",
+  "releases_etag": "\"5a9ad481014ca103a5793088a72991b9578b422f8c64c8c1e851c7c1e607024b\""
 }

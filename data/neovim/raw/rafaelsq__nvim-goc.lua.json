@@ -1,29 +1,28 @@
 {
   "slug": "rafaelsq/nvim-goc.lua",
-  "fetched_at": "2026-11-03T11:48:17.738953934Z",
+  "fetched_at": "2026-12-11T20:24:27.899793365Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 55,
+    "stars": 54,
     "forks": 9,
     "description": "Go Coverage for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-11-14T01:10:20Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 531.879386574074,
     "median_pr_close_days": 1.21578125,
     "open_issues": 0,
     "closed_issues_sampled": 2,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.75,
-    "top_author": {
-      "login": "rafaelsq",
-      "account_created_at": "2012-04-02T16:23:38Z",
-      "other_repos_star_sum": 124
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2626
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:27.899793365Z",
+  "commits_etag": "\"79fdbbbfcba5698b127e71b8ecb9a03dcafe33e1cf78f56f48847aa72264f1e2\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

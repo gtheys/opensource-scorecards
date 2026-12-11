@@ -1,19 +1,19 @@
 {
   "slug": "nyoom-engineering/oxocarbon.nvim",
-  "fetched_at": "2026-11-03T11:43:53.370508447Z",
+  "fetched_at": "2026-12-11T20:19:51.444501203Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1649,
+    "stars": 1652,
     "forks": 97,
     "description": "A dark and light Neovim theme written in fennel, inspired by IBM Carbon.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-07T23:04:29Z",
-    "commits_90d": 5,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 86.66053819444444,
     "median_pr_close_days": 5.560700231481482,
-    "open_issues": 22,
+    "open_issues": 23,
     "closed_issues_sampled": 18,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.45,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3483
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:51.444501203Z",
+  "commits_etag": "\"41891fbc15c98c4e897385bf06fe47ff155f9fceac14d034811ed222fd0196d8\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

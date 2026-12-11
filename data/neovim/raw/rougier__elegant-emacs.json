@@ -1,10 +1,10 @@
 {
   "slug": "rougier/elegant-emacs",
-  "fetched_at": "2026-11-03T11:51:54.475154785Z",
+  "fetched_at": "2026-12-11T20:28:24.591756560Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1451,
+    "stars": 1449,
     "forks": 78,
     "description": "A very minimal but elegant emacs (I think)",
     "license_spdx": "GPL-3.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1237
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:24.591756560Z",
+  "commits_etag": "\"9a1e8e3dfc6b043aba4b8dd1cd1871bb4cbf38740aee4a1da54451af3bb4aa7c\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

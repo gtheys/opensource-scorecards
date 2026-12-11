@@ -1,10 +1,10 @@
 {
   "slug": "ricmonmol/nvim-music-player",
-  "fetched_at": "2026-11-03T11:50:22.526960511Z",
+  "fetched_at": "2026-12-11T20:26:49.323876282Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "description": "A simple Neovim music player",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 878
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:49.323876282Z",
+  "commits_etag": "\"0e409df5b9482e454d7caddfa2564074dd504271f1996774fabaf455459df7e1\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

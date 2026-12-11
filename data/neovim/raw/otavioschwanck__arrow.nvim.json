@@ -1,11 +1,11 @@
 {
   "slug": "otavioschwanck/arrow.nvim",
-  "fetched_at": "2026-11-03T11:45:19.412662473Z",
+  "fetched_at": "2026-12-11T20:21:23.280693250Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 755,
-    "forks": 43,
+    "stars": 753,
+    "forks": 45,
     "description": "Bookmark your files, separated by project, and quickly navigate through them.",
     "license_spdx": "NOASSERTION",
     "last_commit_at": null,
@@ -18,8 +18,11 @@
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
-    "has_ci": true,
+    "has_ci": false,
     "has_tests": false,
     "readme_len": 7129
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:23.280693250Z",
+  "commits_etag": "\"c679be26f70370f6b90e9518b661bf723cb212465a8559f78bfebc40a9c70e58\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

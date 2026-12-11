@@ -1,6 +1,6 @@
 {
   "slug": "niuiic/task.nvim",
-  "fetched_at": "2026-11-03T11:40:16.645177971Z",
+  "fetched_at": "2026-12-11T20:15:32.719477649Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1807
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:32.719477649Z",
+  "commits_etag": "\"a9abf6cd59ca720ebca277806e34df732554fb055010150c59aa438a6bb89880\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

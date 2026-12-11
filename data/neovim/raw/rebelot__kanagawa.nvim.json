@@ -1,20 +1,20 @@
 {
   "slug": "rebelot/kanagawa.nvim",
-  "fetched_at": "2026-11-03T11:49:44.529149601Z",
+  "fetched_at": "2026-12-11T20:26:11.471955228Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 6442,
-    "forks": 237,
+    "stars": 6469,
+    "forks": 235,
     "description": "NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-10T16:31:53Z",
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 0.8787152777777778,
-    "median_pr_close_days": 25.191967592592594,
-    "open_issues": 91,
-    "closed_issues_sampled": 15,
+    "median_issue_close_days": 0.8747395833333333,
+    "median_pr_close_days": 24.68342013888889,
+    "open_issues": 92,
+    "closed_issues_sampled": 14,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.6,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 17852
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:11.471955228Z",
+  "commits_etag": "\"25a092744947adbd0f4065085b8b84d48e7b14f2e940775e7fd3d2200e9039d6\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

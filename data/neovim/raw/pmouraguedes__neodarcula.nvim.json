@@ -1,6 +1,6 @@
 {
   "slug": "pmouraguedes/neodarcula.nvim",
-  "fetched_at": "2026-11-03T11:46:59.985252183Z",
+  "fetched_at": "2026-12-11T20:23:06.679190356Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2790
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:06.679190356Z",
+  "commits_etag": "\"cd8e15f1eae3767a4d6c6280cd3c1f1410cb9fe8a30be6b5495aea1ec551de29\"",
+  "releases_etag": "\"cb42de1d146482d96654066269fa4390c1e18f8cc26fe27a26ef242bb0b446cc\""
 }

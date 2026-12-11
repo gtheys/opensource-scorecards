@@ -1,20 +1,20 @@
 {
   "slug": "noir4y/comment-translate.nvim",
-  "fetched_at": "2026-11-03T11:40:38.995018081Z",
+  "fetched_at": "2026-12-11T20:15:55.765746965Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 20,
+    "stars": 21,
     "forks": 3,
     "description": "Translate code comments and strings in Neovim using online or local LLMs and external translators.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-11T13:16:36Z",
-    "commits_90d": 17,
-    "releases_365d": 6,
-    "median_issue_close_days": 8.030208333333333,
-    "median_pr_close_days": 0.0045138888888888885,
+    "last_commit_at": "2026-11-25T08:19:06Z",
+    "commits_90d": 26,
+    "releases_365d": 9,
+    "median_issue_close_days": 0.02554398148148148,
+    "median_pr_close_days": 0.0036689814814814814,
     "open_issues": 0,
-    "closed_issues_sampled": 3,
+    "closed_issues_sampled": 7,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 13032
-  }
+    "readme_len": 14374
+  },
+  "slow_fetched_at": "2026-12-11T20:15:55.765746965Z",
+  "commits_etag": "\"8870c75d1b6dcf6b157fee799684f0f7d3548cd4bef48c83af206f2023e255d9\"",
+  "releases_etag": "\"1235bd368bc40216d250daa88a849a7cb741a9b6695e6cc0849e167c1e2d0148\""
 }

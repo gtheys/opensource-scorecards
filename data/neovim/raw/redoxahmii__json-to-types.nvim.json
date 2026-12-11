@@ -1,6 +1,6 @@
 {
   "slug": "redoxahmii/json-to-types.nvim",
-  "fetched_at": "2026-11-03T11:49:50.048267881Z",
+  "fetched_at": "2026-12-11T20:26:17.783320910Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,12 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "10knamesmore",
-      "account_created_at": "2023-01-17T14:04:31Z",
-      "other_repos_star_sum": 24
+      "login": "redoxahmii",
+      "account_created_at": "2015-08-26T14:44:31Z",
+      "other_repos_star_sum": 67
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4470
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:17.783320910Z",
+  "commits_etag": "\"ad737121751ac5b117c119f5f9809d99bf31aa88298d86c40e1fd9c650a88813\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "piersolenski/wtf.nvim",
-  "fetched_at": "2026-11-03T11:46:53.263221218Z",
+  "fetched_at": "2026-12-11T20:23:01.640701834Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 609,
-    "forks": 16,
+    "stars": 612,
+    "forks": 15,
     "description": "Delicious diagnostic debugging in Neovim 🤤",
     "license_spdx": "WTFPL",
     "last_commit_at": "2026-06-02T12:59:47Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 10736
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:01.640701834Z",
+  "commits_etag": "\"dd1dfd330889ff6e7368fb053c5543a32fb87e304e737d449a9ba582817f85bf\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

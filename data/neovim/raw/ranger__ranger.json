@@ -1,29 +1,32 @@
 {
   "slug": "ranger/ranger",
-  "fetched_at": "2026-11-03T11:48:38.692325098Z",
+  "fetched_at": "2026-12-11T20:24:52.396328296Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 17447,
-    "forks": 940,
+    "stars": 17471,
+    "forks": 942,
     "description": "A VIM-inspired filemanager for the console",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-09T11:37:59Z",
-    "commits_90d": 39,
+    "last_commit_at": "2026-11-26T18:00:21Z",
+    "commits_90d": 2,
     "releases_365d": 0,
-    "median_issue_close_days": 2060.4067939814813,
-    "median_pr_close_days": 188.83979166666666,
-    "open_issues": 897,
-    "closed_issues_sampled": 21,
-    "contributors_12mo": 21,
-    "top_author_commit_share": 0.3089430894308943,
+    "median_issue_close_days": 1370.4153530092592,
+    "median_pr_close_days": 200.42327546296298,
+    "open_issues": 902,
+    "closed_issues_sampled": 22,
+    "contributors_12mo": 19,
+    "top_author_commit_share": 0.3425925925925926,
     "top_author": {
-      "login": "toonn",
-      "account_created_at": "2012-02-29T23:06:57Z",
-      "other_repos_star_sum": 32
+      "login": "hut",
+      "account_created_at": "2009-06-01T04:30:16Z",
+      "other_repos_star_sum": 233
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7439
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:52.396328296Z",
+  "commits_etag": "\"3420820ab506dc3eda43013585bc7d893024301913a1db5a9972924f23f29009\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "qaptor-nvim/chocolatier.nvim",
-  "fetched_at": "2026-11-03T11:47:44.638313022Z",
+  "fetched_at": "2026-12-11T20:23:56.935760981Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 22,
+    "stars": 21,
     "forks": 0,
     "description": "Espresso-, Kimbie-, Grivbox- inspired Neovim Colorscheme",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-06T11:58:42Z",
-    "commits_90d": 4,
+    "commits_90d": 3,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 7744
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:56.935760981Z",
+  "commits_etag": "\"5cc143dddc16e24d71a84ae5e21923a409f949535ab45305f4796992e17d3329\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

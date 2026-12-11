@@ -1,6 +1,6 @@
 {
   "slug": "polirritmico/telescope-lazy-plugins.nvim",
-  "fetched_at": "2026-11-03T11:47:09.652420267Z",
+  "fetched_at": "2026-12-11T20:23:17.318469746Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 23671
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:17.318469746Z",
+  "commits_etag": "\"41a14588e65593ee42716cde1972e07934d0b5ef63ff780f3a677e7e52095365\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

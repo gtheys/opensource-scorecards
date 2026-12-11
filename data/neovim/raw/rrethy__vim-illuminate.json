@@ -1,15 +1,15 @@
 {
   "slug": "rrethy/vim-illuminate",
-  "fetched_at": "2026-11-03T11:52:02.972987307Z",
+  "fetched_at": "2026-12-11T20:28:33.395775741Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2474,
-    "forks": 76,
+    "stars": 2477,
+    "forks": 75,
     "description": "illuminate.vim - (Neo)Vim plugin for automatically highlighting other uses of the word under the cursor using either LSP, Tree-sitter, or regex matching.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-25T02:14:32Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 3.0663310185185186,
     "median_pr_close_days": 17.357291666666665,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9425
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:33.395775741Z",
+  "commits_etag": "\"4f9d6f4f09b45ab01ab8a8877be8413c3f4bff8707857178e54f221129eca427\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

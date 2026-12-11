@@ -1,6 +1,6 @@
 {
   "slug": "njayman/season.nvim",
-  "fetched_at": "2026-11-03T11:40:30.709197238Z",
+  "fetched_at": "2026-12-11T20:15:48.806828344Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 0,
     "description": "A lightweight Neovim plugin to manage session based on current working directory",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-11-24T12:27:04Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 3,
+    "releases_365d": 0,
     "median_issue_close_days": 0.016226851851851853,
     "median_pr_close_days": 0.16011574074074075,
     "open_issues": 0,
     "closed_issues_sampled": 1,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "njayman",
-      "account_created_at": "2018-07-04T20:46:48Z",
-      "other_repos_star_sum": 6
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2954
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:48.806828344Z",
+  "commits_etag": "\"8e13fe965e82e2e2d068879bed6fe12c74c69ace66e9895b5db8001c82555ae4\"",
+  "releases_etag": "\"6a27b9f2dd79a0fdfae6b7157c5134fe2c70942301ddd0b7d3b9b7c93bb5c5b7\""
 }

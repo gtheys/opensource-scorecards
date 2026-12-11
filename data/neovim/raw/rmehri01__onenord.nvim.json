@@ -1,10 +1,10 @@
 {
   "slug": "rmehri01/onenord.nvim",
-  "fetched_at": "2026-11-03T11:51:06.717523664Z",
+  "fetched_at": "2026-12-11T20:27:38.143922073Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 639,
+    "stars": 638,
     "forks": 51,
     "description": "🏔️ A Neovim theme that combines the Nord and Atom One Dark color palettes for a more vibrant programming experience.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6145
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:38.143922073Z",
+  "commits_etag": "\"21eb5e8f3aecfde58e825a7c3251a1275f280c855b9a38a6670955d3ed3b66c1\"",
+  "releases_etag": "\"868d9625ef2c0db6092de97c3c9b0413166d53590df6c1fe43b5d607ec033226\""
 }

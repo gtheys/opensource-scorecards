@@ -1,10 +1,10 @@
 {
   "slug": "ntbbloodbath/doom-one.nvim",
-  "fetched_at": "2026-11-03T11:41:08.063032070Z",
+  "fetched_at": "2026-12-11T20:16:22.158380610Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 251,
+    "stars": 252,
     "forks": 34,
     "description": "doom-emacs' doom-one Lua port for Neovim",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5289
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:22.158380610Z",
+  "commits_etag": "\"77d94acf813cceea70638c08a1c82a1696b2d21076d34d146c0fbc52018a388f\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

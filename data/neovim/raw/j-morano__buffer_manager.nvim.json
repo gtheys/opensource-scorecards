@@ -1,10 +1,10 @@
 {
   "slug": "j-morano/buffer_manager.nvim",
-  "fetched_at": "2026-12-10T18:36:20.098460959Z",
+  "fetched_at": "2026-12-11T19:58:24.889716435Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 406,
+    "stars": 407,
     "forks": 18,
     "description": "A simple plugin to easily manage Neovim buffers.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 12741
   },
   "slow_fetched_at": "2026-11-13T11:30:05.376097028Z",
-  "commits_etag": "\"bb4c590651a1cea31a1d1fdd3a0226f864228c3da718fb6568d1258ee426a8c1\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"5367fad86bb9da7a250b36a5585be9b8d4adc990d44824b395e3ba8535f567d8\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

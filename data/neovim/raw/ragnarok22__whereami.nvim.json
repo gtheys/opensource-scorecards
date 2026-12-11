@@ -1,18 +1,18 @@
 {
   "slug": "ragnarok22/whereami.nvim",
-  "fetched_at": "2026-11-03T11:48:31.577227192Z",
+  "fetched_at": "2026-12-11T20:24:44.960329832Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 21,
+    "stars": 22,
     "forks": 1,
     "description": "A simple plugin for neovim to get the current location",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-07-10T18:20:09Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-11T13:11:56Z",
+    "commits_90d": 15,
     "releases_365d": 0,
     "median_issue_close_days": 1.0727662037037038,
-    "median_pr_close_days": 0.0067708333333333336,
+    "median_pr_close_days": 0.00375,
     "open_issues": 0,
     "closed_issues_sampled": 1,
     "contributors_12mo": 1,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 11519
-  }
+    "readme_len": 12522
+  },
+  "slow_fetched_at": "2026-12-11T20:24:44.960329832Z",
+  "commits_etag": "\"fbe83272227e9fd5b5f85d7aa81c2286cbaad63a751bda3dfaa9b9dd5bda0dc7\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

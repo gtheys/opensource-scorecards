@@ -1,6 +1,6 @@
 {
   "slug": "rockerboo/boo-colorscheme-nvim",
-  "fetched_at": "2026-11-03T11:51:13.665578291Z",
+  "fetched_at": "2026-12-11T20:27:47.004456782Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3318
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:47.004456782Z",
+  "commits_etag": "\"d0c9516eb164e5c1e8f7419666f5931393b906f8a6c6f23618391c240210e018\"",
+  "releases_etag": "\"001d47ef873abbfd4d309299ed7fe863c1c975c48c757b3b9ebeecddbfa24f71\""
 }

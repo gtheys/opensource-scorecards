@@ -1,6 +1,6 @@
 {
   "slug": "jmbuhr/otter.nvim",
-  "fetched_at": "2026-12-10T18:38:30.093976895Z",
+  "fetched_at": "2026-12-11T20:00:09.099287024Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-30T10:08:07Z",
     "commits_90d": 3,
-    "releases_365d": 11,
+    "releases_365d": 10,
     "median_issue_close_days": 9.82335648148148,
     "median_pr_close_days": 0.11413194444444444,
     "open_issues": 24,
     "closed_issues_sampled": 21,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.4117647058823529,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.4375,
     "top_author": {
       "login": "jmbuhr",
       "account_created_at": "2016-02-24T10:51:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 13800
   },
   "slow_fetched_at": "2026-11-14T10:46:59.572425848Z",
-  "commits_etag": "\"468d0399db6d9de023ef657ddb2909afea5d63667c0bd85cb272b98e4e96c308\"",
-  "releases_etag": "\"100b97991aa7099c28f1eafc997efff9e8ccf7bbe49c538b0a954d9b1eadb4ea\""
+  "commits_etag": "\"9e57e3247e6d89f11f65a367f9e2154c6b78dd8d304ca47db6ade2ae6afcab9a\"",
+  "releases_etag": "\"03de51dcd260a871c2efd996fcdc6461ef1d470d506773387801c71d28009d76\""
 }

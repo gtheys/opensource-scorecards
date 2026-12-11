@@ -1,22 +1,22 @@
 {
   "slug": "ray-x/lsp_signature.nvim",
-  "fetched_at": "2026-11-03T11:49:16.989247330Z",
+  "fetched_at": "2026-12-11T20:25:36.830300891Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2370,
-    "forks": 83,
+    "stars": 2369,
+    "forks": 81,
     "description": "LSP signature hint as you type",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-07T04:18:24Z",
-    "commits_90d": 5,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 5.2716666666666665,
     "median_pr_close_days": 1.728130787037037,
     "open_issues": 87,
     "closed_issues_sampled": 24,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.7,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.6875,
     "top_author": {
       "login": "ray-x",
       "account_created_at": "2012-04-26T09:15:35Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13511
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:36.830300891Z",
+  "commits_etag": "\"5218cdf46c554b1b68565479ba14ddc796ae4f30c4a17ad0082cf49bb662fd95\"",
+  "releases_etag": "\"b46ebd6e336363a52026617d415b51421ba73b5d0eff783ea28dbec5a5895c28\""
 }

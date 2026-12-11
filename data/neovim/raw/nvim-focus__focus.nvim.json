@@ -1,29 +1,32 @@
 {
   "slug": "nvim-focus/focus.nvim",
-  "fetched_at": "2026-11-03T11:41:39.605119260Z",
+  "fetched_at": "2026-12-11T20:16:47.364717049Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 813,
-    "forks": 39,
+    "stars": 811,
+    "forks": 40,
     "description": "Auto-Focusing and Auto-Resizing Splits/Windows for Neovim written in Lua. A full suite of window management enhancements. Vim splits on steroids!",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-02-08T12:22:21Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-14T23:04:40Z",
+    "commits_90d": 2,
     "releases_365d": 0,
-    "median_issue_close_days": 7.929224537037037,
-    "median_pr_close_days": 2.6354050925925927,
-    "open_issues": 24,
-    "closed_issues_sampled": 20,
-    "contributors_12mo": 6,
-    "top_author_commit_share": 0.631578947368421,
+    "median_issue_close_days": 77.11901620370371,
+    "median_pr_close_days": 2.6645833333333333,
+    "open_issues": 18,
+    "closed_issues_sampled": 23,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "cryptomilk",
-      "account_created_at": "2011-01-03T14:40:04Z",
-      "other_repos_star_sum": 246
+      "login": "lanej",
+      "account_created_at": "2009-04-30T17:07:22Z",
+      "other_repos_star_sum": 147
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 19509
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:47.364717049Z",
+  "commits_etag": "\"8f25f0d4701e00933342b5dc58c0e520f635c9dc0a6badc7e2fdcb84e9550686\"",
+  "releases_etag": "\"c591adf38019033de9403cb09b07a7bb2de94f1089619d6001468f3dbe891c0d\""
 }

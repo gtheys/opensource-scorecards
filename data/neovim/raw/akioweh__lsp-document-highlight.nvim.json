@@ -1,6 +1,6 @@
 {
   "slug": "akioweh/lsp-document-highlight.nvim",
-  "fetched_at": "2026-12-10T18:13:34.652560387Z",
+  "fetched_at": "2026-12-11T19:36:32.321830543Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Snappy \"cursor word\"/reference highlighting using modern mechanics for neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-21T08:17:45Z",
-    "commits_90d": 7,
+    "commits_90d": 6,
     "releases_365d": 2,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 3892
   },
   "slow_fetched_at": "2026-11-13T11:04:22.141382285Z",
-  "commits_etag": "\"1d19b9505fd8d6e82cb8d3f85cd5bb2d5b24c998ca76e90d0b706c15c3b4a0c0\"",
-  "releases_etag": "\"c127f470ced997b36d7b301db74c276e0a523e0398c2f9c4b6d2000d980c07f1\""
+  "commits_etag": "\"9aed25a20bc51dade75661ec613e372068c840e0fd9799ea211f9317ed96f119\"",
+  "releases_etag": "\"ed70c03c002e612a8cf81857481e993ed74455d46634b6278c842d304034a8e5\""
 }

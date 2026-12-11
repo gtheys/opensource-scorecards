@@ -1,6 +1,6 @@
 {
   "slug": "redpierrot/ballerina.nvim",
-  "fetched_at": "2026-11-03T11:49:52.457710368Z",
+  "fetched_at": "2026-12-11T20:26:21.456693817Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 15152
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:21.456693817Z",
+  "commits_etag": "\"fd71918a419c9fc0459fab7f700e70780af9550756ae77adf2e8434cd4c2b643\"",
+  "releases_etag": "\"195f9bc410edf85331d303808c5c67a468b1951b87c0204159a9e41888a26cb6\""
 }

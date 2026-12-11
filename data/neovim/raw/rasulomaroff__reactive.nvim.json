@@ -1,11 +1,11 @@
 {
   "slug": "rasulomaroff/reactive.nvim",
-  "fetched_at": "2026-11-03T11:48:48.734495552Z",
+  "fetched_at": "2026-12-11T20:25:02.581639179Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 249,
-    "forks": 3,
+    "forks": 4,
     "description": "Reactivity. Right in your neovim.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2025-12-30T23:04:35Z",
@@ -15,15 +15,18 @@
     "median_pr_close_days": 36.534178240740744,
     "open_issues": 8,
     "closed_issues_sampled": 17,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "Safenein",
-      "account_created_at": "2020-12-08T18:41:21Z",
-      "other_repos_star_sum": 3
+      "login": "rasulomaroff",
+      "account_created_at": "2021-03-05T07:58:34Z",
+      "other_repos_star_sum": 333
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 29014
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:02.581639179Z",
+  "commits_etag": "\"794bb537bb3f668db08ff145684f3a9bc24612b0e4442c3a238ee14b2a504460\"",
+  "releases_etag": "\"86966e2cfdf42f9aaf7c459fe74fde7cdcbbb82e067b46e4743507871071d33d\""
 }

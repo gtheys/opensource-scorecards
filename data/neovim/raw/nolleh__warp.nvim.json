@@ -1,6 +1,6 @@
 {
   "slug": "nolleh/warp.nvim",
-  "fetched_at": "2026-11-03T11:40:41.893873779Z",
+  "fetched_at": "2026-12-11T20:15:58.387277039Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,9 +8,9 @@
     "forks": 0,
     "description": "🚀 Hop to anywhere, not just words. Jump based on labels to file paths, URLs, and Markdown links from any buffer(including terminal buf)",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-16T11:59:12Z",
-    "commits_90d": 18,
-    "releases_365d": 15,
+    "last_commit_at": "2026-11-18T12:17:14Z",
+    "commits_90d": 14,
+    "releases_365d": 16,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.009930555555555555,
     "open_issues": 0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5730
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:58.387277039Z",
+  "commits_etag": "\"f42bdddacb070e4099a083b324b8ada5bcd46cc504d870013a79c0c5888a140a\"",
+  "releases_etag": "\"0888b3c8f88076c767d1eb9a385994258e5a498c34ebe6125ad699bf73e08d30\""
 }

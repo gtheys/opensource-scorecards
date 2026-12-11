@@ -1,6 +1,6 @@
 {
   "slug": "heilgar/nvim-http-client",
-  "fetched_at": "2026-12-10T18:33:37.596020189Z",
+  "fetched_at": "2026-12-11T19:56:09.611758187Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Easy to use HTTP client plugin for neovim.  Same syntax as IntelliJ HTTP client  ",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-18T16:33:28Z",
-    "commits_90d": 3,
+    "commits_90d": 2,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.00030092592592592595,
@@ -27,6 +27,6 @@
     "readme_len": 9870
   },
   "slow_fetched_at": "2026-11-13T11:27:30.666516096Z",
-  "commits_etag": "\"d9ec487f20f745c112e9ac88809f9d495821bff1e314998423c576f92abdd4fa\"",
-  "releases_etag": "\"957e25073fbcb0ee9af99de656a8d7c682bfe508699da03a7685651b952f5713\""
+  "commits_etag": "\"bc73a754e66cce1918cb6311952a14ec4cf18d6562150ee61c619fe51ca4b23f\"",
+  "releases_etag": "\"b3a083e516114bbe0063ad1a44ff9ee8707a8f61f2a30c1a41c8a1baa4d53d6c\""
 }

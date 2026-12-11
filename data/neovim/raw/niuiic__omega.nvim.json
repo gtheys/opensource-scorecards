@@ -1,10 +1,10 @@
 {
   "slug": "niuiic/omega.nvim",
-  "fetched_at": "2026-11-03T11:40:04.128857797Z",
+  "fetched_at": "2026-12-11T20:15:20.922892908Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "description": "Neovim lua utils",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2391
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:20.922892908Z",
+  "commits_etag": "\"328221955f8c767cd8e9ee66edde329919ce7898e944821c154de74c3f5d959c\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

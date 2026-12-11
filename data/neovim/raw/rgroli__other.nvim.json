@@ -1,10 +1,10 @@
 {
   "slug": "rgroli/other.nvim",
-  "fetched_at": "2026-11-03T11:50:10.185743070Z",
+  "fetched_at": "2026-12-11T20:26:40.692076897Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 490,
+    "stars": 492,
     "forks": 39,
     "description": "Open alternative files for the current buffer",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 20484
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:40.692076897Z",
+  "commits_etag": "\"e62341801bbaa79ae42508b69ffa0b9a291eda5e0ea1ca8611b266a0195082d0\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

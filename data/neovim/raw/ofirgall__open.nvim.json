@@ -1,15 +1,15 @@
 {
   "slug": "ofirgall/open.nvim",
-  "fetched_at": "2026-11-03T11:44:11.461168745Z",
+  "fetched_at": "2026-12-11T20:20:07.430262996Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 73,
+    "stars": 72,
     "forks": 1,
     "description": "Open the current word with custom openers, GitHub shorthands for example.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-09-07T12:18:32Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 35.30637731481481,
     "median_pr_close_days": 0.045162037037037035,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2181
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:20:07.430262996Z",
+  "commits_etag": "\"c759dba76cab05d9b806189213d185b7b78437b4052b16d8ca43d818431f5c1d\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

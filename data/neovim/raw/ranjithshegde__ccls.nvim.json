@@ -1,11 +1,11 @@
 {
   "slug": "ranjithshegde/ccls.nvim",
-  "fetched_at": "2026-11-03T11:48:45.083319530Z",
+  "fetched_at": "2026-12-11T20:25:00.029091726Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 78,
-    "forks": 4,
+    "forks": 3,
     "description": "Neovim plugin for ccls language server. Leverages off-spec extensions to  LSP client with AST browser",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-04-10T16:55:23Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 10462
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:00.029091726Z",
+  "commits_etag": "\"047b59a60d8136414ba2d610e58dd26f025a18293504d3e601f4d9f46f6ea6b5\"",
+  "releases_etag": "\"a2e5e5b219b1361098c0b1d3434aa725eee2d11b2c853e5fd48ae7f3ccbb0040\""
 }

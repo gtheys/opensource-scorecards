@@ -1,6 +1,6 @@
 {
   "slug": "olivgr/winbarbuf.nvim",
-  "fetched_at": "2026-11-03T11:44:59.362712394Z",
+  "fetched_at": "2026-12-11T20:21:05.036298182Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A buffer list displayed in the winbar.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-08T06:38:10Z",
-    "commits_90d": 22,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.008032407407407408,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1281
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:05.036298182Z",
+  "commits_etag": "\"dd9b117fd83a3c64d1f8abedb7e7c9c91e84326251e4bb02c9d117ccd1c75825\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

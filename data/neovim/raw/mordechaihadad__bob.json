@@ -1,6 +1,6 @@
 {
   "slug": "mordechaihadad/bob",
-  "fetched_at": "2026-12-10T18:50:20.981096725Z",
+  "fetched_at": "2026-12-11T20:11:11.299072188Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-12-06T12:20:19Z",
     "commits_90d": 31,
     "releases_365d": 4,
-    "median_issue_close_days": 67.18276620370371,
-    "median_pr_close_days": 1.6855671296296297,
+    "median_issue_close_days": 54.83614004629629,
+    "median_pr_close_days": 6.949780092592593,
     "open_issues": 9,
-    "closed_issues_sampled": 37,
+    "closed_issues_sampled": 38,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.9393939393939394,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 19001
   },
   "slow_fetched_at": "2026-11-15T11:23:33.718936245Z",
-  "commits_etag": "\"65aef9cef262e91581b75483755c03abc398961a39c45c4c00c7ca2ddfc1d189\"",
-  "releases_etag": "\"bb9c17f930285ce6af7ea73e6082d333e6cc03b9ac9579c502f523acd9ad8467\""
+  "commits_etag": "\"043a1b493aeccf39a800c4aaccb2ecddbcf04c9382f1cc324dba46f3df58bda0\"",
+  "releases_etag": "\"c3aa7dcd0a4df9780ab1c7240ca821a6590396dbda280d35417b97ce6301598d\""
 }

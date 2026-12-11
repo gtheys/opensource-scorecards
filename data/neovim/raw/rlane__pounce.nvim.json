@@ -1,10 +1,10 @@
 {
   "slug": "rlane/pounce.nvim",
-  "fetched_at": "2026-11-03T11:50:53.071638530Z",
+  "fetched_at": "2026-12-11T20:27:19.211967527Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 367,
+    "stars": 368,
     "forks": 18,
     "description": "Incremental fuzzy search motion plugin for Neovim",
     "license_spdx": "NOASSERTION",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4292
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:19.211967527Z",
+  "commits_etag": "\"2affb81524087164d3f2527d544e80832fc27743f67d53755021a21ae7c98c2c\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

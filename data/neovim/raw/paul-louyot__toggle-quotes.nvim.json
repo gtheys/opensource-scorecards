@@ -1,10 +1,10 @@
 {
   "slug": "paul-louyot/toggle-quotes.nvim",
-  "fetched_at": "2026-11-03T11:45:57.481494851Z",
+  "fetched_at": "2026-12-11T20:22:06.967405628Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 6,
     "forks": 0,
     "description": null,
     "license_spdx": "CC0-1.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 548
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:06.967405628Z",
+  "commits_etag": "\"650dcc1ed2cb7f561883fb98eb3fe3a4b2a74532dd911feda156d8563709eda9\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

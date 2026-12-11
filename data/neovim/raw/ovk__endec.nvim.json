@@ -1,6 +1,6 @@
 {
   "slug": "ovk/endec.nvim",
-  "fetched_at": "2026-11-03T11:45:27.304420319Z",
+  "fetched_at": "2026-12-11T20:21:31.946791741Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3557
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:31.946791741Z",
+  "commits_etag": "\"f47b67616e30fbb885d0575877cc1ec4dd0dfe83a64cd240b9a080ba30591a8e\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

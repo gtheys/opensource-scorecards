@@ -1,6 +1,6 @@
 {
   "slug": "nyngwang/neononame.lua",
-  "fetched_at": "2026-11-03T11:43:45.563974163Z",
+  "fetched_at": "2026-12-11T20:19:41.856249920Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3449
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:41.856249920Z",
+  "commits_etag": "\"338356e63a99002982a748a58b7425a8e63ec017afe8cdbe8cbe6b5aed5cbd6a\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

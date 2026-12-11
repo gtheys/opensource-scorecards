@@ -1,10 +1,10 @@
 {
   "slug": "quarto-dev/quarto-nvim",
-  "fetched_at": "2026-11-03T11:47:46.859205538Z",
+  "fetched_at": "2026-12-11T20:24:00.360036376Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 532,
+    "stars": 536,
     "forks": 21,
     "description": "Quarto mode for Neovim",
     "license_spdx": "NOASSERTION",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8174
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:00.360036376Z",
+  "commits_etag": "\"7d9ca24b9b13e44a92e21ba5f349da427d8ffc790ec6c1869a47b1b4c9070fc1\"",
+  "releases_etag": "\"f83e2702a912322b769dfaab54f0de87cd86de60774311f157624657626849a3\""
 }

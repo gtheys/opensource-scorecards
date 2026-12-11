@@ -1,6 +1,6 @@
 {
   "slug": "romainl/apprentice",
-  "fetched_at": "2026-11-03T11:51:31.958678889Z",
+  "fetched_at": "2026-12-11T20:28:02.585072106Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 12509
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:02.585072106Z",
+  "commits_etag": "\"019c1a9b5c7d87b4af64f058d92a9403dde3df5be8008ddd318f64ef468701ab\"",
+  "releases_etag": "\"2c808c0700a0b563c4c518cc2508a0be9d18b8710eb56eb731d45fe0b586bab8\""
 }

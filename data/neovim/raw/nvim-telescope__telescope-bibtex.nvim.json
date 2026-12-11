@@ -1,6 +1,6 @@
 {
   "slug": "nvim-telescope/telescope-bibtex.nvim",
-  "fetched_at": "2026-11-03T11:42:38.001857871Z",
+  "fetched_at": "2026-12-11T20:18:08.456742561Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 8708
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:18:08.456742561Z",
+  "commits_etag": "\"6b367e19afcc656242bae08bd4acdf308a1e42fd21a7370d513ed62b324c3598\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

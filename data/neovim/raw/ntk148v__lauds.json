@@ -1,6 +1,6 @@
 {
   "slug": "ntk148v/lauds",
-  "fetched_at": "2026-11-03T11:41:17.197782785Z",
+  "fetched_at": "2026-12-11T20:16:25.339418799Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11487
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:25.339418799Z",
+  "commits_etag": "\"586192d221adb5b5a5c1961e9a4c4141a718e6f68d58beb52b8d2c933fa01f6a\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

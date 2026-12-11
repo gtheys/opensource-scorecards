@@ -1,15 +1,15 @@
 {
   "slug": "olical/nfnl",
-  "fetched_at": "2026-11-03T11:44:42.449471059Z",
+  "fetched_at": "2026-12-11T20:20:41.498690692Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 368,
-    "forks": 13,
+    "stars": 369,
+    "forks": 14,
     "description": "Enhance your Neovim with Fennel",
     "license_spdx": "Unlicense",
     "last_commit_at": "2026-10-09T09:37:22Z",
-    "commits_90d": 8,
+    "commits_90d": 4,
     "releases_365d": 1,
     "median_issue_close_days": 9.088032407407407,
     "median_pr_close_days": 0.5482233796296296,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 24745
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:20:41.498690692Z",
+  "commits_etag": "\"f038ad7af50df4fc6fcef641ab2b02a794cc6f2d93ff8ff092082f2fc839c689\"",
+  "releases_etag": "\"b893c65afe44088b04bb323dc865a6b23d166152700d107f10e40200ecb3817c\""
 }

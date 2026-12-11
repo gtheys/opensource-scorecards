@@ -1,10 +1,10 @@
 {
   "slug": "niuiic/part-edit.nvim",
-  "fetched_at": "2026-11-03T11:40:07.656220889Z",
+  "fetched_at": "2026-12-11T20:15:23.064603386Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 15,
+    "stars": 14,
     "forks": 0,
     "description": "Edit a part of a file individually",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1786
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:23.064603386Z",
+  "commits_etag": "\"218a9ca996759c25c1687701c1cab040e87dfaa58ac66db2ac19b25d9baaa0e2\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

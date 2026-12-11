@@ -1,6 +1,6 @@
 {
   "slug": "kkew3/jieba.vim",
-  "fetched_at": "2026-12-10T18:41:34.660737521Z",
+  "fetched_at": "2026-12-11T20:03:04.500500698Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 6,
     "description": "基于 jieba 的 Vim/Nvim 按词跳转插件",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-10T09:45:13Z",
-    "commits_90d": 134,
+    "last_commit_at": "2026-12-11T10:42:43Z",
+    "commits_90d": 129,
     "releases_365d": 8,
     "median_issue_close_days": 7.35699074074074,
     "median_pr_close_days": 0.09413194444444445,
     "open_issues": 2,
     "closed_issues_sampled": 10,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.986013986013986,
+    "top_author_commit_share": 0.9860627177700348,
     "top_author": {
       "login": "kkew3",
       "account_created_at": "2015-07-09T23:26:44Z",
@@ -27,6 +27,6 @@
     "readme_len": 10946
   },
   "slow_fetched_at": "2026-11-14T10:49:55.638063122Z",
-  "commits_etag": "\"668a5a28677bd732ea7af9bc5d27af21eba7ecf37d063dc70622db81fef4243c\"",
-  "releases_etag": "\"b58ccbd521b3db523cad868929502758cd2b53d15b73d6dd612731dae161adc8\""
+  "commits_etag": "\"2f7555845350e65b7cebda9fc8cddcd3a12b8a0ddc9e31311256d217b267b775\"",
+  "releases_etag": "\"54bd828c6c0f074acd886549412ba10f933ab5596ab828b9a4f7c96d61e59c72\""
 }

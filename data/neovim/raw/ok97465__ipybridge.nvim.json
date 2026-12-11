@@ -1,22 +1,22 @@
 {
   "slug": "ok97465/ipybridge.nvim",
-  "fetched_at": "2026-11-03T11:44:20.699774368Z",
+  "fetched_at": "2026-12-11T20:20:15.741271145Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 14,
-    "forks": 0,
+    "stars": 15,
+    "forks": 1,
     "description": "Neovim plugin that launches a Jupyter/IPython console in a split to run files, lines, and Spyder‑IDE‑style runcells, with a ZMQ‑powered variable explorer and data viewer.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-03-20T06:07:34Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-06T01:41:45Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 5.862349537037037,
-    "median_pr_close_days": 0.0010763888888888889,
+    "median_pr_close_days": 0.0015393518518518519,
     "open_issues": 4,
     "closed_issues_sampled": 11,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9705882352941176,
     "top_author": {
       "login": "ok97465",
       "account_created_at": "2016-10-21T01:22:18Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 19329
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:20:15.741271145Z",
+  "commits_etag": "\"700a164a3a98d3777b905981e90279dc9d59dde6e481c4cf31c1f0933b9e1970\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

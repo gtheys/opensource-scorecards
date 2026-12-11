@@ -1,22 +1,22 @@
 {
   "slug": "goolord/alpha-nvim",
-  "fetched_at": "2026-12-10T18:32:22.794326581Z",
+  "fetched_at": "2026-12-11T19:55:01.718580459Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2425,
+    "stars": 2426,
     "forks": 133,
     "description": "a lua powered greeter like vim-startify / dashboard-nvim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-03T16:11:33Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-12-10T20:43:52Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 12.14550925925926,
-    "median_pr_close_days": 12.82986111111111,
-    "open_issues": 35,
+    "median_pr_close_days": 10.170127314814815,
+    "open_issues": 34,
     "closed_issues_sampled": 29,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.9166666666666666,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.88,
     "top_author": {
       "login": "goolord",
       "account_created_at": "2017-01-04T02:55:06Z",
@@ -27,6 +27,6 @@
     "readme_len": 4410
   },
   "slow_fetched_at": "2026-11-13T11:26:09.639492051Z",
-  "commits_etag": "\"fa70e23b1e77769ff203c534f4bbe1efe0dbba0e39cd99e50bd04776ed113b7e\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"cf2d19c42956502e9254a420f1aaf744b1940326fb63dc4263081dcbc1fba4fa\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

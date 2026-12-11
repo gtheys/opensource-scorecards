@@ -1,6 +1,6 @@
 {
   "slug": "rktjmp/highlight-current-n.nvim",
-  "fetched_at": "2026-11-03T11:50:37.063815007Z",
+  "fetched_at": "2026-12-11T20:27:00.194718704Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6395
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:00.194718704Z",
+  "commits_etag": "\"943fda73116558c5d35539d817249fdc4a488d16510d7502adea7e254a5f52ab\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

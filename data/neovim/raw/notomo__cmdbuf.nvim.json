@@ -1,14 +1,14 @@
 {
   "slug": "notomo/cmdbuf.nvim",
-  "fetched_at": "2026-11-03T11:41:00.171142818Z",
+  "fetched_at": "2026-12-11T20:16:15.558042159Z",
   "status": "ok",
   "data": {
-    "archived": false,
-    "stars": 143,
+    "archived": true,
+    "stars": 142,
     "forks": 6,
     "description": "Alternative command-line window plugin for neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-17T11:54:25Z",
+    "last_commit_at": "2026-11-19T11:41:33Z",
     "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 0.3811111111111111,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 2141
-  }
+    "readme_len": 2356
+  },
+  "slow_fetched_at": "2026-12-11T20:16:15.558042159Z",
+  "commits_etag": "\"306f628ad4024e626405cb51535d7291e015c088437427d7bb5cf89ebadc19ed\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

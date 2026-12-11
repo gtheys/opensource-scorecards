@@ -1,10 +1,10 @@
 {
   "slug": "potamides/pantran.nvim",
-  "fetched_at": "2026-11-03T11:47:12.678245375Z",
+  "fetched_at": "2026-12-11T20:23:20.577269547Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 332,
+    "stars": 331,
     "forks": 11,
     "description": "Use your favorite machine translation engines without having to leave your favorite editor.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7023
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:20.577269547Z",
+  "commits_etag": "\"79a69306d3fa6156b83d22d721f3ed946016de7d7b560b0898c13f61f203eb10\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

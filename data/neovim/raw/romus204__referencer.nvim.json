@@ -1,6 +1,6 @@
 {
   "slug": "romus204/referencer.nvim",
-  "fetched_at": "2026-11-03T11:51:43.237736424Z",
+  "fetched_at": "2026-12-11T20:28:14.933033353Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 5,
     "description": "Lightweight, asynchronous Neovim plugin that uses the LSP to show references to functions, methods, types and other",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-11-19T06:23:05Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 2,
+    "releases_365d": 0,
     "median_issue_close_days": 9.394178240740741,
     "median_pr_close_days": 2.7509953703703705,
     "open_issues": 2,
     "closed_issues_sampled": 2,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "ParadiseOfMagic",
-      "account_created_at": "2023-12-17T09:51:08Z",
-      "other_repos_star_sum": 3
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3288
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:14.933033353Z",
+  "commits_etag": "\"0bb398f12489c33021e826c073cae288e2fce5008f6d05fd934c9ed6d6ef0fac\"",
+  "releases_etag": "\"518441a7d17ca3ea35ef767cf61bc8a34e549ed96159891833484a9db449729d\""
 }

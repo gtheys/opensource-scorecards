@@ -1,10 +1,10 @@
 {
   "slug": "prochri/telescope-all-recent.nvim",
-  "fetched_at": "2026-11-03T11:47:20.845580922Z",
+  "fetched_at": "2026-12-11T20:23:28.776461138Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 149,
+    "stars": 150,
     "forks": 6,
     "description": "(F)recency sorting for all Telescope pickers.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6759
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:28.776461138Z",
+  "commits_etag": "\"855bd250a05fc61d1c6e556eb8af8f16a25a43c169e5e348ab284edc199e9b89\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

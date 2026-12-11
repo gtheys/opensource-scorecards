@@ -1,6 +1,6 @@
 {
   "slug": "kevinhwang91/nvim-bqf",
-  "fetched_at": "2026-12-10T18:40:47.599587406Z",
+  "fetched_at": "2026-12-11T20:02:16.583895753Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 42,
     "description": "Better quickfix window in Neovim, polish old quickfix window.",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-12-06T14:33:14Z",
-    "commits_90d": 6,
+    "last_commit_at": "2026-12-11T03:36:47Z",
+    "commits_90d": 8,
     "releases_365d": 0,
-    "median_issue_close_days": 0.5204976851851851,
-    "median_pr_close_days": 1.7579976851851853,
+    "median_issue_close_days": 0.5153009259259259,
+    "median_pr_close_days": 1.6667881944444445,
     "open_issues": 21,
-    "closed_issues_sampled": 33,
+    "closed_issues_sampled": 34,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.7777777777777778,
+    "top_author_commit_share": 0.8181818181818182,
     "top_author": {
       "login": "kevinhwang91",
       "account_created_at": "2016-03-01T05:43:31Z",
@@ -27,6 +27,6 @@
     "readme_len": 25029
   },
   "slow_fetched_at": "2026-11-14T10:49:04.162154556Z",
-  "commits_etag": "\"8b9f7a67e7523709f7991a47c220c2c7bad1b743dee68fc72e8bec2a5fd06b6a\"",
-  "releases_etag": "\"f58c24c9f8e1f788246c275c3092e35c044b87aa8f05dde0e3926676c8cddddd\""
+  "commits_etag": "\"f335f483cbd67a588f02daecc017d91d9459e073c5c5336414e6eaf7fc836f17\"",
+  "releases_etag": "\"0ca39c0b0fb373637df887a18646dd5ada528962d894d0e0e6bb931efaa7c159\""
 }

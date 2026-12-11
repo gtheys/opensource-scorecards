@@ -1,15 +1,15 @@
 {
   "slug": "retran/meow.yarn.nvim",
-  "fetched_at": "2026-11-03T11:50:02.904345818Z",
+  "fetched_at": "2026-12-11T20:26:34.716657792Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 83,
-    "forks": 3,
+    "stars": 85,
+    "forks": 4,
     "description": "A purr-fectly simple way to visualize LSP hierarchies in Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-12T20:01:08Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 4,
     "median_issue_close_days": 122.73857638888889,
     "median_pr_close_days": 0.00019675925925925926,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 13265
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:34.716657792Z",
+  "commits_etag": "\"e83fdc23f7fe4e88d1e55b8f2d2eba6b2c0ef65c22455acc6a550b66f63b77a6\"",
+  "releases_etag": "\"d27f6b9aba5b128a85a8122f796098926066a5121fc4a0dc35d3f64430439f5b\""
 }

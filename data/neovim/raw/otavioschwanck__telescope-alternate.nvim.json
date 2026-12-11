@@ -1,10 +1,10 @@
 {
   "slug": "otavioschwanck/telescope-alternate.nvim",
-  "fetched_at": "2026-11-03T11:45:21.897348833Z",
+  "fetched_at": "2026-12-11T20:21:27.124768254Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 107,
+    "stars": 106,
     "forks": 14,
     "description": "Alternate between common files using pre-defined regexp.  Just map the patterns and starting navigating between files that are related.",
     "license_spdx": "NOASSERTION",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 8563
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:27.124768254Z",
+  "commits_etag": "\"233c2953e9fd76340936382d42bd03940ffdb25d963013e2df9d4d55bc228d3c\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

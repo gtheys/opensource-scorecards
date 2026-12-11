@@ -1,10 +1,10 @@
 {
   "slug": "rafamadriz/neon",
-  "fetched_at": "2026-11-03T11:48:24.624020852Z",
+  "fetched_at": "2026-12-11T20:24:37.518038895Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 209,
+    "stars": 208,
     "forks": 14,
     "description": "Customizable coloscheme with dark and light options, vivid colors and easy on the eye.",
     "license_spdx": "GPL-3.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6025
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:37.518038895Z",
+  "commits_etag": "\"50a1f9a23db4b7c7a228427e282fb47264fa38189465c07ada57e17cfe29807d\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

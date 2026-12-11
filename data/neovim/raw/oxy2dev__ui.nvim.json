@@ -1,16 +1,16 @@
 {
   "slug": "oxy2dev/ui.nvim",
-  "fetched_at": "2026-11-03T11:45:54.331132322Z",
+  "fetched_at": "2026-12-11T20:22:03.231958932Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 161,
+    "stars": 162,
     "forks": 4,
     "description": "A blueprint/template/guide to customize Neovim's UI using Lua.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-09T12:49:10Z",
     "commits_90d": 18,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 0.09088541666666666,
     "median_pr_close_days": 0.7701157407407407,
     "open_issues": 3,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 10883
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:03.231958932Z",
+  "commits_etag": "\"23e428ba7e8bf9ae09cc9572bf9f7e06637291433f529f74b4cb6a8366001d8f\"",
+  "releases_etag": "\"810aa4106d49fc6b3c564a4246d02a671cf3a78cb6a464df44a1202a2600380c\""
 }

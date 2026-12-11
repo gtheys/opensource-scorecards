@@ -1,10 +1,10 @@
 {
   "slug": "nvimdev/indentmini.nvim",
-  "fetched_at": "2026-11-03T11:43:17.588464396Z",
+  "fetched_at": "2026-12-11T20:19:05.705715111Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 280,
+    "stars": 279,
     "forks": 16,
     "description": "A minimal and blazing fast indentline plugin",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 2756
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:05.705715111Z",
+  "commits_etag": "\"210ab5be0fd4b3a555a19a71b693912a5d8a4766574db7ff49ba49d3b4691275\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

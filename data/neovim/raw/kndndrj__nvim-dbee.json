@@ -1,11 +1,11 @@
 {
   "slug": "kndndrj/nvim-dbee",
-  "fetched_at": "2026-12-10T18:41:49.183751933Z",
+  "fetched_at": "2026-12-11T20:03:17.503733333Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1326,
-    "forks": 104,
+    "forks": 105,
     "description": "Interactive database client for neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 91.74189814814815,
     "median_pr_close_days": 10.441689814814815,
-    "open_issues": 79,
+    "open_issues": 80,
     "closed_issues_sampled": 15,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 14614
   },
   "slow_fetched_at": "2026-11-14T10:50:08.484713152Z",
-  "commits_etag": "\"2665ece59d6fb256255c41199723ad8e44489ff86927da85c1f984d794e08794\"",
-  "releases_etag": "\"155ac030a3d8cc1b0476048f747b12d05f16e749b00d2247f1d66dcc294f099d\""
+  "commits_etag": "\"f0b293de19ebc10d7ec4b08af9a83f1d7c1e3ae8ffb2a52173542f36b2cb8731\"",
+  "releases_etag": "\"ce44de99a08193c77d44a2c68acd3f6718bf01c758dae06e4062dac010401a74\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "nickgerace/gfold",
-  "fetched_at": "2026-11-29T12:29:22.798392389Z",
+  "fetched_at": "2026-12-11T20:14:47.602774614Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 405,
-    "forks": 24,
+    "stars": 404,
+    "forks": 23,
     "description": "CLI tool to help keep track of your Git repositories, written in Rust",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-10-30T17:33:14Z",
-    "commits_90d": 13,
+    "commits_90d": 10,
     "releases_365d": 3,
     "median_issue_close_days": 135.62255787037037,
-    "median_pr_close_days": 0.034722222222222224,
+    "median_pr_close_days": 0.023391203703703702,
     "open_issues": 8,
     "closed_issues_sampled": 13,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9655172413793104,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "nickgerace",
       "account_created_at": "2018-05-16T01:21:07Z",
@@ -27,6 +27,6 @@
     "readme_len": 9165
   },
   "slow_fetched_at": "2026-11-17T12:31:36.024058901Z",
-  "commits_etag": "\"c47542074994c47c619d6684457cacb0fb3c755c9d3892fe037bec77b878d001\"",
-  "releases_etag": "\"ba9f590f30f3ecd224f7765f07ab4538e491692b041f6e1f7bbca66f8ebe047f\""
+  "commits_etag": "\"91ef670814304b126ed5fff97a9def59f2c83fa1fa27bcc3efc702231ba9efb2\"",
+  "releases_etag": "\"60278b9fe39caf3ef196c4c49f3348fbfa94e3d708104c66f0363a4b0d9ba775\""
 }

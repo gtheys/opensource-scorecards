@@ -1,11 +1,11 @@
 {
   "slug": "projekt0n/github-nvim-theme",
-  "fetched_at": "2026-11-03T11:47:24.051760869Z",
+  "fetched_at": "2026-12-11T20:23:31.200643361Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2476,
-    "forks": 113,
+    "stars": 2477,
+    "forks": 114,
     "description": "GitHub's Neovim themes ",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 24928
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:31.200643361Z",
+  "commits_etag": "\"3aaafabd63a70eabb915db825af74a84dc9e2749569d15c5e55cf008deda56b6\"",
+  "releases_etag": "\"0731813a093d26949ef13164d2fca6ca05e6fde4524a1346ad570aa8316ff511\""
 }

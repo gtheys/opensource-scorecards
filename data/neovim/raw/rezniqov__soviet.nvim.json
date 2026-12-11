@@ -1,15 +1,15 @@
 {
   "slug": "rezniqov/soviet.nvim",
-  "fetched_at": "2026-11-03T11:50:07.467770103Z",
+  "fetched_at": "2026-12-11T20:26:38.548610474Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 36,
+    "stars": 39,
     "forks": 1,
     "description": "Light and dark Neovim colorschemes inspired by USSR",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-17T10:22:55Z",
-    "commits_90d": 17,
+    "commits_90d": 1,
     "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 12972
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:26:38.548610474Z",
+  "commits_etag": "\"b9fff3d6ea7be5d08246d7afb276d8aaafb2b2a77d97a854afccf8096021a29e\"",
+  "releases_etag": "\"2b6a9f9e89d9e2daf58be499acc49efac365a7e541a78bba66572be198ea360e\""
 }

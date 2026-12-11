@@ -1,6 +1,6 @@
 {
   "slug": "rktjmp/paperplanes.nvim",
-  "fetched_at": "2026-11-03T11:50:47.333791640Z",
+  "fetched_at": "2026-12-11T20:27:13.266454389Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6127
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:13.266454389Z",
+  "commits_etag": "\"502f738d125416a3180d336734e69cb8722293bf84fdadda7b0f77c21509a028\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

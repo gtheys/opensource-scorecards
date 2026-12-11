@@ -1,15 +1,15 @@
 {
   "slug": "paulburgess1357/nvim-mcp",
-  "fetched_at": "2026-11-03T11:45:59.594964278Z",
+  "fetched_at": "2026-12-11T20:22:09.234074511Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 67,
-    "forks": 6,
+    "stars": 70,
+    "forks": 5,
     "description": "MCP server that connects AI agents to your running Neovim instance via msgpack-RPC — no plugins required.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-02T00:26:46Z",
-    "commits_90d": 8,
+    "commits_90d": 2,
     "releases_365d": 6,
     "median_issue_close_days": 0.8943402777777778,
     "median_pr_close_days": 0.1524074074074074,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 5713
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:09.234074511Z",
+  "commits_etag": "\"17157be81597213cd8c4183225d812d0cd322e25ae651058cea909bd9674eae1\"",
+  "releases_etag": "\"8f4f8d8cdd16bf4c8552b5653fd7e9b2bb9bf660c2a606154c05b6dfa550a743\""
 }

@@ -1,19 +1,19 @@
 {
   "slug": "okuuva/auto-save.nvim",
-  "fetched_at": "2026-11-03T11:44:26.525175737Z",
+  "fetched_at": "2026-12-11T20:20:21.015743853Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 333,
+    "stars": 335,
     "forks": 18,
     "description": "🧶 Automatically save your changes in NeoVim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-10-27T20:43:22Z",
-    "commits_90d": 3,
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 4.930127314814815,
     "median_pr_close_days": 10.978923611111112,
-    "open_issues": 2,
+    "open_issues": 3,
     "closed_issues_sampled": 29,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.6,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 11133
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:20:21.015743853Z",
+  "commits_etag": "\"760d0c582828fb3125fdafa11e452aea6e9514bcffd45400f2bad54c8749ba44\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "norcalli/nvim-terminal.lua",
-  "fetched_at": "2026-11-03T11:40:49.244560186Z",
+  "fetched_at": "2026-12-11T20:16:03.149847664Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 295,
+    "stars": 297,
     "forks": 11,
     "description": "A high performance filetype mode for Neovim which leverages conceal and highlights your buffer with the correct color codes.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1665
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:03.149847664Z",
+  "commits_etag": "\"9a89b3d885cba2712aafd2b306f59e4ecf624e49c6f34e964349dec90ef7292b\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

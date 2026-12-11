@@ -1,10 +1,10 @@
 {
   "slug": "ojroques/nvim-lspfuzzy",
-  "fetched_at": "2026-11-03T11:44:16.989049453Z",
+  "fetched_at": "2026-12-11T20:20:12.854680954Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 356,
+    "stars": 355,
     "forks": 15,
     "description": "A Neovim plugin to make the LSP client use FZF",
     "license_spdx": "BSD-2-Clause",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4569
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:20:12.854680954Z",
+  "commits_etag": "\"bdcab9bfd3032a405acc9ea3df38bcab716d9543ee6ab2235864d7f4a73c3516\"",
+  "releases_etag": "\"a9c54c5b4c7df339200f41827ac9bfd708a6d7f616a654fe1620e7e22ec23626\""
 }

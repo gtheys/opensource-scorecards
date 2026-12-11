@@ -1,10 +1,10 @@
 {
   "slug": "ray-x/sad.nvim",
-  "fetched_at": "2026-11-03T11:49:23.408683253Z",
+  "fetched_at": "2026-12-11T20:25:47.850652218Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 208,
+    "stars": 209,
     "forks": 0,
     "description": "Space Age seD in Neovim. A project-wide find and replace plugin for Neovim.",
     "license_spdx": "GPL-3.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3131
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:47.850652218Z",
+  "commits_etag": "\"104b8b92a4afab6ee037e2828a91f650456b67d0358912a706c3635393c1dd89\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

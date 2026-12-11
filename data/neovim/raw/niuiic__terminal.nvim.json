@@ -1,10 +1,10 @@
 {
   "slug": "niuiic/terminal.nvim",
-  "fetched_at": "2026-11-03T11:40:18.812215724Z",
+  "fetched_at": "2026-12-11T20:15:35.058051065Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 21,
+    "stars": 20,
     "forks": 0,
     "description": "Simple and highly configurable terminal plugin for neovim.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4861
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:35.058051065Z",
+  "commits_etag": "\"c90697bf63883d48f0ef4060b4485b148dce3d54e4f4cf9e1ba442a556d43971\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

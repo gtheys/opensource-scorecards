@@ -1,6 +1,6 @@
 {
   "slug": "quolpr/quicktest.nvim",
-  "fetched_at": "2026-11-03T11:47:55.462290508Z",
+  "fetched_at": "2026-12-11T20:24:06.869836941Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 4,
     "closed_issues_sampled": 17,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "quolpr",
       "account_created_at": "2014-06-22T20:19:01Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 15569
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:06.869836941Z",
+  "commits_etag": "\"cc5c3260773c68c5af73138d798a4331c2b8edf420a012b76c230a4e1cc21e3e\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

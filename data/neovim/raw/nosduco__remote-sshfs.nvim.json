@@ -1,6 +1,6 @@
 {
   "slug": "nosduco/remote-sshfs.nvim",
-  "fetched_at": "2026-11-03T11:40:57.165351502Z",
+  "fetched_at": "2026-12-11T20:16:12.812567145Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13370
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:16:12.812567145Z",
+  "commits_etag": "\"867fdf8229960310f259a81026cd8477089bd5594c1e5f1e556ebf2130cbb898\"",
+  "releases_etag": "\"f962dc4af5d7161f4e49ce5b74710c77d90a6b0e26e80c14746f0c24c82cf23a\""
 }

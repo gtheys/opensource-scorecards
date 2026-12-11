@@ -1,6 +1,6 @@
 {
   "slug": "rogue-87/inlyne.nvim",
-  "fetched_at": "2026-11-03T11:51:25.455573594Z",
+  "fetched_at": "2026-12-11T20:27:56.073527285Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Wrapper for inlyne markdown viewer",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-07T07:29:43Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1467
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:56.073527285Z",
+  "commits_etag": "\"3aed1bfb5792172dfd1d10a19d5bf168ee237c5a87ad816f20e208d0606a4695\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

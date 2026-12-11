@@ -1,15 +1,15 @@
 {
   "slug": "olimorris/persisted.nvim",
-  "fetched_at": "2026-11-03T11:44:56.512102321Z",
+  "fetched_at": "2026-12-11T20:21:00.859184496Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 544,
-    "forks": 33,
+    "stars": 542,
+    "forks": 34,
     "description": "💾 Simple session management for Neovim with git branching, autoloading and Telescope support",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-15T16:14:47Z",
-    "commits_90d": 7,
+    "commits_90d": 1,
     "releases_365d": 3,
     "median_issue_close_days": 0.06565972222222222,
     "median_pr_close_days": 0.07074074074074074,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 18288
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:00.859184496Z",
+  "commits_etag": "\"d4a990d10dc5efac50517c90b78140e760961f4b16f92268c4493d5988d2e7cd\"",
+  "releases_etag": "\"7103a95f239d2eaa6da14fd955dd7f4c08f488f0b1d6920b480487dd9519fffd\""
 }

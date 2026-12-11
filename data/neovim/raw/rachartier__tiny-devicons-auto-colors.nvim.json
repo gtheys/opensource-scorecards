@@ -1,10 +1,10 @@
 {
   "slug": "rachartier/tiny-devicons-auto-colors.nvim",
-  "fetched_at": "2026-11-03T11:48:07.940826348Z",
+  "fetched_at": "2026-12-11T20:24:16.307500979Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 135,
+    "stars": 134,
     "forks": 1,
     "description": "A Neovim plugin that automatically assigns colors to devicons based on their nearest color in a predefined color palette.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4436
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:24:16.307500979Z",
+  "commits_etag": "\"d394a1930681e48adf6e56047dc64ff55e0d1293c6fd5d098b08bcda3ce6a45d\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

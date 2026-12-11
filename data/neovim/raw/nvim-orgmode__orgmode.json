@@ -1,22 +1,22 @@
 {
   "slug": "nvim-orgmode/orgmode",
-  "fetched_at": "2026-11-03T11:42:27.137014801Z",
+  "fetched_at": "2026-12-11T20:17:49.810267910Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3931,
-    "forks": 193,
-    "description": "Orgmode clone written in Lua for Neovim 0.12.0+.",
+    "stars": 3955,
+    "forks": 195,
+    "description": "Org mode clone written in Lua for Neovim 0.12.0+.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-31T14:45:52Z",
-    "commits_90d": 40,
-    "releases_365d": 4,
-    "median_issue_close_days": 37.67528356481481,
-    "median_pr_close_days": 1.5317766203703704,
-    "open_issues": 148,
+    "last_commit_at": "2026-11-28T00:17:55Z",
+    "commits_90d": 49,
+    "releases_365d": 3,
+    "median_issue_close_days": 92.61351273148148,
+    "median_pr_close_days": 1.279519675925926,
+    "open_issues": 146,
     "closed_issues_sampled": 6,
-    "contributors_12mo": 23,
-    "top_author_commit_share": 0.42105263157894735,
+    "contributors_12mo": 24,
+    "top_author_commit_share": 0.33613445378151263,
     "top_author": {
       "login": "kristijanhusak",
       "account_created_at": "2012-05-27T13:54:45Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7083
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:17:49.810267910Z",
+  "commits_etag": "\"452d9d8a4a958d0a2d1f572593005aec2796081a16b93c8c1b913eb143207a7f\"",
+  "releases_etag": "\"0b0fcaf9d55b7ec81f78d481981f95285052b5acc785cac763a1c9b389026f25\""
 }

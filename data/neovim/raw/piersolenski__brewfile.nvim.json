@@ -1,10 +1,10 @@
 {
   "slug": "piersolenski/brewfile.nvim",
-  "fetched_at": "2026-11-03T11:46:43.827027782Z",
+  "fetched_at": "2026-12-11T20:22:52.184151940Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 20,
+    "stars": 21,
     "forks": 0,
     "description": "Manage your Homebrew Brewfile directly from Neovim",
     "license_spdx": "Apache-2.0",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3919
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:52.184151940Z",
+  "commits_etag": "\"291fd560b74b9336459d9b0d0412d9afc1659ef0fe57eefa91e4b6b3e49314bc\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

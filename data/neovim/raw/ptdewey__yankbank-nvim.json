@@ -1,18 +1,18 @@
 {
   "slug": "ptdewey/yankbank-nvim",
-  "fetched_at": "2026-11-03T11:47:34.139441179Z",
+  "fetched_at": "2026-12-11T20:23:44.223161160Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 125,
-    "forks": 9,
+    "stars": 124,
+    "forks": 8,
     "description": "Neovim plugin improving access to clipboard history",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-02T17:39:49Z",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "releases_365d": 3,
     "median_issue_close_days": 0.5113425925925926,
-    "median_pr_close_days": 0.5462673611111111,
+    "median_pr_close_days": 0.20556712962962964,
     "open_issues": 0,
     "closed_issues_sampled": 11,
     "contributors_12mo": 3,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9091
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:44.223161160Z",
+  "commits_etag": "\"4cfe073c1e334138b8c7f44b9ea09321634c0cfc1af7143b35dfffa6fdd93e8c\"",
+  "releases_etag": "\"5190086fa0e6a3944f5d04e241122a674a08de136199aed15d873a183ac6bead\""
 }

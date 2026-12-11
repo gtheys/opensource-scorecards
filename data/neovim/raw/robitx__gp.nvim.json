@@ -1,6 +1,6 @@
 {
   "slug": "robitx/gp.nvim",
-  "fetched_at": "2026-11-03T11:51:11.135355829Z",
+  "fetched_at": "2026-12-11T20:27:41.924356584Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,15 +11,18 @@
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 15.090642361111112,
-    "median_pr_close_days": 45.13511574074074,
-    "open_issues": 72,
-    "closed_issues_sampled": 22,
+    "median_issue_close_days": 18.7915625,
+    "median_pr_close_days": 66.86884259259259,
+    "open_issues": 71,
+    "closed_issues_sampled": 21,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 39935
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:27:41.924356584Z",
+  "commits_etag": "\"b9d07bb897b5ea14844d8c7435c3e5add8c6a575b9ec6d6a0d15f79ecda4c61b\"",
+  "releases_etag": "\"b3758d88d0fdcd14417dda7e3497b405ce6b34e19cc58f537348e1f15f504cb8\""
 }

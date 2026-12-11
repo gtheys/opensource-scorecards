@@ -1,6 +1,6 @@
 {
   "slug": "ravsii/timers.nvim",
-  "fetched_at": "2026-11-03T11:48:56.947020629Z",
+  "fetched_at": "2026-12-11T20:25:11.320344436Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 16628
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:11.320344436Z",
+  "commits_etag": "\"a6bf2da5f88754f7e936e6c81c7def8ea7097a1eb5a7b87116aaba50a2a3d9b6\"",
+  "releases_etag": "\"d29c99a63daa521bd065a08c7316b9fe29575df9e4592b7d80d4f49ea6fdf495\""
 }

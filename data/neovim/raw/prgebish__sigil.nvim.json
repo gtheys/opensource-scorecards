@@ -1,6 +1,6 @@
 {
   "slug": "prgebish/sigil.nvim",
-  "fetched_at": "2026-11-03T11:47:14.804952991Z",
+  "fetched_at": "2026-12-11T20:23:23.554395624Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 5873
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:23.554395624Z",
+  "commits_etag": "\"31de3d051a21ed3a28bd60a8493133d5e870fc115457a37f7540c8a8d6bf44e7\"",
+  "releases_etag": "\"2361c476637a25adae64406ff9793530d30c13c4a923aa8867aadbac63092a9b\""
 }

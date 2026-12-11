@@ -1,22 +1,22 @@
 {
   "slug": "romus204/tree-sitter-manager.nvim",
-  "fetched_at": "2026-11-03T11:51:46.073571255Z",
+  "fetched_at": "2026-12-11T20:28:17.407047285Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 882,
-    "forks": 45,
+    "stars": 881,
+    "forks": 43,
     "description": "A lightweight Tree-sitter parser manager for Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-21T13:56:59Z",
-    "commits_90d": 6,
+    "last_commit_at": "2026-11-26T02:37:10Z",
+    "commits_90d": 5,
     "releases_365d": 2,
-    "median_issue_close_days": 55.439797453703704,
-    "median_pr_close_days": 0.6704166666666667,
-    "open_issues": 16,
-    "closed_issues_sampled": 10,
+    "median_issue_close_days": 69.12368055555555,
+    "median_pr_close_days": 1.1793171296296296,
+    "open_issues": 14,
+    "closed_issues_sampled": 9,
     "contributors_12mo": 24,
-    "top_author_commit_share": 0.3764705882352941,
+    "top_author_commit_share": 0.37209302325581395,
     "top_author": {
       "login": "tunaflsh",
       "account_created_at": "2021-07-05T08:55:46Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6658
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:17.407047285Z",
+  "commits_etag": "\"90bac009e62146793ddc2b45672d867af36d6fc45171f7338b313c1c82457bc2\"",
+  "releases_etag": "\"9e617e3215d249d6b73deaeefa071a3157242f3e0bd737a825922d1ff91064ad\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "raziksf/lumina-themes",
-  "fetched_at": "2026-11-03T11:49:33.698725280Z",
+  "fetched_at": "2026-12-11T20:25:57.315161607Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "description": "Colour themes for Emacs, Neovim, VS Code, WezTerm and base24: fourteen flavors, each in dark and light.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-27T19:04:51Z",
-    "commits_90d": 4,
+    "last_commit_at": "2026-11-15T13:05:36Z",
+    "commits_90d": 7,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 13024
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:57.315161607Z",
+  "commits_etag": "\"d66facd7764d3991f999a291f055ad96e158a701329ebdf36666a8b3b349717c\"",
+  "releases_etag": "\"e522d36c8977e709c875da9f8feec228b1c644570e04e8cd86925bdd602f4ac9\""
 }

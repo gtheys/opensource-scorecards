@@ -1,10 +1,10 @@
 {
   "slug": "oxy2dev/bars.nvim",
-  "fetched_at": "2026-11-03T11:45:38.770607524Z",
+  "fetched_at": "2026-12-11T20:21:43.236611172Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 96,
+    "stars": 95,
     "forks": 3,
     "description": "A starting point/guide for creating custom statusline, statuscolumn, tabline & winbar for Neovim.",
     "license_spdx": "MIT",
@@ -16,7 +16,7 @@
     "open_issues": 1,
     "closed_issues_sampled": 3,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9759036144578314,
+    "top_author_commit_share": 0.9393939393939394,
     "top_author": {
       "login": "OXY2DEV",
       "account_created_at": "2023-01-18T04:51:04Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7920
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:43.236611172Z",
+  "commits_etag": "\"7545f5627e3e205d82972aad15f7bc55ded13448bfee72cb242e38fad6417e0e\"",
+  "releases_etag": "\"46be4a40346cfc77d084ffde8f21d56fb5acdd0afc0b0bc5bcd0317d1531e0d6\""
 }

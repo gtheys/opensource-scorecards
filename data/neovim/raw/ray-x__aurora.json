@@ -1,10 +1,10 @@
 {
   "slug": "ray-x/aurora",
-  "fetched_at": "2026-11-03T11:49:02.601924346Z",
+  "fetched_at": "2026-12-11T20:25:17.713117926Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 376,
+    "stars": 373,
     "forks": 10,
     "description": "A vivid dark theme for modern Neovim.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3349
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:17.713117926Z",
+  "commits_etag": "\"b75f30af33c1d16369babfc7f499d6233ea95d8b67f430aecb5658c56ddb02c3\"",
+  "releases_etag": "\"c7a8848b7c1438f94962359ab370bd502b67650bbb63ada04f8327fab68fdf7a\""
 }

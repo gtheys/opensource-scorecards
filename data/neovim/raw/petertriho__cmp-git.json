@@ -1,6 +1,6 @@
 {
   "slug": "petertriho/cmp-git",
-  "fetched_at": "2026-11-03T11:46:09.668489155Z",
+  "fetched_at": "2026-12-11T20:22:16.423432448Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 24,
     "description": "Git source for nvim-cmp/blink.cmp",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-02T11:08:17Z",
-    "commits_90d": 84,
+    "last_commit_at": "2026-11-09T09:29:46Z",
+    "commits_90d": 85,
     "releases_365d": 0,
     "median_issue_close_days": 985.2792187499999,
     "median_pr_close_days": 0.24666087962962963,
-    "open_issues": 5,
+    "open_issues": 7,
     "closed_issues_sampled": 16,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 13630
-  }
+    "readme_len": 13719
+  },
+  "slow_fetched_at": "2026-12-11T20:22:16.423432448Z",
+  "commits_etag": "\"9c63c6df890ee7080dca3d07f098efb481b971bb3f11b5dbf849da561b2594bb\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

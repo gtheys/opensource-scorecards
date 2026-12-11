@@ -1,10 +1,10 @@
 {
   "slug": "piersolenski/import.nvim",
-  "fetched_at": "2026-11-03T11:46:45.675287262Z",
+  "fetched_at": "2026-12-11T20:22:54.353659101Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 263,
+    "stars": 262,
     "forks": 14,
     "description": "An import picker that learns from your codebase",
     "license_spdx": "Apache-2.0",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6020
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:22:54.353659101Z",
+  "commits_etag": "\"54e3dbbb7ca42fecba6f04d2120592145a58c930e476e3052efc0e7e776406cd\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "ptdewey/darkearth-nvim",
-  "fetched_at": "2026-11-03T11:47:26.255786814Z",
+  "fetched_at": "2026-12-11T20:23:36.648162136Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 92,
+    "stars": 95,
     "forks": 2,
     "description": "A dark and earthy colorscheme for Neovim.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 1859
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:36.648162136Z",
+  "commits_etag": "\"2ce725fb2e5fdad266c90c230a4508d3fb17929aaf9599192a5f5d42609d93e2\"",
+  "releases_etag": "\"fc75d3044402fddaf3de71eccc6b3f67c88676366ea1c74759afb3e8430978e8\""
 }

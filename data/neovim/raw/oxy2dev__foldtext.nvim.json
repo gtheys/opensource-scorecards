@@ -1,6 +1,6 @@
 {
   "slug": "oxy2dev/foldtext.nvim",
-  "fetched_at": "2026-11-03T11:45:41.970612539Z",
+  "fetched_at": "2026-12-11T20:21:47.050011101Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Dynamic & stylized foldtext for Neovim",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-04T08:53:05Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 0.5459606481481482,
     "median_pr_close_days": 0.14152199074074073,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8430
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:47.050011101Z",
+  "commits_etag": "\"1bcb937d1589dea32d19a980cdb1f01d56bed4d7aa816bc49c8fe32e43c2f7c5\"",
+  "releases_etag": "\"b74419b246b7c31c263110beb1fb3cb3272ef0f9fba9e9387a3411bc1f754725\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "ray-x/guihua.lua",
-  "fetched_at": "2026-11-03T11:49:13.996613389Z",
+  "fetched_at": "2026-12-11T20:25:32.805390446Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 190,
-    "forks": 15,
+    "stars": 192,
+    "forks": 16,
     "description": "A GUI library for Neovim plugin developers",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-03T00:23:04Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7324
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:32.805390446Z",
+  "commits_etag": "\"aba2a2668919e31159b639741d7b026e0818d2c4834c6c6b0ba3a127c6237d3e\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

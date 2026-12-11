@@ -1,6 +1,6 @@
 {
   "slug": "navarasu/onedark.nvim",
-  "fetched_at": "2026-12-10T18:52:37.819832825Z",
+  "fetched_at": "2026-12-11T20:13:46.213661974Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 178,
     "description": "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-09T11:32:04Z",
-    "commits_90d": 54,
+    "last_commit_at": "2026-12-11T18:51:01Z",
+    "commits_90d": 56,
     "releases_365d": 7,
     "median_issue_close_days": 210.39042824074073,
     "median_pr_close_days": 11.31925925925926,
     "open_issues": 52,
     "closed_issues_sampled": 27,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9642857142857143,
+    "top_author_commit_share": 0.9655172413793104,
     "top_author": {
       "login": "navarasu",
       "account_created_at": "2016-06-25T20:13:15Z",
@@ -27,6 +27,6 @@
     "readme_len": 9251
   },
   "slow_fetched_at": "2026-11-16T11:58:55.291613025Z",
-  "commits_etag": "\"3d297a521c65a09862bf9768a5489ed828dce105cae92ced61de7e757072dc53\"",
-  "releases_etag": "\"9d1c5a783a6d417b7c285901ae54f84c694c57e20f9b57ce2803843587412d20\""
+  "commits_etag": "\"7973e2e50a7c57cf94694edc57ad7affdc026ae420e54532951f1222276ad1eb\"",
+  "releases_etag": "\"f60ff28f32f80e1ffdbd2d0be57cd20a4e1faa025e7ccf5297401544e507253f\""
 }

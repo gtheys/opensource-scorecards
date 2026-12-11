@@ -1,6 +1,6 @@
 {
   "slug": "lumen-oss/luarocks-tag-release",
-  "fetched_at": "2026-12-10T18:45:25.755008927Z",
+  "fetched_at": "2026-12-11T20:06:34.895535862Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 7,
     "closed_issues_sampled": 2,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9833887043189369,
+    "top_author_commit_share": 0.9833333333333333,
     "top_author": {
       "login": "mrcjkb",
       "account_created_at": "2015-06-12T07:36:11Z",
@@ -27,6 +27,6 @@
     "readme_len": 11853
   },
   "slow_fetched_at": "2026-11-14T10:53:40.132202031Z",
-  "commits_etag": "\"3743e57be96aae97b119df73bc938b620e4ae77589f5ff53f736f78ed19ced5a\"",
-  "releases_etag": "\"7e00a236553fc12cc6262a206a2bfab002eb13bae72c6d1703a35b479abc4caf\""
+  "commits_etag": "\"06e746ddabdbc6e8eaa00d18abadf1225e9377101b467b358d4a15aa89a7a377\"",
+  "releases_etag": "\"92aadf35c7810e69244d930ed673c11ad579fd591090c099af7ae93a42354eb0\""
 }

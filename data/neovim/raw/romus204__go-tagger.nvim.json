@@ -1,6 +1,6 @@
 {
   "slug": "romus204/go-tagger.nvim",
-  "fetched_at": "2026-11-03T11:51:39.967838562Z",
+  "fetched_at": "2026-12-11T20:28:12.491899935Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3463
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:28:12.491899935Z",
+  "commits_etag": "\"115cf95ab36106456f2e6d3d6a30f5d2a37d58b50477d83d980a9f7e15993a7a\"",
+  "releases_etag": "\"594bc2ed2c7507211b179e9ca9178f899f24b69f72ad0159825fcb56c308341b\""
 }

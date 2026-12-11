@@ -1,10 +1,10 @@
 {
   "slug": "batoaqaa/nvim-pio",
-  "fetched_at": "2026-12-10T18:17:04.545597222Z",
+  "fetched_at": "2026-12-11T19:39:54.163338739Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 24,
+    "stars": 23,
     "forks": 0,
     "description": "Neovim plugin to integrate PlatformIO framework with Clangd LSP",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 15812
   },
   "slow_fetched_at": "2026-11-13T11:08:19.587562458Z",
-  "commits_etag": "\"ba9ea038f2fe5434bcefd528fa0425ebbaac0fff374561f4884d90b1b9634ca1\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"c9ab189265276c2fa9d6f6cf5c7af1c0700f616a99360a49e4331783b2c62f4b\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

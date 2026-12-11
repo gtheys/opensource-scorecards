@@ -1,10 +1,10 @@
 {
   "slug": "nvimdev/hlsearch.nvim",
-  "fetched_at": "2026-11-03T11:43:15.391347920Z",
+  "fetched_at": "2026-12-11T20:19:03.289569969Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 83,
+    "stars": 84,
     "forks": 4,
     "description": "auto remove search highlight and rehighlight when using n or N",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 378
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:03.289569969Z",
+  "commits_etag": "\"c7f7b7b822211c416abc7eb48488ee932c3be81a58e80c94538ea630e94638c1\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

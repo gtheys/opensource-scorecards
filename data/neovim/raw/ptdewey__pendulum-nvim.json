@@ -1,10 +1,10 @@
 {
   "slug": "ptdewey/pendulum-nvim",
-  "fetched_at": "2026-11-03T11:47:32.181994568Z",
+  "fetched_at": "2026-12-11T20:23:41.565213953Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 115,
+    "stars": 116,
     "forks": 6,
     "description": "Track time spent coding in Neovim",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7897
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:23:41.565213953Z",
+  "commits_etag": "\"86afcb0d97aa63e47b13de98a943c585e38bbe3204643a8f7deb4b812c6aaa7a\"",
+  "releases_etag": "\"ce7eefbdf14af8086ed532e157eb44653173ca38c6c73c89eeb094bf6cf4aac0\""
 }

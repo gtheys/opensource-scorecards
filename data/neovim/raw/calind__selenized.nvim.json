@@ -1,11 +1,11 @@
 {
   "slug": "calind/selenized.nvim",
-  "fetched_at": "2026-12-10T18:18:40.409097694Z",
+  "fetched_at": "2026-12-11T19:41:28.782812234Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 33,
-    "forks": 14,
+    "forks": 13,
     "description": "Lua port of Selenized theme for Neovim with support for Tree-sitter, nvim-cmp, GitSigns and some more",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 1010
   },
   "slow_fetched_at": "2026-11-13T11:10:11.732248305Z",
-  "commits_etag": "\"d7b1cdc0da576ceb1ff2eee8c3c51f880db4e0e5cba78393a83e3a872857838e\"",
-  "releases_etag": "\"33f5b5d6997f7230aa9d55e35d3a38defe5939f825e9a63b0d7e5a6e660fb6e1\""
+  "commits_etag": "\"9b31eba93066d1439ed9e0e731bc639ec625304cb8a62d35ce1d1e9c7b2e3286\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

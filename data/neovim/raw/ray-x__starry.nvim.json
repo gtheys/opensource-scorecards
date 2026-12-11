@@ -1,10 +1,10 @@
 {
   "slug": "ray-x/starry.nvim",
-  "fetched_at": "2026-11-03T11:49:25.448302216Z",
+  "fetched_at": "2026-12-11T20:25:50.404912925Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 249,
+    "stars": 247,
     "forks": 4,
     "description": "A pack of modern nvim color schemes: material, moonlight, Dracula (blood), Monokai, Mariana, Emerald, earlysummer, middlenight_blue... Fully support Treesitter, LSP and a variety of plugins.",
     "license_spdx": "GPL-2.0",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 9335
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:25:50.404912925Z",
+  "commits_etag": "\"dfb79bcbb75402b36c8ff3dd22321ad8f77280e465fae874b2907eeeec4bf514\"",
+  "releases_etag": "\"91d200c893c19a181164a7977889519499eed01596d31f7a22ad47d6ff54a48d\""
 }

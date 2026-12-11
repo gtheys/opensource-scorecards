@@ -1,10 +1,10 @@
 {
   "slug": "nvimtools/hydra.nvim",
-  "fetched_at": "2026-11-03T11:43:26.010525962Z",
+  "fetched_at": "2026-12-11T20:19:19.358679587Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 286,
+    "stars": 287,
     "forks": 17,
     "description": "Create custom submodes and menus",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 17514
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:19:19.358679587Z",
+  "commits_etag": "\"4761a97d9514f86a6439306a896718eee7f8313d93ea05117b90ab3b00b541ba\"",
+  "releases_etag": "\"09a502dd0d93042dc681421b172df5c17658e577132c4b336057c6181d3df055\""
 }

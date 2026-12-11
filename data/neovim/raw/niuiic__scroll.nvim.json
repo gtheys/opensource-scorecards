@@ -1,10 +1,10 @@
 {
   "slug": "niuiic/scroll.nvim",
-  "fetched_at": "2026-11-03T11:40:14.569221049Z",
+  "fetched_at": "2026-12-11T20:15:30.114349954Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 20,
+    "stars": 19,
     "forks": 0,
     "description": "Smooth scroll for neovim.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1946
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:15:30.114349954Z",
+  "commits_etag": "\"e195167626982e39e73984159670728569c7c8795eee477cfbadd902f58528a4\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }

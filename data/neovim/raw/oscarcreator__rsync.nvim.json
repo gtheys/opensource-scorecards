@@ -1,6 +1,6 @@
 {
   "slug": "oscarcreator/rsync.nvim",
-  "fetched_at": "2026-11-03T11:45:09.349597692Z",
+  "fetched_at": "2026-12-11T20:21:14.217764960Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3842
-  }
+  },
+  "slow_fetched_at": "2026-12-11T20:21:14.217764960Z",
+  "commits_etag": "\"8c4b7f09cbf18ea48a104842d37da81ef1ef4966dd38fadfd695eb0816899053\"",
+  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
 }
