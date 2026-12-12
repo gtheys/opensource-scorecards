@@ -256,6 +256,7 @@ repos:
   - cosmicbuffalo/gem_install.nvim
   - cosmicbuffalo/root_swapper.nvim
   - cosmicbuffalo/super_lazy.nvim
+  - cosmicbuffalo/tweaker.nvim
   - cosmicnvim/cosmic-ui
   - cosmicnvim/cosmicnvim
   - cpea2506/one_monokai.nvim
@@ -495,6 +496,7 @@ repos:
   - hawknewton/termyank.nvim
   - hdoc1509/gh-actions.nvim
   - hebercosfer/floating-claude.nvim
+  - hebercosfer/telescope-controlk.nvim
   - hedyhli/outline.nvim
   - heilgar/bookmarks.nvim
   - heilgar/nochat.nvim
@@ -1067,6 +1069,7 @@ repos:
   - rafcamlet/nvim-luapad
   - rafcamlet/tabline-framework.nvim
   - ragnarok22/whereami.nvim
+  - ralpberry-labs/neovim-starter-config
   - ramojus/mellifluous.nvim
   - ranger/ranger
   - ranjithshegde/ccls.nvim
@@ -1303,6 +1306,7 @@ repos:
   - theleop/powershell.nvim
   - themercorp/themer.lua
   - theprimeagen/harpoon
+  - therestlesscat/agent-review.nvim
   - thesimonho/kanagawa-paper
   - thiago4532/mdmath.nvim
   - thorstenrhau/token

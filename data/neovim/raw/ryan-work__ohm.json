@@ -1,6 +1,6 @@
 {
   "slug": "ryan-work/ohm",
-  "fetched_at": "2026-11-03T11:52:20.094453072Z",
+  "fetched_at": "2026-12-12T18:55:11.323110342Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4135
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:11.323110342Z",
+  "commits_etag": "\"d43a6078b879653fe3fc7aa69a547071dd1db10f9c85c88d8fdd3b24bf50ba6d\"",
+  "releases_etag": "\"6d1459f555eed1170dea23c913059ffa5aeb853362cc1da64e608ab25c6133e3\""
 }

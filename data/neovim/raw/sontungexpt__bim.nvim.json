@@ -1,11 +1,11 @@
 {
   "slug": "sontungexpt/bim.nvim",
-  "fetched_at": "2026-09-25T09:15:35.395054231Z",
+  "fetched_at": "2026-12-12T18:59:27.406009894Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 13,
-    "forks": 1,
+    "forks": 0,
     "description": "A plugin that enhances insert-mode keymapping by showing typed keys in real time, without waiting for timeoutlen. It provides a responsive and intuitive insert-mode experience, ideal for complex input workflows such as ime.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-06-11T01:55:31Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1168
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:27.406009894Z",
+  "commits_etag": "\"e9412be4d199d905c91c896c9d44d2b66f551f4b3269de77320dfb442f6ead20\"",
+  "releases_etag": "\"567a0d59b110bf11b7751f6657e3535fa6727f6fea64f9b09e5a7f111344da0e\""
 }

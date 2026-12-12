@@ -1,6 +1,6 @@
 {
   "slug": "sengoku11/commitpad.nvim",
-  "fetched_at": "2026-09-25T09:13:56.526230065Z",
+  "fetched_at": "2026-12-12T18:57:41.609306861Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Write informative commits with persistent worktree-isolated drafts, visual 50/72 guides, and a Markdown buffer.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-07T14:18:35Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-03T03:13:20Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3879
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:41.609306861Z",
+  "commits_etag": "\"c0d6f40f0e2fccdd98973d30ded2f572df57a282fcf93a86931693461fd41846\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

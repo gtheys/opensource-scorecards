@@ -1,15 +1,15 @@
 {
   "slug": "senal-d-a-gunaratna/hyprfade.nvim",
-  "fetched_at": "2026-09-25T09:13:48.029623700Z",
+  "fetched_at": "2026-12-12T18:57:35.891824674Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "description": "Toggle the opacity of the terminal window hosting Neovim via a keybind on Hyprland — fade it on start, flip back to opaque anytime, all from inside Neovim via the Hyprland IPC",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-23T15:03:50Z",
-    "commits_90d": 61,
+    "commits_90d": 12,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.02269675925925926,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6465
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:35.891824674Z",
+  "commits_etag": "\"337f19e70a9645fe7f6dcd8fe604ae0a1408df92fe36c229a5c5969ad71b480b\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

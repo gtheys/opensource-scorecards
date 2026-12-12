@@ -1,22 +1,22 @@
 {
   "slug": "saxon1964/neovim-tips",
-  "fetched_at": "2026-10-27T09:59:39.725588903Z",
+  "fetched_at": "2026-12-12T18:56:52.064914113Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 472,
-    "forks": 14,
+    "stars": 475,
+    "forks": 15,
     "description": "Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatted PDF book with every tip inside.",
     "license_spdx": "CC0-1.0",
     "last_commit_at": "2026-04-19T11:19:26Z",
     "commits_90d": 0,
-    "releases_365d": 7,
+    "releases_365d": 3,
     "median_issue_close_days": 3.95974537037037,
     "median_pr_close_days": 0.19777777777777777,
     "open_issues": 2,
     "closed_issues_sampled": 16,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.8461538461538461,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "saxon1964",
       "account_created_at": "2020-09-11T12:00:19Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 39329
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:52.064914113Z",
+  "commits_etag": "\"accaa70e633b0315156f7b0f7e54d9bd4b2c343f23debcc8544e958bdb55cbcb\"",
+  "releases_etag": "\"2983682fa27201d757272709209631d0a21510736fdec604643f4a6693c7d9e0\""
 }

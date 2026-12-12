@@ -1,6 +1,6 @@
 {
   "slug": "satozawa/graft.nvim",
-  "fetched_at": "2026-11-03T11:54:05.053885500Z",
+  "fetched_at": "2026-12-12T18:56:41.914289771Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3115
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:41.914289771Z",
+  "commits_etag": "\"bc59290139ca692b60f82354523e39ae005c4919c7432f045393e0c0ef892263\"",
+  "releases_etag": "\"f93ab85368185425c37fcf10e5b1e742da41104a45ee54de2f64d2d4bd1e0f02\""
 }

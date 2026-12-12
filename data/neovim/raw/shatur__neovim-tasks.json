@@ -1,22 +1,22 @@
 {
   "slug": "shatur/neovim-tasks",
-  "fetched_at": "2026-09-25T09:14:11.916108943Z",
+  "fetched_at": "2026-12-12T18:58:02.625308679Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 130,
+    "stars": 131,
     "forks": 15,
     "description": "A statefull task manager focused on integration with build systems.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-03T15:11:51Z",
-    "commits_90d": 5,
+    "last_commit_at": "2026-10-28T10:27:37Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 0.6551909722222222,
     "median_pr_close_days": 0.029010416666666667,
     "open_issues": 4,
     "closed_issues_sampled": 16,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.8571428571428571,
+    "top_author_commit_share": 0.875,
     "top_author": {
       "login": "DoDoENT",
       "account_created_at": "2009-11-27T12:10:26Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 28961
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:02.625308679Z",
+  "commits_etag": "\"e3aed3d676c4ce81c3186a1bc563b3c2a62a70133c2636fa69fdd7f7d4f717d7\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

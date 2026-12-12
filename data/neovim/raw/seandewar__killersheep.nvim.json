@@ -1,10 +1,10 @@
 {
   "slug": "seandewar/killersheep.nvim",
-  "fetched_at": "2026-09-25T09:13:39.120395249Z",
+  "fetched_at": "2026-12-12T18:57:30.324222237Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 76,
+    "stars": 77,
     "forks": 3,
     "description": "Neovim port of killersheep (with blood!)",
     "license_spdx": "NOASSERTION",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 963
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:30.324222237Z",
+  "commits_etag": "\"0c81e1b1412279a250453bb10ff8bd1ffe151153d30ca66d7e18fb5411605110\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

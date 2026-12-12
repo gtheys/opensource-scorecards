@@ -1,16 +1,16 @@
 {
   "slug": "sontungexpt/vietnamese.nvim",
-  "fetched_at": "2026-09-25T09:15:47.471431652Z",
+  "fetched_at": "2026-12-12T18:59:40.134487265Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 18,
-    "forks": 3,
+    "stars": 19,
+    "forks": 2,
     "description": "IME giúp bạn gõ tiếng việt trực tiếp trong neovim một cách native",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-06-10T16:12:49Z",
     "commits_90d": 0,
-    "releases_365d": 4,
+    "releases_365d": 3,
     "median_issue_close_days": 37.97822337962963,
     "median_pr_close_days": 128.9922222222222,
     "open_issues": 0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5185
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:40.134487265Z",
+  "commits_etag": "\"4ceda8988baee7732b242f6e6491a70848ee93dbc0c574ebf00140f73bc197dd\"",
+  "releases_etag": "\"dd77138a352d467d1fd5c6ee50d1919a6828b2cab5f4f8c43add49879534feae\""
 }

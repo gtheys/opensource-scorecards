@@ -1,6 +1,6 @@
 {
   "slug": "rest-nvim/rest.nvim",
-  "fetched_at": "2026-12-11T20:26:27.729238516Z",
+  "fetched_at": "2026-12-12T18:53:39.399366858Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 147,
     "description": "A very fast, powerful, extensible and asynchronous Neovim HTTP client written in Lua.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2025-12-12T14:20:36Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 24.884976851851853,
     "median_pr_close_days": 1.8465162037037037,
     "open_issues": 47,
     "closed_issues_sampled": 21,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "uudashr",
-      "account_created_at": "2009-12-11T10:28:45Z",
-      "other_repos_star_sum": 855
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 11628
   },
   "slow_fetched_at": "2026-12-11T20:26:27.729238516Z",
-  "commits_etag": "\"130c57c1e4edbeacdbee6757ec468f1e1ca5494e63dfe876c5a105d5645b39fe\"",
-  "releases_etag": "\"fec1874fbcf7bf729c93c253a39e5abe30bdf12e1c3a8590e044c4c6b0a0ea9a\""
+  "commits_etag": "\"b7dcc7d490a20d48d3a9c2c5f90b6115ed8c2f3f28d0a00fe781037a91ff1ba8\"",
+  "releases_etag": "\"7c98452fd9fe7b2163de1c37b079c63b68a77a0558718207f5bd80ac35b9c919\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "sitiom/nvim-numbertoggle",
-  "fetched_at": "2026-09-25T09:14:59.143297597Z",
+  "fetched_at": "2026-12-12T18:58:49.563509247Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 230,
+    "stars": 229,
     "forks": 5,
     "description": "Neovim plugin to automatically toggle between relative and absolute line numbers. Written in Lua.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 765
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:49.563509247Z",
+  "commits_etag": "\"b206c75088819f7156fc098bc7f56449c6197532b87a4a5f9379d85314cdaa95\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

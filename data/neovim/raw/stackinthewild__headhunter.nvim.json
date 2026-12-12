@@ -1,6 +1,6 @@
 {
   "slug": "stackinthewild/headhunter.nvim",
-  "fetched_at": "2026-09-25T09:16:23.650172515Z",
+  "fetched_at": "2026-12-12T19:00:04.286634848Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 3,
     "description": "Hunt and resolve merge conflicts directly in Neovim — fast and simple.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-10-21T08:37:24Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 1.212980324074074,
     "median_pr_close_days": 2.7471875,
     "open_issues": 0,
     "closed_issues_sampled": 4,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.75,
-    "top_author": {
-      "login": "Faria22",
-      "account_created_at": "2020-05-12T23:56:05Z",
-      "other_repos_star_sum": 12
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": true,
     "readme_len": 3001
-  }
+  },
+  "slow_fetched_at": "2026-12-12T19:00:04.286634848Z",
+  "commits_etag": "\"0eeab1f27a22464b3159c81ad440b7ed079ec0d08cd1203710f802b4d8841d69\"",
+  "releases_etag": "\"d0f4dbb444bb4bf05ffb0f582c488e3f3ebeb11aff631fc69cd49aa93e7e9f4c\""
 }

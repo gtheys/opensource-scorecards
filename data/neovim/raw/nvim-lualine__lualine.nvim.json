@@ -1,10 +1,10 @@
 {
   "slug": "nvim-lualine/lualine.nvim",
-  "fetched_at": "2026-12-11T20:17:10.082222399Z",
+  "fetched_at": "2026-12-12T18:47:39.408201408Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8214,
+    "stars": 8213,
     "forks": 556,
     "description": "A blazing fast and easy to configure neovim statusline plugin written in pure lua.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 35507
   },
   "slow_fetched_at": "2026-12-11T20:17:10.082222399Z",
-  "commits_etag": "\"f864e3373f6417e38832d294b924b334a9da7bb2bd8d07304833a09d960c0022\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"a3664a1acfe0ac0ed720fc143cbbfdd4207feed31548e2a41c4f8bccdd65edb6\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

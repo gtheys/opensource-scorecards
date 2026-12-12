@@ -1,0 +1,32 @@
+{
+  "slug": "ralpberry-labs/neovim-starter-config",
+  "fetched_at": "2026-12-12T18:52:39.535526469Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "description": "Small, documented Neovim starter config in Lua for Neovim 0.12+: built-in vim.pack plugin manager, native LSP with Mason, blink.cmp completion, Telescope fuzzy search, Treesitter, formatting and git signs. Every line explained.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-01T08:23:09Z",
+    "commits_90d": 1,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "Alps-is-Core",
+      "account_created_at": "2025-07-13T21:54:32Z",
+      "other_repos_star_sum": 3
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 38168
+  },
+  "slow_fetched_at": "2026-12-12T18:52:39.535526469Z",
+  "commits_etag": "\"318d7e78ae2767baeabfa5eb8b64e850d0cb9583dba0fc9b5b522f5c5c387178\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+}

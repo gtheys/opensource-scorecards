@@ -1,6 +1,6 @@
 {
   "slug": "sindrets/winshift.nvim",
-  "fetched_at": "2026-09-25T09:14:57.119837114Z",
+  "fetched_at": "2026-12-12T18:58:47.619953798Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5092
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:47.619953798Z",
+  "commits_etag": "\"39d4e1cbcb3a16c98b8ae2e4ac1f175fc69942f04021278e5255f9f822a562d1\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

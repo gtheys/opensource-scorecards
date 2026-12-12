@@ -1,6 +1,6 @@
 {
   "slug": "slugbyte/unruly-worker.nvim",
-  "fetched_at": "2026-09-25T09:15:06.926184389Z",
+  "fetched_at": "2026-12-12T18:58:56.268995767Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 26768
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:56.268995767Z",
+  "commits_etag": "\"1616bd8992aef93ed82eb3c7d6157cbbab6798b37474c81cbde4deb4709b46df\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

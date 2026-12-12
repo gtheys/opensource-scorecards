@@ -1,22 +1,22 @@
 {
   "slug": "smiteshp/nvim-navic",
-  "fetched_at": "2026-09-25T09:15:11.238182664Z",
+  "fetched_at": "2026-12-12T18:59:01.201936862Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1680,
-    "forks": 63,
+    "stars": 1682,
+    "forks": 64,
     "description": "Simple winbar/statusline plugin that shows your current code context",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-02T00:48:54Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 6.047025462962963,
     "median_pr_close_days": 2.204953703703704,
     "open_issues": 32,
     "closed_issues_sampled": 23,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.5555555555555556,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "SmiteshP",
       "account_created_at": "2018-09-10T16:58:40Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 16817
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:01.201936862Z",
+  "commits_etag": "\"ebd90019f526d482c96576b6b40155c3f439d751fb37f2d0d2a18d79f2b62ae7\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

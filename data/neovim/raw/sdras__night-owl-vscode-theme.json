@@ -1,11 +1,11 @@
 {
   "slug": "sdras/night-owl-vscode-theme",
-  "fetched_at": "2026-09-25T09:13:34.138811678Z",
+  "fetched_at": "2026-12-12T18:57:24.946226067Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2955,
-    "forks": 252,
+    "stars": 2957,
+    "forks": 253,
     "description": "🌌 NIGHT OWL: A VS Code dark theme for contrast for nighttime coding, 🦉 LIGHT OWL: a daytime light theme",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 829.2477604166667,
     "median_pr_close_days": 414.49254050925924,
-    "open_issues": 49,
+    "open_issues": 50,
     "closed_issues_sampled": 26,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 8237
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:24.946226067Z",
+  "commits_etag": "\"3277e08ec3a209872a59ed8b9861d47ceb207ffed7d0af5656c9bdf7b6770ee5\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

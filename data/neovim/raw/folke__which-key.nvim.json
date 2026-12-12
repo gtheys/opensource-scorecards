@@ -1,11 +1,11 @@
 {
   "slug": "folke/which-key.nvim",
-  "fetched_at": "2026-12-11T19:53:03.822508372Z",
+  "fetched_at": "2026-12-12T18:28:51.162020651Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7511,
-    "forks": 279,
+    "stars": 7500,
+    "forks": 278,
     "description": "💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in a popup as you type.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 16679
   },
   "slow_fetched_at": "2026-11-13T11:24:09.713230052Z",
-  "commits_etag": "\"f85f7d4158854cac18e235083736784abfbf20cb854caf9d317b6cb6355b8e8a\"",
-  "releases_etag": "\"91be607ff39b5770d72984f07bf29f318d1bfbddc125e0d435fac34932e0953b\""
+  "commits_etag": "\"4c158165017e463497d42a2154e99ed060b55d98bf72fd267cb7f1d4a35b95d9\"",
+  "releases_etag": "\"bd703051f7f693a611ab45afc2417b784e92fda0b1af7770269fe831235b0e2f\""
 }

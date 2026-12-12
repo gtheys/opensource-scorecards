@@ -1,11 +1,11 @@
 {
   "slug": "sergioribera/cmp-dotenv",
-  "fetched_at": "2026-09-25T09:14:00.999042059Z",
+  "fetched_at": "2026-12-12T18:57:46.687254172Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 94,
-    "forks": 0,
+    "stars": 93,
+    "forks": 1,
     "description": "cmp import and use all environment variables from .env.* and system",
     "license_spdx": "GPL-2.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6331
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:46.687254172Z",
+  "commits_etag": "\"41ebbfc488c295b4626aa4431b079b48012e7f91e46215272ee7c49d3ad3d16c\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

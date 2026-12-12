@@ -1,11 +1,11 @@
 {
   "slug": "nvimtools/none-ls.nvim",
-  "fetched_at": "2026-12-11T20:19:22.896060655Z",
+  "fetched_at": "2026-12-12T18:49:06.155588581Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3262,
-    "forks": 124,
+    "stars": 3261,
+    "forks": 123,
     "description": "null-ls.nvim reloaded / Use Neovim as a language server to inject LSP diagnostics, code actions, and more via Lua.",
     "license_spdx": "Unlicense",
     "last_commit_at": "2026-11-27T22:50:11Z",
@@ -27,6 +27,6 @@
     "readme_len": 12096
   },
   "slow_fetched_at": "2026-12-11T20:19:22.896060655Z",
-  "commits_etag": "\"4d55a7f28eb3297a352bb6d0e1f8ecc6664ffdde599782d480e9ea5227311824\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"9d6c5c259cd6b11736ef622f79198aa741d98e259f762c92737c52fd0c178831\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

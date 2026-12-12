@@ -1,20 +1,20 @@
 {
   "slug": "sontungexpt/url-open",
-  "fetched_at": "2026-09-25T09:15:43.826001151Z",
+  "fetched_at": "2026-12-12T18:59:37.156493020Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 109,
+    "stars": 115,
     "forks": 12,
-    "description": "Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url",
+    "description": "A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Nix, and GitHub (no netrw required).",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-10-29T07:24:04Z",
-    "commits_90d": 0,
-    "releases_365d": 0,
-    "median_issue_close_days": 0.01575810185185185,
-    "median_pr_close_days": 0.8657523148148148,
-    "open_issues": 10,
-    "closed_issues_sampled": 10,
+    "last_commit_at": "2026-12-12T09:46:57Z",
+    "commits_90d": 108,
+    "releases_365d": 13,
+    "median_issue_close_days": 165.31819444444446,
+    "median_pr_close_days": 0.0038888888888888888,
+    "open_issues": 0,
+    "closed_issues_sampled": 20,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 6351
-  }
+    "readme_len": 38381
+  },
+  "slow_fetched_at": "2026-12-12T18:59:37.156493020Z",
+  "commits_etag": "\"fb8524507c3b0afa4cee9d727eee355e7c9c2cb954525a210bab2fa803fe3fa0\"",
+  "releases_etag": "\"76250abed29959cc09624b95cdca05db86ec3e23e04de1fef3853a20f0e18ff2\""
 }

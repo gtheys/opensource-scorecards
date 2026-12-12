@@ -1,29 +1,28 @@
 {
   "slug": "scjangra/table-nvim",
-  "fetched_at": "2026-10-27T10:00:13.282894113Z",
+  "fetched_at": "2026-12-12T18:57:18.986381253Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 88,
-    "forks": 5,
+    "stars": 90,
+    "forks": 6,
     "description": "A markdown table editor for Neovim that formats the table as you type.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-03-12T08:04:22Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-02T18:40:23Z",
+    "commits_90d": 9,
     "releases_365d": 0,
-    "median_issue_close_days": 1.0964409722222221,
+    "median_issue_close_days": 1.2333217592592594,
     "median_pr_close_days": 0.23885416666666667,
     "open_issues": 2,
-    "closed_issues_sampled": 10,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
-    "top_author": {
-      "login": "SCJangra",
-      "account_created_at": "2018-07-05T12:50:39Z",
-      "other_repos_star_sum": 99
-    },
+    "closed_issues_sampled": 11,
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
-    "readme_len": 1928
-  }
+    "readme_len": 2158
+  },
+  "slow_fetched_at": "2026-12-12T18:57:18.986381253Z",
+  "commits_etag": "\"2e108e5b626446e3d5af453c743fbd9ee0b87451ba813a01bb41582fd1d45b0a\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

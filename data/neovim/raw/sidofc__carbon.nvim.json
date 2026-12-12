@@ -1,15 +1,15 @@
 {
   "slug": "sidofc/carbon.nvim",
-  "fetched_at": "2026-09-25T09:14:24.399769550Z",
+  "fetched_at": "2026-12-12T18:58:16.038213464Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 186,
+    "stars": 187,
     "forks": 7,
     "description": "The simple directory tree viewer for Neovim written in Lua.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-11T09:26:21Z",
-    "commits_90d": 8,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 2.2357060185185187,
     "median_pr_close_days": 0.0023668981481481484,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13407
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:16.038213464Z",
+  "commits_etag": "\"1dc4a3d24f97477bf67c058f31efe114ed7b5dd843a560d02ac6359dbacf1692\"",
+  "releases_etag": "\"35dc22be30d6455d48f8d5089736fada3d4a2c17df7613f01f645d5ec867d920\""
 }

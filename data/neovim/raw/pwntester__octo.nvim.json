@@ -1,11 +1,11 @@
 {
   "slug": "pwntester/octo.nvim",
-  "fetched_at": "2026-12-11T20:23:47.391849815Z",
+  "fetched_at": "2026-12-12T18:51:59.514288697Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3423,
-    "forks": 255,
+    "forks": 254,
     "description": "Edit and review GitHub issues and pull requests from the comfort of your favorite editor",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-25T21:11:39Z",
@@ -27,6 +27,6 @@
     "readme_len": 64468
   },
   "slow_fetched_at": "2026-12-11T20:23:47.391849815Z",
-  "commits_etag": "\"bd3731bf8ca85aecdd92eeebc8f99e1cf85015e3efaef4227675d6fcb3609bc8\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"2c8254263fc98a357c92153bb74263a2e8cba1056226655c1f445842f443860f\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

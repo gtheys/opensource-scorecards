@@ -1,6 +1,6 @@
 {
   "slug": "samjwill/nvim-unception",
-  "fetched_at": "2026-11-03T11:53:49.745266395Z",
+  "fetched_at": "2026-12-12T18:56:32.074681716Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4365
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:32.074681716Z",
+  "commits_etag": "\"69643cca74f728b58a0730ab95efb7fe72067d25dc7072b675c2c4ad3423eb96\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

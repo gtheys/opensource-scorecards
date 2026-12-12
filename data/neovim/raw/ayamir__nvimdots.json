@@ -1,10 +1,10 @@
 {
   "slug": "ayamir/nvimdots",
-  "fetched_at": "2026-12-11T19:39:07.145567747Z",
+  "fetched_at": "2026-12-12T18:17:55.070604892Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3419,
+    "stars": 3420,
     "forks": 480,
     "description": "A well configured and structured Neovim.",
     "license_spdx": "BSD-3-Clause",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 61.363449074074076,
     "median_pr_close_days": 1.9323842592592593,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 17,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.3684210526315789,
@@ -27,6 +27,6 @@
     "readme_len": 11431
   },
   "slow_fetched_at": "2026-11-13T11:07:23.065761549Z",
-  "commits_etag": "\"76dfa57503c15a40e8ae0e090911da536afb3e14783e64e4cd305ed0b94337ce\"",
-  "releases_etag": "\"c5a7c564bf151ab1716855e0f4610852ab0c64363970ca945035df9c2f95279d\""
+  "commits_etag": "\"863e2331a35eb4eb927bd7070c2faf8cd8b477acf05691522fb1c15151494675\"",
+  "releases_etag": "\"7cd07ea25ff27206b31fcfc25055c0860cdc55d24529cf23732ec53561864ab5\""
 }

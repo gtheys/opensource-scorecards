@@ -1,6 +1,6 @@
 {
   "slug": "sektant1/executioner.nvim",
-  "fetched_at": "2026-09-25T09:13:42.565477642Z",
+  "fetched_at": "2026-12-12T18:57:34.244774138Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 12501
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:34.244774138Z",
+  "commits_etag": "\"03dcbe67d40453cb31de569c9b0fd405cd2ea70c2259390ddee45a0d6ef24b61\"",
+  "releases_etag": "\"938d0ec69e8c28838124461c53d0bbcb04002ea94ee76babcfa0f35f817cf503\""
 }

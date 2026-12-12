@@ -1,11 +1,11 @@
 {
   "slug": "esensar/nvim-dev-container",
-  "fetched_at": "2026-12-11T19:50:40.701524625Z",
+  "fetched_at": "2026-12-12T18:27:06.061043701Z",
   "status": "ok",
   "data": {
     "archived": true,
     "stars": 742,
-    "forks": 23,
+    "forks": 22,
     "description": "Neovim dev container support - Mirror of https://codeberg.org/esensar/nvim-dev-container",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-17T08:47:39Z",
@@ -27,6 +27,6 @@
     "readme_len": 8333
   },
   "slow_fetched_at": "2026-11-13T11:21:19.977244739Z",
-  "commits_etag": "\"5cc9ebcad6468a6da1e4796b97024e424128d1eb16707d028c0d8c1fe99e165a\"",
-  "releases_etag": "\"b8b03407928b3274edc10db0b145a4f4fbb9f4c360e22b5a2d836ff687d9cc36\""
+  "commits_etag": "\"d36a13fabe7dac47e23bad2bc22b866ed4133666aebdcd5955d5f15a1c3d4b93\"",
+  "releases_etag": "\"d77787bdbde3399352b2deaec1fb2c198aaac72002e647f1711ad225a628c6ed\""
 }

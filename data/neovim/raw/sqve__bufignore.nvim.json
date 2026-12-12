@@ -1,10 +1,10 @@
 {
   "slug": "sqve/bufignore.nvim",
-  "fetched_at": "2026-09-25T09:16:13.852005618Z",
+  "fetched_at": "2026-12-12T18:59:56.851013617Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 19,
+    "stars": 18,
     "forks": 1,
     "description": "Unlist hidden buffers matching specified ignore sources.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5388
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:56.851013617Z",
+  "commits_etag": "\"da52a75cf6935c16d3683b1f06640057bb180065eb4fb1cf857573dffe67e269\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

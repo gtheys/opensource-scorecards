@@ -1,10 +1,10 @@
 {
   "slug": "sontungexpt/better-diagnostic-virtual-text",
-  "fetched_at": "2026-09-25T09:15:33.258813522Z",
+  "fetched_at": "2026-12-12T18:59:25.614704661Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 94,
+    "stars": 95,
     "forks": 2,
     "description": "Enhances the display of virtual text for diagnostics in Neovim. This function aims to provide a more user-friendly and informative presentation of diagnostic messages directly within the editor.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 19272
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:25.614704661Z",
+  "commits_etag": "\"f918da8accda541021bcea48eebdf91ec8f066667925085476383a4d7da1878b\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

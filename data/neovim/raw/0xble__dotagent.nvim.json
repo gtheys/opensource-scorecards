@@ -1,6 +1,6 @@
 {
   "slug": "0xble/dotagent.nvim",
-  "fetched_at": "2026-12-11T19:33:55.725726676Z",
+  "fetched_at": "2026-12-12T18:13:13.429482094Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,8 +12,8 @@
     "commits_90d": 1,
     "releases_365d": 6,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.01105324074074074,
-    "open_issues": 1,
+    "median_pr_close_days": 14.649907407407406,
+    "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 5116
   },
   "slow_fetched_at": "2026-11-13T11:01:24.337319544Z",
-  "commits_etag": "\"30c9d84fc4611067675726cc43cea44c8872c691d7c2e9cec6c75a1a581b1ce7\"",
-  "releases_etag": "\"f2ae33e6a044d04d8b760f9c24874a9b73f6c4d995d69eccb495392add63ee1b\""
+  "commits_etag": "\"188032bc8a248480c25a0b56f0484630b0723b3457ac35539f2079c221d1cfec\"",
+  "releases_etag": "\"7b89902e1a88dc4e80c0d8c251676ce1bb3a0c5ed3d19a9f44d9ae7f9f33201e\""
 }

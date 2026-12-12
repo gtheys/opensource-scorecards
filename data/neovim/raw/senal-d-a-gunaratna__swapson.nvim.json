@@ -1,22 +1,22 @@
 {
   "slug": "senal-d-a-gunaratna/swapson.nvim",
-  "fetched_at": "2026-09-25T09:13:53.853830721Z",
+  "fetched_at": "2026-12-12T18:57:39.546476693Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9,
+    "stars": 12,
     "forks": 1,
     "description": "A companion plugin for mason.nvim that installs packages through faster alternatives (bun and uv), and runs npm-sourced packages with bun instead of node",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-22T11:37:06Z",
-    "commits_90d": 54,
+    "last_commit_at": "2026-10-01T14:26:50Z",
+    "commits_90d": 6,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": null,
+    "median_pr_close_days": 0.8163888888888889,
     "open_issues": 0,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9655172413793104,
     "top_author": {
       "login": "Senal-D-A-Gunaratna",
       "account_created_at": "2025-09-07T14:19:24Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 8289
-  }
+    "readme_len": 9482
+  },
+  "slow_fetched_at": "2026-12-12T18:57:39.546476693Z",
+  "commits_etag": "\"fea68f8129662d436f6aabe3a75a6aab8c0234de4050ac159cf20617fb30ec6d\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

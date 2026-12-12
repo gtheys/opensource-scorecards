@@ -1,6 +1,6 @@
 {
   "slug": "slugbyte/whip.nvim",
-  "fetched_at": "2026-09-25T09:15:09.218346462Z",
+  "fetched_at": "2026-12-12T18:58:59.331560628Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2564
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:59.331560628Z",
+  "commits_etag": "\"b08ee098d262b3efe0fb21b1341671d2fa05d3a29cb190073339802630d0c623\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

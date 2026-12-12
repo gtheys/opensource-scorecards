@@ -1,20 +1,20 @@
 {
   "slug": "igorlfs/nvim-dap-view",
-  "fetched_at": "2026-12-11T19:57:16.318394454Z",
+  "fetched_at": "2026-12-12T18:32:06.315812369Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1113,
-    "forks": 42,
+    "stars": 1114,
+    "forks": 41,
     "description": "Visualize debugging sessions in neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-10T14:37:18Z",
     "commits_90d": 34,
     "releases_365d": 8,
-    "median_issue_close_days": 17.711487268518518,
-    "median_pr_close_days": 2.6927314814814816,
+    "median_issue_close_days": 25.114467592592593,
+    "median_pr_close_days": 1.351087962962963,
     "open_issues": 3,
-    "closed_issues_sampled": 32,
+    "closed_issues_sampled": 31,
     "contributors_12mo": 11,
     "top_author_commit_share": 0.9310344827586207,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 2729
   },
   "slow_fetched_at": "2026-11-13T11:28:49.555930390Z",
-  "commits_etag": "\"aca95b834151b3ede18c41027156f323f2579ca81d3bebcfa0d53c27e87065cd\"",
-  "releases_etag": "\"1c1399d9f266847ff3e37b3d784445eb48484346c10259b8393722fac68a0884\""
+  "commits_etag": "\"2e4f2893ab1f66e196296c68ebffdcafdd557c4b9532c8b7523be278fe9fe4d1\"",
+  "releases_etag": "\"b24810c9e934b1ece5b14517a1a82c8851bbdc39e3bb14d97337a3493eae62ea\""
 }

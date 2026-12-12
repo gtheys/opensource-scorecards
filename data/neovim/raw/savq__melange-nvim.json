@@ -1,10 +1,10 @@
 {
   "slug": "savq/melange-nvim",
-  "fetched_at": "2026-11-03T11:54:09.540179378Z",
+  "fetched_at": "2026-12-12T18:56:45.412693435Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 988,
+    "stars": 995,
     "forks": 82,
     "description": "🗡️ Warm color scheme for Neovim and beyond",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3344
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:45.412693435Z",
+  "commits_etag": "\"25162317c4a310c12950ee3a09f751991d36a39162498ee379eda680d9996796\"",
+  "releases_etag": "\"429258e48192e0ab6fda351c1f0f80152a7e04dbd83de387c38547d2493ddf51\""
 }

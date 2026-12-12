@@ -1,11 +1,11 @@
 {
   "slug": "nvim-lua/kickstart.nvim",
-  "fetched_at": "2026-12-11T20:16:58.702922740Z",
+  "fetched_at": "2026-12-12T18:47:32.241774349Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 31742,
-    "forks": 46089,
+    "stars": 31745,
+    "forks": 46079,
     "description": "A launch point for your personal nvim configuration",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-29T22:29:05Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 166.27474537037037,
     "median_pr_close_days": 0.0018171296296296297,
-    "open_issues": 19,
+    "open_issues": 20,
     "closed_issues_sampled": 5,
     "contributors_12mo": 23,
     "top_author_commit_share": 0.6448598130841121,
@@ -27,6 +27,6 @@
     "readme_len": 15715
   },
   "slow_fetched_at": "2026-12-11T20:16:58.702922740Z",
-  "commits_etag": "\"e0fae3e24b26cded3daf2f24aca00be5eafd163b37d505faeb137a42b0901f0c\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"43dd9ee1bc1d1504999ecd52ea0cc64b6a77b2d1bd66bede87fbc17892b4e0d2\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

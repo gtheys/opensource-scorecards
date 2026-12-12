@@ -1,6 +1,6 @@
 {
   "slug": "sang-it/fluoride",
-  "fetched_at": "2026-11-03T11:53:57.568378849Z",
+  "fetched_at": "2026-12-12T18:56:38.018284809Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 9879
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:38.018284809Z",
+  "commits_etag": "\"b172824041d03869b6d332eb8d2dda8246d827aae74f607c7d1d418618597acb\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

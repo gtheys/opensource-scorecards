@@ -1,10 +1,10 @@
 {
   "slug": "salorak/whaler.nvim",
-  "fetched_at": "2026-11-03T11:53:34.583248160Z",
+  "fetched_at": "2026-12-12T18:56:22.377710106Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 74,
+    "stars": 73,
     "forks": 5,
     "description": "Minimalistic & highly extensible project manager for NeoVim. ",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 16952
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:22.377710106Z",
+  "commits_etag": "\"fdce87f191c5ebd96ca9b9b1cf93ad2a4ac788d1dca59783324acdc780812ba7\"",
+  "releases_etag": "\"2155c7b0aacec3f9e15c52232c06867fcf84b8076a6a0438cf5e6c83033be09e\""
 }

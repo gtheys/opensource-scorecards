@@ -1,11 +1,11 @@
 {
   "slug": "sbdchd/neoformat",
-  "fetched_at": "2026-10-27T09:59:48.430263094Z",
+  "fetched_at": "2026-12-12T18:57:03.639639969Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2049,
-    "forks": 181,
+    "forks": 178,
     "description": ":sparkles: A (Neo)vim plugin for formatting code.",
     "license_spdx": "BSD-2-Clause",
     "last_commit_at": "2026-02-24T23:44:29Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 23426
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:03.639639969Z",
+  "commits_etag": "\"5fcc8053bedf1c11095dfa056ba41260a590ca7c628110b7055ec1a6e577a05e\"",
+  "releases_etag": "\"a0e32cb97f53e15e55a01dd739f37d59a9fc99f0c3bc794df5f113e7980534a3\""
 }

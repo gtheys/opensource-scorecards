@@ -1,10 +1,10 @@
 {
   "slug": "smjonas/snippet-converter.nvim",
-  "fetched_at": "2026-09-25T09:15:20.116182030Z",
+  "fetched_at": "2026-12-12T18:59:08.494579193Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 183,
+    "stars": 182,
     "forks": 6,
     "description": "Bundle snippets from multiple sources and convert them to your format of choice.",
     "license_spdx": "MPL-2.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 5664
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:08.494579193Z",
+  "commits_etag": "\"3ea5fa56a91555b9eccbc25e46109de076ce69bb8dcf825f593550cfad3dec2b\"",
+  "releases_etag": "\"e685c9f1ed17a3f2fadc3c55d3b7f242219f89f5ab71af680b406caa9d806d2b\""
 }

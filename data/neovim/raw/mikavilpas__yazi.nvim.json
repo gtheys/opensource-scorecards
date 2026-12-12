@@ -1,6 +1,6 @@
 {
   "slug": "mikavilpas/yazi.nvim",
-  "fetched_at": "2026-12-11T20:09:42.574818605Z",
+  "fetched_at": "2026-12-12T18:42:18.705936869Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-10-03T15:25:43Z",
     "commits_90d": 12,
     "releases_365d": 20,
-    "median_issue_close_days": 80.18730324074075,
-    "median_pr_close_days": 0.0025694444444444445,
-    "open_issues": 5,
-    "closed_issues_sampled": 1,
+    "median_issue_close_days": 96.9268287037037,
+    "median_pr_close_days": 0.0026157407407407405,
+    "open_issues": 6,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.9575757575757575,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 16939
   },
   "slow_fetched_at": "2026-11-15T11:22:04.544010571Z",
-  "commits_etag": "\"204c9caec6cfec1bf82557fcfc0d6f778e79b7b32e40c44e009be00732d1f270\"",
-  "releases_etag": "\"466c41a9113b90ea0ef35e5e60f29d280cbd626d30cc00f6e4c59a47eaca3d41\""
+  "commits_etag": "\"e83e281e15f507758a7910cbda5aaa9dc137888b63285ea2b2977b38fe20cf2e\"",
+  "releases_etag": "\"ecb7484fc5cf1acde75a92bae1082cfb82c5f653ffec8a9f96f07f3ece5158da\""
 }

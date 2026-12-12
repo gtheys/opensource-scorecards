@@ -1,6 +1,6 @@
 {
   "slug": "nvim-telescope/telescope-bibtex.nvim",
-  "fetched_at": "2026-12-11T20:18:08.456742561Z",
+  "fetched_at": "2026-12-12T18:48:17.964829506Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 17.57345486111111,
-    "median_pr_close_days": 1.006082175925926,
+    "median_issue_close_days": 21.981631944444445,
+    "median_pr_close_days": 3.7897685185185184,
     "open_issues": 17,
-    "closed_issues_sampled": 28,
+    "closed_issues_sampled": 29,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
@@ -23,6 +23,6 @@
     "readme_len": 8708
   },
   "slow_fetched_at": "2026-12-11T20:18:08.456742561Z",
-  "commits_etag": "\"6b367e19afcc656242bae08bd4acdf308a1e42fd21a7370d513ed62b324c3598\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"967bbc418bc4cd855a7a3349eff42e5757f52281cc6cf00b266ea5429d145b30\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

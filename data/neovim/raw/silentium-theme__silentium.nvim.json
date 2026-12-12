@@ -1,19 +1,19 @@
 {
   "slug": "silentium-theme/silentium.nvim",
-  "fetched_at": "2026-09-25T09:14:32.259697442Z",
+  "fetched_at": "2026-12-12T18:58:26.342258154Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 36,
+    "stars": 41,
     "forks": 3,
     "description": "Pragmatic, logical and monochrome theme for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-24T09:43:16Z",
-    "commits_90d": 19,
+    "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": 2.8097916666666665,
     "median_pr_close_days": 0.06886574074074074,
-    "open_issues": 0,
+    "open_issues": 2,
     "closed_issues_sampled": 4,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.6808510638297872,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3599
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:26.342258154Z",
+  "commits_etag": "\"6f0be1a7710d84238f1662863d8fcbce9b1197d9dcd38fe3d7766f33b927405d\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

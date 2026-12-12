@@ -1,10 +1,10 @@
 {
   "slug": "simonmclean/triptych.nvim",
-  "fetched_at": "2026-09-25T09:14:45.654281238Z",
+  "fetched_at": "2026-12-12T18:58:36.896397388Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 257,
+    "stars": 258,
     "forks": 6,
     "description": "Directory browser plugin for Neovim, inspired by Ranger",
     "license_spdx": "Apache-2.0",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7020
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:36.896397388Z",
+  "commits_etag": "\"a8efc49b5d604276eade628f6e83d62d7b041baf3ee358f6deb237328b8b6555\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

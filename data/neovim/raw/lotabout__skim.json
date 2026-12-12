@@ -1,6 +1,6 @@
 {
   "slug": "lotabout/skim",
-  "fetched_at": "2026-12-11T20:06:08.620072297Z",
+  "fetched_at": "2026-12-12T18:39:18.480900168Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 93,
     "median_issue_close_days": 1.444699074074074,
     "median_pr_close_days": 0.42442708333333334,
-    "open_issues": 7,
+    "open_issues": 8,
     "closed_issues_sampled": 10,
     "contributors_12mo": 26,
     "top_author_commit_share": 0.9083969465648855,
@@ -27,6 +27,6 @@
     "readme_len": 33093
   },
   "slow_fetched_at": "2026-11-14T10:53:09.102120360Z",
-  "commits_etag": "\"4da195fbcb3f7d6a9a019e57f9870da5ffbaf54e1d9a4e486ed6e0c482aaedd8\"",
-  "releases_etag": "\"57896a878a33a2558b4b54b3f44525e8a0e3b877ad2a78e82d10ba2bac01c932\""
+  "commits_etag": "\"bfa3805855ff144cbc3b004036cdca2ed6d5dbfd99bf32f517e3c7bc89c80c26\"",
+  "releases_etag": "\"efa081241b9925952542c0a0d05c329d7e9b6f7da2de5f8f2b582876eeec3ee6\""
 }

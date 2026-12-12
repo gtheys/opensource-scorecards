@@ -1,10 +1,10 @@
 {
   "slug": "s1n7ax/nvim-terminal",
-  "fetched_at": "2026-11-03T11:52:32.647972799Z",
+  "fetched_at": "2026-12-12T18:55:26.119485928Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 118,
+    "stars": 117,
     "forks": 8,
     "description": "A Lua-Neovim plugin that toggles a terminal",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4078
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:26.119485928Z",
+  "commits_etag": "\"aa810d7b1a1ca9917f9d9945cafdb024389c0e156325ac0c916f5f9ea689f847\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

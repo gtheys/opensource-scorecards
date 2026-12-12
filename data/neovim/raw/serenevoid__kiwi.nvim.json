@@ -1,11 +1,11 @@
 {
   "slug": "serenevoid/kiwi.nvim",
-  "fetched_at": "2026-09-25T09:13:58.955539371Z",
+  "fetched_at": "2026-12-12T18:57:43.271960600Z",
   "status": "ok",
   "data": {
-    "archived": true,
-    "stars": 248,
-    "forks": 13,
+    "archived": false,
+    "stars": 247,
+    "forks": 12,
     "description": "A stripped down VimWiki for Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4537
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:57:43.271960600Z",
+  "commits_etag": "\"2bb9c8e1858040bd38b67e03b9560e7ffcca6f5a38c28797b297ae0ea18bd542\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

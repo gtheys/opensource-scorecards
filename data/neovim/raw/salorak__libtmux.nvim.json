@@ -1,6 +1,6 @@
 {
   "slug": "salorak/libtmux.nvim",
-  "fetched_at": "2026-11-03T11:53:30.589321325Z",
+  "fetched_at": "2026-12-12T18:56:20.614583029Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2587
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:20.614583029Z",
+  "commits_etag": "\"9099ab6e46c9d2560f2a8b7bbdafc03c1c537629f6bc382184deb072b5f2b001\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

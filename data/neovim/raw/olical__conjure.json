@@ -1,6 +1,6 @@
 {
   "slug": "olical/conjure",
-  "fetched_at": "2026-12-11T20:20:32.522139156Z",
+  "fetched_at": "2026-12-12T18:49:53.821115500Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 89,
     "closed_issues_sampled": 32,
     "contributors_12mo": 11,
-    "top_author_commit_share": 0.631578947368421,
+    "top_author_commit_share": 0.6328125,
     "top_author": {
       "login": "Olical",
       "account_created_at": "2010-06-26T14:39:48Z",
@@ -27,6 +27,6 @@
     "readme_len": 13456
   },
   "slow_fetched_at": "2026-12-11T20:20:32.522139156Z",
-  "commits_etag": "\"e13a6a5e51d6e6656c73a19385355016216e1b4fb32f33c38a4c5e49ba5e3cf1\"",
-  "releases_etag": "\"a8b3b6534956f65c3ff5f351390f4f0e044298e70e03dd8393130c6263227e67\""
+  "commits_etag": "\"88074e8d5f06a503ae237bd566789ebed4400fd61d0e0fdcb28eff34e1b11772\"",
+  "releases_etag": "\"035b58eaaf14d5996d9760cc0948854b7f70ca1f38d27e49f7ce8fd402f8ca7a\""
 }

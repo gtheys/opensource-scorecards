@@ -1,11 +1,11 @@
 {
   "slug": "savq/paq-nvim",
-  "fetched_at": "2026-11-03T11:54:11.897444261Z",
+  "fetched_at": "2026-12-12T18:56:48.771393235Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 704,
-    "forks": 46,
+    "stars": 703,
+    "forks": 45,
     "description": "🌚  Neovim package manager",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 3263
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:48.771393235Z",
+  "commits_etag": "\"fea0fd039e44b6c72d8e1818b2dcf0efd339936956c2729f52e39ece2d1ea955\"",
+  "releases_etag": "\"226e96272c8741f3d73b133aefebb1bb6803182af8da36a20913f8889a3cf390\""
 }

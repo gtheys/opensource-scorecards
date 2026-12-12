@@ -1,11 +1,11 @@
 {
   "slug": "shaunsingh/nord.nvim",
-  "fetched_at": "2026-09-25T09:14:15.387570224Z",
+  "fetched_at": "2026-12-12T18:58:04.807113803Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1021,
-    "forks": 121,
+    "stars": 1023,
+    "forks": 120,
     "description": "Neovim theme based off of the Nord Color Palette, written in lua with tree sitter support",
     "license_spdx": "GPL-2.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6709
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:04.807113803Z",
+  "commits_etag": "\"fb708966c2709a0ccf452c7b6508b07cabd1956086f7d0828543dc9858838ecf\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

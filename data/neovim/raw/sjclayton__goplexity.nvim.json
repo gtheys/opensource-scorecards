@@ -1,10 +1,10 @@
 {
   "slug": "sjclayton/goplexity.nvim",
-  "fetched_at": "2026-09-25T09:15:01.125058672Z",
+  "fetched_at": "2026-12-12T18:58:51.440527864Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 6,
     "forks": 0,
     "description": "Complexity analyzer for Golang",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 8177
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:51.440527864Z",
+  "commits_etag": "\"0971062bfdac83331ac72c865c86f2de3edabfcc311db686e040ac558a4edde2\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

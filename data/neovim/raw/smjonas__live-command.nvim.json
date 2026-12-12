@@ -1,10 +1,10 @@
 {
   "slug": "smjonas/live-command.nvim",
-  "fetched_at": "2026-09-25T09:15:16.613646415Z",
+  "fetched_at": "2026-12-12T18:59:06.427852734Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 540,
+    "stars": 538,
     "forks": 5,
     "description": "Easily create previewable commands in Neovim.",
     "license_spdx": "MIT",
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.013813657407407408,
     "open_issues": 10,
     "closed_issues_sampled": 22,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "sellithy",
       "account_created_at": "2016-01-18T05:21:53Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4368
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:06.427852734Z",
+  "commits_etag": "\"2e689c89ab971925293cba419b7ec1e0c9c64fd20e6dd6aa7bfdc38cda5fb95c\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

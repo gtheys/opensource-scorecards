@@ -1,6 +1,6 @@
 {
   "slug": "cosmicnvim/cosmicnvim",
-  "fetched_at": "2026-12-11T19:44:43.386919881Z",
+  "fetched_at": "2026-12-12T18:22:39.386519955Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "CosmicNvim is a lightweight and opinionated Neovim config for web development, specifically designed to provide a 💫 COSMIC programming experience!",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-10-12T15:23:11Z",
-    "commits_90d": 52,
+    "commits_90d": 50,
     "releases_365d": 3,
     "median_issue_close_days": 23.339548611111113,
     "median_pr_close_days": 0.44447916666666665,
@@ -27,6 +27,6 @@
     "readme_len": 10754
   },
   "slow_fetched_at": "2026-11-13T11:13:53.186908857Z",
-  "commits_etag": "\"3947c63a090ef58f98f57ce0c1bfde9061fe5eb6d9b02fdeb936cfe6b25e9de0\"",
-  "releases_etag": "\"d6aee5c1c242a646f125af1d5cc14fd32459e6c8fb2b94a0b36aa3618898d7a1\""
+  "commits_etag": "\"d829c581acc66f07c694aa5f763eecfaec3c62adf4c5d3077214222ec08c35a5\"",
+  "releases_etag": "\"a92af95447065da95c917ce82ea06a1208692418c8fd7008d5a28b4f16c25b1e\""
 }

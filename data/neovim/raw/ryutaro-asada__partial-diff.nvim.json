@@ -1,6 +1,6 @@
 {
   "slug": "ryutaro-asada/partial-diff.nvim",
-  "fetched_at": "2026-11-03T11:52:25.535237760Z",
+  "fetched_at": "2026-12-12T18:55:19.816225962Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5962
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:19.816225962Z",
+  "commits_etag": "\"a8f09ff72b400616900de623f8c8345b46027189239abdc72fdf6010be1caff8\"",
+  "releases_etag": "\"6515b702ff22175e31975bc831513c81d7ce75e356e9e36e9af0582d52ff59c3\""
 }

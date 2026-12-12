@@ -1,22 +1,22 @@
 {
   "slug": "sschleemilch/slimline.nvim",
-  "fetched_at": "2026-09-25T09:16:20.750358442Z",
+  "fetched_at": "2026-12-12T19:00:01.413431942Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 138,
-    "forks": 12,
+    "forks": 11,
     "description": "A neovim statusline",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-03T06:55:44Z",
-    "commits_90d": 1,
-    "releases_365d": 6,
+    "commits_90d": 0,
+    "releases_365d": 2,
     "median_issue_close_days": 0.7666550925925926,
     "median_pr_close_days": 0.012881944444444446,
     "open_issues": 3,
     "closed_issues_sampled": 14,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.7435897435897436,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.8,
     "top_author": {
       "login": "sschleemilch",
       "account_created_at": "2015-04-22T14:03:00Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 28371
-  }
+  },
+  "slow_fetched_at": "2026-12-12T19:00:01.413431942Z",
+  "commits_etag": "\"c31e5bcc33d958d68cf6629a3e7aa942fb481d3d95ac89c8c290649ffa6f92f3\"",
+  "releases_etag": "\"7358cff3e21b18b6dd3cd1b2f002814cc3f2292c40ceb9291e0c99f3d43e72ba\""
 }

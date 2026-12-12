@@ -1,29 +1,28 @@
 {
   "slug": "sontungexpt/stcursorword",
-  "fetched_at": "2026-09-25T09:15:39.023732916Z",
+  "fetched_at": "2026-12-12T18:59:32.541552541Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 84,
+    "stars": 83,
     "forks": 1,
     "description": "A concise, precise, and high-performance cursor word highlighting plugin for Neovim, implemented in Lua.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-11-30T02:36:14Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 7.934496527777778,
     "median_pr_close_days": 0.0009027777777777777,
     "open_issues": 0,
     "closed_issues_sampled": 4,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
-    "top_author": {
-      "login": "tlarrieu",
-      "account_created_at": "2012-04-03T20:02:13Z",
-      "other_repos_star_sum": 13
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3688
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:32.541552541Z",
+  "commits_etag": "\"7aa3f2f7a73a3b0cdcf6b8a5166c6c9b9f27d24a06681ccaf40493664b08ed40\"",
+  "releases_etag": "\"90838f37566e059cf7b94399f7c3013371741ea4cd3dc1fec3a4fc74077b04cf\""
 }

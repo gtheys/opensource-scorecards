@@ -1,6 +1,6 @@
 {
   "slug": "speelbarrow/splauncher.nvim",
-  "fetched_at": "2026-09-25T09:16:06.880240316Z",
+  "fetched_at": "2026-12-12T18:59:51.727509467Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 248
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:51.727509467Z",
+  "commits_etag": "\"784210fd7c4e55ed5695bf9855eb2a1b7e5de4bda44c6ec8458eb3d6ac1c386e\"",
+  "releases_etag": "\"0e3ab29b6b5c44df9c1d94680459369f0e0e07c06b77625aeb4e98ae35edfec5\""
 }

@@ -1,0 +1,32 @@
+{
+  "slug": "sazardev/leader",
+  "fetched_at": "2026-12-12T18:56:57.784634971Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 2,
+    "forks": 0,
+    "description": "Neovim with a fast, opinionated config and its own GPU window (Rust + wgpu). ~20 ms startup, Zed-like menus, projects, sessions and an inline AI agent. Linux/WSL; the terminal config also runs on macOS.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-28T18:47:12Z",
+    "commits_90d": 317,
+    "releases_365d": 26,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.016435185185185185,
+    "open_issues": 1,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "sazardev",
+      "account_created_at": "2020-06-02T01:27:24Z",
+      "other_repos_star_sum": 359
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 41930
+  },
+  "slow_fetched_at": "2026-12-12T18:56:57.784634971Z",
+  "commits_etag": "\"182b4c3fae968ef083c654a951c125674ba098cbcc638d3a48415b5c0ddeb3dd\"",
+  "releases_etag": "\"8ebd6679998e2707b47960fc12e95da225fe003df94865305bc271694599ac1d\""
+}

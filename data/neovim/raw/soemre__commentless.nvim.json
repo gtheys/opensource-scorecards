@@ -1,10 +1,10 @@
 {
   "slug": "soemre/commentless.nvim",
-  "fetched_at": "2026-09-25T09:15:28.713230688Z",
+  "fetched_at": "2026-12-12T18:59:22.184575790Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 45,
+    "stars": 47,
     "forks": 2,
     "description": "Hide comments, focus on the code flow, and reveal them if needed 🧘",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2084
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:22.184575790Z",
+  "commits_etag": "\"05c4826f2f8f3deabff50254c576a79ca5d3967b4792578ffb5617de92daf544\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

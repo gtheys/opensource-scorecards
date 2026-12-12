@@ -1,20 +1,20 @@
 {
   "slug": "kicamon/markdown-table-mode.nvim",
-  "fetched_at": "2026-12-11T20:02:33.185767839Z",
+  "fetched_at": "2026-12-12T18:36:23.024338223Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 110,
+    "stars": 111,
     "forks": 8,
     "description": "A lightweight markdown format plugin like vim-table-mode but write in lua",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-11T19:31:11Z",
     "commits_90d": 4,
     "releases_365d": 0,
-    "median_issue_close_days": 2.099479166666667,
+    "median_issue_close_days": 2.2122916666666668,
     "median_pr_close_days": 0.3359027777777778,
-    "open_issues": 2,
-    "closed_issues_sampled": 13,
+    "open_issues": 0,
+    "closed_issues_sampled": 15,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8333333333333334,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 832
   },
   "slow_fetched_at": "2026-11-14T10:49:23.641412175Z",
-  "commits_etag": "\"8046aea6e55ce3ca3aca9543ad282e5eeda0bc37dfa5bd3180cd2f2f088407c6\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"a17c6276bcdae85165872b552990e2837c075cc074a055b2ec0cb219d91c09c3\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

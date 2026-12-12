@@ -1,11 +1,11 @@
 {
   "slug": "smoka7/multicursors.nvim",
-  "fetched_at": "2026-09-25T09:15:24.814256357Z",
+  "fetched_at": "2026-12-12T18:59:17.087199059Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 641,
-    "forks": 17,
+    "stars": 640,
+    "forks": 18,
     "description": "A multi cursor plugin for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 10225
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:17.087199059Z",
+  "commits_etag": "\"c69c6332019876e14572f9c9bd337f1a60ac0fe372028c02959e5fa9d7b26b4e\"",
+  "releases_etag": "\"d52fe1bba1f0802d81150485d234f1f01841247a660e1c1169cfb7b3ea63d06e\""
 }

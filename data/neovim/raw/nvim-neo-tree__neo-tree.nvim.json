@@ -1,11 +1,11 @@
 {
   "slug": "nvim-neo-tree/neo-tree.nvim",
-  "fetched_at": "2026-12-11T20:17:27.368525715Z",
+  "fetched_at": "2026-12-12T18:47:51.032265967Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 5675,
-    "forks": 317,
+    "forks": 319,
     "description": "Neovim plugin to manage the file system and other tree like structures.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-10T22:02:55Z",
@@ -13,7 +13,7 @@
     "releases_365d": 4,
     "median_issue_close_days": 3.1795081018518516,
     "median_pr_close_days": 0.9300520833333333,
-    "open_issues": 182,
+    "open_issues": 183,
     "closed_issues_sampled": 16,
     "contributors_12mo": 30,
     "top_author_commit_share": 0.5660377358490566,
@@ -27,6 +27,6 @@
     "readme_len": 39941
   },
   "slow_fetched_at": "2026-12-11T20:17:27.368525715Z",
-  "commits_etag": "\"8a3c1b2aecd67cfa4c854ee7de64490b3082f47b5b94816f3347d6feff973b63\"",
-  "releases_etag": "\"44cedd8ba7d6eea5ce05684901aceafaf60688219021b71bb775d7b028cfa87e\""
+  "commits_etag": "\"21943d7d2633860d39d167e0562793d6a700db35e0a7bb29dbe5bd395ca85591\"",
+  "releases_etag": "\"7f6db646524f65d30aae922b6713cd6d584da3439a5a167650b731c57957fb76\""
 }

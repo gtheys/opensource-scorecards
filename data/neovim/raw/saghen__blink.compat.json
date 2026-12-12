@@ -1,6 +1,6 @@
 {
   "slug": "saghen/blink.compat",
-  "fetched_at": "2026-11-03T11:52:50.075567214Z",
+  "fetched_at": "2026-12-12T18:55:43.754087197Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2751
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:43.754087197Z",
+  "commits_etag": "\"a38dfeee98cb620d866590d54c7f8870ca7262aa18d685720052c5a9e8f10a33\"",
+  "releases_etag": "\"e318005bf08f84dcb453daa556bd5ffe2f8a14a7f5dcee728b408b954c625e1e\""
 }

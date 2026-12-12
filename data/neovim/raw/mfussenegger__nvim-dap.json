@@ -1,10 +1,10 @@
 {
   "slug": "mfussenegger/nvim-dap",
-  "fetched_at": "2026-12-11T20:08:56.714343623Z",
+  "fetched_at": "2026-12-12T18:41:40.892626315Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7339,
+    "stars": 7338,
     "forks": 266,
     "description": "Debug Adapter Protocol client implementation for Neovim",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 6070
   },
   "slow_fetched_at": "2026-11-15T11:21:17.874671873Z",
-  "commits_etag": "\"5bc3811a3ad1ccdbad228fd01bc81b09d5e3783d2816c6fce17164cca122089a\"",
-  "releases_etag": "\"0aeb0553f7563cfb37fcc027cc0b3d110b7e3f3ec1d627f810fe311ca66cf0ac\""
+  "commits_etag": "\"58c046d87fb77fd2f6a4d4b717154cb9d488ff52f2ba5a444b66d550b017b2f9\"",
+  "releases_etag": "\"9e6895434611124ea95a3b3ad1632e78efbd674cc093423342164a1815b6d258\""
 }

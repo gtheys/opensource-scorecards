@@ -1,29 +1,28 @@
 {
   "slug": "slugbyte/lackluster.nvim",
-  "fetched_at": "2026-09-25T09:15:03.531207510Z",
+  "fetched_at": "2026-12-12T18:58:53.140644104Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 574,
-    "forks": 31,
+    "stars": 593,
+    "forks": 33,
     "description": "a delightful and customizable mostly monochrome colorscheme thats soft on the eyes and supports treesitter, lsp, and heaps of neovim plugins.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-10-06T08:55:39Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 11.078975694444445,
     "median_pr_close_days": 0.5146643518518519,
-    "open_issues": 0,
+    "open_issues": 3,
     "closed_issues_sampled": 22,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "slugbyte",
-      "account_created_at": "2013-02-13T07:16:44Z",
-      "other_repos_star_sum": 642
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 13245
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:58:53.140644104Z",
+  "commits_etag": "\"1394dbd21336fba9a16da052d14123c67fac25e6e516b2a9e109bb498569455f\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

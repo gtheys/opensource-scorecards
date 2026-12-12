@@ -1,6 +1,6 @@
 {
   "slug": "salanoid/gitlogdiff.nvim",
-  "fetched_at": "2026-11-03T11:53:25.553819011Z",
+  "fetched_at": "2026-12-12T18:56:19.088087205Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3084
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:19.088087205Z",
+  "commits_etag": "\"1115b922ecf661cf81180e4a8d99adb2239e8d6e72d8ac8f7bb3d38f88cecc41\"",
+  "releases_etag": "\"0a5ff6833ab5784ef6f4da1800232f63b049ad56271d2fb0463dea3c4081f64c\""
 }

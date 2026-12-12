@@ -1,10 +1,10 @@
 {
   "slug": "spacedentist/resolve.nvim",
-  "fetched_at": "2026-09-25T09:16:03.298470665Z",
+  "fetched_at": "2026-12-12T18:59:49.985154924Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 64,
+    "stars": 67,
     "forks": 6,
     "description": "A Neovim plugin for resolving merge conflicts with conflict marker highlighting and resolution commands.",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.2672222222222222,
     "median_pr_close_days": 1.2522337962962964,
-    "open_issues": 8,
+    "open_issues": 9,
     "closed_issues_sampled": 4,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 14467
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:59:49.985154924Z",
+  "commits_etag": "\"a09f8c3269bb73d1b7f2f4a66cb64f0c934c11a2754c6495912267d62faf4a56\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

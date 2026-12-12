@@ -1,10 +1,10 @@
 {
   "slug": "samharju/synthweave.nvim",
-  "fetched_at": "2026-11-03T11:53:45.147429004Z",
+  "fetched_at": "2026-12-12T18:56:28.459922991Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 67,
+    "stars": 68,
     "forks": 2,
     "description": "Synthwave '84 colorscheme port for Neovim",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2605
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:56:28.459922991Z",
+  "commits_etag": "\"2c95c69015d8dd17212173abad58c9cdfeb4f4bc03ff7d64d6e3c96101c92d87\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

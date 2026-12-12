@@ -1,6 +1,6 @@
 {
   "slug": "gh-tui-tools/gh-review.nvim",
-  "fetched_at": "2026-12-11T19:54:39.209952449Z",
+  "fetched_at": "2026-12-12T18:29:57.236878078Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 3.2993171296296295,
     "median_pr_close_days": 3.5443229166666668,
-    "open_issues": 0,
+    "open_issues": 2,
     "closed_issues_sampled": 6,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.5,
@@ -27,6 +27,6 @@
     "readme_len": 12607
   },
   "slow_fetched_at": "2026-11-13T11:25:46.130497091Z",
-  "commits_etag": "\"5f6f2f696bf392d2bb329c12690bd7398874ee7f87ab6186f0425338ee1335ef\"",
-  "releases_etag": "\"8e41a599319e095bb1f9a0e26086c7fc8bdf6c4959be2604112613985d76872d\""
+  "commits_etag": "\"aa0caba153e8a7564767a49f497f0d80ab21f1e3e85ef2f9883aeec72bb81e62\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

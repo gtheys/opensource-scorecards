@@ -1,20 +1,20 @@
 {
   "slug": "shaobin-jiang/icenvim",
-  "fetched_at": "2026-09-25T09:14:05.392176512Z",
+  "fetched_at": "2026-12-12T18:57:55.087071137Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 333,
+    "stars": 341,
     "forks": 29,
     "description": "A beautiful, powerful and customizable neovim config that is blazing fast",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-09T08:45:18Z",
-    "commits_90d": 15,
+    "last_commit_at": "2026-12-02T02:43:42Z",
+    "commits_90d": 26,
     "releases_365d": 0,
-    "median_issue_close_days": 3.1318171296296295,
-    "median_pr_close_days": 0.0005613425925925927,
+    "median_issue_close_days": 4.012314814814815,
+    "median_pr_close_days": 0.0006597222222222222,
     "open_issues": 3,
-    "closed_issues_sampled": 19,
+    "closed_issues_sampled": 22,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": false,
-    "readme_len": 1080
-  }
+    "readme_len": 1054
+  },
+  "slow_fetched_at": "2026-12-12T18:57:55.087071137Z",
+  "commits_etag": "\"3a67f3dd2b00ba32aa8b82374236a91bc32e3822ddd5dd96baa51a9d26ed571f\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

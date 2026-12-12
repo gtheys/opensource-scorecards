@@ -1,19 +1,19 @@
 {
   "slug": "stevanmilic/nvim-lspimport",
-  "fetched_at": "2026-09-25T09:16:35.468438757Z",
+  "fetched_at": "2026-12-12T19:00:15.138848404Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 82,
-    "forks": 11,
+    "forks": 10,
     "description": "Automatically resolves imports for undefined terms in neovim.",
     "license_spdx": "MIT",
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 15.646180555555556,
-    "median_pr_close_days": 4.70890625,
-    "open_issues": 7,
+    "median_pr_close_days": 5.237708333333333,
+    "open_issues": 6,
     "closed_issues_sampled": 1,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1188
-  }
+  },
+  "slow_fetched_at": "2026-12-12T19:00:15.138848404Z",
+  "commits_etag": "\"6da85e3329956f1c27f9d6c910099ce7ed992f4fa6669f55aa873a0e29accecc\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

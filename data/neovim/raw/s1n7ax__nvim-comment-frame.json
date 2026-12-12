@@ -1,10 +1,10 @@
 {
   "slug": "s1n7ax/nvim-comment-frame",
-  "fetched_at": "2026-11-03T11:52:28.592763554Z",
+  "fetched_at": "2026-12-12T18:55:21.875659832Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 101,
+    "stars": 100,
     "forks": 2,
     "description": "Detects the language using treesitter and adds a comment block",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6735
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:21.875659832Z",
+  "commits_etag": "\"b4c3af893732e2b0c33acba63906cb3b3bbff6f285db7851960c98160769266e\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }

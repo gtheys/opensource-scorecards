@@ -1,10 +1,10 @@
 {
   "slug": "saghen/filler-begone.nvim",
-  "fetched_at": "2026-11-03T11:53:01.649066408Z",
+  "fetched_at": "2026-12-12T18:55:50.853731418Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 22,
+    "stars": 21,
     "forks": 1,
     "description": "Prevents neovim from showing filler lines unnecessarily due to scrolling beyond buffer content",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 737
-  }
+  },
+  "slow_fetched_at": "2026-12-12T18:55:50.853731418Z",
+  "commits_etag": "\"d4f6e732caa604ff8c104f42cb2b080a7488ff18099c1a5aafe387abb04b9424\"",
+  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
 }
