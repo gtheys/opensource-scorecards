@@ -1,0 +1,32 @@
+{
+  "slug": "mikeclintonai/zeroshot.nvim",
+  "fetched_at": "2026-12-13T18:17:54.212882404Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Lightweight Neovim Lua plugin for Zero Shot — in-place visual-selection rewriting and 996-lens Telescope/fzf-lua picker.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-06T15:43:43Z",
+    "commits_90d": 4,
+    "releases_365d": 1,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "MikeClintonAI",
+      "account_created_at": "2026-07-18T03:02:20Z",
+      "other_repos_star_sum": 1
+    },
+    "has_ci": false,
+    "has_tests": false,
+    "readme_len": 3179
+  },
+  "slow_fetched_at": "2026-12-13T18:17:54.212882404Z",
+  "commits_etag": "\"d6db5781b7c8077dddd5881f5759df22354cb80d03343be9c8e81951d8dd6811\"",
+  "releases_etag": "\"909d5a9c9ff14813db04b0d73998b155977e7c3d2cfdfc1c37d055651204dcdb\""
+}

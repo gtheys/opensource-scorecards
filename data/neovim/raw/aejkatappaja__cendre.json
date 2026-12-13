@@ -1,15 +1,15 @@
 {
   "slug": "aejkatappaja/cendre",
-  "fetched_at": "2026-12-12T18:15:09.026976675Z",
+  "fetched_at": "2026-12-13T17:45:14.085084838Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 183,
+    "stars": 182,
     "forks": 6,
     "description": "A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-23T22:00:48Z",
-    "commits_90d": 2,
+    "commits_90d": 1,
     "releases_365d": 21,
     "median_issue_close_days": 0.08710648148148148,
     "median_pr_close_days": 0.0051736111111111115,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 13213
   },
-  "slow_fetched_at": "2026-11-13T11:03:44.175447128Z",
-  "commits_etag": "\"5e92afa8376b2fafc33284c3db314060bdabe0b44e70b9521f0c2f4ced88f62e\"",
-  "releases_etag": "\"934490ea4ce5f77bb2779e4bf849e1c07859d9244ccb23d31ec7c364b52d8bbf\""
+  "slow_fetched_at": "2026-12-13T17:45:14.085084838Z",
+  "commits_etag": "\"e3a16c5cea4b250cc0e10336cb638092e6dadea194c5905b3665d923c4ae80ee\"",
+  "releases_etag": "\"7e35fd881fc17951b91ad520bc6f032bfe4bc94ee9631e4157a0780c40ad163f\""
 }

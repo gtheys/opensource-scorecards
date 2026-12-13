@@ -1,6 +1,6 @@
 {
   "slug": "fredrikaverpil/godoc.nvim",
-  "fetched_at": "2026-12-12T18:29:05.100377210Z",
+  "fetched_at": "2026-12-13T18:03:10.924559852Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 3,
     "median_issue_close_days": 0.01119212962962963,
     "median_pr_close_days": 0.009594907407407408,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 3,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 11875
+    "readme_len": 11857
   },
-  "slow_fetched_at": "2026-11-13T11:24:31.408839764Z",
-  "commits_etag": "\"9010f9382712dab8e7cdea72ac9b705d35d0838b26c754b1204589aff14ce4ac\"",
-  "releases_etag": "\"255f007825b5888b0dabb6cfbc0e7a72c4c685061698c971c862522c371bca5f\""
+  "slow_fetched_at": "2026-12-13T18:03:10.924559852Z",
+  "commits_etag": "\"10e90e83e4ee7b03858244fbba84f0ebe84075a7d4e1e0565824216324cc7832\"",
+  "releases_etag": "\"cec4065e6e537088d668d1098cb0fa5e08202c17344815451edfcac6f01087f4\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "2giosangmitom/nightfall.nvim",
-  "fetched_at": "2026-12-12T18:13:20.275380087Z",
+  "fetched_at": "2026-12-13T17:43:16.212443158Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 1,
     "description": "A Dracula-inspired colorscheme for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-12T14:11:52Z",
-    "commits_90d": 39,
+    "last_commit_at": "2026-12-13T02:44:41Z",
+    "commits_90d": 40,
     "releases_365d": 0,
     "median_issue_close_days": 34.03081018518518,
     "median_pr_close_days": 0.41922453703703705,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 3864
+    "readme_len": 4925
   },
-  "slow_fetched_at": "2026-11-13T11:01:32.669140066Z",
-  "commits_etag": "\"df73b07acf8dd5b46bbc968d1f1472903c1358a52295e9359289ab2396ac633e\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "slow_fetched_at": "2026-12-13T17:43:16.212443158Z",
+  "commits_etag": "\"c3e85b9626335b3be3b28fa7be378f3b68bb271bb6a4b4c8f10f88c15c42ad04\"",
+  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
 }

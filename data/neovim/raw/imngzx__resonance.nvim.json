@@ -1,6 +1,6 @@
 {
   "slug": "imngzx/resonance.nvim",
-  "fetched_at": "2026-12-12T18:32:14.865344490Z",
+  "fetched_at": "2026-12-13T18:07:23.395833613Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -22,11 +22,11 @@
       "account_created_at": "2022-11-07T09:38:34Z",
       "other_repos_star_sum": 85
     },
-    "has_ci": false,
+    "has_ci": true,
     "has_tests": true,
-    "readme_len": 9630
+    "readme_len": 19543
   },
-  "slow_fetched_at": "2026-11-13T11:29:00.963240634Z",
-  "commits_etag": "\"c71da7ff16ea12251a96f06b7a45e233a45dd19b54f88bafde5b5bd3b0847a30\"",
-  "releases_etag": "\"43bc1334d8d5d45b8a4287f290cb72dabd1a6090a06172bccb1ca8d47c81eb77\""
+  "slow_fetched_at": "2026-12-13T18:07:23.395833613Z",
+  "commits_etag": "\"29df63ea08cffeb459af670c0e8e8f58698de42771fd4355cbf5ca95321c2822\"",
+  "releases_etag": "\"581743a82ab07b6cc9ec2f97eca52f07031ab8b2fe0c7d0ca9493f0acc857b42\""
 }

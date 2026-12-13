@@ -1,6 +1,6 @@
 {
   "slug": "imngzx/jisho.nvim",
-  "fetched_at": "2026-12-12T18:32:13.482596026Z",
+  "fetched_at": "2026-12-13T18:07:21.412019036Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -23,10 +23,10 @@
       "other_repos_star_sum": 85
     },
     "has_ci": false,
-    "has_tests": false,
-    "readme_len": 7661
+    "has_tests": true,
+    "readme_len": 5928
   },
-  "slow_fetched_at": "2026-11-13T11:28:58.702752631Z",
-  "commits_etag": "\"007ba960c784f20a9aac6409681c0a0df877e6112b42c07a34280b84a0237c05\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "slow_fetched_at": "2026-12-13T18:07:21.412019036Z",
+  "commits_etag": "\"c709da55efbc31a155c52c35507662d8193a50c255bcad95ebefbe32b97b6e01\"",
+  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
 }

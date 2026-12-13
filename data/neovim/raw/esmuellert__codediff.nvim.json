@@ -1,19 +1,19 @@
 {
   "slug": "esmuellert/codediff.nvim",
-  "fetched_at": "2026-12-12T18:27:08.225742599Z",
+  "fetched_at": "2026-12-13T17:59:59.252610832Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1660,
-    "forks": 116,
+    "forks": 117,
     "description": "Live code review for Neovim with VSCode style diffs",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-04T05:43:49Z",
-    "commits_90d": 71,
+    "commits_90d": 70,
     "releases_365d": 100,
     "median_issue_close_days": 39.84166666666667,
     "median_pr_close_days": 0.011122685185185187,
-    "open_issues": 67,
+    "open_issues": 68,
     "closed_issues_sampled": 30,
     "contributors_12mo": 44,
     "top_author_commit_share": 0.7595375722543353,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 28377
+    "readme_len": 30545
   },
-  "slow_fetched_at": "2026-11-13T11:21:23.159142068Z",
-  "commits_etag": "\"8955d51515c49f2e2d5881fe14de4c330e1276dc91ccf7100ec12fc32896dbd3\"",
-  "releases_etag": "\"94c5cbd27a1120ae27f8bf4f3fd0f2c7af78e069545a02021a799820c84933eb\""
+  "slow_fetched_at": "2026-12-13T17:59:59.252610832Z",
+  "commits_etag": "\"7a2f1c0e00acea07f716c00e2a88bb93bf85152cd19f6254dcf12a595c8617f5\"",
+  "releases_etag": "\"9fc18c8e16a771fd5be5c82fe7d0d1ad01b2ecb0b0397d1ef45309d5c36c28a0\""
 }

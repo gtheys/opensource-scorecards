@@ -1,22 +1,22 @@
 {
   "slug": "artart222/codeart",
-  "fetched_at": "2026-12-12T18:17:08.230063426Z",
+  "fetched_at": "2026-12-13T17:47:34.715121250Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 904,
+    "stars": 905,
     "forks": 33,
     "description": "A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, tests), a setup wizard, safe updates. Neovim 0.12+.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-12T06:57:36Z",
-    "commits_90d": 295,
+    "last_commit_at": "2026-12-13T06:42:38Z",
+    "commits_90d": 299,
     "releases_365d": 17,
     "median_issue_close_days": 19.988373842592594,
     "median_pr_close_days": 0.048859953703703704,
     "open_issues": 0,
     "closed_issues_sampled": 20,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9969325153374233,
+    "top_author_commit_share": 0.996969696969697,
     "top_author": {
       "login": "artart222",
       "account_created_at": "2019-09-19T20:48:22Z",
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 7535
+    "readme_len": 17506
   },
-  "slow_fetched_at": "2026-11-13T11:06:19.937956959Z",
-  "commits_etag": "\"55bdf3b456bd40529be8973b24fdba6d5b3fe0584ac20bf5a1cb4754e701d752\"",
-  "releases_etag": "\"32dd73ad00701a0cf9825fb36759189ab1c9aaeb6daa4f918f7dbf13e3b0bf30\""
+  "slow_fetched_at": "2026-12-13T17:47:34.715121250Z",
+  "commits_etag": "\"47f895130590c5b529a5f595cca60aed4ecb2da5113d977356b7e58d043af571\"",
+  "releases_etag": "\"4978e3ce073339026df84ba77060e5a8551da0e2fb1f94991e404f7b31bb2208\""
 }

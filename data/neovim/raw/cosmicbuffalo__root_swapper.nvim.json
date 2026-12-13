@@ -1,6 +1,6 @@
 {
   "slug": "cosmicbuffalo/root_swapper.nvim",
-  "fetched_at": "2026-12-12T18:22:32.234534552Z",
+  "fetched_at": "2026-12-13T17:53:59.738545332Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -22,11 +22,11 @@
       "account_created_at": "2017-01-16T19:03:05Z",
       "other_repos_star_sum": 152
     },
-    "has_ci": false,
-    "has_tests": false,
+    "has_ci": true,
+    "has_tests": true,
     "readme_len": 652
   },
-  "slow_fetched_at": "2026-11-13T11:13:46.693094208Z",
-  "commits_etag": "\"c924f42100cad5eb140f1019b8c9fcfd81e2710d17aa5ae37373eedcfe6dab79\"",
-  "releases_etag": "\"9066697cfd2cca6ffa6373c6057a3edf86deb9d36e0b140da3d4c91905686149\""
+  "slow_fetched_at": "2026-12-13T17:53:59.738545332Z",
+  "commits_etag": "\"05fa4e214383fcd3a14ba74f2f4dec3cfcc323f71ca8e5b44b6a3db3aecad1be\"",
+  "releases_etag": "\"0c0dfd8fe402011489720a5e7bad8d1cc4aa7a3e99f02648260e24da00ee03fc\""
 }

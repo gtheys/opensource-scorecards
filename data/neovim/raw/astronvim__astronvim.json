@@ -1,11 +1,11 @@
 {
   "slug": "astronvim/astronvim",
-  "fetched_at": "2026-12-12T18:17:27.277244688Z",
+  "fetched_at": "2026-12-13T17:47:55.062234386Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 14491,
-    "forks": 946,
+    "forks": 947,
     "description": "AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins ",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-11-25T17:00:51Z",
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 10253
+    "readme_len": 10913
   },
-  "slow_fetched_at": "2026-11-13T11:06:41.076765072Z",
-  "commits_etag": "\"0821f979c0de483a4fbd03b0f2b1b5866269e027f4f760f26cc40711dbefeb0f\"",
-  "releases_etag": "\"2210861b36324e067545576bcfe55d96242a4825702ee46a6f28f4d409ebd01e\""
+  "slow_fetched_at": "2026-12-13T17:47:55.062234386Z",
+  "commits_etag": "\"e67293ce8d75ca04a4055a70bbff653c1bfab77be85b0cac670f69b3a427f37a\"",
+  "releases_etag": "\"157a060c2702ab1e25ac17847cfb2a09a12745e422ea9d209538de8a06478881\""
 }

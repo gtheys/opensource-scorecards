@@ -1,6 +1,6 @@
 {
   "slug": "abdellatif-temsamani/adev.nvim",
-  "fetched_at": "2026-12-12T18:14:27.504299095Z",
+  "fetched_at": "2026-12-13T17:44:26.658843975Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -23,10 +23,10 @@
       "other_repos_star_sum": 23
     },
     "has_ci": true,
-    "has_tests": false,
-    "readme_len": 6303
+    "has_tests": true,
+    "readme_len": 6486
   },
-  "slow_fetched_at": "2026-11-13T11:02:48.215273282Z",
-  "commits_etag": "\"5bc655acbe1916c7405c4398eab908a575294be13fab40ee293f48c322df1e65\"",
-  "releases_etag": "\"060f37e43b4ff28bc1ceb718146b4df2471f85252d288d3690329502fc3d7080\""
+  "slow_fetched_at": "2026-12-13T17:44:26.658843975Z",
+  "commits_etag": "\"032d13442fb9664b92bd2243d2b3b0dee5ac89346f8b43c8c97a1527f243ae51\"",
+  "releases_etag": "\"a257d207e6829c90994935cdb9b7a60c5b44355ad7cc5a8974702c34f1577433\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "b0o/schemastore.nvim",
-  "fetched_at": "2026-12-12T18:18:10.132330395Z",
+  "fetched_at": "2026-12-13T17:48:46.475128108Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,7 +8,7 @@
     "forks": 22,
     "description": "🛍 JSON schemas for Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-11T12:00:55Z",
+    "last_commit_at": "2026-12-13T10:00:31Z",
     "commits_90d": 92,
     "releases_365d": 0,
     "median_issue_close_days": 4.31796875,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 4269
   },
-  "slow_fetched_at": "2026-11-13T11:07:45.211745931Z",
-  "commits_etag": "\"332dee98625e42a4bd8690916f5afc966a4ac515a54b8c58d25fcb3c3c6a28df\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "slow_fetched_at": "2026-12-13T17:48:46.475128108Z",
+  "commits_etag": "\"dc99ef1897831e994f7693760b63123eda977192b3776818783a358ad1f4065b\"",
+  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
 }

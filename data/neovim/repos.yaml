@@ -487,7 +487,6 @@ repos:
   - harrisoncramer/gitlab.nvim
   - harukikuri/tsconfig-lens.nvim
   - harukikuri/viteenv.nvim
-  - hasansujon786/nvim-navbuddy
   - hat0uma/csvview.nvim
   - hat0uma/doxygen-previewer.nvim
   - hat0uma/prelive.nvim
@@ -809,6 +808,7 @@ repos:
   - miikanissi/modus-themes.nvim
   - mikavilpas/blink-ripgrep.nvim
   - mikavilpas/yazi.nvim
+  - mikeclintonai/zeroshot.nvim
   - mikesmithgh/git-prompt-string-lualine.nvim
   - mikesmithgh/kitty-scrollback.nvim
   - milanglacier/minuet-ai.nvim
@@ -1213,6 +1213,7 @@ repos:
   - slugbyte/lackluster.nvim
   - slugbyte/unruly-worker.nvim
   - slugbyte/whip.nvim
+  - smiteshp/nvim-navbuddy
   - smiteshp/nvim-navic
   - smjonas/inc-rename.nvim
   - smjonas/live-command.nvim

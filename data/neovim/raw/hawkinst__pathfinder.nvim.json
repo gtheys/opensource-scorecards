@@ -1,10 +1,10 @@
 {
   "slug": "hawkinst/pathfinder.nvim",
-  "fetched_at": "2026-12-12T18:30:54.131080131Z",
+  "fetched_at": "2026-12-13T18:05:41.273886280Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 66,
+    "stars": 65,
     "forks": 4,
     "description": "A Neovim plugin which enhances gf/gF/gx with look-ahead and smarter file, line/column number, and link resolution. Also provides visual targets for files/links, new motion commands, and link description retrieval.",
     "license_spdx": "MIT",
@@ -22,7 +22,7 @@
     "has_tests": false,
     "readme_len": 12072
   },
-  "slow_fetched_at": "2026-11-13T11:27:07.890639192Z",
-  "commits_etag": "\"593baa1f5ac6eccc18d4b41069b72be8ec1cb3218adb93c05b5bc8f9450e6983\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "slow_fetched_at": "2026-12-13T18:05:41.273886280Z",
+  "commits_etag": "\"106140148ebb5a894ed747f36ab5e7e2b3b223c9efaa8d932fd3581100316a04\"",
+  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
 }
