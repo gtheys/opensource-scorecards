@@ -1,6 +1,6 @@
 {
   "slug": "kamegoro/tobira.nvim",
-  "fetched_at": "2026-12-13T18:11:04.747366414Z",
+  "fetched_at": "2026-12-15T23:32:21.903823792Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.6753761574074075,
     "median_pr_close_days": 0.016163194444444445,
-    "open_issues": 21,
+    "open_issues": 22,
     "closed_issues_sampled": 20,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.9901639344262295,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 12164
+    "readme_len": 12564
   },
-  "slow_fetched_at": "2026-11-14T10:48:24.673664033Z",
-  "commits_etag": "\"c0b76cd5f9c15f4b25104e36c2669bec334e9ae2d125cf125a95fa568502060b\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:32:21.903823792Z",
+  "commits_etag": "\"f23d10c246ec2f8528742f24b716f04d5acf1fe93d15160974f65a88a411eb59\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

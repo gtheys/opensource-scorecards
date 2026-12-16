@@ -1,6 +1,6 @@
 {
   "slug": "lfscamargo/nvim.setup",
-  "fetched_at": "2026-12-13T18:14:04.715687900Z",
+  "fetched_at": "2026-12-15T23:37:02.933572857Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -23,10 +23,10 @@
       "other_repos_star_sum": 292
     },
     "has_ci": true,
-    "has_tests": false,
-    "readme_len": 27270
+    "has_tests": true,
+    "readme_len": 27867
   },
-  "slow_fetched_at": "2026-11-14T10:52:11.160634369Z",
-  "commits_etag": "\"b95b898f8f3e1eedacb9b1f959435443bcdf7cc978e9dd3339d1104b04430d6a\"",
-  "releases_etag": "\"01f6465ab923c337da4c3c87952f79ed7759b3f1acf4019eda8d8c3731d2b14c\""
+  "slow_fetched_at": "2026-12-15T23:37:02.933572857Z",
+  "commits_etag": "\"b1a11ad9e5512c2aa1fefbc3fe60fafc4656406e84c22e08f66a26ce76a78a87\"",
+  "releases_etag": "\"adbdd82c384c3f1c57e6731c6e49a998a2ff4be385ecc04a4346f987b91e113d\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "linrongbin16/lin.nvim",
-  "fetched_at": "2026-12-13T18:14:22.462435171Z",
+  "fetched_at": "2026-12-15T23:37:30.663533078Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Lin Rongbin's Neovim Distribution",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-13T14:05:19Z",
-    "commits_90d": 13,
+    "commits_90d": 12,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.003773148148148148,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 4859
+    "readme_len": 2530
   },
-  "slow_fetched_at": "2026-11-14T10:52:32.959616660Z",
-  "commits_etag": "\"fa8b4f1af83b6aa26e18b801875e8927c644a7eb751e1f1a51058dd8ee88a57f\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:37:30.663533078Z",
+  "commits_etag": "\"de219e2ceb59d88628d311b5fe3be4fe25482fa5796f9bad1a9341ecee2b0463\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

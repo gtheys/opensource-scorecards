@@ -1,6 +1,6 @@
 {
   "slug": "davidyz/vectorcode",
-  "fetched_at": "2026-12-13T17:56:25.357229001Z",
+  "fetched_at": "2026-12-15T23:18:51.896068255Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,23 +10,23 @@
     "license_spdx": "MIT",
     "last_commit_at": "2025-12-26T10:10:07Z",
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 2.9064988425925926,
     "median_pr_close_days": 0.9479976851851852,
     "open_issues": 19,
     "closed_issues_sampled": 12,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "olimorris",
-      "account_created_at": "2014-11-02T11:41:08Z",
-      "other_repos_star_sum": 9577
+      "login": "larrybotha",
+      "account_created_at": "2012-03-07T07:56:11Z",
+      "other_repos_star_sum": 176
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6451
   },
   "slow_fetched_at": "2026-12-13T17:56:25.357229001Z",
-  "commits_etag": "\"e5a77c984182e1c9766980ade91a403dda45deb24a823b1ba36f976ca3db8064\"",
-  "releases_etag": "\"22bcb942ee9124b388326bb42350f265affc560950e751876e49f530a26da752\""
+  "commits_etag": "\"44cf4caa82d6a1ebbfc2cea812c602481d7b7dfaa9bdaf4d4e9f978c66dfa254\"",
+  "releases_etag": "\"847c330c5ae6a0e45b0cc0218f96a2ec9dfd37e7a38d3661e4fe13f4feca74b8\""
 }

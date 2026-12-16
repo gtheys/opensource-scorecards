@@ -1,22 +1,22 @@
 {
   "slug": "phpactor/phpactor",
-  "fetched_at": "2026-12-12T18:51:18.661248926Z",
+  "fetched_at": "2026-12-15T23:53:56.487349189Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1937,
-    "forks": 170,
+    "stars": 1938,
+    "forks": 171,
     "description": "Mainly a PHP Language Server with more features than you can shake a stick at",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-12T14:45:21Z",
-    "commits_90d": 24,
+    "last_commit_at": "2026-12-14T16:07:54Z",
+    "commits_90d": 32,
     "releases_365d": 10,
-    "median_issue_close_days": 217.18087962962963,
-    "median_pr_close_days": 0.11791087962962962,
-    "open_issues": 292,
-    "closed_issues_sampled": 16,
-    "contributors_12mo": 16,
-    "top_author_commit_share": 0.5789473684210527,
+    "median_issue_close_days": 437.8371701388889,
+    "median_pr_close_days": 0.19993055555555556,
+    "open_issues": 294,
+    "closed_issues_sampled": 14,
+    "contributors_12mo": 17,
+    "top_author_commit_share": 0.5339805825242718,
     "top_author": {
       "login": "dantleech",
       "account_created_at": "2010-12-20T16:54:53Z",
@@ -27,6 +27,6 @@
     "readme_len": 3626
   },
   "slow_fetched_at": "2026-12-11T20:22:42.508522662Z",
-  "commits_etag": "\"b975bbfeb9d549dd6ea2d9663691323f3902fc92e8aeb909f2649c1472d63a51\"",
-  "releases_etag": "\"fe3ff413d0b7651fe582cbc1e1f1ac1b0cb381c3638b37fa41564658bffaae22\""
+  "commits_etag": "\"f5b77ab47642eb046910fea65523163ee6f15b3113f682f77c08f8dd12cd6bd1\"",
+  "releases_etag": "\"89261ed951d00309479d5b7314a302a6609dd58f0488aa1742c863d67d84381d\""
 }

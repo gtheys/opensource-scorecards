@@ -1,10 +1,10 @@
 {
   "slug": "rest-nvim/rest.nvim",
-  "fetched_at": "2026-12-12T18:53:39.399366858Z",
+  "fetched_at": "2026-12-15T23:56:37.005329872Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2074,
+    "stars": 2075,
     "forks": 147,
     "description": "A very fast, powerful, extensible and asynchronous Neovim HTTP client written in Lua.",
     "license_spdx": "GPL-3.0",
@@ -23,6 +23,6 @@
     "readme_len": 11628
   },
   "slow_fetched_at": "2026-12-11T20:26:27.729238516Z",
-  "commits_etag": "\"b7dcc7d490a20d48d3a9c2c5f90b6115ed8c2f3f28d0a00fe781037a91ff1ba8\"",
-  "releases_etag": "\"7c98452fd9fe7b2163de1c37b079c63b68a77a0558718207f5bd80ac35b9c919\""
+  "commits_etag": "\"6c4ed56864755cebcacb6a921f2b8d896369ec5e995aa3e8d11a6ccc09464baa\"",
+  "releases_etag": "\"347f4e90ca107b5ef74b7a508b5066f7cf9c12d735c4051904890e3390b85c93\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "calops/hmts.nvim",
-  "fetched_at": "2026-12-13T17:50:53.162911251Z",
+  "fetched_at": "2026-12-15T23:13:45.816498545Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 98,
+    "stars": 99,
     "forks": 10,
     "description": "Custom treesitter queries for Home Manager nix files, in Neovim",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 5317
   },
   "slow_fetched_at": "2026-12-13T17:50:53.162911251Z",
-  "commits_etag": "\"9d64a2169f6f78a964340671080fa7ec85414fd2926e7d6c50db569b2a07dd92\"",
-  "releases_etag": "\"cc06be7abd960197aca40132f94df67cdfca97377c238c42af922ecc6981bbad\""
+  "commits_etag": "\"c136553539964818dfcdbd6f695cc419a21469939eab13f81018245eb5396d06\"",
+  "releases_etag": "\"003ba74ea36b30bd29b53d5b9870d9ecbb000c00326e96b5b7d41c7ac6dae95c\""
 }

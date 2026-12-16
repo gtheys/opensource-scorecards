@@ -1,10 +1,10 @@
 {
   "slug": "coffebar/neovim-project",
-  "fetched_at": "2026-12-13T17:53:43.697408598Z",
+  "fetched_at": "2026-12-15T23:16:26.949769648Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 306,
+    "stars": 305,
     "forks": 26,
     "description": "Neovim project plugin simplifies project management by maintaining project history and providing quick access to projects via Telescope, snacks.nvim or fzf-lua",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 11619
   },
   "slow_fetched_at": "2026-12-13T17:53:43.697408598Z",
-  "commits_etag": "\"fb83554a1dc8f0aae2b1e55e2b4ad1c1ae2c1bd6e29c6e31e209e58d467bd2f8\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "commits_etag": "\"fca73054ea983415a01cf48290edee515f01e3056b8de12a224db4eff61671dd\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

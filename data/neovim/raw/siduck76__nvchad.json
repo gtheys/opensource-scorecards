@@ -1,11 +1,11 @@
 {
   "slug": "siduck76/nvchad",
-  "fetched_at": "2026-12-12T18:58:20.550383241Z",
+  "fetched_at": "2026-12-16T00:01:13.668378653Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 28582,
-    "forks": 2206,
+    "stars": 28586,
+    "forks": 2204,
     "description": "Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-10-24T22:01:02Z",
@@ -16,7 +16,7 @@
     "open_issues": 3,
     "closed_issues_sampled": 34,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.7142857142857143,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "siduck",
       "account_created_at": "2019-12-19T15:48:42Z",
@@ -27,6 +27,6 @@
     "readme_len": 7958
   },
   "slow_fetched_at": "2026-12-12T18:58:20.550383241Z",
-  "commits_etag": "\"967b862e4b9c47cf2e658872e2b57eb0421c78cc51f8763cabe4f017d9e18e6e\"",
-  "releases_etag": "\"294e495883e0416d4ec126a9dd772628512533df6b9694987a3e0b07083d262c\""
+  "commits_etag": "\"18336660477d23b1cb53abf794eea7d12322961666ae0a84d3c2985c70688250\"",
+  "releases_etag": "\"1b2a273799be0b229b26b044b5873e4584ff4aa540c4a34332b16205f66a5cf1\""
 }

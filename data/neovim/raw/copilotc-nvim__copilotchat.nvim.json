@@ -1,10 +1,10 @@
 {
   "slug": "copilotc-nvim/copilotchat.nvim",
-  "fetched_at": "2026-12-13T17:53:48.938763022Z",
+  "fetched_at": "2026-12-15T23:16:30.767210839Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3642,
+    "stars": 3643,
     "forks": 175,
     "description": "Chat with GitHub Copilot in Neovim",
     "license_spdx": "GPL-3.0",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 22.835150462962964,
     "median_pr_close_days": 0.0017997685185185185,
-    "open_issues": 28,
+    "open_issues": 29,
     "closed_issues_sampled": 18,
     "contributors_12mo": 12,
     "top_author_commit_share": 0.6060606060606061,
@@ -27,6 +27,6 @@
     "readme_len": 53087
   },
   "slow_fetched_at": "2026-12-13T17:53:48.938763022Z",
-  "commits_etag": "\"2663bf831f42e442b94c365cdeb406914f496004f06f7128fb877280828b7132\"",
-  "releases_etag": "\"38ccc53872fbbcb8473377d19789f271db198aa4fc35080aaaa6db9806c48fd8\""
+  "commits_etag": "\"66514dea8eabb5bd4437787b82dc8b2836ee1807e90d189859ac232383f2f4c9\"",
+  "releases_etag": "\"b7f76dc6acbe4656dade49455e4572654315ed7248a8b052120036f01333d235\""
 }

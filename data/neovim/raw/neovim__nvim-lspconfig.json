@@ -1,22 +1,22 @@
 {
   "slug": "neovim/nvim-lspconfig",
-  "fetched_at": "2026-12-12T18:45:49.276972394Z",
+  "fetched_at": "2026-12-15T23:47:46.750315759Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 14029,
-    "forks": 2515,
+    "forks": 2520,
     "description": "Quickstart configs for Nvim LSP",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-11T23:50:35Z",
-    "commits_90d": 49,
+    "last_commit_at": "2026-12-15T23:29:46Z",
+    "commits_90d": 55,
     "releases_365d": 8,
-    "median_issue_close_days": 2.6352430555555557,
-    "median_pr_close_days": 0.6861689814814815,
-    "open_issues": 42,
-    "closed_issues_sampled": 7,
-    "contributors_12mo": 190,
-    "top_author_commit_share": 0.10256410256410256,
+    "median_issue_close_days": 3.696863425925926,
+    "median_pr_close_days": 0.5975636574074075,
+    "open_issues": 40,
+    "closed_issues_sampled": 8,
+    "contributors_12mo": 189,
+    "top_author_commit_share": 0.10218978102189781,
     "top_author": {
       "login": "justinmk",
       "account_created_at": "2012-01-20T17:37:03Z",
@@ -27,6 +27,6 @@
     "readme_len": 9629
   },
   "slow_fetched_at": "2026-11-16T11:59:45.890047338Z",
-  "commits_etag": "\"b00384ab7fd275115369bf59d0c5cd8d216f414cee33cc3d87ed531af5cd8570\"",
-  "releases_etag": "\"bb90fd7f86771eed7090a0505ba90aff3b6e9e79a7e1528c1f3fc56cf9b1ce7d\""
+  "commits_etag": "\"904dd7dccaf00384354cbcc2e3b79f4f7f89fdcd1b04e8c2ac0138cd4d150b55\"",
+  "releases_etag": "\"f1f0e6919f241985ebbce8d773e2c0e4d40911cc0f1dc247ab66b42a12b5e73a\""
 }

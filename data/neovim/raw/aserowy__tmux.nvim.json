@@ -1,6 +1,6 @@
 {
   "slug": "aserowy/tmux.nvim",
-  "fetched_at": "2026-12-13T17:47:44.960899821Z",
+  "fetched_at": "2026-12-15T23:10:53.118087368Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 52,
     "description": "tmux integration for nvim features pane movement and resizing from within nvim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-01T12:47:30Z",
-    "commits_90d": 4,
+    "last_commit_at": "2026-12-14T14:11:04Z",
+    "commits_90d": 5,
     "releases_365d": 0,
-    "median_issue_close_days": 41.66502314814815,
-    "median_pr_close_days": 2.438298611111111,
-    "open_issues": 16,
-    "closed_issues_sampled": 23,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.3333333333333333,
+    "median_issue_close_days": 53.149288194444445,
+    "median_pr_close_days": 2.478136574074074,
+    "open_issues": 14,
+    "closed_issues_sampled": 24,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.2857142857142857,
     "top_author": {
       "login": "rudenkornk",
       "account_created_at": "2017-04-26T15:57:41Z",
@@ -27,6 +27,6 @@
     "readme_len": 14092
   },
   "slow_fetched_at": "2026-12-13T17:47:44.960899821Z",
-  "commits_etag": "\"45a435bd5d3fa6ea8720700c45edeb06b1074bed466a342017f7f6f12fcdc0cc\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "commits_etag": "\"519b5f4ab351289a8c26ebc8ff00e978f40fc9ef20fd675dc5044fb312913c8a\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

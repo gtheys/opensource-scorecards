@@ -1,6 +1,6 @@
 {
   "slug": "rifen/timescope",
-  "fetched_at": "2026-12-12T18:53:54.194848013Z",
+  "fetched_at": "2026-12-15T23:56:53.970932197Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "IDE plugin - Hover integers -> see human-readable time instantly.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-12T03:22:20Z",
-    "commits_90d": 87,
+    "commits_90d": 54,
     "releases_365d": 7,
     "median_issue_close_days": 2.4024363425925928,
     "median_pr_close_days": 0.017332175925925924,
@@ -27,6 +27,6 @@
     "readme_len": 8285
   },
   "slow_fetched_at": "2026-12-11T20:26:51.678430866Z",
-  "commits_etag": "\"9e8b1a6deb66bb0f4f30ead6f51d01d0991cea2826555f2107ef886f6781dd09\"",
-  "releases_etag": "\"10fe7252cb7a0357318e4ac4f0aea29c68266c948cb1bc12502672c8338ad3e0\""
+  "commits_etag": "\"0135b00e9ab48587b5b6f8fc711a49901250096e8cb07df3999f602ea1292ab7\"",
+  "releases_etag": "\"2ca2c3144b5599e31b4947641a96abe01c2c492653b4f2db4820b20085520133\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "mihovilrak/scroll.nvim",
-  "fetched_at": "2026-12-13T18:17:36.183189983Z",
+  "fetched_at": "2026-12-15T23:42:45.570462779Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Horizontal and vertical scrollbar for Neovim. It also includes an optional minimap with git and LSP markers and an explorer scrollbar.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-05T21:02:15Z",
-    "commits_90d": 27,
+    "commits_90d": 21,
     "releases_365d": 0,
     "median_issue_close_days": 2.3749305555555558,
     "median_pr_close_days": 0.0008101851851851852,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 15382
   },
-  "slow_fetched_at": "2026-11-15T11:21:52.604144390Z",
-  "commits_etag": "\"4c620e159cab2dd088ae1d10723ccc3be0e41acd99f961bb8d20e6768a6b975b\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:42:45.570462779Z",
+  "commits_etag": "\"5f91f6118506c4283099073de8b18408f9d13013fd38045618a49633f8476c8c\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

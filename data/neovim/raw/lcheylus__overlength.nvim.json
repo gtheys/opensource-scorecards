@@ -1,6 +1,6 @@
 {
   "slug": "lcheylus/overlength.nvim",
-  "fetched_at": "2026-12-13T18:13:18.050298345Z",
+  "fetched_at": "2026-12-15T23:35:47.028715637Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 2,
     "description": "A small Neovim plugin to highlight too long lines",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-07T06:32:37Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-15T10:57:02Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 280.49183449074076,
     "median_pr_close_days": 8.274421296296296,
@@ -26,7 +26,7 @@
     "has_tests": false,
     "readme_len": 2923
   },
-  "slow_fetched_at": "2026-11-14T10:51:11.846698882Z",
-  "commits_etag": "\"2f9e73d60e8200be8700f91dab3a2f618b187ac7dab247e69b4f767bcf335caa\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:35:47.028715637Z",
+  "commits_etag": "\"eb00e13118c6b5762a81ce049f7dfd3213e127ca1024a0490bc75e215e6e5261\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

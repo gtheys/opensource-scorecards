@@ -1,11 +1,11 @@
 {
   "slug": "m4xshen/hardtime.nvim",
-  "fetched_at": "2026-12-13T18:15:55.613143503Z",
+  "fetched_at": "2026-12-15T23:39:54.651800560Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3908,
-    "forks": 50,
+    "stars": 3912,
+    "forks": 51,
     "description": "Break bad habits, master Vim motions",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-02T08:08:44Z",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 2.0283101851851852,
     "median_pr_close_days": 7.071828703703703,
-    "open_issues": 11,
+    "open_issues": 12,
     "closed_issues_sampled": 33,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.75,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 11249
   },
-  "slow_fetched_at": "2026-11-14T10:54:30.031656701Z",
-  "commits_etag": "\"57bee060dce37a1f6d5e731eeba069dfe4cfb62c3e070eae57a116318db6a3e5\"",
-  "releases_etag": "\"3d38c77baf095ff45299f1fb79c00acea8b3be556eb26a3285e3041419aafafb\""
+  "slow_fetched_at": "2026-12-15T23:39:54.651800560Z",
+  "commits_etag": "\"883f87c8478cd70a357879a0c34f688d8cd7ca925ede2cf93eff8111f11d2315\"",
+  "releases_etag": "\"8e1cc3d52f75354b5e97f8aff47dedfa927235059de729e6721ca695a500fac4\""
 }

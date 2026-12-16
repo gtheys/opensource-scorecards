@@ -1,10 +1,10 @@
 {
   "slug": "rose-pine/neovim",
-  "fetched_at": "2026-12-12T18:54:51.740662311Z",
+  "fetched_at": "2026-12-15T23:57:57.991089040Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3117,
+    "stars": 3118,
     "forks": 174,
     "description": "Soho vibes for Neovim",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "bomgar",
-      "account_created_at": "2010-09-16T09:38:23Z",
-      "other_repos_star_sum": 63
+      "login": "estevesnp",
+      "account_created_at": "2023-10-12T11:26:17Z",
+      "other_repos_star_sum": 12
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7172
   },
   "slow_fetched_at": "2026-12-11T20:28:20.160127553Z",
-  "commits_etag": "\"afe54016502e3b7d406d7d6665a082072cea4838eacc303b5c4e3f93ff73b294\"",
-  "releases_etag": "\"dc81ee8fb765d0adc71db01dad336360552e9a9e692fe1aa4394a581548003dd\""
+  "commits_etag": "\"1d6cd7266bb2ec0d019161f8f58168a648bfdf7d4ea0868c069181ef7db7389f\"",
+  "releases_etag": "\"803df8175fc7c44bb54ca75ae56c1d6b4b05e5d11a0c563d547d31ae9dc5378e\""
 }

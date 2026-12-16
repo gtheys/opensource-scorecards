@@ -1,6 +1,6 @@
 {
   "slug": "lumen-oss/rocks.nvim",
-  "fetched_at": "2026-12-13T18:15:26.028704770Z",
+  "fetched_at": "2026-12-15T23:39:10.181252741Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 19,
     "description": "🌒 Neovim plugin management inspired by Cargo, powered by luarocks",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-07T23:26:45Z",
-    "commits_90d": 5,
-    "releases_365d": 9,
+    "last_commit_at": "2026-12-15T14:54:09Z",
+    "commits_90d": 7,
+    "releases_365d": 10,
     "median_issue_close_days": 0.4492303240740741,
     "median_pr_close_days": 0.13307291666666668,
-    "open_issues": 56,
+    "open_issues": 55,
     "closed_issues_sampled": 14,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.9347826086956522,
+    "top_author_commit_share": 0.9375,
     "top_author": {
       "login": "mrcjkb",
       "account_created_at": "2015-06-12T07:36:11Z",
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 19543
   },
-  "slow_fetched_at": "2026-11-14T10:53:53.006671872Z",
-  "commits_etag": "\"0e18e6ca33ba84e5271a51c31089839d2a5c5b3ea5df082d355479474600573f\"",
-  "releases_etag": "\"4f4f6c966fa4c51d1df7a4b90fe624a7817e4ee8a0a727f70a46dafcc2ffaf38\""
+  "slow_fetched_at": "2026-12-15T23:39:10.181252741Z",
+  "commits_etag": "\"e1a58975c0b12d9631da61b61607c62b0339299abd3c5dd8c0a79efae7b7c028\"",
+  "releases_etag": "\"174fa1f49ab1ea411d8387a982cf4d4873ac0acb658d022ddfd85621ac3b388a\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "olical/aniseed",
-  "fetched_at": "2026-12-12T18:49:49.679252249Z",
+  "fetched_at": "2026-12-15T23:52:17.239714257Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 643,
+    "stars": 644,
     "forks": 30,
     "description": "Neovim configuration and plugins in Fennel (Lisp compiled to Lua)",
     "license_spdx": "Unlicense",
@@ -23,6 +23,6 @@
     "readme_len": 5925
   },
   "slow_fetched_at": "2026-12-11T20:20:26.928592111Z",
-  "commits_etag": "\"357844c7c0c3f50227e845e6b27e91ba18f76859093c21736ef7dee0b183339d\"",
-  "releases_etag": "\"c4539ea630626c1e15d29bb230119d745bb555ce4bf341c20a8277ebc9537e2f\""
+  "commits_etag": "\"753d77d06ff68f15e80199a64ebac7827ccbbdc39d1d9e3b7ab56f270f0e501a\"",
+  "releases_etag": "\"4df511be731a9cd6ce492bbd04573e6d0fb19de0ccaace038636112c1a20518e\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "folke/flash.nvim",
-  "fetched_at": "2026-12-13T18:02:04.048038210Z",
+  "fetched_at": "2026-12-15T23:23:10.692729493Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4290,
+    "stars": 4292,
     "forks": 103,
     "description": "Navigate your code with search labels, enhanced character motions and Treesitter integration",
     "license_spdx": "Apache-2.0",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 40.57130787037037,
     "median_pr_close_days": 24.817332175925927,
-    "open_issues": 30,
+    "open_issues": 31,
     "closed_issues_sampled": 42,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.5,
@@ -27,6 +27,6 @@
     "readme_len": 24417
   },
   "slow_fetched_at": "2026-12-13T18:02:04.048038210Z",
-  "commits_etag": "\"3574bc36e0d3b5f891caaa7a82c6a22a51d995577f5d6f65736ce9147667edf1\"",
-  "releases_etag": "\"d10cb136f4bfa8047bd7c7dd10f0b0d76fa330e9ef9cdd3a4f4a7cfbd8f0c9a9\""
+  "commits_etag": "\"659a1ba51807aec0d5e997e9e1b08c86542e1266658cff91a0cbb1a884c16eb7\"",
+  "releases_etag": "\"ae53465e323a646d27023ec074d505bb87080788f2e18adac881282b0d4c0818\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "gbprod/yanky.nvim",
-  "fetched_at": "2026-12-13T18:03:41.661668097Z",
+  "fetched_at": "2026-12-15T23:24:30.633907724Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 59.88913773148148,
     "median_pr_close_days": 0.42660879629629633,
-    "open_issues": 38,
+    "open_issues": 39,
     "closed_issues_sampled": 28,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.6111111111111112,
@@ -27,6 +27,6 @@
     "readme_len": 27396
   },
   "slow_fetched_at": "2026-12-13T18:03:41.661668097Z",
-  "commits_etag": "\"f6c401aeed78335444fb2b139803af6a831a36d05456af9bd3ff85015ec20d33\"",
-  "releases_etag": "\"104fb8f8688c95225dbbca7a088e2021206edf16e0410f12951563bf0bf4375e\""
+  "commits_etag": "\"a992eb37f5820dfb1801c2f58713c2425ff48f9ab749d2d6d5e6daf0ac69c94f\"",
+  "releases_etag": "\"e5b5c40a67954e3fc245d88e76bf51b0ed6846979d4fa1d2d7a3661082bcc90e\""
 }

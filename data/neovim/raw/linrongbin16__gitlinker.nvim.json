@@ -1,6 +1,6 @@
 {
   "slug": "linrongbin16/gitlinker.nvim",
-  "fetched_at": "2026-12-13T18:14:18.341689737Z",
+  "fetched_at": "2026-12-15T23:37:25.243280745Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 7,
     "median_issue_close_days": 12.085601851851852,
     "median_pr_close_days": 0.0060879629629629626,
-    "open_issues": 3,
+    "open_issues": 4,
     "closed_issues_sampled": 1,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.9402985074626866,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 36010
+    "readme_len": 34468
   },
-  "slow_fetched_at": "2026-11-14T10:52:28.492201778Z",
-  "commits_etag": "\"2ad51aef4e85606cd8470eed00e0cfe00f58f2b105e01812915512c50ee99d3b\"",
-  "releases_etag": "\"33df45c97ee514dac3e53cb4369fb44d10636e84e346deefe07aeb9a5fc8e15c\""
+  "slow_fetched_at": "2026-12-15T23:37:25.243280745Z",
+  "commits_etag": "\"e8b505e80432337e4c38ccca7f04d119a036b4e6a8f61ea4f802c4374f9c9f19\"",
+  "releases_etag": "\"bbfb2db2fc5543bcc94f8910a9145a6db1e0952e53c5d385b62825830018dab8\""
 }

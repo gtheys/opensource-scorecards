@@ -1,6 +1,6 @@
 {
   "slug": "gbprod/cutlass.nvim",
-  "fetched_at": "2026-12-13T18:03:29.228825685Z",
+  "fetched_at": "2026-12-15T23:24:20.462259455Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.04765625,
     "median_pr_close_days": 0.0038194444444444443,
-    "open_issues": 3,
+    "open_issues": 4,
     "closed_issues_sampled": 12,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 5085
   },
   "slow_fetched_at": "2026-12-13T18:03:29.228825685Z",
-  "commits_etag": "\"7ed14ea29e75535be4b5e8f24817e04d235b6b00d70c9db7e0cf9454e418e3c4\"",
-  "releases_etag": "\"be3c0940dfc5cc02979220e1057c6821b49bf0c152719e5adceefcec4d098a21\""
+  "commits_etag": "\"31653d22b269d12c1709313a7c2377e86f015e358d1707c51970b9b8dca1839e\"",
+  "releases_etag": "\"5ed2d13ab4fb8493c5ff952cc94c028a7dcd8928bddfc437a2b8fda02015c4c2\""
 }

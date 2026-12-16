@@ -1,6 +1,6 @@
 {
   "slug": "kevinhwang91/nvim-bqf",
-  "fetched_at": "2026-12-13T18:11:37.520535980Z",
+  "fetched_at": "2026-12-15T23:33:12.510040665Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -23,10 +23,10 @@
       "other_repos_star_sum": 7471
     },
     "has_ci": true,
-    "has_tests": false,
-    "readme_len": 25029
+    "has_tests": true,
+    "readme_len": 28392
   },
-  "slow_fetched_at": "2026-11-14T10:49:04.162154556Z",
-  "commits_etag": "\"ee878134472aea960be79ce589957c3da93aa0e166751b47e8468aaa71cd8162\"",
-  "releases_etag": "\"cac4e66d293bd7bce8d3824965b433f6c8c5d5b7b0cd1b7fbe7892da27126804\""
+  "slow_fetched_at": "2026-12-15T23:33:12.510040665Z",
+  "commits_etag": "\"de5d0c98cdfb43ccb3063be9412b75a2a6c02409d007212407b0fdccb52364a7\"",
+  "releases_etag": "\"4c31e0bb06b5c6fe77e764dd6e68f239963e33ac37386c218c017e147c9514dc\""
 }

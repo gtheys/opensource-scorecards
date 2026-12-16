@@ -1,6 +1,6 @@
 {
   "slug": "al1-ce/just.nvim",
-  "fetched_at": "2026-12-13T17:45:55.385191483Z",
+  "fetched_at": "2026-12-15T23:09:11.391026137Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 6,
     "closed_issues_sampled": 21,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.6666666666666666,
+    "top_author_commit_share": 0.6,
     "top_author": {
       "login": "nxuv",
       "account_created_at": "2020-02-12T22:08:05Z",
@@ -27,6 +27,6 @@
     "readme_len": 4465
   },
   "slow_fetched_at": "2026-12-13T17:45:55.385191483Z",
-  "commits_etag": "\"22fbf197041fbdc9ac7ab1aeddcd9a07103923bf8f4face1f3c4731566ac091e\"",
-  "releases_etag": "\"731b8c1a50a4b97f4e06906afdd7a6c33418dc1846ad9d97301c81d3b2ed391c\""
+  "commits_etag": "\"56eec856cc3574801cc32255cf7cba45d9f8c4741b7c1c55f1a7ccde2cd2acaa\"",
+  "releases_etag": "\"0f04a3fa24707f6147cb3b4ef66e613ad4721ef28988ab2c9ed4c99519973d1f\""
 }

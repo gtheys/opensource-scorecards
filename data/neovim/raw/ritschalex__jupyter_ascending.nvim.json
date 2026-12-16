@@ -1,6 +1,6 @@
 {
   "slug": "ritschalex/jupyter_ascending.nvim",
-  "fetched_at": "2026-12-12T18:53:57.820045450Z",
+  "fetched_at": "2026-12-15T23:56:58.486316956Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "A Neovim plugin for seamless integration with Jupyter Notebooks through Jupyter Ascending",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-18T18:01:15Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-12-12T22:28:35Z",
+    "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0002662037037037037,
+    "median_pr_close_days": 0.0002199074074074074,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 7664
   },
   "slow_fetched_at": "2026-12-11T20:26:57.693894412Z",
-  "commits_etag": "\"294f01ff38008c5c63b7a62fc3e151a506401dfd5caa6f9d7e28fb22ba72b505\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "commits_etag": "\"d03bb2eb8edf8bf575782afbdcde81aecbd300bca087b80b0bef6ebff8dd01e1\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

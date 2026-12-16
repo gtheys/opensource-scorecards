@@ -1,10 +1,10 @@
 {
   "slug": "oxy2dev/helpview.nvim",
-  "fetched_at": "2026-12-12T18:50:44.914626203Z",
+  "fetched_at": "2026-12-15T23:53:19.024719168Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 382,
+    "stars": 383,
     "forks": 3,
     "description": "A hackable & fancy vimdoc/help file viewer for Neovim",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 18371
   },
   "slow_fetched_at": "2026-12-11T20:21:49.612001066Z",
-  "commits_etag": "\"36d9bb7dedc9836f8f01c0bbdfd1a934ca0b545ea84590c32edb61681839a4cd\"",
-  "releases_etag": "\"c91de282fb3d8509e34ca4a939f620759382ba66c79fab9faebcada0217393dc\""
+  "commits_etag": "\"7ac791ecfdb9075c377ca62866a4c94825851f9ae7dac73d7f4ee8335526927b\"",
+  "releases_etag": "\"6e0c9966f69d16f4d7973ee00e287427c10aa0b98662bf902fc99013482d8c6c\""
 }

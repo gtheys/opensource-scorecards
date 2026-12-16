@@ -1,22 +1,22 @@
 {
   "slug": "neogitorg/neogit",
-  "fetched_at": "2026-12-12T18:45:41.841373536Z",
+  "fetched_at": "2026-12-15T23:47:38.617948835Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5684,
-    "forks": 382,
+    "stars": 5683,
+    "forks": 383,
     "description": "An interactive and powerful Git interface for Neovim, inspired by Magit",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-11T13:28:04Z",
-    "commits_90d": 86,
+    "last_commit_at": "2026-12-14T09:06:44Z",
+    "commits_90d": 89,
     "releases_365d": 0,
-    "median_issue_close_days": 71.42440972222222,
-    "median_pr_close_days": 2.8385069444444446,
-    "open_issues": 211,
+    "median_issue_close_days": 71.50810185185185,
+    "median_pr_close_days": 3.022384259259259,
+    "open_issues": 208,
     "closed_issues_sampled": 13,
-    "contributors_12mo": 55,
-    "top_author_commit_share": 0.5589519650655022,
+    "contributors_12mo": 56,
+    "top_author_commit_share": 0.5517241379310345,
     "top_author": {
       "login": "CKolkey",
       "account_created_at": "2014-04-08T16:29:48Z",
@@ -27,6 +27,6 @@
     "readme_len": 21270
   },
   "slow_fetched_at": "2026-11-16T11:59:31.774241148Z",
-  "commits_etag": "\"bddb5a218eef0dffa6ac0396530d6bdb9f8d1dc9d856e2dfffff351e6bf94517\"",
-  "releases_etag": "\"4150a3d8be693da80642c6b8c42e59483ff469351e1b5368ae6132da5cbb4020\""
+  "commits_etag": "\"98b5267c4b83648caa21d2ece3aa51244fa019908447fccd9be0278c87e7dd62\"",
+  "releases_etag": "\"a6e09896f9892b13db6cff9037ca48ff5648bf37fc100d1b28dc9a676dce2e06\""
 }

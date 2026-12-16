@@ -1,11 +1,11 @@
 {
   "slug": "davidgranstrom/scnvim",
-  "fetched_at": "2026-12-13T17:56:21.129053687Z",
+  "fetched_at": "2026-12-15T23:18:47.610053508Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 278,
-    "forks": 31,
+    "stars": 279,
+    "forks": 32,
     "description": "Neovim frontend for SuperCollider.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-06-16T13:53:19Z",
@@ -27,6 +27,6 @@
     "readme_len": 7299
   },
   "slow_fetched_at": "2026-12-13T17:56:21.129053687Z",
-  "commits_etag": "\"391209ed4ced2f3593dc334cdebcb97cd79cfc1aebff16761641744d27ce21a9\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "commits_etag": "\"e99cb64b4b2c3839c1795bf3dccce050174568833c4fccc34cb957de2795fbdd\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

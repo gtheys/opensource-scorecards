@@ -1,6 +1,6 @@
 {
   "slug": "darkskittlz/gitcompanion",
-  "fetched_at": "2026-12-13T17:56:03.442705084Z",
+  "fetched_at": "2026-12-15T23:18:32.356796502Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Git Version Control Tool for NVIM",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-28T18:43:16Z",
-    "commits_90d": 26,
+    "commits_90d": 21,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 2237
   },
   "slow_fetched_at": "2026-12-13T17:56:03.442705084Z",
-  "commits_etag": "\"090eae46364aebc5fdfde6975b1cf11497302f17e67af5904fd3b38e91b7a3d7\"",
-  "releases_etag": "\"59cf51851a96246094331b156f412a6518175e6dd816b00bdbdf2890e3659ff6\""
+  "commits_etag": "\"43ec82f0c5d421a3f8448f844b69d03ca2dacb778ac752d829b2314337e49a5f\"",
+  "releases_etag": "\"5972803123f3e43b99b1ebec5450b176b06d61a31a011700126b153921c4c55e\""
 }

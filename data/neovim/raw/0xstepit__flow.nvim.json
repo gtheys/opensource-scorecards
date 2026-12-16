@@ -1,6 +1,6 @@
 {
   "slug": "0xstepit/flow.nvim",
-  "fetched_at": "2026-12-13T17:43:12.194672889Z",
+  "fetched_at": "2026-12-15T23:06:41.333219149Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 9,
     "description": "A flow-immersive Nvim colorscheme with fluorescent details.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-03-14T16:17:25Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-14T15:40:00Z",
+    "commits_90d": 1,
     "releases_365d": 1,
     "median_issue_close_days": 2.3445543981481483,
-    "median_pr_close_days": 0.6747106481481482,
+    "median_pr_close_days": 0.4359201388888889,
     "open_issues": 4,
     "closed_issues_sampled": 12,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 6619
   },
   "slow_fetched_at": "2026-12-13T17:43:12.194672889Z",
-  "commits_etag": "\"ccaef39e45f7b038a1de680c2010d3c8dffb239a57d31000f72ecd1982589e17\"",
-  "releases_etag": "\"8682a8ab958ad2e985242aef9d6dfaa3626c32dea87c6399e92c8ddd26daf351\""
+  "commits_etag": "\"d91dae004efccdaa1661d6214fb7ae00f5dc0de17bb396ec1defd048375e29bf\"",
+  "releases_etag": "\"4f94710e4cba2c12830aa710ef9e0a51dea88c0a716d88efe71cefbad0cadd96\""
 }

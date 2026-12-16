@@ -1,6 +1,6 @@
 {
   "slug": "aaronik/treewalker.nvim",
-  "fetched_at": "2026-12-13T17:44:23.535680139Z",
+  "fetched_at": "2026-12-15T23:07:49.059525971Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-12-12T01:56:57Z",
     "commits_90d": 19,
     "releases_365d": 0,
-    "median_issue_close_days": 1.7894212962962963,
-    "median_pr_close_days": 1.1285532407407408,
+    "median_issue_close_days": 1.4880844907407407,
+    "median_pr_close_days": 0.8921412037037038,
     "open_issues": 0,
-    "closed_issues_sampled": 39,
+    "closed_issues_sampled": 40,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.9365079365079365,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 11039
   },
   "slow_fetched_at": "2026-12-13T17:44:23.535680139Z",
-  "commits_etag": "\"ff396740ec686851dccbde06532cd6b38545ac7b745efe5d22554a3db113e10a\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "commits_etag": "\"75ec8e9e6bdc7777eaa69d63cf35294de524d66c08f14d25a13d49bc61e3b731\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

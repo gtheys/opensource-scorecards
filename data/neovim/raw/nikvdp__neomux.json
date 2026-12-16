@@ -1,6 +1,6 @@
 {
   "slug": "nikvdp/neomux",
-  "fetched_at": "2026-12-12T18:46:18.793038353Z",
+  "fetched_at": "2026-12-15T23:48:19.484474353Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-27T08:55:45Z",
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 22.54045138888889,
     "median_pr_close_days": 0.1791898148148148,
     "open_issues": 1,
     "closed_issues_sampled": 14,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9913793103448276,
+    "top_author_commit_share": 0.9879518072289156,
     "top_author": {
       "login": "nikvdp",
       "account_created_at": "2013-06-09T03:16:20Z",
@@ -27,6 +27,6 @@
     "readme_len": 22724
   },
   "slow_fetched_at": "2026-11-19T12:19:26.454110211Z",
-  "commits_etag": "\"fe0b29e14dfe5552e718d5ab5edfaacb77ece6e61f380f24a7642a545e7f9ad7\"",
-  "releases_etag": "\"e73e46fb8b7e1520ca5d9705c7c92fcbe8a2b77f411ea92051ccfd597ac9247f\""
+  "commits_etag": "\"49e1e36e8b3b9a30ed5dce4dee21bb29c96a2caec42b9138d3ca6fd8714858df\"",
+  "releases_etag": "\"a6c875cf70c2dc92e9f4e0f62e439bb5ef94db41b69b72a2002ce2ae783c6520\""
 }

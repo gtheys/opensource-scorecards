@@ -1,6 +1,6 @@
 {
   "slug": "leolaurindo/tunnelvision.nvim",
-  "fetched_at": "2026-12-13T18:13:38.195328732Z",
+  "fetched_at": "2026-12-15T23:36:20.180974193Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "tunnelvision.nvim dims unrelated lines to keep you focused on the targeted symbol.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-06T15:25:21Z",
-    "commits_90d": 33,
+    "commits_90d": 27,
     "releases_365d": 7,
     "median_issue_close_days": 34.01199074074074,
     "median_pr_close_days": 0.001701388888888889,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 19286
   },
-  "slow_fetched_at": "2026-11-14T10:51:34.309056189Z",
-  "commits_etag": "\"d6d68b224c5b4df0e7936414c35278ea03cdb2455c8b3d7dca7b6cd9922e7ee4\"",
-  "releases_etag": "\"c36598bd9cc94d3f71ec4950d0810da1844675618ecce75398f93393f872d495\""
+  "slow_fetched_at": "2026-12-15T23:36:20.180974193Z",
+  "commits_etag": "\"0ae53f8ed680880d6af2944153154b1c9bf58149f7ce48c358443b9fb9e502a5\"",
+  "releases_etag": "\"979f73ed3049a1ee9a28f468a24a06573aa2faf66b52adf03f11bae5b9fc101d\""
 }

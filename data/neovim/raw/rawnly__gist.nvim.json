@@ -1,10 +1,10 @@
 {
   "slug": "rawnly/gist.nvim",
-  "fetched_at": "2026-12-12T18:52:56.576970547Z",
+  "fetched_at": "2026-12-15T23:55:47.955420258Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 217,
+    "stars": 218,
     "forks": 8,
     "description": "Neovim plugin that allows you to create a Github Gist from the current file",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 7007
   },
   "slow_fetched_at": "2026-12-11T20:25:14.850161554Z",
-  "commits_etag": "\"22ab29f451bd7a2d1166cd1ceaad33aede4cf6b6e04e48add85663ee5d28866e\"",
-  "releases_etag": "\"da02b3ae44e06fd3c6848667ba2f7294d3f30b07f85f68f28bea4a3f409045cc\""
+  "commits_etag": "\"2f931b7e209c9f693a02e32d53c8a3a20318fd4ddfd23adfa607bd315503985f\"",
+  "releases_etag": "\"9078bdbecf65968f319a09200523874406b347595c2145a5ab7843f22358fa69\""
 }

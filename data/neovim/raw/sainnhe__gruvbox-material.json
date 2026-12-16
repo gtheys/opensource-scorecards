@@ -1,22 +1,22 @@
 {
   "slug": "sainnhe/gruvbox-material",
-  "fetched_at": "2026-12-12T18:56:05.014699040Z",
+  "fetched_at": "2026-12-15T23:59:06.540702087Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2675,
+    "stars": 2676,
     "forks": 192,
     "description": "Gruvbox with Material Palette",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-15T15:13:47Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-14T11:57:36Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 0.9478587962962963,
     "median_pr_close_days": 0.5337037037037037,
     "open_issues": 9,
     "closed_issues_sampled": 35,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8333333333333334,
+    "top_author_commit_share": 0.7142857142857143,
     "top_author": {
       "login": "antoineco",
       "account_created_at": "2013-01-17T19:03:15Z",
@@ -27,6 +27,6 @@
     "readme_len": 9559
   },
   "slow_fetched_at": "2026-12-12T18:56:05.014699040Z",
-  "commits_etag": "\"858e79967389a133e7cdfc3b56dbaa5b4a7eeb50ef496be403b617ffb1744576\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "commits_etag": "\"11ffbd6226cd5130283a66f87c2359b5ca840412ef6a578ed179d8b76ab509d0\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

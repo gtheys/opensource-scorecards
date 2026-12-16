@@ -1,11 +1,11 @@
 {
   "slug": "lazyvim/lazyvim",
-  "fetched_at": "2026-12-13T18:13:12.899395926Z",
+  "fetched_at": "2026-12-15T23:35:41.097024683Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 27986,
-    "forks": 1838,
+    "stars": 27998,
+    "forks": 1840,
     "description": "Neovim config for the lazy",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-08T12:11:01Z",
@@ -13,7 +13,7 @@
     "releases_365d": 6,
     "median_issue_close_days": 37.80601851851852,
     "median_pr_close_days": 56.775665509259255,
-    "open_issues": 90,
+    "open_issues": 92,
     "closed_issues_sampled": 32,
     "contributors_12mo": 15,
     "top_author_commit_share": 0.6811594202898551,
@@ -26,7 +26,7 @@
     "has_tests": true,
     "readme_len": 5463
   },
-  "slow_fetched_at": "2026-11-14T10:51:03.416052199Z",
-  "commits_etag": "\"91585fcf4ceda5eff563864ec0964ac203619a5e844ebf85f49d9f7e9c6022e9\"",
-  "releases_etag": "\"051e75cabc82a7aed7406976a8d3e1fa3fc51682e96635f3425fef4bbaac9434\""
+  "slow_fetched_at": "2026-12-15T23:35:41.097024683Z",
+  "commits_etag": "\"f6fdcbe7fbe2896ae49ef8067f6762c16324b146242160b2d0abdbacfc569f44\"",
+  "releases_etag": "\"11e54ce04fa93f6583eff53d69fa01596a7ed9828e04557db03608b916ab4f0e\""
 }

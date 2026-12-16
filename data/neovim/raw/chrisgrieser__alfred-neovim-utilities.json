@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/alfred-neovim-utilities",
-  "fetched_at": "2026-12-13T17:51:55.455487146Z",
+  "fetched_at": "2026-12-15T23:14:44.877962483Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Search neovim plugins and the online :help via Alfred.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-03T04:14:12Z",
-    "commits_90d": 7,
+    "commits_90d": 6,
     "releases_365d": 1,
     "median_issue_close_days": 0.2088599537037037,
     "median_pr_close_days": 0.039641203703703706,
     "open_issues": 0,
     "closed_issues_sampled": 2,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.975,
+    "top_author_commit_share": 0.9743589743589743,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 4171
   },
   "slow_fetched_at": "2026-12-13T17:51:55.455487146Z",
-  "commits_etag": "\"b3b7801ec0feed3bfef20e2e02912e1d815887e283244b7d547f1adbf26dc705\"",
-  "releases_etag": "\"fce60205a3daa6f5f14e04b7df17628e0a6507ebcf107bcc699f7c9fc28e650f\""
+  "commits_etag": "\"334bdf14d114003c0c2227be78fab0dcca5962bc83d74e1388bf8c14ff59999d\"",
+  "releases_etag": "\"ab4d44e93c8f4123e707a263f486737386a050a166325fa868e1efbcfc4ed22d\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "jrop/morph.nvim",
-  "fetched_at": "2026-12-13T18:10:21.425174247Z",
+  "fetched_at": "2026-12-15T23:31:15.549169381Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "React-like renderer for Neovim",
     "license_spdx": null,
-    "last_commit_at": "2026-12-12T22:02:52Z",
-    "commits_90d": 21,
+    "last_commit_at": "2026-12-14T04:27:04Z",
+    "commits_90d": 16,
     "releases_365d": 0,
     "median_issue_close_days": 2.127650462962963,
     "median_pr_close_days": 0.004276620370370371,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 16810
+    "readme_len": 20027
   },
-  "slow_fetched_at": "2026-11-14T10:47:29.380834085Z",
-  "commits_etag": "\"c2ee8e755e30918b400936bb0f4c617cba7ade450bfea9bc1e3ac0294b7aa5fb\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:31:15.549169381Z",
+  "commits_etag": "\"3b2d5b4da9d78f902da6e21a2b83da8741deffc5f772c1f796ab6df164747425\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

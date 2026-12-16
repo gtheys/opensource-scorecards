@@ -1,6 +1,6 @@
 {
   "slug": "kryptamine/gruber-darker-renaissance",
-  "fetched_at": "2026-12-13T18:12:49.066250790Z",
+  "fetched_at": "2026-12-15T23:35:02.068845580Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "colorscheme for neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-11T04:56:38Z",
-    "commits_90d": 76,
+    "last_commit_at": "2026-12-15T09:08:44Z",
+    "commits_90d": 82,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0005902777777777778,
+    "median_pr_close_days": 0.0006018518518518519,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -24,9 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 5726
+    "readme_len": 5954
   },
-  "slow_fetched_at": "2026-11-14T10:50:34.480786813Z",
-  "commits_etag": "\"97d6597e41639e0e95bf651f67823afdd7b86ec1d4668e0e5f804051c2ff8be2\"",
-  "releases_etag": "\"61c8e978f31dcd98c699791a2ad220d425437fd0a25e3bc10a7bcc3d4285768a\""
+  "slow_fetched_at": "2026-12-15T23:35:02.068845580Z",
+  "commits_etag": "\"5948ac669c0a3588cda2cbcb195fcc19433c280a9f0c3a505724e752296e2b3e\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

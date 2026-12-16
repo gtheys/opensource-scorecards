@@ -1,32 +1,32 @@
 {
   "slug": "sainnhe/edge",
-  "fetched_at": "2026-12-12T18:55:56.241425169Z",
+  "fetched_at": "2026-12-15T23:58:56.926077199Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1045,
+    "stars": 1046,
     "forks": 52,
     "description": "Clean & Elegant Color Scheme inspired by Atom One and Material",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-01-21T13:24:54Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-14T11:55:38Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 1.3953703703703704,
     "median_pr_close_days": 0.41802083333333334,
     "open_issues": 2,
     "closed_issues_sampled": 29,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
-      "login": "antoineco",
-      "account_created_at": "2013-01-17T19:03:15Z",
-      "other_repos_star_sum": 310
+      "login": "sainnhe",
+      "account_created_at": "2018-03-18T02:18:56Z",
+      "other_repos_star_sum": 14373
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3077
   },
   "slow_fetched_at": "2026-12-12T18:55:56.241425169Z",
-  "commits_etag": "\"561215275a62ad3fa5a2b15dbae5916af953f23fccf25c335249ac4e01dfe2b7\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "commits_etag": "\"2a21875f08e26bafb0fa327e723eb4a32e73dccd85d48a4d5f064dd37b197e74\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

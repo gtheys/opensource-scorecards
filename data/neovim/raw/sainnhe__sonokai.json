@@ -1,6 +1,6 @@
 {
   "slug": "sainnhe/sonokai",
-  "fetched_at": "2026-12-12T18:56:10.038752435Z",
+  "fetched_at": "2026-12-15T23:59:11.357945704Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,25 @@
     "forks": 120,
     "description": "High Contrast & Vivid Color Scheme based on Monokai Pro",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-01-21T13:24:30Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-14T11:56:58Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 4.430434027777778,
     "median_pr_close_days": 0.4438078703703704,
     "open_issues": 1,
     "closed_issues_sampled": 34,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
-      "login": "antoineco",
-      "account_created_at": "2013-01-17T19:03:15Z",
-      "other_repos_star_sum": 310
+      "login": "sainnhe",
+      "account_created_at": "2018-03-18T02:18:56Z",
+      "other_repos_star_sum": 14373
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4094
   },
   "slow_fetched_at": "2026-12-12T18:56:10.038752435Z",
-  "commits_etag": "\"6339a067be58b2fd9bde46af551ed3f868624e7cad22b79cd2376caf68964ddc\"",
-  "releases_etag": "\"1d252dfce661eb37043c3fda597b6915c7304198e6c87c710351d22332456f1d\""
+  "commits_etag": "\"e73b3522869b699e618f3cd17cf5f23514097e41ea020be3b0085a022dddf647\"",
+  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
 }

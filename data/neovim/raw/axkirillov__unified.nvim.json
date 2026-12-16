@@ -1,6 +1,6 @@
 {
   "slug": "axkirillov/unified.nvim",
-  "fetched_at": "2026-12-13T17:48:21.637882831Z",
+  "fetched_at": "2026-12-15T23:11:25.026664328Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "an inline, unified diff viewer for neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-16T14:36:28Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 7,
     "median_issue_close_days": 18.759623842592593,
     "median_pr_close_days": 1.279826388888889,
@@ -27,6 +27,6 @@
     "readme_len": 8074
   },
   "slow_fetched_at": "2026-12-13T17:48:21.637882831Z",
-  "commits_etag": "\"d2f0a7b01b71338267b35f6f446db0085b449983f2cea759f1cb0bda341350a6\"",
-  "releases_etag": "\"d20cd5416c0b712d0954941f4a8e85effef949a51e1b79f9b1d1ea1e44b31623\""
+  "commits_etag": "\"3e5acb8b6afb769cd21f9080e28acf364ccfc814febdca47a946894b923266e5\"",
+  "releases_etag": "\"286ba45c89095c380084c974a3722ff99c87d28f05095f5e7e87de2b4dbdf117\""
 }

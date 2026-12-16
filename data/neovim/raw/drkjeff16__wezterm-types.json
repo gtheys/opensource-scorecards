@@ -1,22 +1,22 @@
 {
   "slug": "drkjeff16/wezterm-types",
-  "fetched_at": "2026-12-13T17:58:18.210964058Z",
+  "fetched_at": "2026-12-15T23:20:31.494279840Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 231,
+    "stars": 233,
     "forks": 29,
-    "description": "WezTerm Lua config types for LuaLS, with Neovim and VSCode support. Also supperts various WezTerm plugins.",
+    "description": "WezTerm Lua config types for LuaLS, with Neovim and VSCode support. Also supports various WezTerm plugins.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-22T19:42:02Z",
     "commits_90d": 19,
-    "releases_365d": 40,
+    "releases_365d": 39,
     "median_issue_close_days": 32.853547453703705,
     "median_pr_close_days": 0.0013368055555555555,
     "open_issues": 2,
     "closed_issues_sampled": 2,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.9175050301810865,
+    "top_author_commit_share": 0.917004048582996,
     "top_author": {
       "login": "DrKJeff16",
       "account_created_at": "2020-09-29T00:05:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 44359
   },
   "slow_fetched_at": "2026-12-13T17:58:18.210964058Z",
-  "commits_etag": "\"08b991e04c09f11fb0c9fb85fb948d178c28fe43ed41c052b9dd1092f088de91\"",
-  "releases_etag": "\"7b1105d0f921dd71d93be2fb753679f15e8acc3d11d05bd44f0ff34a693bbb64\""
+  "commits_etag": "\"cd9b7439816a5d52e5d950e7d61915ca26d0e0139503e71845b91d2987373a99\"",
+  "releases_etag": "\"023c8483575d6fe06a273f2292da6fee528bc29fcfccf9b1b29b89cd4da3f233\""
 }
