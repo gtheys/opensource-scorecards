@@ -1,22 +1,22 @@
 {
   "slug": "anonaddy/anonaddy",
-  "fetched_at": "2026-09-28T04:22:40.647282069Z",
+  "fetched_at": "2026-12-16T14:56:46.833741174Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4869,
-    "forks": 268,
+    "stars": 4984,
+    "forks": 271,
     "description": "Anonymous email forwarding",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-02T10:05:25Z",
-    "commits_90d": 11,
-    "releases_365d": 15,
-    "median_issue_close_days": 5.677013888888888,
-    "median_pr_close_days": 0.018125,
-    "open_issues": 61,
-    "closed_issues_sampled": 36,
+    "last_commit_at": "2026-11-17T09:01:38Z",
+    "commits_90d": 6,
+    "releases_365d": 17,
+    "median_issue_close_days": 4.496793981481481,
+    "median_pr_close_days": 0.015277777777777777,
+    "open_issues": 64,
+    "closed_issues_sampled": 40,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.8285714285714286,
+    "top_author_commit_share": 0.8194444444444444,
     "top_author": {
       "login": "willbrowningme",
       "account_created_at": "2016-07-26T12:00:29Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 35083
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:56:46.833741174Z",
+  "commits_etag": "\"a856e44da2f6222478b124ecfd8b4c383ac794c7f279efddf4e7c24aa140b012\"",
+  "releases_etag": "\"76e1a1971a9af91deaaa4bd6c687b4c17e5fdc7f481a086dd29144fd4fae7581\""
 }

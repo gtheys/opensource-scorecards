@@ -1,22 +1,22 @@
 {
   "slug": "taigrr/neocrush.nvim",
-  "fetched_at": "2026-08-29T10:29:35.446643292Z",
+  "fetched_at": "2026-12-16T14:26:00.061485943Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 23,
+    "stars": 25,
     "forks": 2,
     "description": null,
     "license_spdx": "0BSD",
-    "last_commit_at": "2026-08-02T20:24:50Z",
-    "commits_90d": 8,
+    "last_commit_at": "2026-09-04T21:59:06Z",
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": null,
-    "median_pr_close_days": 1.0928472222222223,
-    "open_issues": 0,
+    "median_pr_close_days": 1.1615393518518518,
+    "open_issues": 4,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9791666666666666,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "taigrr",
       "account_created_at": "2014-07-24T21:33:05Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 7926
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:00.061485943Z",
+  "commits_etag": "\"db6f191a0edb008c91dd5a9c3fe4dde62da815d9500791d52b2db932ad588482\"",
+  "releases_etag": "\"0a16a977addd447b35db44d87ce5ffe4053419fede75f146e081890be4621a4a\""
 }

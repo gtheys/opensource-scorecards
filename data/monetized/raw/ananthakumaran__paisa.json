@@ -1,22 +1,22 @@
 {
   "slug": "ananthakumaran/paisa",
-  "fetched_at": "2026-09-28T04:22:02.065519988Z",
+  "fetched_at": "2026-12-16T14:56:20.894945623Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3217,
-    "forks": 213,
+    "stars": 3251,
+    "forks": 223,
     "description": "Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-06T07:16:10Z",
-    "commits_90d": 10,
-    "releases_365d": 2,
-    "median_issue_close_days": 1.8180497685185184,
-    "median_pr_close_days": 0.008981481481481481,
-    "open_issues": 92,
-    "closed_issues_sampled": 22,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.8461538461538461,
+    "last_commit_at": "2026-12-13T03:47:15Z",
+    "commits_90d": 47,
+    "releases_365d": 6,
+    "median_issue_close_days": 580.4558680555556,
+    "median_pr_close_days": 14.54457175925926,
+    "open_issues": 57,
+    "closed_issues_sampled": 34,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9824561403508771,
     "top_author": {
       "login": "ananthakumaran",
       "account_created_at": "2009-11-05T11:26:39Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 786
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:56:20.894945623Z",
+  "commits_etag": "\"9270200fe9a2d2bb17008d09fac0305e2d0c8fe669e8c19c1e758baf03fe6562\"",
+  "releases_etag": "\"7f09401c19fb3be46c2ce00027cc0fd8b26ee2fced18e68afc90650a8b86f438\""
 }

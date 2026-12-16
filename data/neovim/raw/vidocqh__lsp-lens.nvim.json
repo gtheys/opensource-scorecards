@@ -1,10 +1,10 @@
 {
   "slug": "vidocqh/lsp-lens.nvim",
-  "fetched_at": "2026-08-29T10:32:45.831215551Z",
+  "fetched_at": "2026-12-16T14:31:31.071790780Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 323,
+    "stars": 325,
     "forks": 27,
     "description": "Neovim plugin for displaying references and difinition infos upon functions like JB's IDEA.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2153
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:31:31.071790780Z",
+  "commits_etag": "\"3b5e48df006694132fcb2a8ebcf258049d4ab05ebb5cbd6ddd1c0e710d23b337\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

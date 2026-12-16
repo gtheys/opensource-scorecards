@@ -1,20 +1,20 @@
 {
   "slug": "wsdjeg/chat.nvim",
-  "fetched_at": "2026-08-29T10:34:10.180322271Z",
+  "fetched_at": "2026-12-16T14:34:29.802613577Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8,
+    "stars": 18,
     "forks": 1,
-    "description": "A lightweight Lua chat plugin for Neovim with AI integration.",
+    "description": "Your Personal AI Agent, Native to Neovim.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-08-17T06:09:18Z",
-    "commits_90d": 252,
-    "releases_365d": 10,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 6.956527777777778,
-    "open_issues": 2,
-    "closed_issues_sampled": 0,
+    "last_commit_at": "2026-12-15T08:44:37Z",
+    "commits_90d": 249,
+    "releases_365d": 14,
+    "median_issue_close_days": 92.39641203703704,
+    "median_pr_close_days": 7.324212962962963,
+    "open_issues": 1,
+    "closed_issues_sampled": 1,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8126
-  }
+    "readme_len": 12576
+  },
+  "slow_fetched_at": "2026-12-16T14:34:29.802613577Z",
+  "commits_etag": "\"13b63ea4580b886aea6697edf3c1a776c93c6f67eef3c889d2b66172e45015b6\"",
+  "releases_etag": "\"5c2e91000cb1e8f12dc592c326d7265fff8659ed94893e2c27a97cdbd993a403\""
 }

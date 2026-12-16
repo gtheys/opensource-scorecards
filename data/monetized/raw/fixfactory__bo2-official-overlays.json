@@ -1,22 +1,22 @@
 {
   "slug": "fixfactory/bo2-official-overlays",
-  "fetched_at": "2026-09-28T04:51:36.243002263Z",
+  "fetched_at": "2026-12-16T15:20:11.010278304Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 182,
-    "forks": 8,
+    "stars": 194,
+    "forks": 12,
     "description": "A collection of SimHub overlays for iRacing made by benofficial2",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-14T18:41:06Z",
-    "commits_90d": 34,
-    "releases_365d": 3,
-    "median_issue_close_days": 3.9846238425925926,
+    "last_commit_at": "2026-12-04T16:20:35Z",
+    "commits_90d": 14,
+    "releases_365d": 2,
+    "median_issue_close_days": 4.604872685185185,
     "median_pr_close_days": 41.37941550925925,
     "open_issues": 30,
     "closed_issues_sampled": 48,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9953051643192489,
+    "top_author_commit_share": 0.9947089947089947,
     "top_author": {
       "login": "fixfactory",
       "account_created_at": "2013-11-16T03:06:24Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 10601
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:20:11.010278304Z",
+  "commits_etag": "\"83110a4f766e2f4c518d9d0c3558c3310d0840ed2bb8a82847cf67d01f0a7e8c\"",
+  "releases_etag": "\"9be1efe7bc96be68a5491fa8b25fb46a3ce53d8779a4089efc12c8bd97459ebd\""
 }

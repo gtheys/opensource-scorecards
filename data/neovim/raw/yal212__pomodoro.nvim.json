@@ -1,0 +1,32 @@
+{
+  "slug": "yal212/pomodoro.nvim",
+  "fetched_at": "2026-12-16T14:37:02.550316480Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 8,
+    "forks": 1,
+    "description": "Focus-first Pomodoro timer for Neovim -   work/break cycles, stats, focus mode. Pure Lua, zero deps.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-08-27T00:58:40Z",
+    "commits_90d": 0,
+    "releases_365d": 2,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.002372685185185185,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.972972972972973,
+    "top_author": {
+      "login": "yal212",
+      "account_created_at": "2025-04-29T10:50:24Z",
+      "other_repos_star_sum": 10
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 17342
+  },
+  "slow_fetched_at": "2026-12-16T14:37:02.550316480Z",
+  "commits_etag": "\"b315df65fd001479d80f631c347d66d8bbdc1cc7e29eb7f5bf8013346b488884\"",
+  "releases_etag": "\"07803b3d0f4efeb86b41a7e012be9b983da4f25023f2680f00a9e590386e3e30\""
+}

@@ -1,6 +1,6 @@
 {
   "slug": "mitoromisaka/pi-tokyo-night",
-  "fetched_at": "2026-09-12T07:55:47.239108772Z",
+  "fetched_at": "2026-12-16T14:46:34.092548886Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2002
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:34.092548886Z",
+  "commits_etag": "\"8abc2a9ace75a9cb5269acebb8b02af18f45b53b64dd57782670ea34bc343ebd\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

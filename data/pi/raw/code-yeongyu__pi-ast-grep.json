@@ -1,22 +1,22 @@
 {
   "slug": "code-yeongyu/pi-ast-grep",
-  "fetched_at": "2026-09-12T07:51:05.271125790Z",
+  "fetched_at": "2026-12-16T14:43:00.095467407Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 18,
-    "forks": 7,
+    "stars": 25,
+    "forks": 8,
     "description": "AST-aware code search and rewrite for the pi coding agent. Faithful port of the ast-grep tools from oh-my-openagent.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-06-05T05:56:58Z",
-    "commits_90d": 0,
-    "releases_365d": 0,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 0.8832581018518518,
-    "open_issues": 2,
-    "closed_issues_sampled": 0,
+    "last_commit_at": "2026-10-25T23:03:42Z",
+    "commits_90d": 2,
+    "releases_365d": 1,
+    "median_issue_close_days": 56.593333333333334,
+    "median_pr_close_days": 0.7844907407407408,
+    "open_issues": 0,
+    "closed_issues_sampled": 1,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9583333333333334,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "code-yeongyu",
       "account_created_at": "2015-02-23T03:17:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 9052
-  }
+    "readme_len": 9193
+  },
+  "slow_fetched_at": "2026-12-16T14:43:00.095467407Z",
+  "commits_etag": "\"82d4361a797a6ea412594813a403afb2bde1b54e072b2357cec60b54fa0d5bfc\"",
+  "releases_etag": "\"08cd75f07cc02fccea6d3d05d693ff394e0fae7fe397daa510608cb4b41573ec\""
 }

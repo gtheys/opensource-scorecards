@@ -1,10 +1,10 @@
 {
   "slug": "elphel/x393",
-  "fetched_at": "2026-09-28T04:47:46.322327317Z",
+  "fetched_at": "2026-12-16T15:16:50.270219275Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 41,
+    "stars": 40,
     "forks": 21,
     "description": "mirror of https://git.elphel.com/Elphel/x393",
     "license_spdx": "GPL-3.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 969
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:16:50.270219275Z",
+  "commits_etag": "\"929fca16619ae1f44a875f4828df92836be01b94d4eec04b4ac17a8fa84aa477\"",
+  "releases_etag": "\"3d7ef710d68a2e6f3cf83261cf31e853e80bebe0320c5075ee58146ea431795d\""
 }

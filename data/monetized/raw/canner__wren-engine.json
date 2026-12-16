@@ -1,22 +1,22 @@
 {
   "slug": "canner/wren-engine",
-  "fetched_at": "2026-09-28T04:32:47.379821708Z",
+  "fetched_at": "2026-12-16T15:04:41.989791104Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 665,
-    "forks": 200,
+    "stars": 658,
+    "forks": 203,
     "description": "This repository has been merged into Canner/WrenAI under the core/ directory",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-05-06T02:20:53Z",
     "commits_90d": 0,
-    "releases_365d": 20,
+    "releases_365d": 16,
     "median_issue_close_days": 20.86109953703704,
     "median_pr_close_days": 0.9652083333333333,
     "open_issues": 72,
     "closed_issues_sampled": 1,
-    "contributors_12mo": 13,
-    "top_author_commit_share": 0.7857142857142857,
+    "contributors_12mo": 11,
+    "top_author_commit_share": 0.7719298245614035,
     "top_author": {
       "login": "goldmedal",
       "account_created_at": "2014-03-17T12:48:21Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 11391
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:04:41.989791104Z",
+  "commits_etag": "\"c42e1b6dbcd4c9cf431bd89659f0ed7d1e684fb4056de86ea4c4fb0893590e65\"",
+  "releases_etag": "\"d6ac9f2f02bfc78a37b2dfe56f19e98374782a2c2d478118ca4d9b5dfb5b7336\""
 }

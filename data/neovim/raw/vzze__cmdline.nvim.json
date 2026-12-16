@@ -1,6 +1,6 @@
 {
   "slug": "vzze/cmdline.nvim",
-  "fetched_at": "2026-08-29T10:33:07.331709950Z",
+  "fetched_at": "2026-12-16T14:32:41.476460752Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1302
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:32:41.476460752Z",
+  "commits_etag": "\"7d52002c9e5001693ac7b038bbb75e31afe34301445e7b013c5a49bf4f3958ac\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

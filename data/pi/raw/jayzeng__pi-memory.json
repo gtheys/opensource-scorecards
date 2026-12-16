@@ -1,22 +1,22 @@
 {
   "slug": "jayzeng/pi-memory",
-  "fetched_at": "2026-09-12T07:54:05.584617398Z",
+  "fetched_at": "2026-12-16T14:45:33.210448851Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 155,
-    "forks": 34,
+    "stars": 237,
+    "forks": 62,
     "description": "Persistent memory extension for pi with daily logs, scratchpad, and optional qmd‑powered semantic search.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-11T06:15:52Z",
-    "commits_90d": 25,
+    "last_commit_at": "2026-11-07T07:28:17Z",
+    "commits_90d": 10,
     "releases_365d": 0,
     "median_issue_close_days": 4.720706018518518,
-    "median_pr_close_days": 0.021886574074074076,
-    "open_issues": 8,
+    "median_pr_close_days": 0.655607638888889,
+    "open_issues": 38,
     "closed_issues_sampled": 9,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.9195402298850575,
+    "contributors_12mo": 8,
+    "top_author_commit_share": 0.898989898989899,
     "top_author": {
       "login": "jayzeng",
       "account_created_at": "2009-10-19T22:59:33Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 13919
-  }
+    "readme_len": 15498
+  },
+  "slow_fetched_at": "2026-12-16T14:45:33.210448851Z",
+  "commits_etag": "\"88510cf775b6cfaba7a370693c8dec6dff887c71e5c805a8c93153624f6bfba9\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

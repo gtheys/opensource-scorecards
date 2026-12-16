@@ -1,22 +1,22 @@
 {
   "slug": "erudika/scoold",
-  "fetched_at": "2026-09-28T04:48:48.632629891Z",
+  "fetched_at": "2026-12-16T15:17:40.481325098Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 922,
-    "forks": 228,
+    "stars": 919,
+    "forks": 226,
     "description": "The Stack Overflow clone for your team (self-hosted or hosted)",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-22T17:22:36Z",
-    "commits_90d": 62,
-    "releases_365d": 16,
-    "median_issue_close_days": 8.010225694444445,
-    "median_pr_close_days": 27.007887731481482,
-    "open_issues": 7,
-    "closed_issues_sampled": 28,
+    "last_commit_at": "2026-12-13T18:23:46Z",
+    "commits_90d": 39,
+    "releases_365d": 19,
+    "median_issue_close_days": 7.112534722222223,
+    "median_pr_close_days": 23.96527777777778,
+    "open_issues": 8,
+    "closed_issues_sampled": 29,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9955947136563876,
+    "top_author_commit_share": 0.9957264957264957,
     "top_author": {
       "login": "albogdano",
       "account_created_at": "2010-07-28T12:01:27Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9714
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:17:40.481325098Z",
+  "commits_etag": "\"60bc5da1eab80530a141c5dad6562c7c1727051d299fd24e9a661727dfd12ced\"",
+  "releases_etag": "\"45ba3cc197261845dc6a96a8a97fe7c35e05dfea2e5c267693a07d147f9a439f\""
 }

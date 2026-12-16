@@ -1,22 +1,22 @@
 {
   "slug": "0xsline/openchatcut",
-  "fetched_at": "2026-09-28T04:15:22.078522516Z",
+  "fetched_at": "2026-12-16T14:50:43.630263148Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2027,
-    "forks": 301,
+    "stars": 3649,
+    "forks": 564,
     "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T04:05:07Z",
-    "commits_90d": 997,
-    "releases_365d": 25,
-    "median_issue_close_days": 34.9894212962963,
-    "median_pr_close_days": 0.2862615740740741,
+    "last_commit_at": "2026-12-16T12:19:52Z",
+    "commits_90d": 314,
+    "releases_365d": 29,
+    "median_issue_close_days": 10.393327546296296,
+    "median_pr_close_days": 3.9537037037037037,
     "open_issues": 16,
-    "closed_issues_sampled": 31,
-    "contributors_12mo": 26,
-    "top_author_commit_share": 0.8140243902439024,
+    "closed_issues_sampled": 10,
+    "contributors_12mo": 56,
+    "top_author_commit_share": 0.7682926829268293,
     "top_author": {
       "login": "0xsline",
       "account_created_at": "2023-11-17T02:23:12Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 31048
-  }
+    "readme_len": 44554
+  },
+  "slow_fetched_at": "2026-12-16T14:50:43.630263148Z",
+  "commits_etag": "\"22a50d2c376ecf1962024d430225401b92e491f06cac349a571ba72003360eaf\"",
+  "releases_etag": "\"c546062b43e7621db486fee772aab9dff417b92196b58ce31e8b1620041de663\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "event-driven-io/emmett",
-  "fetched_at": "2026-09-28T04:49:21.073764262Z",
+  "fetched_at": "2026-12-16T15:18:05.326955320Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 539,
-    "forks": 54,
+    "stars": 576,
+    "forks": 58,
     "description": "Emmett - a Node.js library taking your event-driven applications back to the future!",
     "license_spdx": null,
-    "last_commit_at": "2026-09-25T11:47:10Z",
-    "commits_90d": 201,
-    "releases_365d": 11,
-    "median_issue_close_days": 507.98140046296294,
-    "median_pr_close_days": 0.04836805555555555,
-    "open_issues": 26,
-    "closed_issues_sampled": 9,
-    "contributors_12mo": 11,
-    "top_author_commit_share": 0.8994082840236687,
+    "last_commit_at": "2026-12-15T22:19:06Z",
+    "commits_90d": 232,
+    "releases_365d": 6,
+    "median_issue_close_days": 6.877164351851852,
+    "median_pr_close_days": 0.06391203703703703,
+    "open_issues": 33,
+    "closed_issues_sampled": 21,
+    "contributors_12mo": 10,
+    "top_author_commit_share": 0.9307282415630551,
     "top_author": {
       "login": "oskardudycz",
       "account_created_at": "2013-09-28T05:20:43Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8688
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:18:05.326955320Z",
+  "commits_etag": "\"027fe6d7a0564fe919f84db4db7b7f8739b198d3b89226221d303f6f92468703\"",
+  "releases_etag": "\"57e8a80baa829ed7a6e3c0cd43cdc285d6eae99cb1d41f0cd332bcc4f5bd6377\""
 }

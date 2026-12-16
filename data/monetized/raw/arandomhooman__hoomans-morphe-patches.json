@@ -1,22 +1,22 @@
 {
   "slug": "arandomhooman/hoomans-morphe-patches",
-  "fetched_at": "2026-09-28T04:23:55.193348638Z",
+  "fetched_at": "2026-12-16T14:57:59.229376277Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 218,
-    "forks": 12,
+    "stars": 294,
+    "forks": 18,
     "description": "Patches for morphe",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-21T00:23:10Z",
-    "commits_90d": 100,
+    "last_commit_at": "2026-11-25T08:38:17Z",
+    "commits_90d": 9,
     "releases_365d": 89,
-    "median_issue_close_days": 5.375219907407407,
-    "median_pr_close_days": 2.2947106481481483,
-    "open_issues": 10,
-    "closed_issues_sampled": 29,
+    "median_issue_close_days": 11.97933449074074,
+    "median_pr_close_days": 2.294722222222222,
+    "open_issues": 29,
+    "closed_issues_sampled": 30,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.5681818181818182,
+    "top_author_commit_share": 0.569811320754717,
     "top_author": {
       "login": "arandomhooman",
       "account_created_at": "2020-04-30T17:11:37Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 34583
-  }
+    "readme_len": 34663
+  },
+  "slow_fetched_at": "2026-12-16T14:57:59.229376277Z",
+  "commits_etag": "\"789d790f38bd9b06437829fad6a65c2b49ee45debdc631ab77d52c5d73f3bffc\"",
+  "releases_etag": "\"0928b695e6baad1d4b5694820a87b023d5f3916dfbd9c897a5af5ad9e396a0c9\""
 }

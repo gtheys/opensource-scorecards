@@ -1,22 +1,22 @@
 {
   "slug": "adrcotfas/goodtime",
-  "fetched_at": "2026-09-28T04:18:29.158167275Z",
+  "fetched_at": "2026-12-16T14:53:28.019367774Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1909,
-    "forks": 175,
+    "stars": 1971,
+    "forks": 182,
     "description": "A productivity app that combines pomodoro timers and flow techniques to boost focus and efficiency.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-08-02T20:12:09Z",
-    "commits_90d": 113,
-    "releases_365d": 12,
-    "median_issue_close_days": 16.022899305555555,
-    "median_pr_close_days": 1.9633101851851853,
-    "open_issues": 69,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "last_commit_at": "2026-11-21T20:54:58Z",
+    "commits_90d": 49,
+    "releases_365d": 13,
+    "median_issue_close_days": 13.066377314814815,
+    "median_pr_close_days": 8.862673611111111,
+    "open_issues": 75,
+    "closed_issues_sampled": 9,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9919354838709677,
     "top_author": {
       "login": "adrcotfas",
       "account_created_at": "2015-02-28T20:21:13Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4033
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:53:28.019367774Z",
+  "commits_etag": "\"713b4d896c247c683f8d21cfee82442eee8d8a3276748825b639db4c41b4a0d9\"",
+  "releases_etag": "\"b0e86a03400c49997e9483aec459d057f9b433c2b409df8c1c2c69685876d133\""
 }

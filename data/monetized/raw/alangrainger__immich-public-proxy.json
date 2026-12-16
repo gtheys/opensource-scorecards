@@ -1,22 +1,22 @@
 {
   "slug": "alangrainger/immich-public-proxy",
-  "fetched_at": "2026-09-28T04:19:46.286301078Z",
+  "fetched_at": "2026-12-16T14:54:37.571456806Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2288,
-    "forks": 83,
+    "stars": 2514,
+    "forks": 100,
     "description": "Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-21T20:40:34Z",
-    "commits_90d": 78,
-    "releases_365d": 36,
-    "median_issue_close_days": 7.735393518518519,
-    "median_pr_close_days": 7.137800925925926,
-    "open_issues": 11,
-    "closed_issues_sampled": 36,
-    "contributors_12mo": 17,
-    "top_author_commit_share": 0.8457943925233645,
+    "last_commit_at": "2026-11-16T22:22:05Z",
+    "commits_90d": 111,
+    "releases_365d": 38,
+    "median_issue_close_days": 18.218125,
+    "median_pr_close_days": 1.1075,
+    "open_issues": 14,
+    "closed_issues_sampled": 33,
+    "contributors_12mo": 18,
+    "top_author_commit_share": 0.8873720136518771,
     "top_author": {
       "login": "alangrainger",
       "account_created_at": "2015-12-07T21:32:15Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 3760
-  }
+    "readme_len": 4466
+  },
+  "slow_fetched_at": "2026-12-16T14:54:37.571456806Z",
+  "commits_etag": "\"f35b586ed2187d50768bf6fce55dfaa6a9bfa2168ad6c2e31709bb85c0b15739\"",
+  "releases_etag": "\"128532adbb17f38c20355d6a1d87254734c8081ba4ef7764e2ec0fda7f5766e5\""
 }

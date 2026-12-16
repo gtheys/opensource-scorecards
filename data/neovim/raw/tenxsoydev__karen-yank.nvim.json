@@ -1,6 +1,6 @@
 {
   "slug": "tenxsoydev/karen-yank.nvim",
-  "fetched_at": "2026-08-29T10:30:05.091867838Z",
+  "fetched_at": "2026-12-16T14:26:40.872943294Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6180
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:40.872943294Z",
+  "commits_etag": "\"450453011f91518a3549b94560a646da40c833de503e9a4406cdba2d9494748b\"",
+  "releases_etag": "\"9587715f4ef8b51b271a95259bd43d427fe411288399c3f14bc4bc19f985c4bb\""
 }

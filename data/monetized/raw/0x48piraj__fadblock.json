@@ -1,15 +1,15 @@
 {
   "slug": "0x48piraj/fadblock",
-  "fetched_at": "2026-12-05T12:29:13.864474344Z",
+  "fetched_at": "2026-12-16T14:50:26.257225167Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 2383,
-    "forks": 108,
+    "stars": 2382,
+    "forks": 107,
     "description": "Friendly Adblock for YouTube: A fast, lightweight, and undetectable YouTube Ads Blocker for Chrome, Opera and Firefox.",
     "license_spdx": null,
     "last_commit_at": "2026-09-14T23:52:13Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 15.893998842592591,
     "median_pr_close_days": 85.47569444444444,
@@ -24,9 +24,9 @@
     },
     "has_ci": false,
     "has_tests": false,
-    "readme_len": 0
+    "readme_len": 10618
   },
-  "slow_fetched_at": "2026-11-15T11:25:05.665691117Z",
-  "commits_etag": "\"0ee6210df273381fac064a1c8f8ce956cea399a9d22a7f76445a38115becd5ab\"",
-  "releases_etag": "\"d077bf4b82d294979a408d74cab986d66059cae3ec89c7d5f1ff269780d83708\""
+  "slow_fetched_at": "2026-12-16T14:50:26.257225167Z",
+  "commits_etag": "\"e36fbc13f23885bb8a6014c44aaeb3eae6e363dc77ea86b0c165fdf62844cf49\"",
+  "releases_etag": "\"c7c7cc00b53a051e1c56157fe5eef6fef3d9e283fc9dcea21168a77de113e2a6\""
 }

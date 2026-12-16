@@ -1,22 +1,22 @@
 {
   "slug": "aload0/reef",
-  "fetched_at": "2026-09-28T04:20:53.328964860Z",
+  "fetched_at": "2026-12-16T14:55:32.085048122Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 347,
-    "forks": 39,
+    "stars": 386,
+    "forks": 45,
     "description": "Reef helps you stay focused by blocking distracting apps, setting daily routines, and giving you insights into your screen time — all without ads, clutter, or tracking.",
     "license_spdx": null,
-    "last_commit_at": "2026-08-18T14:36:57Z",
-    "commits_90d": 1,
-    "releases_365d": 15,
-    "median_issue_close_days": 34.475833333333334,
-    "median_pr_close_days": 0.33829282407407407,
-    "open_issues": 34,
-    "closed_issues_sampled": 38,
+    "last_commit_at": "2026-12-14T03:30:04Z",
+    "commits_90d": 5,
+    "releases_365d": 10,
+    "median_issue_close_days": 35.41574652777778,
+    "median_pr_close_days": 0.6085706018518519,
+    "open_issues": 35,
+    "closed_issues_sampled": 36,
     "contributors_12mo": 13,
-    "top_author_commit_share": 0.6308724832214765,
+    "top_author_commit_share": 0.578125,
     "top_author": {
       "login": "PranavPurwar",
       "account_created_at": "2020-11-28T05:26:57Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6005
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:55:32.085048122Z",
+  "commits_etag": "\"b94e038de8e5b60f7145eed8bac6dd56cf366c967db2cca3d699fb938712075e\"",
+  "releases_etag": "\"db5fd02389352aa3e337cf6431510c91a7e7244af669e512478ad1a353aa0445\""
 }

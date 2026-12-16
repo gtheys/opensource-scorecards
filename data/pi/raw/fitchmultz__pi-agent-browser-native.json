@@ -1,29 +1,32 @@
 {
   "slug": "fitchmultz/pi-agent-browser-native",
-  "fetched_at": "2026-09-12T07:52:41.762253325Z",
+  "fetched_at": "2026-12-16T14:44:11.642619789Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 218,
-    "forks": 28,
-    "description": "pi extension that exposes agent-browser as a native tool for browser automation",
+    "stars": 266,
+    "forks": 43,
+    "description": "Automate a real browser from Pi, reuse signed-in profiles, and search the web with Exa or Brave.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T01:14:37Z",
-    "commits_90d": 138,
-    "releases_365d": 97,
-    "median_issue_close_days": 27.470543981481484,
-    "median_pr_close_days": 0.06178240740740741,
-    "open_issues": 23,
-    "closed_issues_sampled": 18,
-    "contributors_12mo": 9,
-    "top_author_commit_share": 0.9154929577464789,
+    "last_commit_at": "2026-12-15T18:08:33Z",
+    "commits_90d": 443,
+    "releases_365d": 100,
+    "median_issue_close_days": 37.53607638888889,
+    "median_pr_close_days": 0.0075,
+    "open_issues": 2,
+    "closed_issues_sampled": 7,
+    "contributors_12mo": 13,
+    "top_author_commit_share": 0.9356270810210877,
     "top_author": {
       "login": "fitchmultz",
       "account_created_at": "2019-11-05T17:48:18Z",
       "other_repos_star_sum": 1084
     },
-    "has_ci": false,
+    "has_ci": true,
     "has_tests": true,
-    "readme_len": 111963
-  }
+    "readme_len": 3320
+  },
+  "slow_fetched_at": "2026-12-16T14:44:11.642619789Z",
+  "commits_etag": "\"3d957bc1031f906362578957cf58ed1b531521c2c8471a90d465e0a6aa4b95e7\"",
+  "releases_etag": "\"c90103a389d449a2926fac7daabac81a291a4d2b5acfefd4d25b61065cc6b54f\""
 }

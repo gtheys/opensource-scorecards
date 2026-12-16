@@ -1,0 +1,32 @@
+{
+  "slug": "tannermidd/pi-pocket",
+  "fetched_at": "2026-12-16T14:49:06.004719800Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 990,
+    "forks": 106,
+    "description": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T22:01:22Z",
+    "commits_90d": 1000,
+    "releases_365d": 100,
+    "median_issue_close_days": 1.4480439814814814,
+    "median_pr_close_days": 0.10820601851851852,
+    "open_issues": 26,
+    "closed_issues_sampled": 7,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.9867886178861789,
+    "top_author": {
+      "login": "TannerMidd",
+      "account_created_at": "2012-09-19T19:19:22Z",
+      "other_repos_star_sum": 1076
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 6825
+  },
+  "slow_fetched_at": "2026-12-16T14:49:06.004719800Z",
+  "commits_etag": "\"3bd2b490d56dedc3c60fd3390ced64c98e0c963fffba1f010c1d4bcaff4aba16\"",
+  "releases_etag": "\"4b5ab287475e42354dc29c901f83b18dee74687efd992b600e38a08052976491\""
+}

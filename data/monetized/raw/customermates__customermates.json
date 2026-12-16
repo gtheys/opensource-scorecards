@@ -1,22 +1,22 @@
 {
   "slug": "customermates/customermates",
-  "fetched_at": "2026-09-28T04:39:37.687799245Z",
+  "fetched_at": "2026-12-16T15:10:08.936333095Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 223,
-    "forks": 34,
-    "description": "Building a modern alternative to Pipedrive that is 10x more intuitive.",
+    "stars": 225,
+    "forks": 36,
+    "description": "CRM to follow up on every client conversation: LinkedIn and email beside each client, dated next steps, MCP for Claude and ChatGPT, self-hostable core.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-27T18:28:52Z",
-    "commits_90d": 171,
-    "releases_365d": 1,
+    "last_commit_at": "2026-12-16T08:26:50Z",
+    "commits_90d": 144,
+    "releases_365d": 13,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.13718171296296294,
-    "open_issues": 4,
+    "median_pr_close_days": 0.08524884259259259,
+    "open_issues": 3,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9946380697050938,
+    "top_author_commit_share": 0.9960707269155207,
     "top_author": {
       "login": "benjiwagner",
       "account_created_at": "2020-10-06T19:17:42Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8096
-  }
+    "readme_len": 12024
+  },
+  "slow_fetched_at": "2026-12-16T15:10:08.936333095Z",
+  "commits_etag": "\"7dcbab7282e8aa5f722916b4caf2c6709bfb4fcfa93b007c18828ad2e379be3f\"",
+  "releases_etag": "\"583a7cbd7ba394535b2fdc6349bac6a154a8b4bd8abe9f8296f83ce7c70b5e3f\""
 }

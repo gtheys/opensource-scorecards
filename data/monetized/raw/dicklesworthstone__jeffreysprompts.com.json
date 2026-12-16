@@ -1,20 +1,20 @@
 {
   "slug": "dicklesworthstone/jeffreysprompts.com",
-  "fetched_at": "2026-09-28T04:43:00.349125018Z",
+  "fetched_at": "2026-12-16T15:13:05.225656368Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 117,
-    "forks": 13,
+    "stars": 121,
+    "forks": 14,
     "description": "A curated collection of battle-tested prompts for agentic coding - Browse, copy, and install as Claude Code skills",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-22T17:23:55Z",
-    "commits_90d": 10,
-    "releases_365d": 3,
-    "median_issue_close_days": 1.8731018518518519,
+    "last_commit_at": "2026-12-14T23:24:59Z",
+    "commits_90d": 182,
+    "releases_365d": 4,
+    "median_issue_close_days": 2.865289351851852,
     "median_pr_close_days": 0.4340162037037037,
     "open_issues": 0,
-    "closed_issues_sampled": 6,
+    "closed_issues_sampled": 7,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.999,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 21686
-  }
+    "readme_len": 51671
+  },
+  "slow_fetched_at": "2026-12-16T15:13:05.225656368Z",
+  "commits_etag": "\"6b68250e4a6753b3ab963f4d2df1457fd23a3a61b59e78dc62517ab2eae60a23\"",
+  "releases_etag": "\"0ee5a4da7851d87dff6433c399fea355b5aa6aa92e1a362671845cdb7faa38c8\""
 }

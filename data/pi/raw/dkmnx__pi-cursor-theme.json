@@ -1,6 +1,6 @@
 {
   "slug": "dkmnx/pi-cursor-theme",
-  "fetched_at": "2026-09-12T07:52:14.341398679Z",
+  "fetched_at": "2026-12-16T14:43:45.127413382Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1706
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:43:45.127413382Z",
+  "commits_etag": "\"d130a5281276ba4c1df4f21bda0b4b7049847940f41e6a7943272f5978920747\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

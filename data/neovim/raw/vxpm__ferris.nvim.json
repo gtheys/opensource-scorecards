@@ -1,11 +1,11 @@
 {
   "slug": "vxpm/ferris.nvim",
-  "fetched_at": "2026-08-29T10:33:00.999568798Z",
+  "fetched_at": "2026-12-16T14:32:23.224449239Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 122,
-    "forks": 8,
+    "stars": 124,
+    "forks": 7,
     "description": "Neovim plugin for interacting with Rust-Analyzer's LSP extensions",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3531
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:32:23.224449239Z",
+  "commits_etag": "\"acd7f451771efd1e3e4e98609cc589a9213c5be15d8567c8d6e2a9102ad44247\"",
+  "releases_etag": "\"ef7bef6fc21df2febc6295db4b86246096017c5cb90ffd5abce3d5b84af3fe7a\""
 }

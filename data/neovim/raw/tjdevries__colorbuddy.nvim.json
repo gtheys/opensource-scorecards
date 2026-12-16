@@ -1,11 +1,11 @@
 {
   "slug": "tjdevries/colorbuddy.nvim",
-  "fetched_at": "2026-08-29T10:31:11.899345189Z",
+  "fetched_at": "2026-12-16T14:28:31.323629178Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 784,
-    "forks": 24,
+    "stars": 782,
+    "forks": 30,
     "description": "Your color buddy for making cool neovim color schemes",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 2300
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:31.323629178Z",
+  "commits_etag": "\"a63e733b2c01c4674a1d14c83344c5018d9e8759fd49a74f25e9e5560d44de26\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

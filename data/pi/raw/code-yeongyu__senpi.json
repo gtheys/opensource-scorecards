@@ -1,22 +1,22 @@
 {
   "slug": "code-yeongyu/senpi",
-  "fetched_at": "2026-09-12T07:51:35.804721921Z",
+  "fetched_at": "2026-12-16T14:43:11.312906685Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 423,
-    "forks": 95,
+    "stars": 542,
+    "forks": 197,
     "description": "pi had nothing (nothing), so I made something (something) — sorry mariozechner-senpai, I went ahead and lovingly soiled your pure pi for you. opinionated fork of badlogic/pi-mono with extension-first additions. ganbare ganbare senpi 頑張れ頑張れ先輩",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T06:44:54Z",
-    "commits_90d": 1000,
+    "last_commit_at": "2026-12-16T14:29:52Z",
+    "commits_90d": 919,
     "releases_365d": 100,
-    "median_issue_close_days": 0.04546296296296296,
-    "median_pr_close_days": 0.011597222222222222,
-    "open_issues": 153,
-    "closed_issues_sampled": 21,
+    "median_issue_close_days": 41.170972222222225,
+    "median_pr_close_days": 0.02824074074074074,
+    "open_issues": 1173,
+    "closed_issues_sampled": 15,
     "contributors_12mo": 10,
-    "top_author_commit_share": 0.9342105263157895,
+    "top_author_commit_share": 0.7342888643880926,
     "top_author": {
       "login": "code-yeongyu",
       "account_created_at": "2015-02-23T03:17:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 35255
-  }
+    "readme_len": 35647
+  },
+  "slow_fetched_at": "2026-12-16T14:43:11.312906685Z",
+  "commits_etag": "\"b911c963722f271ea4c82b8a9b7ba05b728a3dee8ec403c97300f2e8f598de86\"",
+  "releases_etag": "\"25ead1fde3a7152c8ed30113a6783a6d441b3528f1c31ae92aeac335456738b1\""
 }

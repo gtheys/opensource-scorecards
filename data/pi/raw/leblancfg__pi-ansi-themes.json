@@ -1,6 +1,6 @@
 {
   "slug": "leblancfg/pi-ansi-themes",
-  "fetched_at": "2026-09-12T07:55:12.136657176Z",
+  "fetched_at": "2026-12-16T14:46:15.096846867Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Pi coding agent themes that match your terminal colors – Tokyo Night, Catppuccin, Dracula, Nord, Gruvbox, Solarized, etc.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-21T17:41:25Z",
-    "commits_90d": 7,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.00011574074074074075,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 1170
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:15.096846867Z",
+  "commits_etag": "\"8208dacf2e00ffcf98876569d1953f3db86a1c2a95710576eb1811c13f890b21\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

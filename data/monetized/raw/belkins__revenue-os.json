@@ -1,15 +1,15 @@
 {
   "slug": "belkins/revenue-os",
-  "fetched_at": "2026-09-28T04:27:37.083350350Z",
+  "fetched_at": "2026-12-16T15:00:52.669946089Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 29,
-    "forks": 12,
+    "forks": 11,
     "description": "From code to customers to cash — The monetization OS for developers. A Claude Code plugin for ICP discovery, value propositions, pricing, outreach, and more.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-04T23:17:04Z",
-    "commits_90d": 9,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 12658
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:00:52.669946089Z",
+  "commits_etag": "\"2b50739e4f17e6a9b3ef9e01850f670532ef995db466ba21b1f368027d2c1518\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "wansmer/symbol-usage.nvim",
-  "fetched_at": "2026-08-29T10:33:24.251443739Z",
+  "fetched_at": "2026-12-16T14:33:12.188135419Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 502,
+    "stars": 510,
     "forks": 13,
     "description": "Display references, definitions and implementations of document symbols",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 14837
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:12.188135419Z",
+  "commits_etag": "\"2673d10f44712f9f9c65142eb925bc5729e9061d4fe4083ae4e9149f45ee29df\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

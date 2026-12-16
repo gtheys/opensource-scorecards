@@ -1,22 +1,22 @@
 {
   "slug": "betterwright/betterwright",
-  "fetched_at": "2026-09-12T07:49:57.932900791Z",
+  "fetched_at": "2026-12-16T14:41:50.686524163Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 269,
-    "forks": 16,
+    "stars": 360,
+    "forks": 29,
     "description": "A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. ",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T03:32:20Z",
-    "commits_90d": 340,
-    "releases_365d": 80,
-    "median_issue_close_days": 1.0588425925925926,
-    "median_pr_close_days": 0.01818287037037037,
-    "open_issues": 0,
-    "closed_issues_sampled": 3,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.6869300911854104,
+    "last_commit_at": "2026-11-27T06:09:54Z",
+    "commits_90d": 32,
+    "releases_365d": 94,
+    "median_issue_close_days": 2.961556712962963,
+    "median_pr_close_days": 0.23224537037037038,
+    "open_issues": 1,
+    "closed_issues_sampled": 6,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.6487935656836461,
     "top_author": {
       "login": "CuriosityOS",
       "account_created_at": "2024-10-12T04:58:28Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 9635
-  }
+    "readme_len": 10547
+  },
+  "slow_fetched_at": "2026-12-16T14:41:50.686524163Z",
+  "commits_etag": "\"fb820aae8476e06af5465009c414e50314d68ed8e985b61d10b3234646d61eb9\"",
+  "releases_etag": "\"8cc380596eec6129c5ce6d60aef0df08f3da69948dbf8646ee5f0568f6cf55a2\""
 }

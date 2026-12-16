@@ -1,6 +1,6 @@
 {
   "slug": "tomiis4/hypersonic.nvim",
-  "fetched_at": "2026-08-29T10:31:37.319257236Z",
+  "fetched_at": "2026-12-16T14:29:10.186879434Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 8337
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:10.186879434Z",
+  "commits_etag": "\"616609acdcf7734799eafcd8ec34d617b80512e0cc3113678989852c015b6857\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

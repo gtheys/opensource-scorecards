@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/code-runner.nvim",
-  "fetched_at": "2026-08-29T10:34:15.399660767Z",
+  "fetched_at": "2026-12-16T14:34:37.770881027Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Async Code Runner for Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-17T00:18:44Z",
-    "commits_90d": 10,
-    "releases_365d": 2,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": 8.651111111111112,
     "median_pr_close_days": 10.468697916666667,
     "open_issues": 1,
     "closed_issues_sampled": 1,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.84,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "wsdjeg",
       "account_created_at": "2015-07-01T23:21:16Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4463
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:37.770881027Z",
+  "commits_etag": "\"9f7fbd1f7ec67419adf1a4680f73f7ec0622c460af55ac15c13990e0dbda40b6\"",
+  "releases_etag": "\"8f24b68ef1b39f906e27b3cd681baec79f0ca37cf9841f9bfa82883ad380cfa2\""
 }

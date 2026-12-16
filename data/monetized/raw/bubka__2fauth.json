@@ -1,22 +1,22 @@
 {
   "slug": "bubka/2fauth",
-  "fetched_at": "2026-09-28T04:31:30.651548896Z",
+  "fetched_at": "2026-12-16T15:03:52.342114757Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4167,
-    "forks": 301,
+    "stars": 4460,
+    "forks": 340,
     "description": "A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-02T20:20:53Z",
-    "commits_90d": 33,
-    "releases_365d": 11,
-    "median_issue_close_days": 40.41019675925926,
-    "median_pr_close_days": 6.4521296296296295,
-    "open_issues": 20,
-    "closed_issues_sampled": 47,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.9868766404199475,
+    "last_commit_at": "2026-11-29T18:23:01Z",
+    "commits_90d": 75,
+    "releases_365d": 16,
+    "median_issue_close_days": 30.361550925925926,
+    "median_pr_close_days": 4.188125,
+    "open_issues": 21,
+    "closed_issues_sampled": 48,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.984375,
     "top_author": {
       "login": "Bubka",
       "account_created_at": "2011-06-18T19:37:57Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4928
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:03:52.342114757Z",
+  "commits_etag": "\"34a7a5a9cca2a056ec8029ddce693c83d3681efb0db35fb8d4eca381078e7f85\"",
+  "releases_etag": "\"2721cad70e930681a7433f63ab642267278096343830a907d7009e782628ec4b\""
 }

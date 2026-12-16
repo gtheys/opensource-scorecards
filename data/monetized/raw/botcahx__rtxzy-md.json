@@ -1,22 +1,22 @@
 {
   "slug": "botcahx/rtxzy-md",
-  "fetched_at": "2026-09-28T04:30:11.533143399Z",
+  "fetched_at": "2026-12-16T15:03:01.080977232Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 461,
+    "stars": 471,
     "forks": 538,
     "description": "WhatsApp Bot Multi Device Latest Version. Jangan lupa tap bintang nya!🌟 ",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-19T13:15:36Z",
-    "commits_90d": 31,
+    "last_commit_at": "2026-12-16T05:41:46Z",
+    "commits_90d": 64,
     "releases_365d": 0,
-    "median_issue_close_days": 2.4008506944444443,
-    "median_pr_close_days": 0.002465277777777778,
-    "open_issues": 4,
-    "closed_issues_sampled": 20,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "median_issue_close_days": 2.7417592592592595,
+    "median_pr_close_days": 0.008912037037037038,
+    "open_issues": 2,
+    "closed_issues_sampled": 21,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.946236559139785,
     "top_author": {
       "login": "BOTCAHX",
       "account_created_at": "2021-11-10T18:25:46Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 9222
-  }
+    "readme_len": 9228
+  },
+  "slow_fetched_at": "2026-12-16T15:03:01.080977232Z",
+  "commits_etag": "\"04efa759525820775d3303d29c53d1bbf3f49e3b3728b93f24038917cc9a25fe\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "taigrr/blast.nvim",
-  "fetched_at": "2026-09-18T08:44:44.975597385Z",
+  "fetched_at": "2026-12-16T14:25:52.588225434Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "Neovim plugin that tracks coding activity (time, filetypes, APM, WPM) and syncs it to the NvimBlast dashboard via a local blastd daemon",
     "license_spdx": "0BSD",
-    "last_commit_at": "2026-08-08T23:03:33Z",
-    "commits_90d": 9,
+    "last_commit_at": "2026-11-09T00:37:50Z",
+    "commits_90d": 7,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 4.386585648148148,
-    "open_issues": 2,
+    "median_pr_close_days": 9.742337962962964,
+    "open_issues": 3,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3040
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:52.588225434Z",
+  "commits_etag": "\"0a7fb9772ef48eaaad695cf2c132615043566cf314a00315c46ce0abc7d7403e\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

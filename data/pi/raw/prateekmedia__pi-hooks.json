@@ -1,22 +1,22 @@
 {
   "slug": "prateekmedia/pi-hooks",
-  "fetched_at": "2026-09-12T07:57:59.746320357Z",
+  "fetched_at": "2026-12-16T14:48:00.240045408Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 97,
-    "forks": 14,
+    "forks": 15,
     "description": "For checkpoints/rewind, permission level & lsp in pi",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-16T21:29:14Z",
     "commits_90d": 0,
     "releases_365d": 3,
-    "median_issue_close_days": 0.0014699074074074074,
+    "median_issue_close_days": 99.39483796296295,
     "median_pr_close_days": 1.3845254629629629,
-    "open_issues": 7,
-    "closed_issues_sampled": 1,
+    "open_issues": 6,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9752066115702479,
+    "top_author_commit_share": 0.9666666666666667,
     "top_author": {
       "login": "prateekmedia",
       "account_created_at": "2018-07-18T10:59:10Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4220
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:48:00.240045408Z",
+  "commits_etag": "\"f47fee3d4578cad28471e81a6560d2cb6e6929e57a72659538f9cc1eed768da0\"",
+  "releases_etag": "\"709722465c8912743c7b0ae575d47f23a6a7167bf988c73c81dc7bdc388ecadf\""
 }

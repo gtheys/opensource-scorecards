@@ -1,0 +1,32 @@
+{
+  "slug": "dooly6276/claude-bulkhead",
+  "fetched_at": "2026-12-16T14:43:47.019856471Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 32,
+    "forks": 11,
+    "description": "Stop Claude Code and other coding agents from running rm -rf on an empty $VAR, pkill-ing your other dev servers, taking their ports, and git add -A-ing another session's edits. Hooks that know which session owns which process, port and git tree. Zero dependencies.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-14T09:12:40Z",
+    "commits_90d": 139,
+    "releases_365d": 17,
+    "median_issue_close_days": 9.538217592592593,
+    "median_pr_close_days": 0.06767939814814815,
+    "open_issues": 1,
+    "closed_issues_sampled": 9,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.935251798561151,
+    "top_author": {
+      "login": "dooly6276",
+      "account_created_at": "2024-01-26T01:00:27Z",
+      "other_repos_star_sum": 34
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 53290
+  },
+  "slow_fetched_at": "2026-12-16T14:43:47.019856471Z",
+  "commits_etag": "\"9a7f89fb53ad9feb1e39e08238218fe4d95338a618b1753a97282f762d7d54f9\"",
+  "releases_etag": "\"651a3ec4c95a4276ff5c58e02ddd14a29b5abddca372a5d4d111c100f1af17e2\""
+}

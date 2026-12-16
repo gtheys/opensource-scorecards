@@ -1,6 +1,6 @@
 {
   "slug": "acsezen/pi-memory-honcho",
-  "fetched_at": "2026-09-12T07:49:12.499730892Z",
+  "fetched_at": "2026-12-16T14:40:55.033173822Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 21.35597800925926,
-    "open_issues": 14,
+    "open_issues": 15,
     "closed_issues_sampled": 0,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 5994
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:40:55.033173822Z",
+  "commits_etag": "\"25f7fe15089c4d21a6de657821456f1e0796cc6706e832241db096dd54d4bb0e\"",
+  "releases_etag": "\"5c34c9d272362f881d59499a73ed59cdce575c9899ef0c59c2208794742550e7\""
 }

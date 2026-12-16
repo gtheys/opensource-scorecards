@@ -1,16 +1,16 @@
 {
   "slug": "dochia-dev/dochia-cli",
-  "fetched_at": "2026-09-28T04:44:02.003435194Z",
+  "fetched_at": "2026-12-16T15:13:44.955973797Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 148,
+    "stars": 147,
     "forks": 4,
     "description": "Dochia automatically generates and executes negative and boundary testing so you and your AI agents can focus on building. Because nobody wants to debug why their \"enterprise-grade\" API can't handle a simple 🤷‍♀️",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-04-03T20:12:01Z",
     "commits_90d": 0,
-    "releases_365d": 5,
+    "releases_365d": 4,
     "median_issue_close_days": 8.936840277777778,
     "median_pr_close_days": null,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8049
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:13:44.955973797Z",
+  "commits_etag": "\"85951f2d2640eb1e918d3bc3e1289f540c0a598e0b6632201049a98930f0235a\"",
+  "releases_etag": "\"3df587bdf5764c859219dcce440d855fd05a730165ff32a6ac568a62a6f72a1e\""
 }

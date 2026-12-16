@@ -1,22 +1,22 @@
 {
   "slug": "championswimmer/pi-cache-graph",
-  "fetched_at": "2026-09-12T07:50:38.949489799Z",
+  "fetched_at": "2026-12-16T14:42:36.890159184Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 33,
-    "forks": 3,
+    "stars": 39,
+    "forks": 4,
     "description": null,
     "license_spdx": null,
-    "last_commit_at": "2026-08-30T17:43:10Z",
-    "commits_90d": 4,
-    "releases_365d": 0,
+    "last_commit_at": "2026-12-14T14:14:56Z",
+    "commits_90d": 21,
+    "releases_365d": 1,
     "median_issue_close_days": 21.02699074074074,
-    "median_pr_close_days": 0.7637847222222223,
+    "median_pr_close_days": 0.38351851851851854,
     "open_issues": 0,
     "closed_issues_sampled": 1,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9714285714285714,
+    "top_author_commit_share": 0.9824561403508771,
     "top_author": {
       "login": "championswimmer",
       "account_created_at": "2012-01-13T07:41:40Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 6315
-  }
+    "readme_len": 8209
+  },
+  "slow_fetched_at": "2026-12-16T14:42:36.890159184Z",
+  "commits_etag": "\"9a02834886cd416af0b9257a8628ad72920d7a11849fbfc839223012b06cde8d\"",
+  "releases_etag": "\"d2acc0c0fc85aa60a353b408e3a8b34a98e19fcb51b8207ddaf926b8cf6595ad\""
 }

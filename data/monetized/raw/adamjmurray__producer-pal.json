@@ -1,22 +1,22 @@
 {
   "slug": "adamjmurray/producer-pal",
-  "fetched_at": "2026-09-28T04:18:03.977238833Z",
+  "fetched_at": "2026-12-16T14:53:05.484897688Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 312,
-    "forks": 38,
+    "stars": 430,
+    "forks": 47,
     "description": "AI music production assistant for Ableton Live",
-    "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-12T07:43:44Z",
-    "commits_90d": 956,
-    "releases_365d": 39,
-    "median_issue_close_days": 16.79104166666667,
-    "median_pr_close_days": 0.050034722222222223,
-    "open_issues": 4,
-    "closed_issues_sampled": 1,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9989539748953975,
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-08T17:04:10Z",
+    "commits_90d": 941,
+    "releases_365d": 31,
+    "median_issue_close_days": 8.086024305555554,
+    "median_pr_close_days": 0.13403935185185184,
+    "open_issues": 9,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.9957492029755579,
     "top_author": {
       "login": "adamjmurray",
       "account_created_at": "2008-06-02T02:21:57Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 2975
-  }
+    "readme_len": 4721
+  },
+  "slow_fetched_at": "2026-12-16T14:53:05.484897688Z",
+  "commits_etag": "\"a3204c967874b8f4722440c44129a4fd6342c535b1a2137ea6630b7ff1fc9359\"",
+  "releases_etag": "\"d6c521fe65672e6488edeb9f1368cb68c2ba972a71fdddff46aec053aea2ae94\""
 }

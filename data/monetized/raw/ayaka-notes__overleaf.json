@@ -1,22 +1,22 @@
 {
   "slug": "ayaka-notes/overleaf",
-  "fetched_at": "2026-09-28T04:25:53.398773101Z",
+  "fetched_at": "2026-12-16T14:59:35.940890793Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 48,
+    "stars": 49,
     "forks": 7,
     "description": "Overleaf Pro Version, by @ayaka-notes.",
     "license_spdx": null,
     "last_commit_at": "2026-08-29T16:26:27Z",
-    "commits_90d": 94,
+    "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 26.79863425925926,
+    "median_issue_close_days": 23.524976851851854,
     "median_pr_close_days": 0.0038252314814814815,
     "open_issues": 0,
-    "closed_issues_sampled": 13,
+    "closed_issues_sampled": 14,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9392265193370166,
+    "top_author_commit_share": 0.5217391304347826,
     "top_author": {
       "login": "Musicminion",
       "account_created_at": "2021-05-22T11:51:57Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 293
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:59:35.940890793Z",
+  "commits_etag": "\"fa3f69332225a82fc67f3004a308eb25a546c9630b12384b338cc00948d83982\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

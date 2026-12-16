@@ -1,15 +1,15 @@
 {
   "slug": "1mirabbas/telegram-premium-patcher",
-  "fetched_at": "2026-09-28T04:15:52.130149700Z",
+  "fetched_at": "2026-12-16T14:51:05.230412466Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 30,
-    "forks": 8,
+    "stars": 39,
+    "forks": 12,
     "description": "Telegram premium patcher is a program that unlock Telegram premium features.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-08T06:46:05Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.00045138888888888887,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2006
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:51:05.230412466Z",
+  "commits_etag": "\"c2cb1f4e2b3be228a7f76b5261621fbf554ce92d82b6db50d54f927f914a4dfb\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "calcom/handbook",
-  "fetched_at": "2026-09-28T04:32:19.893327544Z",
+  "fetched_at": "2026-12-16T15:04:26.252752226Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 28,
+    "stars": 30,
     "forks": 4,
     "description": "our handbook.cal.com",
     "license_spdx": null,
     "last_commit_at": "2026-07-21T13:20:44Z",
-    "commits_90d": 4,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 998
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:04:26.252752226Z",
+  "commits_etag": "\"7a6ea6aa48b542666a17134b9e8dbfefdc8942f75346ca9fd51aaeedae8f3fbe\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

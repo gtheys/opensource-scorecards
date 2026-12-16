@@ -1,15 +1,15 @@
 {
   "slug": "hasit/pi-community-themes",
-  "fetched_at": "2026-09-12T07:53:19.607644396Z",
+  "fetched_at": "2026-12-16T14:45:06.647703709Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 31,
+    "stars": 33,
     "forks": 5,
     "description": "Pi Community Themes",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-28T23:30:58Z",
-    "commits_90d": 8,
+    "commits_90d": 0,
     "releases_365d": 7,
     "median_issue_close_days": null,
     "median_pr_close_days": 4.578043981481482,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2866
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:45:06.647703709Z",
+  "commits_etag": "\"5e9441f5c21001502161151430dcad9ec532d8c4e62c53b7b205e5bade38aa60\"",
+  "releases_etag": "\"3c35febadfe691f50533ec5b4651e056b8bb0d591deda297bfdc8062751b2e02\""
 }

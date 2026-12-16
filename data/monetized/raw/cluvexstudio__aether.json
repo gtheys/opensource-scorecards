@@ -1,22 +1,22 @@
 {
   "slug": "cluvexstudio/aether",
-  "fetched_at": "2026-09-28T04:36:21.578614474Z",
+  "fetched_at": "2026-12-16T15:07:38.290956574Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2008,
-    "forks": 156,
+    "stars": 2642,
+    "forks": 232,
     "description": "A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-22T13:20:27Z",
-    "commits_90d": 90,
-    "releases_365d": 13,
-    "median_issue_close_days": 12.633148148148148,
-    "median_pr_close_days": 11.521799768518518,
-    "open_issues": 26,
-    "closed_issues_sampled": 46,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.8222222222222222,
+    "last_commit_at": "2026-12-12T14:02:40Z",
+    "commits_90d": 253,
+    "releases_365d": 16,
+    "median_issue_close_days": 1.991712962962963,
+    "median_pr_close_days": 0.5637615740740741,
+    "open_issues": 49,
+    "closed_issues_sampled": 7,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.647239263803681,
     "top_author": {
       "login": "CluvexStudio",
       "account_created_at": "2023-02-11T15:14:02Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 11249
-  }
+    "readme_len": 12955
+  },
+  "slow_fetched_at": "2026-12-16T15:07:38.290956574Z",
+  "commits_etag": "\"4251efe1ff2a19e701f89e7897f62f779925a86c9cec16984e85f6ace36b0f93\"",
+  "releases_etag": "\"57bfd54f6066e7f5ff2ced892e1f9eb90f9a198091dc0235a0bee4c311808862\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "agi-merge/waggle-dance",
-  "fetched_at": "2026-09-28T04:19:04.290090315Z",
+  "fetched_at": "2026-12-16T14:54:01.965743476Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 171,
+    "stars": 170,
     "forks": 12,
     "description": "Knowledge work automation with AI agents",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9484
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:54:01.965743476Z",
+  "commits_etag": "\"662a8c03eeef5866ee4523f08f436302292f3b19f36c624a0164d809ee4796d6\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

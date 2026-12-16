@@ -1,0 +1,32 @@
+{
+  "slug": "xieyonn/blink-cmp-dat-word",
+  "fetched_at": "2026-12-16T14:36:03.571263035Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 40,
+    "forks": 3,
+    "description": "Fast, offline word source for blink.cmp, based on a double-array trie.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-02-13T16:00:02Z",
+    "commits_90d": 0,
+    "releases_365d": 0,
+    "median_issue_close_days": 1.513773148148148,
+    "median_pr_close_days": 0.010578703703703703,
+    "open_issues": 0,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "xieyonn",
+      "account_created_at": "2014-06-13T15:48:05Z",
+      "other_repos_star_sum": 146
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 3335
+  },
+  "slow_fetched_at": "2026-12-16T14:36:03.571263035Z",
+  "commits_etag": "\"cd91ae0d6904cf226afeb19552621dd8ddb65590c7279f95bae7fadc70fc89a1\"",
+  "releases_etag": "\"d4beec9ef5fae20f4737408142ded1fabcf78934be1802e34a9cd13791c3d502\""
+}

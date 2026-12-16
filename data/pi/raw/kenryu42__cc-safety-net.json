@@ -1,0 +1,32 @@
+{
+  "slug": "kenryu42/cc-safety-net",
+  "fetched_at": "2026-12-16T14:46:03.828944223Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 2245,
+    "forks": 108,
+    "description": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-13T02:23:50Z",
+    "commits_90d": 698,
+    "releases_365d": 100,
+    "median_issue_close_days": 1.0053935185185185,
+    "median_pr_close_days": 0.7685185185185185,
+    "open_issues": 16,
+    "closed_issues_sampled": 23,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9071274298056156,
+    "top_author": {
+      "login": "kenryu42",
+      "account_created_at": "2020-03-03T12:42:22Z",
+      "other_repos_star_sum": 2337
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 10168
+  },
+  "slow_fetched_at": "2026-12-16T14:46:03.828944223Z",
+  "commits_etag": "\"dee3c5ace4cb6b8e179773ec8e632b8f2a12bdd6b286b139ff0ab4a0dcf25e5c\"",
+  "releases_etag": "\"0ebfbaff8c0dc2d024039f259a3ca258842b69aa77c972fa5c0569de8c2c5b79\""
+}

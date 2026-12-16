@@ -1,22 +1,22 @@
 {
   "slug": "coding-dev-tools/engraphis",
-  "fetched_at": "2026-09-28T04:37:25.949934085Z",
+  "fetched_at": "2026-12-16T15:08:33.903195289Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 174,
+    "stars": 185,
     "forks": 31,
     "description": "Local-first, inspectable memory for coding agents: durable context across sessions and repositories, code-aware recall, bi-temporal history, MCP, and a self-hosted WebUI.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-27T15:14:32Z",
-    "commits_90d": 422,
-    "releases_365d": 17,
+    "last_commit_at": "2026-12-10T05:19:19Z",
+    "commits_90d": 86,
+    "releases_365d": 24,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.6391550925925926,
-    "open_issues": 0,
+    "median_pr_close_days": 3.0974421296296297,
+    "open_issues": 4,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9976190476190476,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "Coding-Dev-Tools",
       "account_created_at": "2026-04-08T22:53:26Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 61557
-  }
+    "readme_len": 17973
+  },
+  "slow_fetched_at": "2026-12-16T15:08:33.903195289Z",
+  "commits_etag": "\"c799504a62d662e8077cb53676efe15828f8399772ba4fdf0a1c37d27e2beb44\"",
+  "releases_etag": "\"ad7aa8acc7e1c51c3791921c78e69e939f52266d7099b2733ff6463390db9dae\""
 }

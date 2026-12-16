@@ -1,0 +1,32 @@
+{
+  "slug": "wurli/jet.nvim",
+  "fetched_at": "2026-12-16T14:35:22.922653568Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 41,
+    "forks": 4,
+    "description": "A Jupyter kernel supervisor for Neovim, built on top of Jet ✈️",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-25T21:27:06Z",
+    "commits_90d": 37,
+    "releases_365d": 0,
+    "median_issue_close_days": 2.1772164351851853,
+    "median_pr_close_days": 0.008836805555555556,
+    "open_issues": 4,
+    "closed_issues_sampled": 16,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9976190476190476,
+    "top_author": {
+      "login": "wurli",
+      "account_created_at": "2016-02-25T14:09:57Z",
+      "other_repos_star_sum": 858
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 17339
+  },
+  "slow_fetched_at": "2026-12-16T14:35:22.922653568Z",
+  "commits_etag": "\"8537168bbd5340c65bd97d54a3a976b8d8ad3012b26755f95f156363dc993991\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+}

@@ -1,6 +1,6 @@
 {
   "slug": "tobinpalmer/rayso.nvim",
-  "fetched_at": "2026-08-29T10:31:25.634116421Z",
+  "fetched_at": "2026-12-16T14:28:51.165433907Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 6,
     "description": "A simple neovim plugin that enables you to instantly create snippets on ray.so",
     "license_spdx": "Unlicense",
-    "last_commit_at": "2025-11-15T19:17:55Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 34.30524884259259,
     "median_pr_close_days": 0.6961053240740741,
     "open_issues": 0,
     "closed_issues_sampled": 4,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
-    "top_author": {
-      "login": "guibes",
-      "account_created_at": "2019-08-07T15:48:42Z",
-      "other_repos_star_sum": 18
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3381
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:51.165433907Z",
+  "commits_etag": "\"8e26ee00f3869390c618f6504678e50d6cb492dbf91953de1b6ed46300a974f4\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

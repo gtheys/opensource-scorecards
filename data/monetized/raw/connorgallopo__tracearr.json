@@ -1,22 +1,22 @@
 {
   "slug": "connorgallopo/tracearr",
-  "fetched_at": "2026-09-28T04:37:33.384506709Z",
+  "fetched_at": "2026-12-16T15:08:39.581315855Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2671,
-    "forks": 116,
+    "stars": 2789,
+    "forks": 122,
     "description": "Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T01:10:50Z",
-    "commits_90d": 822,
+    "last_commit_at": "2026-12-16T14:06:46Z",
+    "commits_90d": 476,
     "releases_365d": 100,
-    "median_issue_close_days": 0.37449074074074074,
-    "median_pr_close_days": 0.22435185185185186,
-    "open_issues": 9,
-    "closed_issues_sampled": 16,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9987834549878345,
+    "median_issue_close_days": 0.1442013888888889,
+    "median_pr_close_days": 0.016041666666666666,
+    "open_issues": 7,
+    "closed_issues_sampled": 9,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "connorgallopo",
       "account_created_at": "2016-08-31T21:38:01Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 18944
-  }
+    "readme_len": 19561
+  },
+  "slow_fetched_at": "2026-12-16T15:08:39.581315855Z",
+  "commits_etag": "\"5ffcbb3df04b788bfe4a0dbea78e1a2d916e45af30e80f3f23d4a24dd11be9f5\"",
+  "releases_etag": "\"11dfd5c670995103f9aa82fcbd04884d0c3838109a261b5e2643edc3c55f9168\""
 }

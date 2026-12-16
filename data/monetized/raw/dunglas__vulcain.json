@@ -1,22 +1,22 @@
 {
   "slug": "dunglas/vulcain",
-  "fetched_at": "2026-09-28T04:46:01.431693142Z",
+  "fetched_at": "2026-12-16T15:15:21.025563448Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3595,
-    "forks": 103,
+    "stars": 3594,
+    "forks": 101,
     "description": "🔨 Fast and idiomatic client-driven REST APIs.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-08-15T09:04:13Z",
-    "commits_90d": 8,
-    "releases_365d": 4,
-    "median_issue_close_days": 752.6350405092593,
+    "last_commit_at": "2026-11-04T16:36:20Z",
+    "commits_90d": 9,
+    "releases_365d": 6,
+    "median_issue_close_days": 677.140613425926,
     "median_pr_close_days": 5.83056712962963,
-    "open_issues": 28,
-    "closed_issues_sampled": 6,
+    "open_issues": 22,
+    "closed_issues_sampled": 4,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.8333333333333334,
+    "top_author_commit_share": 0.8846153846153846,
     "top_author": {
       "login": "dunglas",
       "account_created_at": "2009-02-23T20:14:55Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 10523
-  }
+    "readme_len": 10482
+  },
+  "slow_fetched_at": "2026-12-16T15:15:21.025563448Z",
+  "commits_etag": "\"6eaa4666942847f61549bd64e802dc89377303eb88be5b7d722439c8fe4cca07\"",
+  "releases_etag": "\"bdee467c87fde886737439e0d916e0823c6e10a6fc3900c054288a1a7ece25e9\""
 }

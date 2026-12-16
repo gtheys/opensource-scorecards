@@ -1,6 +1,6 @@
 {
   "slug": "tashikomaaa/neomongo.nvim",
-  "fetched_at": "2026-08-29T10:30:00.079076697Z",
+  "fetched_at": "2026-12-16T14:26:36.821531735Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 1,
     "description": "Manage your MongoDB databases directly from Neovim — connect, query, and explore data without leaving your editor.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-11-03T07:36:18Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 1,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "tashikomaaa",
-      "account_created_at": "2017-01-27T09:57:50Z",
-      "other_repos_star_sum": 23
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8187
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:36.821531735Z",
+  "commits_etag": "\"5cbd6f08d93c8611ce537d8a615f38fa52e2dcd733a609100417591408a52d62\"",
+  "releases_etag": "\"221ef97bf5c7989cb6591649da4cf20cb7df367e39c0705f351bba1cb540ab17\""
 }

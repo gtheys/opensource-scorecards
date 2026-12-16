@@ -1,0 +1,32 @@
+{
+  "slug": "zhisme/copy_with_context.nvim",
+  "fetched_at": "2026-12-16T14:40:14.822609706Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 36,
+    "forks": 7,
+    "description": "Copy lines with file path, line number, and repository URL metadata. Perfect for sharing code snippets with context.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-10T07:24:10Z",
+    "commits_90d": 12,
+    "releases_365d": 4,
+    "median_issue_close_days": 2.0875405092592594,
+    "median_pr_close_days": 0.03283564814814815,
+    "open_issues": 15,
+    "closed_issues_sampled": 20,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.5333333333333333,
+    "top_author": {
+      "login": "zhisme",
+      "account_created_at": "2015-06-26T18:51:28Z",
+      "other_repos_star_sum": 42
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 12880
+  },
+  "slow_fetched_at": "2026-12-16T14:40:14.822609706Z",
+  "commits_etag": "\"856291b4305722d869f7c6ff4589fd38ac8272accaccb6e7ce16a90f48d43f22\"",
+  "releases_etag": "\"5ed443545f2fb9db054efdaf522644d537102d8b1b9ddebf90865d317b4ea30b\""
+}

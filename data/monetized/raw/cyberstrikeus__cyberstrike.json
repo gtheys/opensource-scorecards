@@ -1,22 +1,22 @@
 {
   "slug": "cyberstrikeus/cyberstrike",
-  "fetched_at": "2026-09-28T04:39:53.122614067Z",
+  "fetched_at": "2026-12-16T15:10:32.265452693Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2885,
-    "forks": 453,
+    "stars": 4317,
+    "forks": 990,
     "description": "Open-source AI-powered offensive security harness for automated penetration testing.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T16:04:39Z",
-    "commits_90d": 932,
-    "releases_365d": 15,
-    "median_issue_close_days": 0.8875231481481481,
-    "median_pr_close_days": 4.680370370370371,
-    "open_issues": 38,
-    "closed_issues_sampled": 29,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.8272532188841202,
+    "last_commit_at": "2026-12-16T05:27:00Z",
+    "commits_90d": 603,
+    "releases_365d": 18,
+    "median_issue_close_days": 5.2753125,
+    "median_pr_close_days": 11.365815972222222,
+    "open_issues": 66,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.918918918918919,
     "top_author": {
       "login": "badchars",
       "account_created_at": "2017-11-16T21:02:03Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 28404
-  }
+    "readme_len": 10354
+  },
+  "slow_fetched_at": "2026-12-16T15:10:32.265452693Z",
+  "commits_etag": "\"39edfc475080f670f184f0296bb0c3d36be6aad069bb3d5632e7e53801c2fbd7\"",
+  "releases_etag": "\"591e2b1cfd2d592775581fe13781a569ea146203207828c93dc4f2fd8bc90aa7\""
 }

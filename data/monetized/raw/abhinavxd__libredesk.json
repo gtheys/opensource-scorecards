@@ -1,22 +1,22 @@
 {
   "slug": "abhinavxd/libredesk",
-  "fetched_at": "2026-09-28T04:17:25.022827350Z",
+  "fetched_at": "2026-12-16T14:52:26.138042046Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2969,
-    "forks": 285,
+    "stars": 5354,
+    "forks": 720,
     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T17:41:51Z",
-    "commits_90d": 810,
-    "releases_365d": 31,
-    "median_issue_close_days": 1.8159953703703704,
-    "median_pr_close_days": 0.4343402777777778,
-    "open_issues": 99,
-    "closed_issues_sampled": 15,
-    "contributors_12mo": 24,
-    "top_author_commit_share": 0.9351570415400202,
+    "last_commit_at": "2026-12-15T20:27:19Z",
+    "commits_90d": 586,
+    "releases_365d": 35,
+    "median_issue_close_days": 136.66035300925927,
+    "median_pr_close_days": 2.881267361111111,
+    "open_issues": 157,
+    "closed_issues_sampled": 14,
+    "contributors_12mo": 23,
+    "top_author_commit_share": 0.9401015228426396,
     "top_author": {
       "login": "abhinavxd",
       "account_created_at": "2019-03-02T23:52:49Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4827
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:52:26.138042046Z",
+  "commits_etag": "\"9e751855d0dccd346b3c733ec0ff0cc3e3a120b7fb22fa497efbf7e089e243e2\"",
+  "releases_etag": "\"a9fd017bba0a1fb872573b120ce467a992352a67eb0a5af0aee40b42ebeb25db\""
 }

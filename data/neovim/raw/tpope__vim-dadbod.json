@@ -1,11 +1,11 @@
 {
   "slug": "tpope/vim-dadbod",
-  "fetched_at": "2026-08-29T10:31:45.831965032Z",
+  "fetched_at": "2026-12-16T14:29:21.195551132Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4436,
-    "forks": 164,
+    "stars": 4468,
+    "forks": 166,
     "description": "dadbod.vim: Modern database interface for Vim",
     "license_spdx": null,
     "last_commit_at": "2026-01-07T00:18:27Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.4010474537037037,
     "median_pr_close_days": 5.916741898148148,
-    "open_issues": 58,
+    "open_issues": 57,
     "closed_issues_sampled": 32,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3326
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:21.195551132Z",
+  "commits_etag": "\"1c86dc3d276322a7c3df24017ea44be493c1d76529af41fe34d02229d34b5c2e\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

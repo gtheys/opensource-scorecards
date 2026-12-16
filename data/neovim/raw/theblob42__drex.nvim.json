@@ -1,11 +1,11 @@
 {
   "slug": "theblob42/drex.nvim",
-  "fetched_at": "2026-08-29T10:30:24.819446066Z",
+  "fetched_at": "2026-12-16T14:27:07.205569052Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 96,
-    "forks": 9,
+    "stars": 95,
+    "forks": 8,
     "description": "Another directory/file explorer for Neovim written in Lua ",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 11773
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:07.205569052Z",
+  "commits_etag": "\"dff22407d76d5f80e2b6b674999b90297632f82e414175780bb9146e14b37c12\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

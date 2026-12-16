@@ -1,22 +1,22 @@
 {
   "slug": "dchristl/macless-haystack",
-  "fetched_at": "2026-09-28T06:43:28.857189619Z",
+  "fetched_at": "2026-12-16T15:11:27.965320257Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2194,
-    "forks": 258,
+    "stars": 2296,
+    "forks": 269,
     "description": "Create your own AirTag with  OpenHaystack, but without the need to own an Apple device",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-03-15T15:01:12Z",
-    "commits_90d": 0,
-    "releases_365d": 1,
-    "median_issue_close_days": 6.3571180555555555,
-    "median_pr_close_days": 43.16095486111111,
-    "open_issues": 87,
-    "closed_issues_sampled": 38,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "last_commit_at": "2026-12-13T14:59:22Z",
+    "commits_90d": 44,
+    "releases_365d": 2,
+    "median_issue_close_days": 599.8147858796297,
+    "median_pr_close_days": 146.92625578703704,
+    "open_issues": 0,
+    "closed_issues_sampled": 42,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "dchristl",
       "account_created_at": "2012-11-19T18:17:15Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 6176
-  }
+    "readme_len": 8293
+  },
+  "slow_fetched_at": "2026-12-16T15:11:27.965320257Z",
+  "commits_etag": "\"c3ca0b7e3d4b33105db471506819328c332837defe14ea8d84e912fe66f1e9d4\"",
+  "releases_etag": "\"504742ba4b5e2e49e30cb36eb08aeec632aca236571c5e4542b642ce142361f1\""
 }

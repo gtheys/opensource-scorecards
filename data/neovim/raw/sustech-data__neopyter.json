@@ -1,22 +1,22 @@
 {
   "slug": "sustech-data/neopyter",
-  "fetched_at": "2026-09-25T09:17:15.825300260Z",
+  "fetched_at": "2026-12-16T14:25:14.506328786Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 173,
+    "stars": 176,
     "forks": 9,
     "description": "The  bridge between Neovim and Jupyterlab",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-05-20T13:59:25Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-15T09:24:55Z",
+    "commits_90d": 2,
     "releases_365d": 1,
-    "median_issue_close_days": 32.018171296296295,
-    "median_pr_close_days": 0.1439351851851852,
+    "median_issue_close_days": 41.60443287037037,
+    "median_pr_close_days": 0.18913194444444445,
     "open_issues": 5,
-    "closed_issues_sampled": 25,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9583333333333334,
+    "closed_issues_sampled": 23,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9166666666666666,
     "top_author": {
       "login": "AbaoFromCUG",
       "account_created_at": "2017-01-07T07:47:09Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 18044
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:14.506328786Z",
+  "commits_etag": "\"3dad8f0e35f6aa19919b0c5873de43a2353a11cac1602079c1fb92d15fa99eda\"",
+  "releases_etag": "\"95834ff60a03adead6e5e7d0b8ebb4067c73b146c045d8862efac8658c6ca144\""
 }

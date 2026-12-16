@@ -1,6 +1,6 @@
 {
   "slug": "uncleten276/dark_flat.nvim",
-  "fetched_at": "2026-08-29T10:32:34.487387449Z",
+  "fetched_at": "2026-12-16T14:30:46.619354482Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2306
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:30:46.619354482Z",
+  "commits_etag": "\"6a6e2fd921b471595cb7b7a040a73e9bb7c20de80d75798c02334185e21a112d\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

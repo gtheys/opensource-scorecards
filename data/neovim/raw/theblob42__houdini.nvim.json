@@ -1,6 +1,6 @@
 {
   "slug": "theblob42/houdini.nvim",
-  "fetched_at": "2026-08-29T10:30:26.934011811Z",
+  "fetched_at": "2026-12-16T14:27:10.308205485Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7583
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:10.308205485Z",
+  "commits_etag": "\"9b153295d3a55b254625c6ff42f96fe4a819a03ca29281becdb0550abdd22b59\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

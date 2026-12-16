@@ -1,22 +1,22 @@
 {
   "slug": "wansmer/treesj",
-  "fetched_at": "2026-08-29T10:33:27.047558967Z",
+  "fetched_at": "2026-12-16T14:33:16.188345992Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1341,
-    "forks": 49,
+    "stars": 1365,
+    "forks": 51,
     "description": "Neovim plugin for splitting/joining blocks of code",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-28T14:14:24Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-09-23T07:47:06Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 0.5315046296296296,
-    "median_pr_close_days": 0.044305555555555556,
-    "open_issues": 9,
+    "median_issue_close_days": 0.8074537037037037,
+    "median_pr_close_days": 0.08521990740740741,
+    "open_issues": 7,
     "closed_issues_sampled": 21,
-    "contributors_12mo": 6,
-    "top_author_commit_share": 0.375,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.4,
     "top_author": {
       "login": "Wansmer",
       "account_created_at": "2019-01-23T21:03:53Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 35450
-  }
+    "readme_len": 35460
+  },
+  "slow_fetched_at": "2026-12-16T14:33:16.188345992Z",
+  "commits_etag": "\"de0113e3b0b51cf724c2d03f9b98457bc7d933174b92bdc077369ab996f1894b\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

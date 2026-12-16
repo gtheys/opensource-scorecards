@@ -1,6 +1,6 @@
 {
   "slug": "milanglacier/pi-theme-switcher",
-  "fetched_at": "2026-09-12T07:55:39.942443622Z",
+  "fetched_at": "2026-12-16T14:46:31.523785412Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": null,
     "license_spdx": null,
-    "last_commit_at": "2026-07-30T18:29:15Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-12-12T02:43:49Z",
+    "commits_90d": 25,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 1411
-  }
+    "readme_len": 2615
+  },
+  "slow_fetched_at": "2026-12-16T14:46:31.523785412Z",
+  "commits_etag": "\"87387746faffe77858a231318810a19737eeb3be2fb65dcb8c9cdc53f7a88d0f\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

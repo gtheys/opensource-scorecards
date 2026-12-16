@@ -1,29 +1,32 @@
 {
   "slug": "bugbakery/audapolis",
-  "fetched_at": "2026-09-28T04:31:37.598746354Z",
+  "fetched_at": "2026-12-16T15:04:00.005988722Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1895,
-    "forks": 62,
+    "stars": 1916,
+    "forks": 65,
     "description": "an editor for spoken-word audio with automatic transcription",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-06-24T10:33:36Z",
     "commits_90d": 0,
-    "releases_365d": 1,
-    "median_issue_close_days": 60.17391782407407,
-    "median_pr_close_days": 2.1998611111111113,
-    "open_issues": 124,
-    "closed_issues_sampled": 24,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
+    "releases_365d": 0,
+    "median_issue_close_days": 65.12224537037036,
+    "median_pr_close_days": 2.0544212962962964,
+    "open_issues": 123,
+    "closed_issues_sampled": 25,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "anuejn",
-      "account_created_at": "2014-08-06T19:39:43Z",
-      "other_repos_star_sum": 183
+      "login": "pajowu",
+      "account_created_at": "2014-01-30T14:32:20Z",
+      "other_repos_star_sum": 189
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 1699
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:04:00.005988722Z",
+  "commits_etag": "\"77767892fd6c8409084137be75d85ce117d4f6090ae63a94b16b1b11e4e8bb45\"",
+  "releases_etag": "\"a6c575dc6df6d28b2b981a7363e245c45300d2a577847842c59b2a97145e84e4\""
 }

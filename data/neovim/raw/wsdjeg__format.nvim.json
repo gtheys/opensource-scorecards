@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/format.nvim",
-  "fetched_at": "2026-08-29T10:34:25.576841237Z",
+  "fetched_at": "2026-12-16T14:34:48.726666854Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,8 +9,8 @@
     "description": "asynchronous code formatting plugin",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-26T05:07:17Z",
-    "commits_90d": 4,
-    "releases_365d": 4,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 6.11271412037037,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9309
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:48.726666854Z",
+  "commits_etag": "\"35a28cb366d74df26d61e44ac5cdb3a48c6998a8eaa65ad2bac6b87b14449faa\"",
+  "releases_etag": "\"82330ed2f9e7eec3c9ac27e30962b8e87bba9e0553ae29a39d3e5ab444980776\""
 }

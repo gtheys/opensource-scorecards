@@ -1,11 +1,11 @@
 {
   "slug": "chenzhepeter/chinacoss",
-  "fetched_at": "2026-09-28T04:34:05.174857691Z",
+  "fetched_at": "2026-12-16T15:05:46.070459066Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 172,
-    "forks": 20,
+    "stars": 171,
+    "forks": 19,
     "description": "China's Commercial Open-Source Software Companies",
     "license_spdx": null,
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 21021
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:05:46.070459066Z",
+  "commits_etag": "\"f3af04921f43f63506d87565306a2eb25ac5cd844af7359c4c3e84dc267f88bf\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

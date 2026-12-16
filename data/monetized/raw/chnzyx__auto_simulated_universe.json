@@ -1,22 +1,22 @@
 {
   "slug": "chnzyx/auto_simulated_universe",
-  "fetched_at": "2026-09-28T04:34:45.893995915Z",
+  "fetched_at": "2026-12-16T15:06:13.819737783Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3795,
+    "stars": 3779,
     "forks": 215,
     "description": "崩坏：星穹铁道 模拟宇宙自动化 （Honkai Star Rail - Auto Simulated Universe）",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-08-14T12:41:34Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 20.07752314814815,
     "median_pr_close_days": 28.360208333333333,
-    "open_issues": 37,
+    "open_issues": 35,
     "closed_issues_sampled": 35,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.5555555555555556,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.6818181818181818,
     "top_author": {
       "login": "JoshCai233",
       "account_created_at": "2016-03-27T07:48:00Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8430
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:06:13.819737783Z",
+  "commits_etag": "\"ed99a3f7e0223053131c9616c8aa03781c7e5e01282c1172467fdf3130851650\"",
+  "releases_etag": "\"3179834daa33eb5a2b1d686fd96ae0386f8fa4b0c05d27c2dc9c7ecba5c0d61d\""
 }

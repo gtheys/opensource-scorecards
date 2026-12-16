@@ -1,6 +1,6 @@
 {
   "slug": "azu/github-sponsors-tax",
-  "fetched_at": "2026-09-28T04:26:04.989153291Z",
+  "fetched_at": "2026-12-16T14:59:43.449824690Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6791
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:59:43.449824690Z",
+  "commits_etag": "\"221cdc33f28beff2887ab626a4f3b543d3f4a3ee1449abc412ebd5bde9af6d41\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

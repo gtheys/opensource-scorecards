@@ -1,11 +1,11 @@
 {
   "slug": "b3h1z/hiddify-telegram-bot",
-  "fetched_at": "2026-09-28T04:26:17.258124404Z",
+  "fetched_at": "2026-12-16T14:59:54.082982602Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 138,
-    "forks": 32,
+    "stars": 137,
+    "forks": 31,
     "description": "Hidy Bot - Hiddify user management telegram bot (unofficial)",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-04-01T15:42:25Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4892
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:59:54.082982602Z",
+  "commits_etag": "\"83961a130d35a1fce3923e7605c45ca9efd819548e3278bb80649946d15de61e\"",
+  "releases_etag": "\"31d24353a11eeb52f8571f42d338ccfd6a3d131eba6e6de4bd940c2cd43a137b\""
 }

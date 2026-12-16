@@ -1,10 +1,10 @@
 {
   "slug": "udayvir-singh/tangerine.nvim",
-  "fetched_at": "2026-08-29T10:32:19.098182516Z",
+  "fetched_at": "2026-12-16T14:30:00.916222692Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 225,
+    "stars": 226,
     "forks": 21,
     "description": "🍊 Sweet Fennel integration for Neovim",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 22299
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:30:00.916222692Z",
+  "commits_etag": "\"09169a38d215a468afdafb212e0da33bfde7e4799353fb3e84db3386618cb3c5\"",
+  "releases_etag": "\"20dfa0bbb4dfafbf377b4db86dcbf34f7f14866bb040779c2fa8b531fa4f589d\""
 }

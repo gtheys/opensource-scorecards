@@ -1,11 +1,11 @@
 {
   "slug": "feelfreelinux/octo4a",
-  "fetched_at": "2026-09-28T04:50:49.593603036Z",
+  "fetched_at": "2026-12-16T15:19:26.350708721Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1794,
-    "forks": 176,
+    "stars": 1803,
+    "forks": 183,
     "description": "Use your old Android device as an OctoPrint server.",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4571
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:19:26.350708721Z",
+  "commits_etag": "\"153e6ceadb2eb3317466770a8ff1cb15bcf0fd71262043b5dbcd7beace08b8db\"",
+  "releases_etag": "\"b037fdc389cca3437371db8c1ab0a9cf48a794fad4b1c4bac17b9abdb268268e\""
 }

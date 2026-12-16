@@ -1,0 +1,32 @@
+{
+  "slug": "da-vinci-noob/pi-jev-model-router",
+  "fetched_at": "2026-12-16T14:43:23.641985806Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 16,
+    "forks": 9,
+    "description": "Route pi prompts to task-appropriate model tiers with TypeSafe Jev typed judgments. Budget-aware, with automatic fallback.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-29T15:48:05Z",
+    "commits_90d": 47,
+    "releases_365d": 14,
+    "median_issue_close_days": 1.0568171296296296,
+    "median_pr_close_days": 0.002876157407407407,
+    "open_issues": 0,
+    "closed_issues_sampled": 12,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.6808510638297872,
+    "top_author": {
+      "login": "da-vinci-noob",
+      "account_created_at": "2020-07-03T11:50:08Z",
+      "other_repos_star_sum": 50
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 49577
+  },
+  "slow_fetched_at": "2026-12-16T14:43:23.641985806Z",
+  "commits_etag": "\"28089e06839cd72016e59e6fbde4e99c01c0a75ac3ea795cccab489a9ff3a027\"",
+  "releases_etag": "\"1efd4c0458c77371dc9525c802eba9a11fa76700a3bdb593428275f01b01b74e\""
+}

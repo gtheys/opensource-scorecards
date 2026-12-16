@@ -1,22 +1,22 @@
 {
   "slug": "carderne/pi-sandbox",
-  "fetched_at": "2026-09-12T07:50:29.782997059Z",
+  "fetched_at": "2026-12-16T14:42:29.028874815Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 232,
-    "forks": 55,
+    "stars": 320,
+    "forks": 76,
     "description": "OS-level sandboxing for pi with interactive permission prompts",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-08T09:15:49Z",
-    "commits_90d": 37,
-    "releases_365d": 28,
-    "median_issue_close_days": 29.166284722222223,
-    "median_pr_close_days": 0.21314814814814814,
-    "open_issues": 15,
-    "closed_issues_sampled": 15,
-    "contributors_12mo": 18,
-    "top_author_commit_share": 0.7708333333333334,
+    "last_commit_at": "2026-11-27T09:43:37Z",
+    "commits_90d": 43,
+    "releases_365d": 37,
+    "median_issue_close_days": 25.39179398148148,
+    "median_pr_close_days": 5.639189814814815,
+    "open_issues": 13,
+    "closed_issues_sampled": 19,
+    "contributors_12mo": 28,
+    "top_author_commit_share": 0.7214285714285714,
     "top_author": {
       "login": "carderne",
       "account_created_at": "2016-06-08T10:08:59Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8729
-  }
+    "readme_len": 13858
+  },
+  "slow_fetched_at": "2026-12-16T14:42:29.028874815Z",
+  "commits_etag": "\"1acb46585404088443226ede808f07d3d44addd8fe8b27ab83ee8ba0cc606c72\"",
+  "releases_etag": "\"0ce0e52f69c4102e0ec0c689780902d3461792d2d6b42daee35bc4e4e18d6bf5\""
 }

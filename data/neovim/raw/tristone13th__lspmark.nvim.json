@@ -1,6 +1,6 @@
 {
   "slug": "tristone13th/lspmark.nvim",
-  "fetched_at": "2026-08-29T10:31:57.941415174Z",
+  "fetched_at": "2026-12-16T14:29:38.803268804Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A Sane Project-wise Bookmarks Plugin with Persistent Storage Based on LSP for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-08T23:52:28Z",
-    "commits_90d": 4,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 17.74269675925926,
     "median_pr_close_days": 0.0002199074074074074,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7713
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:38.803268804Z",
+  "commits_etag": "\"ed34d0df971a224e61dd45903c1c85111c16e9057dce695c24484345b0c88863\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

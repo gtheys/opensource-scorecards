@@ -1,20 +1,20 @@
 {
   "slug": "blackholll/loonflow",
-  "fetched_at": "2026-09-28T04:29:35.754059705Z",
+  "fetched_at": "2026-12-16T15:02:30.673514240Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2089,
+    "stars": 2094,
     "forks": 705,
     "description": "A Intelligent and Visual Process Automation System,  ticket, workflow, MCP",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-20T23:46:43Z",
-    "commits_90d": 2,
-    "releases_365d": 6,
-    "median_issue_close_days": 4.7791956018518515,
-    "median_pr_close_days": 11.686603009259258,
-    "open_issues": 19,
-    "closed_issues_sampled": 10,
+    "last_commit_at": "2026-11-03T23:40:35Z",
+    "commits_90d": 5,
+    "releases_365d": 5,
+    "median_issue_close_days": 12.391967592592593,
+    "median_pr_close_days": 26.536342592592593,
+    "open_issues": 5,
+    "closed_issues_sampled": 5,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7998
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:02:30.673514240Z",
+  "commits_etag": "\"8829f17e721b989cadce8d5ab03ec619e781bbdc17fb0d6b11d2e4f0e52a5649\"",
+  "releases_etag": "\"beb49d4199716c1ffde4cb9d376f6c5b5a57c90be5a07b945090dba7eebea78d\""
 }

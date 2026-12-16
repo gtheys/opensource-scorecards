@@ -1,6 +1,6 @@
 {
   "slug": "tmillr/sos.nvim",
-  "fetched_at": "2026-08-29T10:31:17.891319326Z",
+  "fetched_at": "2026-12-16T14:28:39.232933092Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 10410
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:39.232933092Z",
+  "commits_etag": "\"4ddc668b375e3f7ad16f6bf21f8cbba56f00daefc7a7c7c02ec850b9b87e0950\"",
+  "releases_etag": "\"8a30f63489f3bff5f9f4d420e78ab108ad516cc7313a4f99dfcfece6bdf8892d\""
 }

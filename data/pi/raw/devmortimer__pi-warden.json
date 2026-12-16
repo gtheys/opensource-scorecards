@@ -1,0 +1,32 @@
+{
+  "slug": "devmortimer/pi-warden",
+  "fetched_at": "2026-12-16T14:43:36.662327012Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 208,
+    "forks": 34,
+    "description": "Zero-key runtime guardrails for Pi, Claude Code, and Codex — blocks destructive commands and secret exfiltration, enforces project rules, and breaks agent loops.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T14:53:06Z",
+    "commits_90d": 379,
+    "releases_365d": 100,
+    "median_issue_close_days": 0.20171296296296296,
+    "median_pr_close_days": 0.04190972222222222,
+    "open_issues": 1,
+    "closed_issues_sampled": 17,
+    "contributors_12mo": 19,
+    "top_author_commit_share": 0.8651162790697674,
+    "top_author": {
+      "login": "DevMortimer",
+      "account_created_at": "2024-02-24T11:10:48Z",
+      "other_repos_star_sum": 261
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 32645
+  },
+  "slow_fetched_at": "2026-12-16T14:43:36.662327012Z",
+  "commits_etag": "\"862d4071f41aef1695fa6c37a8b8548c8802c6e8f6032a9fb1ff6a8b3155e965\"",
+  "releases_etag": "\"41ea5876f365690949d8807bdd6eccdd6aae09b205836539e066facfba582bf0\""
+}

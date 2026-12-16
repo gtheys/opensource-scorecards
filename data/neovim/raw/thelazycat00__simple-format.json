@@ -1,6 +1,6 @@
 {
   "slug": "thelazycat00/simple-format",
-  "fetched_at": "2026-08-29T10:30:42.792363580Z",
+  "fetched_at": "2026-12-16T14:27:28.208290286Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6067
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:28.208290286Z",
+  "commits_etag": "\"788c29cd50ae61bdf60a7fcd454ff199a4c88aa957e542527d49e3dcb4ddb511\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

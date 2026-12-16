@@ -1,6 +1,6 @@
 {
   "slug": "who5673/who5673-nasm",
-  "fetched_at": "2026-08-29T10:33:33.971871731Z",
+  "fetched_at": "2026-12-16T14:33:29.819571142Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "This is a plugin for programming NASM language if you are using LazyVim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-16T13:36:04Z",
-    "commits_90d": 5,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 40.5528125,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11757
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:29.819571142Z",
+  "commits_etag": "\"673699d60d6cbc9a3a93dc9f44f3a1410c0e570fb7a1f5b0c29e1d71e7ff00fd\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

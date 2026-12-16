@@ -1,22 +1,22 @@
 {
   "slug": "extensionshield/extensionshield",
-  "fetched_at": "2026-09-28T04:49:56.286646889Z",
+  "fetched_at": "2026-12-16T15:18:43.892215493Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 105,
-    "forks": 80,
+    "stars": 110,
+    "forks": 82,
     "description": "Chrome extension risk scanner — scan Chrome Web Store links or CRX/ZIP builds and generate evidence-based security/privacy reports. Open-core.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-04T01:18:07Z",
-    "commits_90d": 49,
+    "last_commit_at": "2026-12-16T01:03:33Z",
+    "commits_90d": 122,
     "releases_365d": 2,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 0.001417824074074074,
-    "open_issues": 46,
-    "closed_issues_sampled": 0,
-    "contributors_12mo": 25,
-    "top_author_commit_share": 0.7648054145516074,
+    "median_issue_close_days": 131.69196180555556,
+    "median_pr_close_days": 0.011898148148148147,
+    "open_issues": 5,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 29,
+    "top_author_commit_share": 0.6465638148667602,
     "top_author": {
       "login": "Stanfordy",
       "account_created_at": "2020-09-13T21:33:04Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 7147
-  }
+    "readme_len": 6577
+  },
+  "slow_fetched_at": "2026-12-16T15:18:43.892215493Z",
+  "commits_etag": "\"951b96ff782275838823176b6c9f8199a0706edc45229362b098c4c6f3591a7e\"",
+  "releases_etag": "\"37a6b243e45eeb877a205ae869e48abe71c47cf57c3173563687505927507e22\""
 }

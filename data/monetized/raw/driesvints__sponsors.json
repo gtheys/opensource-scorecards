@@ -1,6 +1,6 @@
 {
   "slug": "driesvints/sponsors",
-  "fetched_at": "2026-09-28T04:45:12.858388788Z",
+  "fetched_at": "2026-12-16T15:14:40.733701018Z",
   "status": "ok",
   "data": {
     "archived": true,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 17685
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:14:40.733701018Z",
+  "commits_etag": "\"7f03db7ff02b82517adc26792a7db49081aa7364ff70a3867d596511ae54d598\"",
+  "releases_etag": "\"f05393eb25ac11e644145fa6e787f6d40f56707ff974825f4263563f9f175266\""
 }

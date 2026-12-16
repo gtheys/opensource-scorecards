@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/flygrep.nvim",
-  "fetched_at": "2026-08-29T10:34:23.038217348Z",
+  "fetched_at": "2026-12-16T14:34:46.088397749Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,8 +9,8 @@
     "description": "Neovim plugin to search text in floating window asynchronously",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-21T07:54:58Z",
-    "commits_90d": 3,
-    "releases_365d": 2,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 2.7446238425925924,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6898
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:46.088397749Z",
+  "commits_etag": "\"80771e3b0d82af307cce1c01f73b119fc0eda6b4e6c590e9a04b942763bcb1f7\"",
+  "releases_etag": "\"3a1a1c5551c4a379046aef37afb07053b7eda9189675195518bbcde76fe43de7\""
 }

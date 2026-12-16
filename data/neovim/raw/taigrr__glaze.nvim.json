@@ -1,19 +1,19 @@
 {
   "slug": "taigrr/glaze.nvim",
-  "fetched_at": "2026-08-29T10:29:32.827853814Z",
+  "fetched_at": "2026-12-16T14:25:57.620395794Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 12,
+    "stars": 13,
     "forks": 0,
     "description": "🍩 A Mason/Lazy-style manager for Go binaries in Neovim. Go + Lazy = Glaze.",
     "license_spdx": "0BSD",
-    "last_commit_at": "2026-08-22T23:30:20Z",
-    "commits_90d": 6,
+    "last_commit_at": "2026-11-09T00:20:09Z",
+    "commits_90d": 2,
     "releases_365d": 3,
     "median_issue_close_days": null,
-    "median_pr_close_days": 2.7084375,
-    "open_issues": 0,
+    "median_pr_close_days": 7.100243055555556,
+    "open_issues": 3,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 8158
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:57.620395794Z",
+  "commits_etag": "\"344d4097a1d3d35eabf07890a37dd91d53a2ed4b3ae5ec0ad5277c4d9cdd9b1a\"",
+  "releases_etag": "\"9556d720828e9be585fbb29a9fea009e41495aeed96a02ed7b3f51f48bd8ece0\""
 }

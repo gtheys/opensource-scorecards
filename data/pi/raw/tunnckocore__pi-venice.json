@@ -1,10 +1,10 @@
 {
   "slug": "tunnckocore/pi-venice",
-  "fetched_at": "2026-09-12T08:00:10.765524023Z",
+  "fetched_at": "2026-12-16T14:49:50.030260169Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8,
+    "stars": 9,
     "forks": 5,
     "description": "Venice.AI extension for Pi Coding Agent.",
     "license_spdx": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 7.749131944444445,
     "median_pr_close_days": 1.4758217592592593,
-    "open_issues": 4,
+    "open_issues": 5,
     "closed_issues_sampled": 3,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9090909090909091,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6290
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:49:50.030260169Z",
+  "commits_etag": "\"595a97ae13ec5592ba1fcca676fe698e6719edc6a2a0a0621b8371d451ffda51\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

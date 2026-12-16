@@ -1,16 +1,16 @@
 {
   "slug": "autobricks-ai/arlo-ai-desktop",
-  "fetched_at": "2026-09-28T04:25:15.669428651Z",
+  "fetched_at": "2026-12-16T14:59:08.423258146Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 21,
+    "stars": 27,
     "forks": 0,
     "description": "Self-hosted AI customer service. Your documents, your database, your data - answered with citations across every channel.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-08-27T05:22:03Z",
-    "commits_90d": 1,
-    "releases_365d": 0,
+    "last_commit_at": "2026-12-16T13:57:17Z",
+    "commits_90d": 2,
+    "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -18,8 +18,11 @@
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
-    "has_ci": false,
-    "has_tests": false,
-    "readme_len": 13048
-  }
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 23223
+  },
+  "slow_fetched_at": "2026-12-16T14:59:08.423258146Z",
+  "commits_etag": "\"36e2f6e05e4c5d8b56f4b459b2d4dbc1af7b9c0efb64911ea274731aa59a9464\"",
+  "releases_etag": "\"0f280e0b005bd677275db4fb4277cc7de9ae1db51f901a670b3ed75eb5ef7859\""
 }

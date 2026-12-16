@@ -1,10 +1,10 @@
 {
   "slug": "zetaphor/pi-vscode-extension",
-  "fetched_at": "2026-09-12T08:00:24.958658354Z",
+  "fetched_at": "2026-12-16T14:50:09.134963095Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 45,
+    "stars": 46,
     "forks": 9,
     "description": "Pi coding agent, as a VSCode extension",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 14388
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:50:09.134963095Z",
+  "commits_etag": "\"6f3bd593f161ffc82e4ac7a0fcf3baf41e2c0158c3c744b32ad34e376cd2be8c\"",
+  "releases_etag": "\"2c5043f95336f0a2bbbe14a6700bd775b035cdba4d9f80e716a5ef924e08693a\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "weyaaron/nvim-training",
-  "fetched_at": "2026-08-29T10:33:31.589682821Z",
+  "fetched_at": "2026-12-16T14:33:24.670021074Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 14813
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:24.670021074Z",
+  "commits_etag": "\"9df7cc7463ec978ecd65ccc11ef6312ff91a59efb37ce989272b74afd8f49d16\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

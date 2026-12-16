@@ -1,0 +1,32 @@
+{
+  "slug": "zirkelc/agent-journal",
+  "fetched_at": "2026-12-16T14:50:17.120274195Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 10,
+    "forks": 0,
+    "description": "A journal written by your agent. Autonomously.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T18:04:33Z",
+    "commits_90d": 75,
+    "releases_365d": 10,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.002037037037037037,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "zirkelc",
+      "account_created_at": "2011-07-31T18:01:52Z",
+      "other_repos_star_sum": 462
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 14831
+  },
+  "slow_fetched_at": "2026-12-16T14:50:17.120274195Z",
+  "commits_etag": "\"ed67e33cfc81d578afd579fe4756e27d52eef77a8f5fd26cde8985c29ca276a9\"",
+  "releases_etag": "\"ca9e3025baf5e782600ef796264d72350f9b7eb0f50f1a4a8b15ca9e590e1530\""
+}

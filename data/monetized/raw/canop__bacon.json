@@ -1,22 +1,22 @@
 {
   "slug": "canop/bacon",
-  "fetched_at": "2026-09-28T04:33:09.946799963Z",
+  "fetched_at": "2026-12-16T15:04:57.579240044Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3429,
-    "forks": 127,
+    "stars": 3487,
+    "forks": 131,
     "description": "background code checker",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T08:39:24Z",
-    "commits_90d": 69,
-    "releases_365d": 10,
-    "median_issue_close_days": 493.0249131944445,
-    "median_pr_close_days": 1.8261631944444445,
+    "last_commit_at": "2026-12-12T15:32:25Z",
+    "commits_90d": 20,
+    "releases_365d": 7,
+    "median_issue_close_days": 587.8656539351853,
+    "median_pr_close_days": 3.2005902777777777,
     "open_issues": 34,
     "closed_issues_sampled": 30,
-    "contributors_12mo": 18,
-    "top_author_commit_share": 0.7951807228915663,
+    "contributors_12mo": 15,
+    "top_author_commit_share": 0.8102189781021898,
     "top_author": {
       "login": "Canop",
       "account_created_at": "2011-02-14T10:08:39Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 3864
-  }
+    "readme_len": 4041
+  },
+  "slow_fetched_at": "2026-12-16T15:04:57.579240044Z",
+  "commits_etag": "\"7ca1ec4bcf0ee82d057d936466c2c626f37df391b5c3fcc6509ed20b921b4c6b\"",
+  "releases_etag": "\"e8208a7efc452b2824c62f37ff6cbfdf50974b1dd7b08be38a23032c04d73777\""
 }

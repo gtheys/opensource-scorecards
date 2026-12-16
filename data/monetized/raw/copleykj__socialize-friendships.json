@@ -1,6 +1,6 @@
 {
   "slug": "copleykj/socialize-friendships",
-  "fetched_at": "2026-09-28T04:37:51.640204918Z",
+  "fetched_at": "2026-12-16T15:08:52.168663182Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5417
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:08:52.168663182Z",
+  "commits_etag": "\"feb591a89ced809020a52e4bf2f55a5896b68df877b75e867b7a3be28df716c3\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

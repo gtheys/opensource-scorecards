@@ -1,22 +1,22 @@
 {
   "slug": "spences10/my-pi",
-  "fetched_at": "2026-09-12T07:58:50.036790747Z",
+  "fetched_at": "2026-12-16T14:48:48.991517562Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 125,
-    "forks": 15,
-    "description": "Composable Pi coding agent with MCP, LSP, agent chains, prompt presets, and local eval telemetry",
+    "stars": 147,
+    "forks": 23,
+    "description": "My Pi coding agent setup: secret redaction, LSP, searchable context, recall, telemetry, observability, and team mode. Toggle with /extensions.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-11T20:48:02Z",
-    "commits_90d": 538,
-    "releases_365d": 5,
-    "median_issue_close_days": 0.26839120370370373,
-    "median_pr_close_days": 0.4348611111111111,
-    "open_issues": 25,
-    "closed_issues_sampled": 5,
+    "last_commit_at": "2026-12-15T09:45:39Z",
+    "commits_90d": 429,
+    "releases_365d": 25,
+    "median_issue_close_days": 19.066892361111112,
+    "median_pr_close_days": 1.415185185185185,
+    "open_issues": 8,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.963265306122449,
+    "top_author_commit_share": 0.9803921568627451,
     "top_author": {
       "login": "spences10",
       "account_created_at": "2010-04-01T05:52:38Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 12009
-  }
+    "readme_len": 5973
+  },
+  "slow_fetched_at": "2026-12-16T14:48:48.991517562Z",
+  "commits_etag": "\"3b3460d0c37c274ed9ca3368f3bcaad29a1bf36d5016f3e929e8d973de101d10\"",
+  "releases_etag": "\"82254b52396d2f1d68506db1571243aad34a2c857ead2f80cead0970d61e77de\""
 }

@@ -1,20 +1,20 @@
 {
   "slug": "el1ght/aulite",
-  "fetched_at": "2026-09-28T04:46:41.321324776Z",
+  "fetched_at": "2026-12-16T15:16:04.518091998Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 135,
+    "stars": 236,
     "forks": 0,
     "description": "EU AI Act compliance proxy for AI systems. Drop-in HTTP proxy that monitors every AI interaction for regulatory risks, logs to a tamper-proof audit trail, and generates legal-grade PDF reports. 143 rules across 8 Annex III domains. Self-hosted, open-core",
     "license_spdx": "NOASSERTION",
     "last_commit_at": "2026-06-14T21:46:44Z",
     "commits_90d": 0,
     "releases_365d": 1,
-    "median_issue_close_days": 46.12076388888889,
+    "median_issue_close_days": 31.487881944444446,
     "median_pr_close_days": 0.00019675925925925926,
-    "open_issues": 0,
-    "closed_issues_sampled": 1,
+    "open_issues": 1,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 6064
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:16:04.518091998Z",
+  "commits_etag": "\"d3cb792f166aa6fb1bba0aec334c8c35c6e75d8fb479bd655eb0981c061424e0\"",
+  "releases_etag": "\"76f63cc4e673ed97e22701c3c59718447c5d24be4d4395d04a362f779cde4d74\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "code-yeongyu/pi-lsp-client",
-  "fetched_at": "2026-09-12T07:51:10.946972853Z",
+  "fetched_at": "2026-12-16T14:43:02.053299224Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 16,
-    "forks": 5,
+    "stars": 19,
+    "forks": 9,
     "description": "Language Server Protocol integration for the pi coding agent. Faithful port of the LSP tools from oh-my-openagent: shared server pool, refCount lifecycle, idle/init reaping, typed crash retry, and a /lsp inspector.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-25T16:30:56Z",
-    "commits_90d": 1,
-    "releases_365d": 0,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 0.0011574074074074073,
-    "open_issues": 2,
-    "closed_issues_sampled": 0,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "last_commit_at": "2026-10-25T23:07:33Z",
+    "commits_90d": 11,
+    "releases_365d": 1,
+    "median_issue_close_days": 23.738761574074072,
+    "median_pr_close_days": 0.0019444444444444444,
+    "open_issues": 1,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.972972972972973,
     "top_author": {
       "login": "code-yeongyu",
       "account_created_at": "2015-02-23T03:17:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 11912
-  }
+    "readme_len": 13104
+  },
+  "slow_fetched_at": "2026-12-16T14:43:02.053299224Z",
+  "commits_etag": "\"c2d5f4d0d65d577c2e13edb5978f9e6234cd6e5107fcfe3721624f5ed31d3b2f\"",
+  "releases_etag": "\"27d3166e9b9af4e72503d71d557da6c72030f18477fc7fd0281e6e0648e0cb40\""
 }

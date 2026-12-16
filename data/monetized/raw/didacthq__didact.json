@@ -1,15 +1,15 @@
 {
   "slug": "didacthq/didact",
-  "fetched_at": "2026-09-28T04:43:23.544524944Z",
+  "fetched_at": "2026-12-16T15:13:20.031615692Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 162,
-    "forks": 2,
+    "forks": 3,
     "description": "The open core .NET job orchestrator that we've been missing",
     "license_spdx": "NOASSERTION",
     "last_commit_at": "2026-09-03T22:50:46Z",
-    "commits_90d": 53,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.00009259259259259259,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 1035
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:13:20.031615692Z",
+  "commits_etag": "\"32d3ef75f43a9370b1a686e6eaa5ddf3b7d1afc9c0cf35944e62bd2a8d0cba81\"",
+  "releases_etag": "\"794db7c8b1587dcf94067457f763a4ae961995074f0423000f5ce415b50e06ef\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "vodchella/hodur.nvim",
-  "fetched_at": "2026-08-29T10:32:55.111578643Z",
+  "fetched_at": "2026-12-16T14:31:55.089932126Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Plugin for Neovim that allows you to quickly open a file located under the cursor",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-06T17:59:42Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2950
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:31:55.089932126Z",
+  "commits_etag": "\"dfc5e448cd10114cdaae03321ef7b65323dfecdab448932e0a517136fe9a2b48\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "dtzp555-max/ocp",
-  "fetched_at": "2026-09-28T04:45:29.906199073Z",
+  "fetched_at": "2026-12-16T15:14:54.289468036Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 121,
-    "forks": 26,
+    "stars": 149,
+    "forks": 34,
     "description": "Turn your Claude Pro/Max subscription into an OpenAI-compatible API for your IDEs and devices — LAN auth, per-key quotas, response cache, disciplined cli.js alignment. $0 extra cost.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-27T00:51:13Z",
-    "commits_90d": 230,
-    "releases_365d": 58,
-    "median_issue_close_days": 1.578119212962963,
-    "median_pr_close_days": 0.009056712962962964,
-    "open_issues": 4,
-    "closed_issues_sampled": 14,
-    "contributors_12mo": 6,
-    "top_author_commit_share": 0.7822966507177034,
+    "last_commit_at": "2026-12-05T05:17:46Z",
+    "commits_90d": 45,
+    "releases_365d": 62,
+    "median_issue_close_days": 21.46576388888889,
+    "median_pr_close_days": 0.010277777777777778,
+    "open_issues": 0,
+    "closed_issues_sampled": 9,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.781038374717833,
     "top_author": {
       "login": "dtzp555-max",
       "account_created_at": "2026-02-18T06:57:24Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 99885
-  }
+    "readme_len": 112606
+  },
+  "slow_fetched_at": "2026-12-16T15:14:54.289468036Z",
+  "commits_etag": "\"bc6bc0b0038caaa18ca8d0ec5769b450f0d7c7dc9cc48721856c7f893cf48a47\"",
+  "releases_etag": "\"f900e840b8773f6117de9db2f83509f8e3eb599cb8aec07a6f032940831d07f4\""
 }

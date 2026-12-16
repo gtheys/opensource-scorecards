@@ -1,0 +1,32 @@
+{
+  "slug": "cavaldos/pitago",
+  "fetched_at": "2026-12-16T14:42:32.388596763Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 39,
+    "forks": 6,
+    "description": "A polished terminal UI (TUI) for the pi AI coding agent — real-time chat, multi-provider LLMs, tools and sessions. Built with Go and Bubble Tea.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-01T08:03:09Z",
+    "commits_90d": 233,
+    "releases_365d": 27,
+    "median_issue_close_days": 1.117795138888889,
+    "median_pr_close_days": 0.8312847222222223,
+    "open_issues": 6,
+    "closed_issues_sampled": 8,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9313304721030042,
+    "top_author": {
+      "login": "cavaldos",
+      "account_created_at": "2021-12-20T08:09:57Z",
+      "other_repos_star_sum": 510
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 19920
+  },
+  "slow_fetched_at": "2026-12-16T14:42:32.388596763Z",
+  "commits_etag": "\"628f5830086fc2adfc79ed644671da820e7adab6d7b43248b38a53f8339a2fb0\"",
+  "releases_etag": "\"f6118e40550994d3b66df0f6be056fa56e1c42c0ec789ceef0a02be090f4d03e\""
+}

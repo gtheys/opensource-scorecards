@@ -1,22 +1,22 @@
 {
   "slug": "broadleafcommerce/broadleafcommerce",
-  "fetched_at": "2026-09-28T04:31:03.555938159Z",
+  "fetched_at": "2026-12-16T15:03:31.274023143Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1923,
-    "forks": 1323,
+    "stars": 1931,
+    "forks": 1317,
     "description": "Broadleaf Commerce CE - an eCommerce framework based on Java and Spring",
     "license_spdx": null,
-    "last_commit_at": "2026-06-26T19:55:46Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-14T22:46:49Z",
+    "commits_90d": 39,
     "releases_365d": 0,
-    "median_issue_close_days": 748.0655729166666,
-    "median_pr_close_days": 12.247777777777777,
-    "open_issues": 41,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.41509433962264153,
+    "median_issue_close_days": 2355.584988425926,
+    "median_pr_close_days": 6.12255787037037,
+    "open_issues": 18,
+    "closed_issues_sampled": 19,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.4528301886792453,
     "top_author": {
       "login": "riteshadhikari17",
       "account_created_at": "2018-01-02T16:28:46Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 8175
-  }
+    "readme_len": 8331
+  },
+  "slow_fetched_at": "2026-12-16T15:03:31.274023143Z",
+  "commits_etag": "\"f277fb4df8af2f5da1b3e86de69e29262d7a7e32a6d1729576a2ee54284ef41e\"",
+  "releases_etag": "\"1905187dd948b78acce5da58bf402ed533b36cf0143235b34d5dd619b8c812a3\""
 }

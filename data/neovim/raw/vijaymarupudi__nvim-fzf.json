@@ -1,10 +1,10 @@
 {
   "slug": "vijaymarupudi/nvim-fzf",
-  "fetched_at": "2026-08-29T10:32:50.550255097Z",
+  "fetched_at": "2026-12-16T14:31:41.986410674Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 348,
+    "stars": 349,
     "forks": 14,
     "description": "A Lua API for using fzf in neovim.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 18162
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:31:41.986410674Z",
+  "commits_etag": "\"caf59a8dabe983ffa65e4eff58f1d9e55733a746f18af92efcd1244cd6d4b680\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

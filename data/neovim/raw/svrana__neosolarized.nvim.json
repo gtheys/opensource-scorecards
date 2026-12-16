@@ -1,10 +1,10 @@
 {
   "slug": "svrana/neosolarized.nvim",
-  "fetched_at": "2026-09-25T09:17:26.091109661Z",
+  "fetched_at": "2026-12-16T14:25:24.833158724Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 165,
+    "stars": 164,
     "forks": 36,
     "description": "Truecolor solarized theme for neovim in Lua using colorbuddy",
     "license_spdx": "NOASSERTION",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3563
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:24.833158724Z",
+  "commits_etag": "\"4d5c722d04c66ba176a32220fdd5c0b0189c23747f43de710df5699069f4ce62\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

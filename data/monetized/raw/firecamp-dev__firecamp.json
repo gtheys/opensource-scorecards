@@ -1,11 +1,11 @@
 {
   "slug": "firecamp-dev/firecamp",
-  "fetched_at": "2026-09-28T04:51:13.886185942Z",
+  "fetched_at": "2026-12-16T15:19:48.105375422Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2614,
-    "forks": 168,
+    "stars": 2649,
+    "forks": 175,
     "description": "Developer-first OpenSource API DevTool, Postman/Insomnia alternative.",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-03-04T06:06:17Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 16.974936342592592,
     "median_pr_close_days": 16.47105324074074,
-    "open_issues": 105,
+    "open_issues": 106,
     "closed_issues_sampled": 10,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7532
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:19:48.105375422Z",
+  "commits_etag": "\"e90c87cbead6b9155acffa1d68e0e6600ad8177a2c69c5b208872e3f2237b7ff\"",
+  "releases_etag": "\"b87d3639c5d1e356302676f152eded9ecd9cf972a4dd12a51ab7246404468fbd\""
 }

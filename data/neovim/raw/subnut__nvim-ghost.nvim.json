@@ -1,11 +1,11 @@
 {
   "slug": "subnut/nvim-ghost.nvim",
-  "fetched_at": "2026-09-25T09:17:03.378069018Z",
+  "fetched_at": "2026-12-16T14:24:59.477211183Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 203,
-    "forks": 11,
+    "forks": 12,
     "description": ":ghost: GhostText plugin for Neovim with zero dependencies :tada: Supports neovim running inside WSL too! :partying_face: Windows/Linux/macOS supported out-of-the-box! :smile: (Other OSes need python3.6+ installed)",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.8707291666666666,
     "median_pr_close_days": 0.745,
-    "open_issues": 14,
+    "open_issues": 15,
     "closed_issues_sampled": 10,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4053
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:24:59.477211183Z",
+  "commits_etag": "\"f2fe5d14d0971505fd2c26cd04e30f063a5d2ab88cac35bfbb961a698095723e\"",
+  "releases_etag": "\"c257b480636cdbe04319d7849aa8553ff10d01b959b37a32f1100af2a9faf97b\""
 }

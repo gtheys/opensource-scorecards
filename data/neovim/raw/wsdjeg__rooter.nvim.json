@@ -1,0 +1,32 @@
+{
+  "slug": "wsdjeg/rooter.nvim",
+  "fetched_at": "2026-12-16T14:35:04.199551685Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 27,
+    "forks": 0,
+    "description": "Changes Neovim working directory to project root. ",
+    "license_spdx": "GPL-3.0",
+    "last_commit_at": "2026-09-07T03:59:03Z",
+    "commits_90d": 0,
+    "releases_365d": 0,
+    "median_issue_close_days": 7.284594907407407,
+    "median_pr_close_days": 2.0586458333333333,
+    "open_issues": 1,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.7857142857142857,
+    "top_author": {
+      "login": "wsdjeg",
+      "account_created_at": "2015-07-01T23:21:16Z",
+      "other_repos_star_sum": 1815
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 13410
+  },
+  "slow_fetched_at": "2026-12-16T14:35:04.199551685Z",
+  "commits_etag": "\"f85ed4e04289d7f520c8627e8e75e2cfc42b4c9718ef152824ec20c55d90ef3c\"",
+  "releases_etag": "\"c5077cc7083bf3638bdc159481a8a82077a215a0ee7dd55a29c8991223ce7f55\""
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "y0usaf/pi-jev",
+  "fetched_at": "2026-12-16T14:49:56.844118470Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 172,
+    "forks": 16,
+    "description": "TypeSafe Jev as a decision layer for the Pi coding agent: a measured tool-call gate plus jev_ask for typed, calibrated answers",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-10-31T15:19:57Z",
+    "commits_90d": 20,
+    "releases_365d": 4,
+    "median_issue_close_days": 2.4412326388888888,
+    "median_pr_close_days": 0.0006423611111111111,
+    "open_issues": 1,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "y0usaf",
+      "account_created_at": "2020-11-14T08:05:52Z",
+      "other_repos_star_sum": 280
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 15162
+  },
+  "slow_fetched_at": "2026-12-16T14:49:56.844118470Z",
+  "commits_etag": "\"1e96309a61d09d728f01ab7d522eabf89cf8c94aceb8383abf8c98b957dd6179\"",
+  "releases_etag": "\"ca34abf5e20229d099b1b258a25e55e769ed0146ad10fa14b0e7862e1050e05a\""
+}

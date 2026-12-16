@@ -1,20 +1,20 @@
 {
   "slug": "byte4geek/switch-dashboard",
-  "fetched_at": "2026-09-28T04:31:54.346858920Z",
+  "fetched_at": "2026-12-16T15:04:14.162455774Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 69,
-    "forks": 10,
+    "stars": 97,
+    "forks": 14,
     "description": "A premium, real-time glassmorphic monitoring dashboard for HORACO HC-SWTGW218AS and OEM managed switches included RTLPlaygroung. Uses lightweight HTTP CGI scraping (no SNMP needed) and features rolling bandwidth charts, on-demand SFP+ transceiver optical DDMI diagnostics, and searchable MAC address tables.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-15T08:20:00Z",
-    "commits_90d": 5,
-    "releases_365d": 8,
-    "median_issue_close_days": 29.66876736111111,
-    "median_pr_close_days": 21.69877314814815,
-    "open_issues": 3,
-    "closed_issues_sampled": 10,
+    "last_commit_at": "2026-12-10T14:40:16Z",
+    "commits_90d": 1,
+    "releases_365d": 9,
+    "median_issue_close_days": 22.573611111111113,
+    "median_pr_close_days": 21.84320601851852,
+    "open_issues": 2,
+    "closed_issues_sampled": 13,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 35440
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:04:14.162455774Z",
+  "commits_etag": "\"02b94086254b0af7789c55a6f1348c95254347550315c6764018f1045f2c233a\"",
+  "releases_etag": "\"d524e159eed2bbff327fe512be24e4a52340425d4190801463fc1ebc3429388a\""
 }

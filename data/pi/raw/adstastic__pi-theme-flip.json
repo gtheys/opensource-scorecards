@@ -1,6 +1,6 @@
 {
   "slug": "adstastic/pi-theme-flip",
-  "fetched_at": "2026-09-12T07:49:15.992162633Z",
+  "fetched_at": "2026-12-16T14:40:57.163039942Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": null,
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-18T19:43:06Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 1827
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:40:57.163039942Z",
+  "commits_etag": "\"e6b41c4d77b89691f46559dcdb0b1c008e7c93591147dd6e69721adb92a48f51\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

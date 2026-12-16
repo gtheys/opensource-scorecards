@@ -1,29 +1,32 @@
 {
   "slug": "apexcharts/blazor-apexcharts",
-  "fetched_at": "2026-09-28T04:23:20.072278758Z",
+  "fetched_at": "2026-12-16T14:57:23.684071657Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1052,
-    "forks": 110,
+    "stars": 1055,
+    "forks": 108,
     "description": "A blazor wrapper for ApexCharts.js",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-24T17:57:02Z",
-    "commits_90d": 12,
-    "releases_365d": 2,
-    "median_issue_close_days": 6.959965277777778,
-    "median_pr_close_days": 0.003275462962962963,
-    "open_issues": 60,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.5,
+    "last_commit_at": "2026-11-09T14:46:44Z",
+    "commits_90d": 103,
+    "releases_365d": 4,
+    "median_issue_close_days": 282.20913194444444,
+    "median_pr_close_days": 0.013321759259259259,
+    "open_issues": 46,
+    "closed_issues_sampled": 27,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.8549618320610687,
     "top_author": {
-      "login": "joadan",
-      "account_created_at": "2014-08-05T13:10:27Z",
-      "other_repos_star_sum": 6
+      "login": "junedchhipa",
+      "account_created_at": "2016-03-19T15:35:36Z",
+      "other_repos_star_sum": 128
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 5237
-  }
+    "readme_len": 8644
+  },
+  "slow_fetched_at": "2026-12-16T14:57:23.684071657Z",
+  "commits_etag": "\"70f0bbefad1e39696a798c5d610127d6e3622252a414eb2bd372bf330183c73e\"",
+  "releases_etag": "\"89f518f04dd645ce3d37fea738fc18afbe21b75480ee70bf5fbf032a6b325bec\""
 }

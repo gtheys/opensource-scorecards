@@ -1,22 +1,22 @@
 {
   "slug": "atenreiro/opensquat",
-  "fetched_at": "2026-09-28T04:24:45.833904594Z",
+  "fetched_at": "2026-12-16T14:58:41.157761649Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 984,
+    "stars": 993,
     "forks": 161,
     "description": "openSquat is an open-source tool that detects look-alike domains impersonating your brand, by scanning newly registered domains daily.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-07-27T07:29:50Z",
-    "commits_90d": 9,
+    "last_commit_at": "2026-10-27T03:20:44Z",
+    "commits_90d": 5,
     "releases_365d": 0,
-    "median_issue_close_days": 194.22086805555554,
-    "median_pr_close_days": 0.022372685185185186,
+    "median_issue_close_days": 209.41421874999997,
+    "median_pr_close_days": 0.014380787037037037,
     "open_issues": 0,
-    "closed_issues_sampled": 35,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.9436619718309859,
+    "closed_issues_sampled": 34,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.9342105263157895,
     "top_author": {
       "login": "atenreiro",
       "account_created_at": "2014-12-17T16:04:34Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 16120
-  }
+    "readme_len": 16259
+  },
+  "slow_fetched_at": "2026-12-16T14:58:41.157761649Z",
+  "commits_etag": "\"bb223464d25ac5ed5c2cab2c3833f120876404d82e74db2f8ea99ff6682a8d5a\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

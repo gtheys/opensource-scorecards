@@ -1,22 +1,22 @@
 {
   "slug": "berkaycatak/adaptive_platform_ui",
-  "fetched_at": "2026-09-28T04:27:56.202744694Z",
+  "fetched_at": "2026-12-16T15:01:12.826277268Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 257,
-    "forks": 93,
+    "stars": 285,
+    "forks": 115,
     "description": "  Adaptive Flutter widgets with native iOS 26+ Liquid Glass designs and automatic platform detection for iOS, Android, and web.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-19T18:58:26Z",
-    "commits_90d": 57,
-    "releases_365d": 9,
-    "median_issue_close_days": 12.042256944444444,
-    "median_pr_close_days": 3.989895833333333,
-    "open_issues": 51,
-    "closed_issues_sampled": 11,
-    "contributors_12mo": 18,
-    "top_author_commit_share": 0.7751937984496124,
+    "last_commit_at": "2026-12-12T17:31:28Z",
+    "commits_90d": 135,
+    "releases_365d": 6,
+    "median_issue_close_days": 74.13082175925926,
+    "median_pr_close_days": 30.755914351851853,
+    "open_issues": 12,
+    "closed_issues_sampled": 19,
+    "contributors_12mo": 32,
+    "top_author_commit_share": 0.6082089552238806,
     "top_author": {
       "login": "berkaycatak",
       "account_created_at": "2017-12-03T07:47:09Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 39425
-  }
+    "readme_len": 48040
+  },
+  "slow_fetched_at": "2026-12-16T15:01:12.826277268Z",
+  "commits_etag": "\"c879bb4ac3c31748a628a5fee70c030f6191420d040d0d19cccf777ff20c89f0\"",
+  "releases_etag": "\"1ccf45a6578a58345f9765483fb0a39905ae3f251f562ad246f959cb8e6d63f6\""
 }

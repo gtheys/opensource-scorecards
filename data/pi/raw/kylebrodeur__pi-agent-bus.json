@@ -1,6 +1,6 @@
 {
   "slug": "kylebrodeur/pi-agent-bus",
-  "fetched_at": "2026-09-12T07:55:06.909654737Z",
+  "fetched_at": "2026-12-16T14:46:12.847510110Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Agent orchestration runtime with MessageBus pub/sub coordination for the Pi coding agent ecosystem. Monorepo containing pi-agent-bus-node (core) and pi-agent-bus (Pi extension).",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-06-05T17:53:43Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-10-22T20:51:13Z",
+    "commits_90d": 1,
     "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9729
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:12.847510110Z",
+  "commits_etag": "\"5e65b002eca952426dc5a1ae1c20203bad68348bcc6b064266ef60892ce9b4bb\"",
+  "releases_etag": "\"2ecafabd3a734beb0dd8f7d6b71c6828bd03979eca0f6730de87b085a2d30248\""
 }

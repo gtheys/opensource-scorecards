@@ -1,22 +1,22 @@
 {
   "slug": "allinssl/allinssl",
-  "fetched_at": "2026-09-28T04:20:48.748209499Z",
+  "fetched_at": "2026-12-16T14:55:27.451795276Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3602,
-    "forks": 393,
+    "stars": 3642,
+    "forks": 401,
     "description": "AllinSSL 是一个集证书申请、管理、部署和监控于一体的SSL证书全生命周期管理工具。AllinSSL is an all-in-one SSL certificate lifecycle management tool that integrates certificate application, management, deployment, and monitoring. ",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-04T09:44:12Z",
-    "commits_90d": 2,
-    "releases_365d": 2,
-    "median_issue_close_days": 22.689965277777777,
-    "median_pr_close_days": 18.869375,
-    "open_issues": 223,
-    "closed_issues_sampled": 34,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.3617021276595745,
+    "last_commit_at": "2026-11-13T07:58:39Z",
+    "commits_90d": 9,
+    "releases_365d": 3,
+    "median_issue_close_days": 30.800208333333334,
+    "median_pr_close_days": 44.79502893518519,
+    "open_issues": 224,
+    "closed_issues_sampled": 30,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.4897959183673469,
     "top_author": {
       "login": "zhangch-dev",
       "account_created_at": "2025-04-29T08:18:54Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 10151
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:55:27.451795276Z",
+  "commits_etag": "\"21da2e0ba0023a5c39b50d97bce97f540a5d231f6c05d3c52e7d86b67ee3c026\"",
+  "releases_etag": "\"1ede20c1c132a968f7c117624fcf599502cef83831fc3e5958353a76df49360e\""
 }

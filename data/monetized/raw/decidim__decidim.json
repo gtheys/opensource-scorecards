@@ -1,22 +1,22 @@
 {
   "slug": "decidim/decidim",
-  "fetched_at": "2026-09-28T04:41:31.082967448Z",
+  "fetched_at": "2026-12-16T15:11:50.339395495Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1823,
-    "forks": 486,
+    "stars": 1872,
+    "forks": 499,
     "description": "The participatory democracy framework. A generator and multiple gems made with Ruby on Rails",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-23T20:44:54Z",
-    "commits_90d": 130,
-    "releases_365d": 22,
-    "median_issue_close_days": 1060.0789236111111,
-    "median_pr_close_days": 0.6256481481481482,
-    "open_issues": 385,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 32,
-    "top_author_commit_share": 0.3653566229985444,
+    "last_commit_at": "2026-12-15T12:03:46Z",
+    "commits_90d": 185,
+    "releases_365d": 20,
+    "median_issue_close_days": 154.9290162037037,
+    "median_pr_close_days": 2.926736111111111,
+    "open_issues": 409,
+    "closed_issues_sampled": 7,
+    "contributors_12mo": 29,
+    "top_author_commit_share": 0.41195476575121165,
     "top_author": {
       "login": "andreslucena",
       "account_created_at": "2011-04-08T12:05:09Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 11991
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:11:50.339395495Z",
+  "commits_etag": "\"2262beb1bb76a87ae21808066c8f4435871fbbdfcc1b667451f590f8aa3c8a53\"",
+  "releases_etag": "\"3841125a4b43ca2ec88921897a5f56fffe7720cb901bf27a1ab0d159ff019e74\""
 }

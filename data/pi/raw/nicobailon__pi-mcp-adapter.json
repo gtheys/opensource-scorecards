@@ -1,22 +1,22 @@
 {
   "slug": "nicobailon/pi-mcp-adapter",
-  "fetched_at": "2026-09-12T07:57:11.159626239Z",
+  "fetched_at": "2026-12-16T14:47:07.844220603Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1454,
-    "forks": 333,
+    "stars": 1678,
+    "forks": 400,
     "description": "Token-efficient MCP adapter for Pi coding agent",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T06:42:47Z",
-    "commits_90d": 405,
-    "releases_365d": 62,
-    "median_issue_close_days": 0.2513136574074074,
-    "median_pr_close_days": 0.008599537037037037,
-    "open_issues": 2,
+    "last_commit_at": "2026-11-21T08:16:08Z",
+    "commits_90d": 254,
+    "releases_365d": 82,
+    "median_issue_close_days": 0.55296875,
+    "median_pr_close_days": 0.004623842592592593,
+    "open_issues": 29,
     "closed_issues_sampled": 20,
-    "contributors_12mo": 64,
-    "top_author_commit_share": 0.8260869565217391,
+    "contributors_12mo": 91,
+    "top_author_commit_share": 0.8359173126614987,
     "top_author": {
       "login": "nicobailon",
       "account_created_at": "2012-12-04T04:29:28Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 75865
-  }
+    "readme_len": 18425
+  },
+  "slow_fetched_at": "2026-12-16T14:47:07.844220603Z",
+  "commits_etag": "\"8dd0f55333ea9772c4b516e4daeb865beed1376206a3efce84003ca4af2d1f0b\"",
+  "releases_etag": "\"83658f28ab521be9688e550f2ed3dea0d5a527dfa9616f304a4f2b619caa22d3\""
 }

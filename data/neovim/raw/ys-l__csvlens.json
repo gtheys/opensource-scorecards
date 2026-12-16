@@ -1,0 +1,32 @@
+{
+  "slug": "ys-l/csvlens",
+  "fetched_at": "2026-12-16T14:38:21.316601075Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 4060,
+    "forks": 76,
+    "description": "Command line csv viewer",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-13T14:41:31Z",
+    "commits_90d": 9,
+    "releases_365d": 2,
+    "median_issue_close_days": 4.141568287037037,
+    "median_pr_close_days": 2.947841435185185,
+    "open_issues": 61,
+    "closed_issues_sampled": 26,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.7241379310344828,
+    "top_author": {
+      "login": "YS-L",
+      "account_created_at": "2012-08-18T16:52:05Z",
+      "other_repos_star_sum": 4728
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 6645
+  },
+  "slow_fetched_at": "2026-12-16T14:38:21.316601075Z",
+  "commits_etag": "\"dc8194a412d7345ce1a1d53be64b6731ef8bb1f5257d606b50e664dfbc9d4bc5\"",
+  "releases_etag": "\"dd042aae87ad1f5681830531113b2b481074ffbd24e569263c6eb8e617dd8d85\""
+}

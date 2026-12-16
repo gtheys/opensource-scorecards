@@ -1,6 +1,6 @@
 {
   "slug": "winston0410/commented.nvim",
-  "fetched_at": "2026-08-29T10:33:57.481714647Z",
+  "fetched_at": "2026-12-16T14:34:15.833638811Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5584
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:15.833638811Z",
+  "commits_etag": "\"f9906c0851232fa77ae181c03ea8a0848315a38e51a672d2821f3da984a82140\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

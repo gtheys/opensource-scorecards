@@ -1,10 +1,10 @@
 {
   "slug": "bevry/projectz",
-  "fetched_at": "2026-09-28T04:28:22.882577505Z",
+  "fetched_at": "2026-12-16T15:01:33.048945647Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 275,
+    "stars": 276,
     "forks": 62,
     "description": "Stop wasting time maintaining your project's readme and package files! Let Projectz do it for you.",
     "license_spdx": "NOASSERTION",
@@ -12,7 +12,7 @@
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 2877.3087731481482,
-    "median_pr_close_days": 6.998206018518519,
+    "median_pr_close_days": 0.27890046296296295,
     "open_issues": 7,
     "closed_issues_sampled": 3,
     "contributors_12mo": 0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 20994
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:01:33.048945647Z",
+  "commits_etag": "\"0a68d295e02bb04529c0d4b5df797bcd4e24cc32ea9fc52ede02eb3b0f9fc19f\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

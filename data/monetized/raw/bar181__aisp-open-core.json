@@ -1,6 +1,6 @@
 {
   "slug": "bar181/aisp-open-core",
-  "fetched_at": "2026-09-28T04:26:22.023707600Z",
+  "fetched_at": "2026-12-16T14:59:58.433626639Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 9353
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:59:58.433626639Z",
+  "commits_etag": "\"605790a5553bb8fb3f962929444bc744f7242bb17bfb226cb4a744c004987eb9\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

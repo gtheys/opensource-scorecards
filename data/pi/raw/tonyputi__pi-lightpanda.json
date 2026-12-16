@@ -1,0 +1,32 @@
+{
+  "slug": "tonyputi/pi-lightpanda",
+  "fetched_at": "2026-12-16T14:49:43.821601782Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "description": "Lightweight headless browser automation for Pi coding agents, powered by Lightpanda and CDP.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T20:21:06Z",
+    "commits_90d": 49,
+    "releases_365d": 7,
+    "median_issue_close_days": 0.90796875,
+    "median_pr_close_days": 0.5461689814814815,
+    "open_issues": 1,
+    "closed_issues_sampled": 14,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9183673469387755,
+    "top_author": {
+      "login": "tonyputi",
+      "account_created_at": "2014-07-27T16:17:49Z",
+      "other_repos_star_sum": 20
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 19541
+  },
+  "slow_fetched_at": "2026-12-16T14:49:43.821601782Z",
+  "commits_etag": "\"5e6d2a433da9468106f3230b59744ea4aa164fc6cf073af0740528b935bb3cf7\"",
+  "releases_etag": "\"f37df2c9b8454b1e05be04027b01d8b0de1b342887481a53ec1a2ada2d108849\""
+}

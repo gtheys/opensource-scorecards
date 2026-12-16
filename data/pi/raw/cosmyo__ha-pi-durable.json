@@ -1,0 +1,32 @@
+{
+  "slug": "cosmyo/ha-pi-durable",
+  "fetched_at": "2026-12-16T14:43:20.739505551Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 12,
+    "forks": 1,
+    "description": "Hearth Pi: experimental Home Assistant AI App with durable tasks, scoped reads and human-reviewed light/switch actions.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-01T14:50:07Z",
+    "commits_90d": 108,
+    "releases_365d": 1,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9722222222222222,
+    "top_author": {
+      "login": "cosmyo",
+      "account_created_at": "2013-03-10T04:56:35Z",
+      "other_repos_star_sum": 13
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 13123
+  },
+  "slow_fetched_at": "2026-12-16T14:43:20.739505551Z",
+  "commits_etag": "\"2084e2f0a7a50746b20b3831f49be4f7993d54b3b83835ff259e5fc61fdec3b4\"",
+  "releases_etag": "\"9cdf099f4c2c671422fcc3f019c419d5b4af1125c09882274a8fe7818397a123\""
+}

@@ -1,10 +1,10 @@
 {
   "slug": "tomiis4/buffertabs.nvim",
-  "fetched_at": "2026-08-29T10:31:35.559685335Z",
+  "fetched_at": "2026-12-16T14:29:07.212482082Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 97,
+    "stars": 101,
     "forks": 7,
     "description": "A simple, fancy tabline for Neovim.",
     "license_spdx": "Apache-2.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3192
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:07.212482082Z",
+  "commits_etag": "\"7775774c675394e27da510286d64104b214f83b60e82b6a713ecc549a9c3e3bf\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

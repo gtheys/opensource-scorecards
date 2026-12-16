@@ -1,0 +1,32 @@
+{
+  "slug": "kamilpostrozny/pi-jev-code",
+  "fetched_at": "2026-12-16T14:46:00.896943080Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "description": "Single-agent Pi coding coprocessor with Jev semantic gates, baseline-to-current diff review, and append-only observability telemetry.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-09-17T14:18:15Z",
+    "commits_90d": 0,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "KamilPostrozny",
+      "account_created_at": "2017-04-11T14:17:57Z",
+      "other_repos_star_sum": 4
+    },
+    "has_ci": false,
+    "has_tests": true,
+    "readme_len": 9540
+  },
+  "slow_fetched_at": "2026-12-16T14:46:00.896943080Z",
+  "commits_etag": "\"eecdb1d27d989507deebf959a977bf164b3c7c5c4f64e31aa7a74a9ae25b0885\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

@@ -1,22 +1,22 @@
 {
   "slug": "contraptionco/postcard",
-  "fetched_at": "2026-09-28T04:37:45.061957344Z",
+  "fetched_at": "2026-12-16T15:08:49.286005126Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 600,
-    "forks": 44,
+    "stars": 599,
+    "forks": 45,
     "description": "Personal website + newsletter as an alternative to social media.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-06T20:24:35Z",
-    "commits_90d": 89,
+    "last_commit_at": "2026-10-12T11:29:00Z",
+    "commits_90d": 5,
     "releases_365d": 0,
-    "median_issue_close_days": 209.7077314814815,
-    "median_pr_close_days": 185.56943287037038,
+    "median_issue_close_days": 209.70810185185184,
+    "median_pr_close_days": 185.568125,
     "open_issues": 27,
-    "closed_issues_sampled": 19,
+    "closed_issues_sampled": 18,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9047619047619048,
+    "top_author_commit_share": 0.9016393442622951,
     "top_author": {
       "login": "philipithomas",
       "account_created_at": "2012-01-08T03:01:09Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 15183
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:08:49.286005126Z",
+  "commits_etag": "\"115c3ff4db3c8cb5161bc3ac637bb57369f62f9c12e2ca7a7114d0cbd0eaacfd\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

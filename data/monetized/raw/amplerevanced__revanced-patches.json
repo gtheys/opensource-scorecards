@@ -1,22 +1,22 @@
 {
   "slug": "amplerevanced/revanced-patches",
-  "fetched_at": "2026-09-28T04:21:45.942157983Z",
+  "fetched_at": "2026-12-16T14:56:09.464081726Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 167,
-    "forks": 19,
-    "description": "morphe patches for kakaotalk/dcinside",
+    "stars": 208,
+    "forks": 28,
+    "description": "Morphe patches for DCinside and other Android apps",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-08-31T16:18:32Z",
-    "commits_90d": 166,
+    "last_commit_at": "2026-11-27T14:18:11Z",
+    "commits_90d": 73,
     "releases_365d": 100,
-    "median_issue_close_days": 2.7370312500000002,
-    "median_pr_close_days": 2.7211689814814815,
-    "open_issues": 20,
-    "closed_issues_sampled": 34,
-    "contributors_12mo": 37,
-    "top_author_commit_share": 0.5351941747572816,
+    "median_issue_close_days": 3.4491087962962963,
+    "median_pr_close_days": 14.670185185185185,
+    "open_issues": 23,
+    "closed_issues_sampled": 35,
+    "contributors_12mo": 23,
+    "top_author_commit_share": 0.46271929824561403,
     "top_author": {
       "login": "naijun0403",
       "account_created_at": "2022-03-09T13:30:36Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 22011
-  }
+    "readme_len": 12239
+  },
+  "slow_fetched_at": "2026-12-16T14:56:09.464081726Z",
+  "commits_etag": "\"889445065d3b17776e4721b0dee98621d454603d889b1c41c8fecddb993989eb\"",
+  "releases_etag": "\"305d29f61b2f5928a7a2abaa63b3c0b9d91086086e68902a8dd83aecefd60124\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "anxkhn/httptoolkit-pro-patcher",
-  "fetched_at": "2026-09-28T04:22:56.016642319Z",
+  "fetched_at": "2026-12-16T14:57:05.302314196Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 38,
-    "forks": 72,
+    "stars": 37,
+    "forks": 73,
     "description": "Basic program that patches pro version to HTTP Toolkit",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -18,8 +18,11 @@
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
-    "has_ci": true,
+    "has_ci": false,
     "has_tests": false,
     "readme_len": 2331
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:57:05.302314196Z",
+  "commits_etag": "\"1a36905534ae3b039ba54d2597e0d0de8c798fa171b8e82d155a032e23860aa4\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

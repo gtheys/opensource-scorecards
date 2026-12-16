@@ -1,10 +1,10 @@
 {
   "slug": "timseriakov/spamguard.nvim",
-  "fetched_at": "2026-08-29T10:31:08.172953026Z",
+  "fetched_at": "2026-12-16T14:28:26.282358625Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 13,
+    "stars": 14,
     "forks": 1,
     "description": null,
     "license_spdx": "NOASSERTION",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2037
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:26.282358625Z",
+  "commits_etag": "\"85809a0ed62b5d2989522e780db419dbbf95122291a8a52605021c21d2e9e2a2\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

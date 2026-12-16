@@ -1,6 +1,6 @@
 {
   "slug": "tigion/swap.nvim",
-  "fetched_at": "2026-08-29T10:31:03.479670295Z",
+  "fetched_at": "2026-12-16T14:28:19.723098105Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,22 +8,21 @@
     "forks": 2,
     "description": "A Neovim plugin to quickly switch a word under the cursor or a pattern in the current line.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-10-08T14:55:31Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.6109259259259259,
     "open_issues": 0,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "tigion",
-      "account_created_at": "2008-10-30T10:58:43Z",
-      "other_repos_star_sum": 100
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": true,
     "readme_len": 17423
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:19.723098105Z",
+  "commits_etag": "\"66af234209f9ed3fff5424d0d1a8890e1c53ffd0d169b86f8868a0603ea8c161\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

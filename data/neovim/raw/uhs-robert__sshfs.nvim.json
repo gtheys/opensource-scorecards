@@ -1,29 +1,32 @@
 {
   "slug": "uhs-robert/sshfs.nvim",
-  "fetched_at": "2026-08-29T10:32:28.884701138Z",
+  "fetched_at": "2026-12-16T14:30:30.682027839Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 163,
-    "forks": 9,
+    "stars": 167,
+    "forks": 8,
     "description": "📡 sshfs.nvim integrates with Neovim, using SSH and SSHFS to manage remote systems as if they were your local files.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-07T01:50:41Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-19T02:32:35Z",
+    "commits_90d": 10,
     "releases_365d": 2,
-    "median_issue_close_days": 2.9367939814814816,
-    "median_pr_close_days": 1.363425925925926,
+    "median_issue_close_days": 6.8519502314814815,
+    "median_pr_close_days": 0.38981481481481484,
     "open_issues": 5,
-    "closed_issues_sampled": 9,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.9618320610687023,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9801980198019802,
     "top_author": {
       "login": "uhs-robert",
       "account_created_at": "2024-07-15T21:50:36Z",
       "other_repos_star_sum": 699
     },
-    "has_ci": false,
-    "has_tests": false,
-    "readme_len": 15188
-  }
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 17772
+  },
+  "slow_fetched_at": "2026-12-16T14:30:30.682027839Z",
+  "commits_etag": "\"5f1faa962cd9c06c030e5fb1796a15180660062851f27061805be50b69498597\"",
+  "releases_etag": "\"df1ea11a6bdb37918382e8416837b1f754dc486b1011b12bc24c4adb1999e15d\""
 }

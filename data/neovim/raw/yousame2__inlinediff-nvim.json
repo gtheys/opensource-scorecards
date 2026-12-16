@@ -1,0 +1,32 @@
+{
+  "slug": "yousame2/inlinediff-nvim",
+  "fetched_at": "2026-12-16T14:38:11.873457340Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 33,
+    "forks": 3,
+    "description": "simpliest neovim inline diff with character level highlighting",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-02-11T00:33:53Z",
+    "commits_90d": 0,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 1,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "YouSame2",
+      "account_created_at": "2024-08-04T21:29:06Z",
+      "other_repos_star_sum": 38
+    },
+    "has_ci": false,
+    "has_tests": false,
+    "readme_len": 1898
+  },
+  "slow_fetched_at": "2026-12-16T14:38:11.873457340Z",
+  "commits_etag": "\"a46dc4d2d9b1585b2cd1058a82ae674d689f2dc34ed1dfcca1e63395d68d58ed\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+}

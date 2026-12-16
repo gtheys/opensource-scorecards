@@ -1,0 +1,32 @@
+{
+  "slug": "ghabix/pi-background-job",
+  "fetched_at": "2026-12-16T14:44:34.446015357Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "description": "Background jobs and output monitors for Pi: exits and new log lines wake the agent by themselves.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-11-19T05:06:29Z",
+    "commits_90d": 3,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.6666666666666666,
+    "top_author": {
+      "login": "GhabiX",
+      "account_created_at": "2024-04-09T07:24:26Z",
+      "other_repos_star_sum": 301
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 9906
+  },
+  "slow_fetched_at": "2026-12-16T14:44:34.446015357Z",
+  "commits_etag": "\"8b9eb1de53b9250c826b5e0abdcae3286255229e638d2c4c8d02d7a062797936\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

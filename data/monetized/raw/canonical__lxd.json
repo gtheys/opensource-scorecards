@@ -1,22 +1,22 @@
 {
   "slug": "canonical/lxd",
-  "fetched_at": "2026-09-28T04:32:55.239428429Z",
+  "fetched_at": "2026-12-16T15:04:49.534463657Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4832,
-    "forks": 1050,
+    "stars": 4872,
+    "forks": 1084,
     "description": "Powerful system container and virtual machine manager",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-25T15:25:14Z",
-    "commits_90d": 987,
-    "releases_365d": 17,
-    "median_issue_close_days": 375.0777777777778,
-    "median_pr_close_days": 2.549236111111111,
-    "open_issues": 425,
-    "closed_issues_sampled": 3,
-    "contributors_12mo": 24,
-    "top_author_commit_share": 0.2948328267477204,
+    "last_commit_at": "2026-12-14T21:43:14Z",
+    "commits_90d": 978,
+    "releases_365d": 29,
+    "median_issue_close_days": 70.20360532407408,
+    "median_pr_close_days": 1.1879976851851852,
+    "open_issues": 526,
+    "closed_issues_sampled": 8,
+    "contributors_12mo": 30,
+    "top_author_commit_share": 0.32515337423312884,
     "top_author": {
       "login": "simondeziel",
       "account_created_at": "2011-01-03T15:01:21Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 7273
-  }
+    "readme_len": 7241
+  },
+  "slow_fetched_at": "2026-12-16T15:04:49.534463657Z",
+  "commits_etag": "\"a0765f0000a05a89e50c4b1cd6d1660ff18a1398292005a2a221469e1e3fda75\"",
+  "releases_etag": "\"6b26d301bbce4840df2bc8b6fd380595f05854d811db3ede7d9a535eb9e1f0ec\""
 }

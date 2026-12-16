@@ -1,22 +1,22 @@
 {
   "slug": "vyfor/cord.nvim",
-  "fetched_at": "2026-08-29T10:33:03.016799139Z",
+  "fetched_at": "2026-12-16T14:32:29.098972913Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 695,
-    "forks": 25,
+    "stars": 737,
+    "forks": 27,
     "description": "🚀 Discord Rich Presence for Neovim",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-08-16T18:08:06Z",
-    "commits_90d": 66,
-    "releases_365d": 24,
-    "median_issue_close_days": 0.0638599537037037,
+    "commits_90d": 0,
+    "releases_365d": 21,
+    "median_issue_close_days": 0.060648148148148145,
     "median_pr_close_days": 0.001412037037037037,
     "open_issues": 0,
-    "closed_issues_sampled": 22,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.9197860962566845,
+    "closed_issues_sampled": 21,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9135802469135802,
     "top_author": {
       "login": "vyfor",
       "account_created_at": "2021-10-20T17:34:04Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9898
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:32:29.098972913Z",
+  "commits_etag": "\"7e944e52487ad4207d6b82a44deb3430f19ab43a9e67887808df2829ec048ff9\"",
+  "releases_etag": "\"bf6beff449cc55fec7d3e494a688c9c667cc74a2bb49c108b92a2e8f121d42bf\""
 }

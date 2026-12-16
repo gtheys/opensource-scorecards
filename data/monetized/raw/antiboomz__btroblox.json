@@ -1,19 +1,19 @@
 {
   "slug": "antiboomz/btroblox",
-  "fetched_at": "2026-09-28T04:22:51.223335762Z",
+  "fetched_at": "2026-12-16T14:56:56.734948842Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 235,
-    "forks": 61,
+    "stars": 248,
+    "forks": 66,
     "description": "BTRoblox - Making Roblox Better",
     "license_spdx": null,
-    "last_commit_at": "2026-09-23T10:30:54Z",
-    "commits_90d": 16,
-    "releases_365d": 3,
-    "median_issue_close_days": 40.614247685185184,
-    "median_pr_close_days": 18.9025,
-    "open_issues": 80,
+    "last_commit_at": "2026-10-01T21:02:06Z",
+    "commits_90d": 9,
+    "releases_365d": 2,
+    "median_issue_close_days": 60.1712037037037,
+    "median_pr_close_days": 54.46599537037037,
+    "open_issues": 87,
     "closed_issues_sampled": 45,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 27907
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:56:56.734948842Z",
+  "commits_etag": "\"b2844cee105d3fb4cac5ebbec0a2d9d155aedd5e5d95dd4e56f595672e0327bb\"",
+  "releases_etag": "\"303a7070a22f84fe4dd6ceba3b534b31661d8a3dc84e0ce87d1baa84d707bbe2\""
 }

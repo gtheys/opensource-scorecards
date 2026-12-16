@@ -1,20 +1,20 @@
 {
   "slug": "echo-loop/echo-loop",
-  "fetched_at": "2026-09-28T04:46:10.683985536Z",
+  "fetched_at": "2026-12-16T15:15:33.134412694Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4018,
-    "forks": 400,
-    "description": "Echo Loop 是一款科学、高效的 AI 英语听说训练 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动学习者把每一段音频真正练懂、练熟、练到会说。",
-    "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T16:49:23Z",
-    "commits_90d": 482,
-    "releases_365d": 27,
-    "median_issue_close_days": 3.2120717592592594,
-    "median_pr_close_days": 0.0031018518518518517,
-    "open_issues": 38,
-    "closed_issues_sampled": 17,
+    "stars": 5206,
+    "forks": 537,
+    "description": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
+    "license_spdx": "NOASSERTION",
+    "last_commit_at": "2026-12-16T06:56:00Z",
+    "commits_90d": 377,
+    "releases_365d": 42,
+    "median_issue_close_days": 3.3831597222222225,
+    "median_pr_close_days": 14.966846064814815,
+    "open_issues": 49,
+    "closed_issues_sampled": 18,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 20873
-  }
+    "readme_len": 21011
+  },
+  "slow_fetched_at": "2026-12-16T15:15:33.134412694Z",
+  "commits_etag": "\"8d4a9fcc7f679a180b79815adee593d550d7f787189da04f22f073470cea2cb6\"",
+  "releases_etag": "\"b2a40ebd72e88e04d59a5c037f60af27082c42438938d83837c259d03390624e\""
 }

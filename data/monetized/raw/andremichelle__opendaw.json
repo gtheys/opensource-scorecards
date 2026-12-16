@@ -1,22 +1,22 @@
 {
   "slug": "andremichelle/opendaw",
-  "fetched_at": "2026-09-28T04:22:29.968973063Z",
+  "fetched_at": "2026-12-16T14:56:40.947554844Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2161,
-    "forks": 199,
+    "stars": 2568,
+    "forks": 254,
     "description": "openDAW is a next-generation web-based Digital Audio Workstation (DAW)",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T12:24:45Z",
-    "commits_90d": 854,
+    "last_commit_at": "2026-12-15T16:59:59Z",
+    "commits_90d": 1000,
     "releases_365d": 0,
-    "median_issue_close_days": 0.8910474537037036,
-    "median_pr_close_days": 8.105300925925926,
-    "open_issues": 61,
+    "median_issue_close_days": 1.445462962962963,
+    "median_pr_close_days": 0.7244965277777777,
+    "open_issues": 55,
     "closed_issues_sampled": 34,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.971,
+    "contributors_12mo": 10,
+    "top_author_commit_share": 0.915,
     "top_author": {
       "login": "andremichelle",
       "account_created_at": "2014-01-21T12:04:21Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 13668
-  }
+    "readme_len": 12496
+  },
+  "slow_fetched_at": "2026-12-16T14:56:40.947554844Z",
+  "commits_etag": "\"51f544c65db9cd256bc61208883ec8731abb051fbef3cdc3708f73bf9960d9fc\"",
+  "releases_etag": "\"6a70dd1af5e95312e4c9a927adc65916284d09bf91df67966eb647a065050a03\""
 }

@@ -1,18 +1,18 @@
 {
   "slug": "binaryanalysisplatform/bap",
-  "fetched_at": "2026-09-28T04:29:08.241616501Z",
+  "fetched_at": "2026-12-16T15:02:04.734055776Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2259,
-    "forks": 285,
+    "stars": 2263,
+    "forks": 286,
     "description": "Binary Analysis Platform",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-07T15:28:41Z",
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 330.7248148148148,
-    "median_pr_close_days": 0.8448148148148148,
+    "median_pr_close_days": 1.8406481481481483,
     "open_issues": 43,
     "closed_issues_sampled": 19,
     "contributors_12mo": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 16678
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:02:04.734055776Z",
+  "commits_etag": "\"9238c3721aee96caa1286e28868ee07caf1a1a5731599b3162fad4504e1b2d6e\"",
+  "releases_etag": "\"e391a3bab7f30601ac57d7c781cf5213a0ae45cb59cd1ab6642d0f1107baf2d4\""
 }

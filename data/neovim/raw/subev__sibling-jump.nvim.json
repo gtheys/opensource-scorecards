@@ -1,15 +1,15 @@
 {
   "slug": "subev/sibling-jump.nvim",
-  "fetched_at": "2026-09-25T09:17:00.231866095Z",
+  "fetched_at": "2026-12-16T14:24:57.467421719Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 17,
+    "stars": 18,
     "forks": 0,
     "description": "Navigate between sibling nodes in your Neovim powered by Tree-sitter",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-02T09:36:03Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.007152777777777778,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 13499
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:24:57.467421719Z",
+  "commits_etag": "\"8519f414d86cb2643f0697c65ba833bda7ac693911c8b498a779518ba3cdcc12\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

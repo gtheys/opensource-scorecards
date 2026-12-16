@@ -1,22 +1,22 @@
 {
   "slug": "antfu-collective/sponsorkit",
-  "fetched_at": "2026-09-28T04:22:45.786552472Z",
+  "fetched_at": "2026-12-16T14:56:51.546737054Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 837,
+    "stars": 838,
     "forks": 73,
     "description": "💖 Toolkit for generating sponsors images 😄",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-03T00:36:43Z",
-    "commits_90d": 7,
-    "releases_365d": 4,
-    "median_issue_close_days": 6.673171296296296,
-    "median_pr_close_days": 0.2341666666666667,
-    "open_issues": 5,
+    "last_commit_at": "2026-11-24T23:53:27Z",
+    "commits_90d": 4,
+    "releases_365d": 5,
+    "median_issue_close_days": 7.397222222222222,
+    "median_pr_close_days": 0.2563310185185185,
+    "open_issues": 4,
     "closed_issues_sampled": 12,
     "contributors_12mo": 11,
-    "top_author_commit_share": 0.35294117647058826,
+    "top_author_commit_share": 0.38095238095238093,
     "top_author": {
       "login": "antfu",
       "account_created_at": "2015-02-28T16:55:50Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 6253
-  }
+    "readme_len": 6348
+  },
+  "slow_fetched_at": "2026-12-16T14:56:51.546737054Z",
+  "commits_etag": "\"45da7af460617993b4bf1cc00a5f3d7d3e7b74596315baeaf8bf9226486d8287\"",
+  "releases_etag": "\"c78311de981ed12128911d14231b7a34fc787271d9158872b2f7acb8fb94b67c\""
 }

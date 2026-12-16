@@ -1,0 +1,32 @@
+{
+  "slug": "tonyputi/pi-github-app-auth",
+  "fetched_at": "2026-12-16T14:49:39.988786585Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Give Pi coding agents their own GitHub App identity with short-lived tokens, without touching your personal GitHub credentials.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-16T07:39:15Z",
+    "commits_90d": 40,
+    "releases_365d": 15,
+    "median_issue_close_days": 0.8725983796296296,
+    "median_pr_close_days": 0.014305555555555554,
+    "open_issues": 2,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.75,
+    "top_author": {
+      "login": "tonyputi",
+      "account_created_at": "2014-07-27T16:17:49Z",
+      "other_repos_star_sum": 20
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 19960
+  },
+  "slow_fetched_at": "2026-12-16T14:49:39.988786585Z",
+  "commits_etag": "\"1dfd43e837c7ba9e9d92e44fdb4967c942125974c35c8a8ee203d6604f1b3199\"",
+  "releases_etag": "\"63dd862a3fcb47bafecf6deac6035b97a5a884df86cdf1b63ab54de4ba715d85\""
+}

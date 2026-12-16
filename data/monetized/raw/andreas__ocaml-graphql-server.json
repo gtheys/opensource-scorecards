@@ -1,11 +1,11 @@
 {
   "slug": "andreas/ocaml-graphql-server",
-  "fetched_at": "2026-09-28T04:22:14.543926295Z",
+  "fetched_at": "2026-12-16T14:56:29.977127808Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 618,
-    "forks": 58,
+    "stars": 617,
+    "forks": 61,
     "description": "GraphQL servers in OCaml",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 48.23190972222222,
     "median_pr_close_days": 18.93633101851852,
-    "open_issues": 28,
+    "open_issues": 38,
     "closed_issues_sampled": 17,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7266
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:56:29.977127808Z",
+  "commits_etag": "\"ef4254279c2c8dd2824f77b7ecef5cbeb532c5fc06e2ef76b5e81b5b2493733f\"",
+  "releases_etag": "\"0a841e5b14f4feee97cc83f7b388221bf0c9bf4bc6f63fedc95d793445bc6cdf\""
 }

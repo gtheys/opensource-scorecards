@@ -1,22 +1,22 @@
 {
   "slug": "element-hq/element-x-android",
-  "fetched_at": "2026-09-28T04:47:11.466812623Z",
+  "fetched_at": "2026-12-16T15:16:30.076436891Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2420,
-    "forks": 652,
+    "stars": 2565,
+    "forks": 758,
     "description": "Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T11:02:56Z",
-    "commits_90d": 900,
-    "releases_365d": 36,
-    "median_issue_close_days": 3.0225578703703704,
-    "median_pr_close_days": 30.10289351851852,
-    "open_issues": 655,
-    "closed_issues_sampled": 4,
-    "contributors_12mo": 19,
-    "top_author_commit_share": 0.51,
+    "last_commit_at": "2026-12-16T13:23:14Z",
+    "commits_90d": 897,
+    "releases_365d": 37,
+    "median_issue_close_days": 41.903622685185184,
+    "median_pr_close_days": 0.6016666666666667,
+    "open_issues": 653,
+    "closed_issues_sampled": 13,
+    "contributors_12mo": 18,
+    "top_author_commit_share": 0.5072463768115942,
     "top_author": {
       "login": "bmarty",
       "account_created_at": "2013-03-22T12:16:21Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8133
-  }
+    "readme_len": 7611
+  },
+  "slow_fetched_at": "2026-12-16T15:16:30.076436891Z",
+  "commits_etag": "\"2c5817c8312d52305780ff700d2433b6acb1feba80f52a2c91d90ac828a991ce\"",
+  "releases_etag": "\"9fe61d422fcf61ecff22867d57930e27e874597d10efd1bc0dfd3739568a11f4\""
 }

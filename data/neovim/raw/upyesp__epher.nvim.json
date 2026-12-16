@@ -1,0 +1,32 @@
+{
+  "slug": "upyesp/epher.nvim",
+  "fetched_at": "2026-12-16T14:30:52.839159353Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 2,
+    "forks": 0,
+    "description": "epher for Neovim: a calculator language with the answers inline",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-10T22:21:29Z",
+    "commits_90d": 9,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "upyesp",
+      "account_created_at": "2017-02-01T17:59:07Z",
+      "other_repos_star_sum": 6
+    },
+    "has_ci": false,
+    "has_tests": false,
+    "readme_len": 5967
+  },
+  "slow_fetched_at": "2026-12-16T14:30:52.839159353Z",
+  "commits_etag": "\"c84776f810607bcc8c1b0e0fdc88348c64288a5946e2c2323ee27bb1c73b57d1\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+}

@@ -1,16 +1,16 @@
 {
   "slug": "5t33z0/lenovo-t530-hackintosh-opencore",
-  "fetched_at": "2026-09-28T04:16:28.613593368Z",
+  "fetched_at": "2026-12-16T14:51:40.760562402Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 112,
     "forks": 10,
-    "description": "OpenCore folder for running macOS High Sierra up to Sequoia on the Lenovo ThinkPad T530 Laptop.",
+    "description": "OpenCore EFI for running macOS High Sierra up to Tahoe on the Lenovo ThinkPad T530 Laptop.",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-06-09T22:25:59Z",
-    "commits_90d": 0,
-    "releases_365d": 1,
+    "last_commit_at": "2026-11-13T15:11:15Z",
+    "commits_90d": 22,
+    "releases_365d": 4,
     "median_issue_close_days": 0.26342592592592595,
     "median_pr_close_days": null,
     "open_issues": 1,
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": false,
-    "readme_len": 34001
-  }
+    "readme_len": 31709
+  },
+  "slow_fetched_at": "2026-12-16T14:51:40.760562402Z",
+  "commits_etag": "\"9079dc19ee554bb62e4d7ade0b2df613f1c41ac40b2e80c1a5ca2e105f248c9f\"",
+  "releases_etag": "\"8c11e86c321b61cffc230950b316fbee1504caf1323543e5cdff5386b0644f49\""
 }

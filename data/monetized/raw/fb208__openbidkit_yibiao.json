@@ -1,22 +1,22 @@
 {
   "slug": "fb208/openbidkit_yibiao",
-  "fetched_at": "2026-09-28T04:50:09.700410547Z",
+  "fetched_at": "2026-12-16T15:18:56.713117809Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3053,
-    "forks": 776,
+    "stars": 3510,
+    "forks": 911,
     "description": "开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-28T04:39:38Z",
-    "commits_90d": 508,
+    "last_commit_at": "2026-12-16T10:53:35Z",
+    "commits_90d": 261,
     "releases_365d": 100,
-    "median_issue_close_days": 5.823391203703704,
-    "median_pr_close_days": 0.0146875,
-    "open_issues": 48,
-    "closed_issues_sampled": 13,
-    "contributors_12mo": 18,
-    "top_author_commit_share": 0.9339513325608343,
+    "median_issue_close_days": 32.59537615740741,
+    "median_pr_close_days": 0.010075231481481482,
+    "open_issues": 51,
+    "closed_issues_sampled": 12,
+    "contributors_12mo": 19,
+    "top_author_commit_share": 0.9367991845056065,
     "top_author": {
       "login": "FB208",
       "account_created_at": "2014-07-18T03:31:39Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 17786
-  }
+    "readme_len": 21191
+  },
+  "slow_fetched_at": "2026-12-16T15:18:56.713117809Z",
+  "commits_etag": "\"315baec472811dbd574a0f35c1fcb4c5e2d68045401274a0bd18d21a27ccd9d7\"",
+  "releases_etag": "\"4a5dff94fa63bdf7adb84f178d6819c7d31a268a9eeab5c064464f98f92d7cbd\""
 }

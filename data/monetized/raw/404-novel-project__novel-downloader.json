@@ -1,22 +1,22 @@
 {
   "slug": "404-novel-project/novel-downloader",
-  "fetched_at": "2026-09-28T04:16:13.482139932Z",
+  "fetched_at": "2026-12-16T14:51:21.330147296Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1949,
-    "forks": 157,
+    "stars": 2082,
+    "forks": 166,
     "description": "一个可扩展的通用型小说下载器。",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T14:08:28Z",
-    "commits_90d": 23,
+    "last_commit_at": "2026-12-02T13:09:01Z",
+    "commits_90d": 14,
     "releases_365d": 0,
-    "median_issue_close_days": 0.5253356481481481,
-    "median_pr_close_days": 12.217037037037038,
-    "open_issues": 5,
-    "closed_issues_sampled": 23,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.9054054054054054,
+    "median_issue_close_days": 0.26364583333333336,
+    "median_pr_close_days": 13.05236111111111,
+    "open_issues": 7,
+    "closed_issues_sampled": 33,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.9436619718309859,
     "top_author": {
       "login": "ldm0206",
       "account_created_at": "2024-07-20T03:01:15Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 48178
-  }
+    "readme_len": 48179
+  },
+  "slow_fetched_at": "2026-12-16T14:51:21.330147296Z",
+  "commits_etag": "\"df1667010456cefbeb93062f579fdf1719c597f7ca82cca0f192adbc72e225c9\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

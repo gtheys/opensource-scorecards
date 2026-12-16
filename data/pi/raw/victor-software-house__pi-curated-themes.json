@@ -1,10 +1,10 @@
 {
   "slug": "victor-software-house/pi-curated-themes",
-  "fetched_at": "2026-09-12T08:00:17.629525142Z",
+  "fetched_at": "2026-12-16T14:49:52.021611841Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 14,
+    "stars": 15,
     "forks": 2,
     "description": "Curated dark terminal themes for pi, adapted from iTerm2-Color-Schemes",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
-    "open_issues": 3,
+    "open_issues": 4,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9375,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 5531
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:49:52.021611841Z",
+  "commits_etag": "\"a8d074867a0be9596934d7486f0c4afa59b1da53df914cd996b0b44f04bc2ee9\"",
+  "releases_etag": "\"46975240503f926e162363b78ddb1da87ce447d43c1f2d457580b1b630935a0a\""
 }

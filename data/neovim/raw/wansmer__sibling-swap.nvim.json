@@ -1,6 +1,6 @@
 {
   "slug": "wansmer/sibling-swap.nvim",
-  "fetched_at": "2026-08-29T10:33:22.028802505Z",
+  "fetched_at": "2026-12-16T14:33:08.312831521Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 6365
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:08.312831521Z",
+  "commits_etag": "\"3835aa18d01f54c977d1d58948183e2ddb5c9943ac952387c1a81664afe0f239\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

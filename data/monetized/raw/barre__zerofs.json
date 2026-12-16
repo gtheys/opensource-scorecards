@@ -1,22 +1,22 @@
 {
   "slug": "barre/zerofs",
-  "fetched_at": "2026-09-28T04:26:37.523929685Z",
+  "fetched_at": "2026-12-16T15:00:09.470878059Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3088,
-    "forks": 119,
+    "stars": 3226,
+    "forks": 131,
     "description": "ZeroFS: A log-structured filesystem for S3.  ZeroFS serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD. ",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-18T13:25:23Z",
-    "commits_90d": 191,
-    "releases_365d": 100,
-    "median_issue_close_days": 1.8441087962962963,
-    "median_pr_close_days": 0.10567129629629629,
-    "open_issues": 10,
-    "closed_issues_sampled": 7,
-    "contributors_12mo": 6,
-    "top_author_commit_share": 0.9927431059506531,
+    "last_commit_at": "2026-11-18T15:23:49Z",
+    "commits_90d": 35,
+    "releases_365d": 81,
+    "median_issue_close_days": 0.9539409722222222,
+    "median_pr_close_days": 0.46379050925925924,
+    "open_issues": 15,
+    "closed_issues_sampled": 6,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.9875776397515528,
     "top_author": {
       "login": "Barre",
       "account_created_at": "2018-11-16T02:29:35Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 15322
-  }
+    "readme_len": 15327
+  },
+  "slow_fetched_at": "2026-12-16T15:00:09.470878059Z",
+  "commits_etag": "\"ce0fbf72d4ca0ee6df26716b6d4a9c3ac66be802536cb5965474799105cfc3fc\"",
+  "releases_etag": "\"85fc63c18ed4946c54d95d69799fe7e03bb2ea5454068ce099927546f2261693\""
 }

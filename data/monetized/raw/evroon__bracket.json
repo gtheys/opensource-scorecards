@@ -1,22 +1,22 @@
 {
   "slug": "evroon/bracket",
-  "fetched_at": "2026-09-28T04:49:46.206577188Z",
+  "fetched_at": "2026-12-16T15:18:33.554768899Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1740,
-    "forks": 176,
+    "stars": 1761,
+    "forks": 183,
     "description": "Selfhosted tournament system",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-07-28T18:59:46Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 1,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 0.001105324074074074,
-    "open_issues": 59,
-    "closed_issues_sampled": 0,
+    "median_issue_close_days": 302.01491898148146,
+    "median_pr_close_days": 0.0010185185185185184,
+    "open_issues": 66,
+    "closed_issues_sampled": 2,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.8627450980392157,
+    "top_author_commit_share": 0.75,
     "top_author": {
       "login": "evroon",
       "account_created_at": "2015-04-08T16:54:24Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 10036
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:18:33.554768899Z",
+  "commits_etag": "\"f2ef05917121907223adf998e8d0aab4f15c715089be94a6e9df6f1f3f58c4d9\"",
+  "releases_etag": "\"7a2cb9847627953995b4b68361e31f0bebb8d3a2e36eedd6d4644f6657f8a541\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "0xmassi/webclaw",
-  "fetched_at": "2026-09-28T04:15:14.714844913Z",
+  "fetched_at": "2026-12-16T14:50:36.436294811Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2366,
-    "forks": 234,
+    "stars": 2493,
+    "forks": 249,
     "description": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-23T08:10:18Z",
-    "commits_90d": 127,
-    "releases_365d": 63,
-    "median_issue_close_days": 0.04968171296296296,
-    "median_pr_close_days": 0.008564814814814815,
-    "open_issues": 2,
-    "closed_issues_sampled": 8,
-    "contributors_12mo": 9,
-    "top_author_commit_share": 0.9541547277936963,
+    "last_commit_at": "2026-12-15T23:49:11Z",
+    "commits_90d": 777,
+    "releases_365d": 73,
+    "median_issue_close_days": 49.819033564814816,
+    "median_pr_close_days": 0.006950231481481482,
+    "open_issues": 1,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 10,
+    "top_author_commit_share": 0.981,
     "top_author": {
       "login": "0xMassi",
       "account_created_at": "2021-08-14T12:55:03Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 20165
-  }
+    "readme_len": 62194
+  },
+  "slow_fetched_at": "2026-12-16T14:50:36.436294811Z",
+  "commits_etag": "\"a8c678f74257fa3eee4fa5ada7936111ac708646e37aa89c60cfb398468be53a\"",
+  "releases_etag": "\"92244b55ff4decdd2528d8b6392b6f502b6a08a73c201b2b67980b2f4361701a\""
 }

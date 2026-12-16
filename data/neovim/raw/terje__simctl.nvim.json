@@ -1,6 +1,6 @@
 {
   "slug": "terje/simctl.nvim",
-  "fetched_at": "2026-08-29T10:30:14.901002571Z",
+  "fetched_at": "2026-12-16T14:26:49.732394756Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 12307
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:49.732394756Z",
+  "commits_etag": "\"3738551642ba2e09cd87e01c4d5c0d352d4e5bb58695f4da83bb74f9b87f1bfa\"",
+  "releases_etag": "\"c9340a3641e30ef62b824f55506059f713f354a13ccd29ba1ed8290efd93502e\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "arduino/arduino-ide",
-  "fetched_at": "2026-09-28T04:24:01.810862811Z",
+  "fetched_at": "2026-12-16T14:58:03.426365340Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3271,
-    "forks": 637,
+    "stars": 3516,
+    "forks": 679,
     "description": "Arduino IDE 2.x",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-23T11:15:13Z",
-    "commits_90d": 1,
-    "releases_365d": 4,
-    "median_issue_close_days": 0.5882175925925925,
-    "median_pr_close_days": 0.09902777777777778,
-    "open_issues": 629,
-    "closed_issues_sampled": 32,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.59375,
+    "last_commit_at": "2026-11-16T15:08:24Z",
+    "commits_90d": 13,
+    "releases_365d": 5,
+    "median_issue_close_days": 0.8093576388888889,
+    "median_pr_close_days": 0.6568981481481482,
+    "open_issues": 650,
+    "closed_issues_sampled": 30,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.6875,
     "top_author": {
       "login": "giacomocusinato",
       "account_created_at": "2014-05-21T15:53:30Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 3462
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:58:03.426365340Z",
+  "commits_etag": "\"2618cca12d5c9d18e6ed3a411403c1db1753b1cd6ecd57a1900ee3e38404ce77\"",
+  "releases_etag": "\"a905efa4f932ce7ce155890e3c2803eff3c9edcbaaf347f845e88e607d7d63fe\""
 }

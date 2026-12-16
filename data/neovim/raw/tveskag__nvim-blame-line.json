@@ -1,10 +1,10 @@
 {
   "slug": "tveskag/nvim-blame-line",
-  "fetched_at": "2026-08-29T10:32:10.675754653Z",
+  "fetched_at": "2026-12-16T14:29:51.539440480Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 189,
+    "stars": 188,
     "forks": 9,
     "description": "A small plugin that uses neovims virtual text to print git blame info at the end of the current line.",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1495
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:51.539440480Z",
+  "commits_etag": "\"bb3c09d34e248bab9ee1f266c26e9a13a03cdad04faa24375e762cfa5284700c\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "chevey339/kelivo",
-  "fetched_at": "2026-09-28T04:34:23.773068672Z",
+  "fetched_at": "2026-12-16T15:05:59.125532616Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4065,
-    "forks": 448,
+    "stars": 5031,
+    "forks": 584,
     "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-22T10:31:12Z",
-    "commits_90d": 527,
-    "releases_365d": 32,
-    "median_issue_close_days": 9.64120949074074,
-    "median_pr_close_days": 1.6167303240740742,
-    "open_issues": 479,
-    "closed_issues_sampled": 44,
-    "contributors_12mo": 19,
-    "top_author_commit_share": 0.943,
+    "last_commit_at": "2026-12-15T08:32:03Z",
+    "commits_90d": 891,
+    "releases_365d": 31,
+    "median_issue_close_days": 2.880798611111111,
+    "median_pr_close_days": 10.771180555555556,
+    "open_issues": 731,
+    "closed_issues_sampled": 45,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.984,
     "top_author": {
       "login": "Chevey339",
       "account_created_at": "2019-04-13T06:03:58Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 18934
-  }
+    "readme_len": 22980
+  },
+  "slow_fetched_at": "2026-12-16T15:05:59.125532616Z",
+  "commits_etag": "\"8a9387f17133bfa1389221c02fdf4f59dd825075aec76ece9ab47ada95a43417\"",
+  "releases_etag": "\"b31d25742ad1930237c77464d9b65b01567fbd374b82319a323228fd6ba7116d\""
 }

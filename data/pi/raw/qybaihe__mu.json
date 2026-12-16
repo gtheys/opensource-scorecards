@@ -1,0 +1,32 @@
+{
+  "slug": "qybaihe/mu",
+  "fetched_at": "2026-12-16T14:48:09.074373110Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 631,
+    "forks": 73,
+    "description": "mu (μ): most of what a coding agent decides isn't code. mu hands 40 kinds of yes/no calls to a small model: fewer wasted tokens, fewer approvals on autopilot, fewer runs that stop halfway. Built on pi.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-14T10:54:30Z",
+    "commits_90d": 1000,
+    "releases_365d": 42,
+    "median_issue_close_days": 4.543246527777778,
+    "median_pr_close_days": 0.1986747685185185,
+    "open_issues": 4,
+    "closed_issues_sampled": 12,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.794383149448345,
+    "top_author": {
+      "login": "badlogic",
+      "account_created_at": "2010-12-08T02:32:47Z",
+      "other_repos_star_sum": 4024
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 48474
+  },
+  "slow_fetched_at": "2026-12-16T14:48:09.074373110Z",
+  "commits_etag": "\"646ebb469802c4be0c1a8bf11aaf5db4e0606d938db36ed1d68488af19384129\"",
+  "releases_etag": "\"9bfd0a115559638782b26a0e9399e9f9b8af3f5943f382483c7ee16e2cb486be\""
+}

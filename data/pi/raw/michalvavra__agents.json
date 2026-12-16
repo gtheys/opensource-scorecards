@@ -1,6 +1,6 @@
 {
   "slug": "michalvavra/agents",
-  "fetched_at": "2026-09-12T07:55:35.535452608Z",
+  "fetched_at": "2026-12-16T14:46:29.131730742Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 1,
     "description": "Configuration for AI coding agents.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-06-22T19:12:34Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-11-10T16:54:46Z",
+    "commits_90d": 50,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -23,7 +23,10 @@
       "other_repos_star_sum": 161
     },
     "has_ci": false,
-    "has_tests": false,
-    "readme_len": 1158
-  }
+    "has_tests": true,
+    "readme_len": 6613
+  },
+  "slow_fetched_at": "2026-12-16T14:46:29.131730742Z",
+  "commits_etag": "\"445ef231f9c9c5bbc2290f01cfcb45faf2c6a72acb5524019b26fd93b5079d4e\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

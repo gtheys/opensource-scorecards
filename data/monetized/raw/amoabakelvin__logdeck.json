@@ -1,22 +1,22 @@
 {
   "slug": "amoabakelvin/logdeck",
-  "fetched_at": "2026-09-28T04:21:23.297755192Z",
+  "fetched_at": "2026-12-16T14:55:52.623788818Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 113,
-    "forks": 9,
+    "stars": 156,
+    "forks": 11,
     "description": "logs viewing and container management shouldn't be that hard. shipping 🚢",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-27T04:08:28Z",
-    "commits_90d": 403,
-    "releases_365d": 11,
-    "median_issue_close_days": 3.3787384259259263,
-    "median_pr_close_days": 0.013327546296296296,
-    "open_issues": 1,
-    "closed_issues_sampled": 4,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.9877862595419847,
+    "last_commit_at": "2026-11-18T19:48:52Z",
+    "commits_90d": 175,
+    "releases_365d": 17,
+    "median_issue_close_days": 1.6355150462962964,
+    "median_pr_close_days": 0.12807291666666665,
+    "open_issues": 0,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9949748743718593,
     "top_author": {
       "login": "AmoabaKelvin",
       "account_created_at": "2022-01-02T22:52:41Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2978
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:55:52.623788818Z",
+  "commits_etag": "\"c234160cf9fc153c1e049d84711090b77fd18cfb027f5b04ad68657e20426a2a\"",
+  "releases_etag": "\"1c561fb36ae0533f20dd35a3a19aa043bd4cfaa13509985f1bb3c896ef4e29aa\""
 }

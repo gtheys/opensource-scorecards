@@ -1,22 +1,22 @@
 {
   "slug": "azuracast/azuracast",
-  "fetched_at": "2026-09-28T04:26:09.901705309Z",
+  "fetched_at": "2026-12-16T14:59:45.836961800Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4046,
-    "forks": 755,
+    "stars": 4142,
+    "forks": 768,
     "description": "A self-hosted web radio management suite, including turnkey installer tools for the full radio software stack and a modern, easy-to-use web app to manage your stations.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T10:15:48Z",
-    "commits_90d": 61,
+    "last_commit_at": "2026-12-14T22:17:33Z",
+    "commits_90d": 134,
     "releases_365d": 0,
-    "median_issue_close_days": 7.041400462962963,
-    "median_pr_close_days": 0.2837152777777778,
-    "open_issues": 118,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.8636363636363636,
+    "median_issue_close_days": 56.4227662037037,
+    "median_pr_close_days": 0.1810300925925926,
+    "open_issues": 52,
+    "closed_issues_sampled": 29,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.752411575562701,
     "top_author": {
       "login": "BusterNeece",
       "account_created_at": "2014-02-21T05:37:20Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6541
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:59:45.836961800Z",
+  "commits_etag": "\"2f50a1a1c155a7a1bcee62d64bcaa189a15816b51a69318b5fec3f2d4752625f\"",
+  "releases_etag": "\"7ece5ffca66d8ff29e00ffa47b0edf08bab64dac11af01bb7b2dc10f075f181b\""
 }

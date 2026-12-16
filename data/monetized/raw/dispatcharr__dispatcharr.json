@@ -1,22 +1,22 @@
 {
   "slug": "dispatcharr/dispatcharr",
-  "fetched_at": "2026-09-28T04:43:42.827591251Z",
+  "fetched_at": "2026-12-16T15:13:28.715616616Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4146,
-    "forks": 318,
+    "stars": 4653,
+    "forks": 375,
     "description": "Your Ultimate IPTV & Stream Management Companion",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T23:19:32Z",
-    "commits_90d": 494,
-    "releases_365d": 38,
-    "median_issue_close_days": 6.16962962962963,
-    "median_pr_close_days": 7.104386574074074,
-    "open_issues": 281,
-    "closed_issues_sampled": 35,
-    "contributors_12mo": 33,
-    "top_author_commit_share": 0.7249488752556237,
+    "last_commit_at": "2026-12-15T04:07:30Z",
+    "commits_90d": 305,
+    "releases_365d": 32,
+    "median_issue_close_days": 6.227384259259259,
+    "median_pr_close_days": 7.145208333333334,
+    "open_issues": 312,
+    "closed_issues_sampled": 36,
+    "contributors_12mo": 51,
+    "top_author_commit_share": 0.717816683831102,
     "top_author": {
       "login": "SergeantPanda",
       "account_created_at": "2020-03-01T03:48:56Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 10183
-  }
+    "readme_len": 10587
+  },
+  "slow_fetched_at": "2026-12-16T15:13:28.715616616Z",
+  "commits_etag": "\"009915380d7b7d29a895f3b3d9eb914676d74fb88715bce0b1076bc27c823729\"",
+  "releases_etag": "\"0f020d98016715d674b1bf89272f7858588c53976b814c4bd1cfc8700633d87d\""
 }

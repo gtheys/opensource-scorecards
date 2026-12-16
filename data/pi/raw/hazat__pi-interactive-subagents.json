@@ -1,19 +1,19 @@
 {
   "slug": "hazat/pi-interactive-subagents",
-  "fetched_at": "2026-09-12T07:53:24.949301497Z",
+  "fetched_at": "2026-12-16T14:45:08.907239978Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 688,
-    "forks": 152,
+    "stars": 739,
+    "forks": 199,
     "description": "Interactive subagents for pi — spawn, orchestrate, and manage sub-agent sessions in cmux terminals",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-12T22:21:02Z",
     "commits_90d": 0,
     "releases_365d": 29,
     "median_issue_close_days": 9.05792824074074,
-    "median_pr_close_days": 1.7950173611111113,
-    "open_issues": 23,
+    "median_pr_close_days": 2.0209953703703705,
+    "open_issues": 22,
     "closed_issues_sampled": 12,
     "contributors_12mo": 13,
     "top_author_commit_share": 0.884393063583815,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 25220
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:45:08.907239978Z",
+  "commits_etag": "\"b9e619b0b18a7fb276f122e29fb7839e6a817a3171e77764a383cab3e0412930\"",
+  "releases_etag": "\"dcef2c1cc0e6e4145baff96390034987bace8732fac5ec842354d682b2a666a2\""
 }

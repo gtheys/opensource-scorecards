@@ -1,10 +1,10 @@
 {
   "slug": "alexellis/sponsors-functions",
-  "fetched_at": "2026-09-28T04:20:22.142259586Z",
+  "fetched_at": "2026-12-16T14:55:07.979815281Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 33,
+    "stars": 32,
     "forks": 5,
     "description": "GitHub Sponsors webhook receiver and Discord forwarder",
     "license_spdx": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2661
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:55:07.979815281Z",
+  "commits_etag": "\"f4bfa066323b42dcbeda0854db6bcbb391f0ed493a0d21fc4d75db20bc112400\"",
+  "releases_etag": "\"ebbedce1457b956a77651080a53763fd8ec9b0fb0e2ac393905e72efb68edd40\""
 }

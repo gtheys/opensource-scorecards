@@ -1,22 +1,22 @@
 {
   "slug": "mitsuhiko/agent-stuff",
-  "fetched_at": "2026-09-12T07:55:51.443979462Z",
+  "fetched_at": "2026-12-16T14:46:35.847087184Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3077,
-    "forks": 220,
+    "stars": 3256,
+    "forks": 239,
     "description": "These are commands I use with agents, mostly Claude",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-06T09:46:43Z",
-    "commits_90d": 19,
+    "last_commit_at": "2026-09-27T21:10:38Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 11.28369212962963,
-    "median_pr_close_days": 6.3026331018518515,
-    "open_issues": 25,
-    "closed_issues_sampled": 9,
+    "median_issue_close_days": 10.764062500000001,
+    "median_pr_close_days": 6.499444444444444,
+    "open_issues": 31,
+    "closed_issues_sampled": 10,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.9803921568627451,
+    "top_author_commit_share": 0.9796747967479674,
     "top_author": {
       "login": "mitsuhiko",
       "account_created_at": "2008-04-15T10:03:57Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7020
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:35.847087184Z",
+  "commits_etag": "\"a34d917c03692b606c9e099cc45b00ffa4cf29f8613b3dc2de978634179712ab\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

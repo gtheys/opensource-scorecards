@@ -1,6 +1,6 @@
 {
   "slug": "cleveradssolutions/cas-unity",
-  "fetched_at": "2026-09-28T04:36:12.118483852Z",
+  "fetched_at": "2026-12-16T15:07:31.347793291Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 4,
     "description": "CAS.AI Unity plugin for monetizing mobile applications.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-08-26T10:09:44Z",
+    "last_commit_at": "2026-10-28T14:53:42Z",
     "commits_90d": 2,
-    "releases_365d": 22,
+    "releases_365d": 27,
     "median_issue_close_days": 27.973125,
     "median_pr_close_days": 5.077627314814815,
-    "open_issues": 0,
+    "open_issues": 2,
     "closed_issues_sampled": 17,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2285
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:07:31.347793291Z",
+  "commits_etag": "\"0df32e856c3151be6642e0af8bbfa225ea2c86af23915d2bbb922f918e5c8c9e\"",
+  "releases_etag": "\"b3e783fc75ae39de600a9002267cc7625c0a362f24b86cb91e6e5a74098990dc\""
 }

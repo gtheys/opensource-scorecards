@@ -1,22 +1,22 @@
 {
   "slug": "tadmccorkle/markdown.nvim",
-  "fetched_at": "2026-09-18T08:44:42.423208248Z",
+  "fetched_at": "2026-12-16T14:25:50.042502533Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 252,
+    "stars": 255,
     "forks": 11,
-    "description": "Configurable tools for working with Markdown in Neovim.",
+    "description": "Tools for working with Markdown in Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-22T15:09:55Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-19T06:27:05Z",
+    "commits_90d": 14,
     "releases_365d": 0,
-    "median_issue_close_days": 8.617546296296297,
-    "median_pr_close_days": 0.7361921296296297,
-    "open_issues": 9,
-    "closed_issues_sampled": 6,
+    "median_issue_close_days": 121.36372685185185,
+    "median_pr_close_days": 0.9421180555555555,
+    "open_issues": 2,
+    "closed_issues_sampled": 11,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8888888888888888,
+    "top_author_commit_share": 0.9333333333333333,
     "top_author": {
       "login": "tadmccorkle",
       "account_created_at": "2018-07-24T23:31:45Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 20354
-  }
+    "readme_len": 23946
+  },
+  "slow_fetched_at": "2026-12-16T14:25:50.042502533Z",
+  "commits_etag": "\"993e800e4c2cd725e304387c1925203563900c4ed54ecd0ea703de5345956027\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

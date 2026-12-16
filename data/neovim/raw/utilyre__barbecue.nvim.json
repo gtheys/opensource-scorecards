@@ -1,25 +1,28 @@
 {
   "slug": "utilyre/barbecue.nvim",
-  "fetched_at": "2026-08-29T10:32:36.220291752Z",
+  "fetched_at": "2026-12-16T14:30:59.115775108Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 893,
-    "forks": 44,
+    "stars": 886,
+    "forks": 45,
     "description": "Visual Studio Code inspired breadcrumbs plugin for the Neovim editor",
     "license_spdx": "MIT",
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 1.2541666666666667,
-    "median_pr_close_days": 0.5809606481481482,
-    "open_issues": 29,
-    "closed_issues_sampled": 29,
+    "median_issue_close_days": 1.1925868055555555,
+    "median_pr_close_days": 0.9847222222222223,
+    "open_issues": 27,
+    "closed_issues_sampled": 28,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 10565
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:30:59.115775108Z",
+  "commits_etag": "\"efb839b707067a26591a2a762ac3170daf552806bac2e24e1024cdc866c6c32e\"",
+  "releases_etag": "\"5e26421461ee8ca3c5e371aa5317c50d6774907ae645aa1e5925fe226dec065a\""
 }

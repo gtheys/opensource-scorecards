@@ -1,0 +1,32 @@
+{
+  "slug": "ordewell/ordewell",
+  "fetched_at": "2026-12-16T14:47:36.599371319Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 228,
+    "forks": 34,
+    "description": "Open source agent orchestrator. One goal becomes an editable plan of tasks that run in parallel on Claude Code, Codex, OpenCode and more, each on its own git branch.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-12-16T02:43:18Z",
+    "commits_90d": 1000,
+    "releases_365d": 100,
+    "median_issue_close_days": 0.46649305555555554,
+    "median_pr_close_days": 0.03199652777777778,
+    "open_issues": 45,
+    "closed_issues_sampled": 14,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.976482617586912,
+    "top_author": {
+      "login": "ac-ciano",
+      "account_created_at": "2024-01-30T21:42:12Z",
+      "other_repos_star_sum": 4
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 12960
+  },
+  "slow_fetched_at": "2026-12-16T14:47:36.599371319Z",
+  "commits_etag": "\"2bd61348b0ebc2e487055a4cb52d066689db2a50d68546b6d8916fdf40476e40\"",
+  "releases_etag": "\"aaa8a804273f797e3852b9fb863da3eeeb6e23aeb0f847c44bcce70690ad416d\""
+}

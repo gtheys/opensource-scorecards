@@ -1,29 +1,32 @@
 {
   "slug": "apify/actor-mcp-servers",
-  "fetched_at": "2026-09-28T04:23:25.551036612Z",
+  "fetched_at": "2026-12-16T14:57:31.361060482Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 21,
-    "forks": 6,
+    "forks": 8,
     "description": "A curated collection of awesome MCP servers, published and monetized as Actors on Apify",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-15T07:43:01Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-10-21T15:21:31Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 9.211481481481481,
-    "median_pr_close_days": 0.9512152777777778,
+    "median_pr_close_days": 0.8484606481481481,
     "open_issues": 6,
     "closed_issues_sampled": 1,
-    "contributors_12mo": 9,
-    "top_author_commit_share": 0.3548387096774194,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.4,
     "top_author": {
-      "login": "ivanvia7",
-      "account_created_at": "2023-04-27T20:52:23Z",
-      "other_repos_star_sum": 0
+      "login": "jancurn",
+      "account_created_at": "2015-01-20T11:03:26Z",
+      "other_repos_star_sum": 25
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9538
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:57:31.361060482Z",
+  "commits_etag": "\"faf66a25bebfd68dfe9e113379bb6851eea6f42be39e95e8f00501de8903385a\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

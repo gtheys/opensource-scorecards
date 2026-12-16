@@ -1,0 +1,32 @@
+{
+  "slug": "wurli/visimatch.nvim",
+  "fetched_at": "2026-12-16T14:35:34.856273407Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 82,
+    "forks": 4,
+    "description": "A tiny Neovim plugin to highlight text matching the current selection in visual mode 💫",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-10-05T14:11:41Z",
+    "commits_90d": 1,
+    "releases_365d": 0,
+    "median_issue_close_days": 0.013541666666666667,
+    "median_pr_close_days": 0.004612268518518519,
+    "open_issues": 7,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "wurli",
+      "account_created_at": "2016-02-25T14:09:57Z",
+      "other_repos_star_sum": 858
+    },
+    "has_ci": false,
+    "has_tests": false,
+    "readme_len": 2497
+  },
+  "slow_fetched_at": "2026-12-16T14:35:34.856273407Z",
+  "commits_etag": "\"850fd99c950695d341e875bdc4f48f4520226d193c6fb95c75d8083b46a874be\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+}

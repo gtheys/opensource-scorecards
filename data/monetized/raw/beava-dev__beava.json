@@ -1,10 +1,10 @@
 {
   "slug": "beava-dev/beava",
-  "fetched_at": "2026-09-28T04:27:23.902275525Z",
+  "fetched_at": "2026-12-16T15:00:43.454917490Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 138,
+    "stars": 139,
     "forks": 10,
     "description": "Real-time decision features without streaming infra. Turn live events into product reflexes — no Kafka, no Flink, no feature store.",
     "license_spdx": "Apache-2.0",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9682
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:00:43.454917490Z",
+  "commits_etag": "\"83bc56d73d077d8570eaad02fe8f4edf1892222969b6dc24b5296b117580042d\"",
+  "releases_etag": "\"ab6acce59bf17bbfc6e24f29fb89e2ed3d92b2ba90be93c1e65c6b2a2ec3872c\""
 }

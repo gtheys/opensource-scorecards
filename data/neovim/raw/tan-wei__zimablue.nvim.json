@@ -1,6 +1,6 @@
 {
   "slug": "tan-wei/zimablue.nvim",
-  "fetched_at": "2026-08-29T10:29:49.136897080Z",
+  "fetched_at": "2026-12-16T14:26:19.804467809Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A dark Neovim colorscheme inspired by the iconic color from the *Love, Death & Robots* episode — **Zima Blue**.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-31T01:24:42Z",
-    "commits_90d": 18,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13100
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:19.804467809Z",
+  "commits_etag": "\"7562c8980f4d4f43799052a719107a682f0a5184a86942f92a8d971c7da3932b\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

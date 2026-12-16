@@ -1,15 +1,15 @@
 {
   "slug": "sherif-fanous/pi-theme-sync",
-  "fetched_at": "2026-09-12T07:58:42.770066345Z",
+  "fetched_at": "2026-12-16T14:48:40.554284304Z",
   "status": "ok",
   "data": {
-    "archived": false,
+    "archived": true,
     "stars": 1,
     "forks": 1,
-    "description": "A Pi coding agent extension that automatically switches Pi's theme to match your terminal or operating system appearance.",
+    "description": "Moved to sherif-fanous/pi-extensions",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-08T18:21:46Z",
-    "commits_90d": 49,
+    "last_commit_at": "2026-09-30T01:29:04Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 29.897696759259258,
     "median_pr_close_days": 0.0011458333333333333,
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": true,
-    "readme_len": 5421
-  }
+    "readme_len": 403
+  },
+  "slow_fetched_at": "2026-12-16T14:48:40.554284304Z",
+  "commits_etag": "\"7b2043c77fa53ca3fc63324e969db89161469ef081f707e0fcf4b94e0bf437d7\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

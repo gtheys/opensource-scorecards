@@ -1,22 +1,22 @@
 {
   "slug": "mjasnikovs/pi-task",
-  "fetched_at": "2026-09-12T07:56:00.470623415Z",
+  "fetched_at": "2026-12-16T14:46:39.786641131Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 82,
-    "forks": 7,
+    "stars": 149,
+    "forks": 11,
     "description": "Deterministic spec-orchestration for local LLMs in the pi coding agent — drives prompts through refine→research→grill→compose→critique, with bundled web/docs/fetch worker tools.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-11T19:44:40Z",
-    "commits_90d": 1000,
+    "last_commit_at": "2026-10-24T12:11:49Z",
+    "commits_90d": 136,
     "releases_365d": 0,
-    "median_issue_close_days": 0.3006828703703704,
-    "median_pr_close_days": 0.0685474537037037,
+    "median_issue_close_days": 0.30141203703703706,
+    "median_pr_close_days": 0.027118055555555555,
     "open_issues": 0,
-    "closed_issues_sampled": 14,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "closed_issues_sampled": 17,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.998997995991984,
     "top_author": {
       "login": "mjasnikovs",
       "account_created_at": "2015-06-05T05:39:06Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 33672
-  }
+    "readme_len": 34346
+  },
+  "slow_fetched_at": "2026-12-16T14:46:39.786641131Z",
+  "commits_etag": "\"791f9d934d7242df70473883f55338e5ecbb92bdbe8ac8812a49caf12e951dc6\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

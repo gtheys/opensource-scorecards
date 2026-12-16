@@ -1,6 +1,6 @@
 {
   "slug": "fccvienna/fccvienna",
-  "fetched_at": "2026-09-28T04:50:21.842334556Z",
+  "fetched_at": "2026-12-16T15:19:04.856341647Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3572
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:19:04.856341647Z",
+  "commits_etag": "\"330da41196755b1177cda76b39e038ae9500a0ac5e83704f6ab078411bc11922\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

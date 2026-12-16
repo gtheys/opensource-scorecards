@@ -1,22 +1,22 @@
 {
   "slug": "tintinweb/pi-subagents",
-  "fetched_at": "2026-09-12T07:59:29.549040083Z",
+  "fetched_at": "2026-12-16T14:49:25.819562969Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1132,
-    "forks": 254,
+    "stars": 1559,
+    "forks": 370,
     "description": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-03T12:10:17Z",
-    "commits_90d": 120,
-    "releases_365d": 55,
-    "median_issue_close_days": 5.395763888888888,
-    "median_pr_close_days": 6.990179398148148,
-    "open_issues": 91,
-    "closed_issues_sampled": 24,
-    "contributors_12mo": 28,
-    "top_author_commit_share": 0.8736842105263158,
+    "last_commit_at": "2026-12-13T14:40:50Z",
+    "commits_90d": 124,
+    "releases_365d": 69,
+    "median_issue_close_days": 10.134438657407408,
+    "median_pr_close_days": 2.279050925925926,
+    "open_issues": 116,
+    "closed_issues_sampled": 26,
+    "contributors_12mo": 42,
+    "top_author_commit_share": 0.8753056234718827,
     "top_author": {
       "login": "tintinweb",
       "account_created_at": "2012-11-22T19:34:24Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 104290
-  }
+    "readme_len": 156817
+  },
+  "slow_fetched_at": "2026-12-16T14:49:25.819562969Z",
+  "commits_etag": "\"2e9f93f9578fcfd411c9da3bd8ca0cbbe4df5aaea6075c869d7c6bb33a0e5393\"",
+  "releases_etag": "\"415948aa72d5546a349bd227dc20f54ba72ad6b7a202875d96e83a58484dfe8e\""
 }

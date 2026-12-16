@@ -1,20 +1,20 @@
 {
   "slug": "abhishekabhi789/lyricsforpoweramp",
-  "fetched_at": "2026-09-28T04:17:36.733653045Z",
+  "fetched_at": "2026-12-16T14:52:33.614407726Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 141,
+    "stars": 156,
     "forks": 6,
     "description": "A plugin for poweramp to fetch lyrics from internet.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-08-26T07:18:32Z",
-    "commits_90d": 26,
-    "releases_365d": 5,
+    "last_commit_at": "2026-11-04T08:48:52Z",
+    "commits_90d": 1,
+    "releases_365d": 4,
     "median_issue_close_days": 0.9391203703703703,
     "median_pr_close_days": 0.00021412037037037038,
-    "open_issues": 2,
-    "closed_issues_sampled": 31,
+    "open_issues": 3,
+    "closed_issues_sampled": 33,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6492
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:52:33.614407726Z",
+  "commits_etag": "\"645b1c917a6450b926f8c247c14e3e3aa42cdd985529f3c72afda6713d98ff1a\"",
+  "releases_etag": "\"a1d1544beaa8c048500a12e2082bb77d58f99930618acf0797a3a83b4c0ad0f4\""
 }

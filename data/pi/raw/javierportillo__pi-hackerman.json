@@ -1,6 +1,6 @@
 {
   "slug": "javierportillo/pi-hackerman",
-  "fetched_at": "2026-09-12T07:53:51.564343527Z",
+  "fetched_at": "2026-12-16T14:45:28.251584430Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 443
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:45:28.251584430Z",
+  "commits_etag": "\"1362cf767e7ad14bd9c3a10dfae34a8b81df36e378f9d90e098af8bbc388c8dd\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

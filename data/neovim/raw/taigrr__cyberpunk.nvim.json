@@ -1,6 +1,6 @@
 {
   "slug": "taigrr/cyberpunk.nvim",
-  "fetched_at": "2026-08-29T10:29:30.228158032Z",
+  "fetched_at": "2026-12-16T14:25:55.042748236Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "A dark Neovim colorscheme with neon green, cyan, yellow, and red highlights, full Treesitter and LSP support, and highlights for popular plugins.",
     "license_spdx": "0BSD",
-    "last_commit_at": "2026-08-08T16:38:37Z",
+    "last_commit_at": "2026-11-09T01:31:58Z",
     "commits_90d": 8,
     "releases_365d": 1,
     "median_issue_close_days": null,
-    "median_pr_close_days": 9.536267361111111,
-    "open_issues": 1,
+    "median_pr_close_days": 13.749340277777778,
+    "open_issues": 3,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 2662
-  }
+    "readme_len": 2674
+  },
+  "slow_fetched_at": "2026-12-16T14:25:55.042748236Z",
+  "commits_etag": "\"7ab875d7adb55954a22472c5f4e3a53bce63efe790f405eb2647b5d3035416c6\"",
+  "releases_etag": "\"f2e3eba7f0fa1d05c714f29d2abab020be2957acccba617326a304a599ec572a\""
 }

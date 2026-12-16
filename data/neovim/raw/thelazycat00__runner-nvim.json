@@ -1,6 +1,6 @@
 {
   "slug": "thelazycat00/runner-nvim",
-  "fetched_at": "2026-08-29T10:30:40.087730469Z",
+  "fetched_at": "2026-12-16T14:27:25.981426444Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1754
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:25.981426444Z",
+  "commits_etag": "\"325a91bb995012a4959fc8c6658ef9ee3914c6b840f0fee7a26e2b45d0fcfca7\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

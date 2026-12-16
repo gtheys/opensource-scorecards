@@ -1,22 +1,22 @@
 {
   "slug": "basicmachines-co/basic-memory",
-  "fetched_at": "2026-09-28T04:26:53.431919609Z",
+  "fetched_at": "2026-12-16T15:00:24.048107207Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4053,
-    "forks": 297,
+    "stars": 4969,
+    "forks": 411,
     "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-24T00:54:32Z",
-    "commits_90d": 631,
-    "releases_365d": 42,
-    "median_issue_close_days": 5.280844907407407,
-    "median_pr_close_days": 0.04570601851851852,
-    "open_issues": 78,
-    "closed_issues_sampled": 17,
-    "contributors_12mo": 31,
-    "top_author_commit_share": 0.8482412060301507,
+    "last_commit_at": "2026-12-15T20:53:06Z",
+    "commits_90d": 678,
+    "releases_365d": 40,
+    "median_issue_close_days": 55.86881365740741,
+    "median_pr_close_days": 0.07089699074074074,
+    "open_issues": 36,
+    "closed_issues_sampled": 26,
+    "contributors_12mo": 37,
+    "top_author_commit_share": 0.839,
     "top_author": {
       "login": "phernandez",
       "account_created_at": "2009-03-07T01:38:00Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 24495
-  }
+    "readme_len": 26039
+  },
+  "slow_fetched_at": "2026-12-16T15:00:24.048107207Z",
+  "commits_etag": "\"87c6799d2beda5289e0382ed2968ce721fe052b54e2e49b59ac0c268e63bbd83\"",
+  "releases_etag": "\"1bf4b90f18be10fb4fbfcfb3c267b1dbabbba80197c847a21246f6f36d41061e\""
 }

@@ -1,19 +1,19 @@
 {
   "slug": "willothy/flatten.nvim",
-  "fetched_at": "2026-08-29T10:33:38.002743517Z",
+  "fetched_at": "2026-12-16T14:33:36.872249820Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 724,
-    "forks": 19,
+    "stars": 728,
+    "forks": 20,
     "description": "Pipe from wezterm, kitty, and neovim terminals into your current neovim instance. Like `code -r` on steroids.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-19T14:40:11Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 74.54723958333334,
     "median_pr_close_days": 0.12744791666666666,
-    "open_issues": 16,
+    "open_issues": 19,
     "closed_issues_sampled": 22,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 13535
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:36.872249820Z",
+  "commits_etag": "\"16b38f12a98899f7b0c6401ba5b330544f628e073b8807b31e80711f34d8bfe3\"",
+  "releases_etag": "\"82b9c0c9d97fe1e161300e8aa37e90b80ede1cb81a5bfafc8ca37dbe320b82d9\""
 }

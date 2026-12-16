@@ -1,0 +1,32 @@
+{
+  "slug": "paymog/omp-packages",
+  "fetched_at": "2026-12-16T14:47:50.004807838Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 1,
+    "description": "Which pi packages work on oh-my-pi (omp): user reports, install tests, and README badges",
+    "license_spdx": null,
+    "last_commit_at": "2026-11-27T18:31:45Z",
+    "commits_90d": 37,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.003616898148148148,
+    "open_issues": 1,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "paymog",
+      "account_created_at": "2012-07-16T20:45:59Z",
+      "other_repos_star_sum": 26
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 5253
+  },
+  "slow_fetched_at": "2026-12-16T14:47:50.004807838Z",
+  "commits_etag": "\"b954497bdaced73420d1662348125ba2073431d6ec2d8d5fe194d6a3b302a84f\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

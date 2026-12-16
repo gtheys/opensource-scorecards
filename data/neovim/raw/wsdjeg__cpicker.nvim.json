@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/cpicker.nvim",
-  "fetched_at": "2026-08-29T10:34:17.971217084Z",
+  "fetched_at": "2026-12-16T14:34:40.172258753Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "Color Converter for neovim",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-07-21T15:37:56Z",
-    "commits_90d": 3,
-    "releases_365d": 3,
+    "last_commit_at": "2026-12-14T10:58:00Z",
+    "commits_90d": 1,
+    "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 15.018773148148147,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3181
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:40.172258753Z",
+  "commits_etag": "\"df8a84a95f7d1ae1c503c6f6f12ec7125cb8b5c6759af2c8b51796d0863cc5be\"",
+  "releases_etag": "\"7f5b5b4cb084586afd695e58e7e4fb7276cdcef2123543022822b0d115408990\""
 }

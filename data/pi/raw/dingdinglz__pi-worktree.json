@@ -1,16 +1,16 @@
 {
   "slug": "dingdinglz/pi-worktree",
-  "fetched_at": "2026-09-12T07:52:09.098262173Z",
+  "fetched_at": "2026-12-16T14:43:43.321102260Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "description": "Safe, AI-assisted Git worktree workflows for the Pi coding agent — isolated workspaces, verified PR publishing, and resumable merges back to the original checkout.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-07T02:21:25Z",
+    "last_commit_at": "2026-10-22T15:20:36Z",
     "commits_90d": 3,
-    "releases_365d": 0,
+    "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 9403
-  }
+    "readme_len": 12795
+  },
+  "slow_fetched_at": "2026-12-16T14:43:43.321102260Z",
+  "commits_etag": "\"b9ffd6cc5b7fb9a5094a26ca05f489bffe4f89e49f3d75b7f72d72be78412a13\"",
+  "releases_etag": "\"30befc6a8fc7352099f5d946424485ed2287fc13fe99ca59dc96d6bd6a8e6c26\""
 }

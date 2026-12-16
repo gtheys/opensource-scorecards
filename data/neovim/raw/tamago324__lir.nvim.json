@@ -1,10 +1,10 @@
 {
   "slug": "tamago324/lir.nvim",
-  "fetched_at": "2026-08-29T10:29:41.394130270Z",
+  "fetched_at": "2026-12-16T14:26:04.540517954Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 380,
+    "stars": 379,
     "forks": 27,
     "description": "Neovim file explorer",
     "license_spdx": "MIT",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 3547
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:04.540517954Z",
+  "commits_etag": "\"e1d7d5bd2b3f507f1dac2fb6beabc001401b87cd8f0ba3d235e45b21cd59206d\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

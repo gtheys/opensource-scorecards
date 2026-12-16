@@ -1,29 +1,32 @@
 {
   "slug": "cangeorgecode/django_boilerplate_free",
-  "fetched_at": "2026-09-28T04:32:40.169690124Z",
+  "fetched_at": "2026-12-16T15:04:39.517798754Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 118,
-    "forks": 13,
+    "stars": 119,
+    "forks": 16,
     "description": "A free Django SaaS Boilerplate. Get the paid version here 👇",
     "license_spdx": null,
-    "last_commit_at": "2026-01-21T06:04:14Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-10-03T08:58:49Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 117.43234953703704,
     "median_pr_close_days": null,
     "open_issues": 1,
     "closed_issues_sampled": 1,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "cangeorgecode",
       "account_created_at": "2019-05-19T04:24:26Z",
       "other_repos_star_sum": 169
     },
-    "has_ci": false,
+    "has_ci": true,
     "has_tests": false,
-    "readme_len": 7577
-  }
+    "readme_len": 8378
+  },
+  "slow_fetched_at": "2026-12-16T15:04:39.517798754Z",
+  "commits_etag": "\"6de72b4a4b487b95d84d9ce4739297ff010fd18d2c62f568ef7e2a1542cff5ea\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

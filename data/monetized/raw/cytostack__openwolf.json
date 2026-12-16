@@ -1,22 +1,22 @@
 {
   "slug": "cytostack/openwolf",
-  "fetched_at": "2026-09-28T04:40:19.473029549Z",
+  "fetched_at": "2026-12-16T15:10:49.920024327Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2366,
-    "forks": 215,
+    "stars": 2412,
+    "forks": 211,
     "description": "Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no API calls, no telemetry.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-15T16:00:52Z",
-    "commits_90d": 91,
-    "releases_365d": 12,
-    "median_issue_close_days": 5.971527777777778,
-    "median_pr_close_days": 3.9316666666666666,
-    "open_issues": 59,
-    "closed_issues_sampled": 21,
-    "contributors_12mo": 14,
-    "top_author_commit_share": 0.6964285714285714,
+    "last_commit_at": "2026-10-19T19:40:00Z",
+    "commits_90d": 20,
+    "releases_365d": 13,
+    "median_issue_close_days": 5.97193287037037,
+    "median_pr_close_days": 3.9064814814814817,
+    "open_issues": 70,
+    "closed_issues_sampled": 25,
+    "contributors_12mo": 18,
+    "top_author_commit_share": 0.6818181818181818,
     "top_author": {
       "login": "cytostack",
       "account_created_at": "2026-03-15T16:34:29Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 16083
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:10:49.920024327Z",
+  "commits_etag": "\"f9a5fede08b5f53e9fe6ca775db53cc10ed7202b0337bcc8a41f04d4bd366d01\"",
+  "releases_etag": "\"1a857d52733ae6377fb480a39afa5baaf26087f9a739f0a7af500d3a17ad3c63\""
 }

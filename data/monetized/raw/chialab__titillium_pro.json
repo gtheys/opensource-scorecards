@@ -1,10 +1,10 @@
 {
   "slug": "chialab/titillium_pro",
-  "fetched_at": "2026-09-28T04:34:40.706557751Z",
+  "fetched_at": "2026-12-16T15:06:11.339548821Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 31,
+    "stars": 30,
     "forks": 5,
     "description": "🔡 The PRO version of the Titillium font.",
     "license_spdx": "OFL-1.1",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6533
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:06:11.339548821Z",
+  "commits_etag": "\"d61fd5caca05dfe67662d63843fbd93501a75aa0dceeec705c809992d3a0a9df\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "wansmer/binary-swap.nvim",
-  "fetched_at": "2026-08-29T10:33:17.494162401Z",
+  "fetched_at": "2026-12-16T14:32:59.634014290Z",
   "status": "ok",
   "data": {
     "archived": true,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 1608
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:32:59.634014290Z",
+  "commits_etag": "\"98cb8956324ac3ca9f850d6936bb3bacf945da0ed173fe04229d141547ed5657\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

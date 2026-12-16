@@ -1,11 +1,11 @@
 {
   "slug": "assetnote/kiterunner",
-  "fetched_at": "2026-09-28T04:24:36.938415044Z",
+  "fetched_at": "2026-12-16T14:58:34.165612220Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3267,
-    "forks": 341,
+    "stars": 3329,
+    "forks": 346,
     "description": "Contextual Content Discovery Tool",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 22696
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:58:34.165612220Z",
+  "commits_etag": "\"381aa20ef5b5e520911603a3256ff2d968c84bdda5993a253b6a0fe05cc31ffd\"",
+  "releases_etag": "\"ab32aa0293977d9ad4a9d5a2be1b6064a608449d8955f4e2995559aa6fffe63c\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "ckeditor/ckeditor5-vue",
-  "fetched_at": "2026-09-28T04:35:57.400705044Z",
+  "fetched_at": "2026-12-16T15:07:17.341316337Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 387,
-    "forks": 83,
+    "stars": 386,
+    "forks": 82,
     "description": "Official CKEditor 5 Vue.js component.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-22T11:10:15Z",
-    "commits_90d": 62,
-    "releases_365d": 11,
-    "median_issue_close_days": 6.4507060185185185,
-    "median_pr_close_days": 0.7907175925925927,
-    "open_issues": 31,
-    "closed_issues_sampled": 8,
+    "last_commit_at": "2026-12-10T09:36:13Z",
+    "commits_90d": 76,
+    "releases_365d": 15,
+    "median_issue_close_days": 6.8071875,
+    "median_pr_close_days": 0.6038541666666667,
+    "open_issues": 30,
+    "closed_issues_sampled": 9,
     "contributors_12mo": 10,
-    "top_author_commit_share": 0.37333333333333335,
+    "top_author_commit_share": 0.35454545454545455,
     "top_author": {
       "login": "Mati365",
       "account_created_at": "2013-03-23T12:49:03Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": true,
-    "readme_len": 4111
-  }
+    "readme_len": 3925
+  },
+  "slow_fetched_at": "2026-12-16T15:07:17.341316337Z",
+  "commits_etag": "\"2dde2d0e215e095de852480c6a5845a1e43b975f3508fab6e735127732a50754\"",
+  "releases_etag": "\"923eb45e2f162d6816982e49a5e56e77c76e2809fe0e508dd76b435910d30557\""
 }

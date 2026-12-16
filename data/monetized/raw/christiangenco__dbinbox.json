@@ -1,11 +1,11 @@
 {
   "slug": "christiangenco/dbinbox",
-  "fetched_at": "2026-09-28T04:34:50.854494404Z",
+  "fetched_at": "2026-12-16T15:06:20.937257203Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 286,
-    "forks": 42,
+    "forks": 40,
     "description": "an inbox for your Dropbox",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 1579
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:06:20.937257203Z",
+  "commits_etag": "\"6a05f16b68972483772b47656863be0c9735975e4c7161c54adfac5185de95c7\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,29 +1,32 @@
 {
   "slug": "felinics/memoh",
-  "fetched_at": "2026-09-28T04:50:53.517852306Z",
+  "fetched_at": "2026-12-16T15:19:30.272312359Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2567,
-    "forks": 247,
+    "stars": 2845,
+    "forks": 275,
     "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T20:18:30Z",
-    "commits_90d": 436,
-    "releases_365d": 59,
-    "median_issue_close_days": 2.933240740740741,
-    "median_pr_close_days": 0.4941261574074074,
-    "open_issues": 72,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 46,
-    "top_author_commit_share": 0.37600806451612906,
+    "last_commit_at": "2026-12-08T20:16:59Z",
+    "commits_90d": 374,
+    "releases_365d": 65,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 1.0402546296296296,
+    "open_issues": 52,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 37,
+    "top_author_commit_share": 0.28456104944500504,
     "top_author": {
-      "login": "sheepbox8646",
-      "account_created_at": "2021-02-06T05:59:38Z",
-      "other_repos_star_sum": 52
+      "login": "qqqqqf-q",
+      "account_created_at": "2022-04-28T14:43:29Z",
+      "other_repos_star_sum": 581
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 6068
-  }
+    "readme_len": 6285
+  },
+  "slow_fetched_at": "2026-12-16T15:19:30.272312359Z",
+  "commits_etag": "\"502c5de2d8c03d792c46584cb717b614e07bc8d887e23ca6c165c9a375358577\"",
+  "releases_etag": "\"da65073898a1d28059bf0e40bb32bf6c6bb3ed89eb5947c954f0c352c937ab6a\""
 }

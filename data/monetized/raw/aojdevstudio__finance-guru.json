@@ -1,22 +1,22 @@
 {
   "slug": "aojdevstudio/finance-guru",
-  "fetched_at": "2026-09-28T04:23:04.262986974Z",
+  "fetched_at": "2026-12-16T14:57:09.763568150Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 322,
-    "forks": 107,
+    "stars": 335,
+    "forks": 108,
     "description": "Self-hosted family office engine: typed Python calculators, a private SQLite ledger, and specialist agents for Claude Code and Codex. Agents propose. Typed code computes.",
-    "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-26T11:51:02Z",
-    "commits_90d": 60,
+    "license_spdx": "AGPL-3.0",
+    "last_commit_at": "2026-12-09T00:45:47Z",
+    "commits_90d": 130,
     "releases_365d": 8,
-    "median_issue_close_days": 36.81364583333333,
-    "median_pr_close_days": 0.03412037037037037,
-    "open_issues": 9,
-    "closed_issues_sampled": 19,
+    "median_issue_close_days": 0.06975115740740741,
+    "median_pr_close_days": 0.42515625,
+    "open_issues": 44,
+    "closed_issues_sampled": 6,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9907692307692307,
+    "top_author_commit_share": 0.965034965034965,
     "top_author": {
       "login": "AojdevStudio",
       "account_created_at": "2024-09-01T16:57:40Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 15450
-  }
+    "readme_len": 28189
+  },
+  "slow_fetched_at": "2026-12-16T14:57:09.763568150Z",
+  "commits_etag": "\"9b80e13e9f42b74c1a5f6a2fa7a0339bf80787233834f1b54810775fe05460f0\"",
+  "releases_etag": "\"e781f6b3edcc6cabce81d2d467428c9fc88c9b69f330fe7967bd2222dbb65f69\""
 }

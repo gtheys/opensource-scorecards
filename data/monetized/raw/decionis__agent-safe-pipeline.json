@@ -1,22 +1,22 @@
 {
   "slug": "decionis/agent-safe-pipeline",
-  "fetched_at": "2026-09-28T04:41:45.703220300Z",
+  "fetched_at": "2026-12-16T15:11:59.205230899Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 589,
-    "forks": 58,
-    "description": "An execution-authority gateway for AI agents and APIs. It intercepts consequential HTTP actions, asks Decionis whether they are authorized, and forwards exactly the authorized request once on a single-use grant, holds it for a person, or refuses it, leaving chained evidence of each. Installs by Homebrew, Linux package, Docker or Helm.",
+    "stars": 650,
+    "forks": 57,
+    "description": "Open-source gateway that puts authorization in front of every action your AI agents, workflows and pipelines take, before it commits: payments, trades, price changes, deployments and API calls run once on a single-use grant, wait for a person, or are refused, as Decionis decides, with chained evidence. Homebrew, Linux, Docker, Helm.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-25T20:28:03Z",
-    "commits_90d": 28,
-    "releases_365d": 16,
+    "last_commit_at": "2026-11-20T02:03:59Z",
+    "commits_90d": 26,
+    "releases_365d": 27,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.025277777777777777,
-    "open_issues": 25,
+    "median_pr_close_days": 0.03794560185185185,
+    "open_issues": 21,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8888888888888888,
+    "top_author_commit_share": 0.9423076923076923,
     "top_author": {
       "login": "ocularminds",
       "account_created_at": "2012-06-14T18:15:37Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 72050
-  }
+    "readme_len": 31967
+  },
+  "slow_fetched_at": "2026-12-16T15:11:59.205230899Z",
+  "commits_etag": "\"67be708eb1e322187e393f1ba51acd2d03a9d17a4ea4f0d8db3446912c48804f\"",
+  "releases_etag": "\"afe4167dd23e4c864328d7c53591d6103b22e9bc244090016b9525af015e4e00\""
 }

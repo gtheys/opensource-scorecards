@@ -1,22 +1,22 @@
 {
   "slug": "electricitymaps/electricitymaps-contrib",
-  "fetched_at": "2026-09-28T04:46:51.901743012Z",
+  "fetched_at": "2026-12-16T15:16:08.862992317Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4034,
-    "forks": 1061,
-    "description": "The open source repository for Electricity Maps data parsers that powers the world's most comprehensive electricity data platform",
+    "stars": 4058,
+    "forks": 1084,
+    "description": "The open source repository for some of the Electricity Maps data parsers",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-25T11:43:29Z",
-    "commits_90d": 80,
-    "releases_365d": 32,
-    "median_issue_close_days": 730.6697743055555,
-    "median_pr_close_days": 1.9214872685185185,
-    "open_issues": 128,
-    "closed_issues_sampled": 4,
-    "contributors_12mo": 38,
-    "top_author_commit_share": 0.36538461538461536,
+    "last_commit_at": "2026-12-16T10:13:27Z",
+    "commits_90d": 124,
+    "releases_365d": 9,
+    "median_issue_close_days": 973.2045370370371,
+    "median_pr_close_days": 0.8421180555555555,
+    "open_issues": 103,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 47,
+    "top_author_commit_share": 0.32105263157894737,
     "top_author": {
       "login": "electricitymapsbot",
       "account_created_at": "2023-09-08T08:51:09Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 6421
-  }
+    "readme_len": 2802
+  },
+  "slow_fetched_at": "2026-12-16T15:16:08.862992317Z",
+  "commits_etag": "\"f63516eab4a0f52abb983665012977c8783182626dc9238f7e854cad3e6fe861\"",
+  "releases_etag": "\"0d9c1576c5dba37e816962983e69aec520f8dba6aa5d2dcb5f70a4fac8751fc8\""
 }

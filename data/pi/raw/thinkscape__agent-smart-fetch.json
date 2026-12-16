@@ -1,22 +1,22 @@
 {
   "slug": "thinkscape/agent-smart-fetch",
-  "fetched_at": "2026-09-12T07:59:20.892535207Z",
+  "fetched_at": "2026-12-16T14:49:16.572320044Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 61,
-    "forks": 14,
+    "stars": 66,
+    "forks": 21,
     "description": "Smarter, anti-bot resistant way to fetch stuff off the Internet",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-29T03:09:52Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-10-28T07:11:01Z",
+    "commits_90d": 3,
     "releases_365d": 2,
-    "median_issue_close_days": 10.78931712962963,
-    "median_pr_close_days": 4.119820601851852,
-    "open_issues": 9,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9912280701754386,
+    "median_issue_close_days": 0.002476851851851852,
+    "median_pr_close_days": 7.985277777777778,
+    "open_issues": 11,
+    "closed_issues_sampled": 5,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.9658119658119658,
     "top_author": {
       "login": "Thinkscape",
       "account_created_at": "2010-05-07T15:20:51Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2944
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:49:16.572320044Z",
+  "commits_etag": "\"b7a60d2cba82c5a88983e3058c8006a55bfe6e5f392c2df6468411e701f02f6a\"",
+  "releases_etag": "\"74c5525ae7985b3294265ce4cf1a00fa7e19363d7ec89fe341829c8c4c4a3592\""
 }

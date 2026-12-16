@@ -1,0 +1,32 @@
+{
+  "slug": "ghabix/pi-timeout-policy",
+  "fetched_at": "2026-12-16T14:44:41.930799901Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "description": "One timeout policy for Pi's foreground tools: 60s when unset, 2h at most, and timeouts for grep and find too.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-11-19T05:06:36Z",
+    "commits_90d": 5,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 14.169710648148149,
+    "open_issues": 2,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "MrGhabi",
+      "account_created_at": "2020-09-13T14:16:43Z",
+      "other_repos_star_sum": 7
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 5012
+  },
+  "slow_fetched_at": "2026-12-16T14:44:41.930799901Z",
+  "commits_etag": "\"0ca1bee47c00cc6eff4630a77bac08b25d4860d775956429518db6a962e40854\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

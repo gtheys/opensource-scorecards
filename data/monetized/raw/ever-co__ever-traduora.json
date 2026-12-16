@@ -1,22 +1,22 @@
 {
   "slug": "ever-co/ever-traduora",
-  "fetched_at": "2026-09-28T04:49:36.272595001Z",
+  "fetched_at": "2026-12-16T15:18:20.946623496Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2130,
-    "forks": 220,
+    "stars": 2140,
+    "forks": 224,
     "description": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-08-05T12:36:22Z",
-    "commits_90d": 32,
-    "releases_365d": 0,
-    "median_issue_close_days": 1063.0974479166669,
-    "median_pr_close_days": 39.85013310185185,
-    "open_issues": 99,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.975609756097561,
+    "last_commit_at": "2026-12-13T21:24:22Z",
+    "commits_90d": 385,
+    "releases_365d": 3,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.10060185185185186,
+    "open_issues": 98,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 8,
+    "top_author_commit_share": 0.9809523809523809,
     "top_author": {
       "login": "evereq",
       "account_created_at": "2009-08-23T10:05:45Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 10781
-  }
+    "readme_len": 11990
+  },
+  "slow_fetched_at": "2026-12-16T15:18:20.946623496Z",
+  "commits_etag": "\"10274c9f7c33cbadd4f93d69f7a5adc50c067bc6ec7bc9e626f070a169b16252\"",
+  "releases_etag": "\"ed3c1b031078d95f08dd58172a5856bb07cffcb88c29bbd2784b71ac8bfe2207\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "willothy/moveline.nvim",
-  "fetched_at": "2026-08-29T10:33:41.154172236Z",
+  "fetched_at": "2026-12-16T14:33:44.316597391Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 1150
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:44.316597391Z",
+  "commits_etag": "\"952bc6992debe5a548fcf6d789065db4e843d60cac0618c3834d5d454dbda114\"",
+  "releases_etag": "\"a46ab0086c6212a427bda6ae0d1c516ba8aad7b3e46a5d93126373ce7828fbf7\""
 }

@@ -1,0 +1,32 @@
+{
+  "slug": "zuqini/zpack.nvim",
+  "fetched_at": "2026-12-16T14:40:44.135112808Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 171,
+    "forks": 4,
+    "description": "thin layer over native 'vim.pack`, adding support for lazy-loading and lazy.nvim specs",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-15T21:24:18Z",
+    "commits_90d": 15,
+    "releases_365d": 13,
+    "median_issue_close_days": 0.4210763888888889,
+    "median_pr_close_days": 0.18286458333333333,
+    "open_issues": 0,
+    "closed_issues_sampled": 6,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.9709302325581395,
+    "top_author": {
+      "login": "zuqini",
+      "account_created_at": "2013-10-28T04:14:48Z",
+      "other_repos_star_sum": 188
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 8384
+  },
+  "slow_fetched_at": "2026-12-16T14:40:44.135112808Z",
+  "commits_etag": "\"934ebcaf0b425f8682e7f7eb5a618fe152a69ba2bddb39d3d7b04808cdb7252f\"",
+  "releases_etag": "\"d1bbb0ef9ab1b6e0d8ab0454051b9a279429483a87fc02a6b180be10e50362d3\""
+}

@@ -1,20 +1,20 @@
 {
   "slug": "ad-si/perspec",
-  "fetched_at": "2026-09-28T04:17:52.234819525Z",
+  "fetched_at": "2026-12-16T14:52:54.041657636Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 786,
-    "forks": 38,
+    "stars": 801,
+    "forks": 51,
     "description": "Scriptable desktop app to correct the perspective of images",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T13:10:43Z",
-    "commits_90d": 37,
-    "releases_365d": 3,
-    "median_issue_close_days": 475.9507523148148,
-    "median_pr_close_days": 1.529085648148148,
-    "open_issues": 18,
-    "closed_issues_sampled": 36,
+    "last_commit_at": "2026-11-25T16:09:25Z",
+    "commits_90d": 26,
+    "releases_365d": 4,
+    "median_issue_close_days": 422.0550347222222,
+    "median_pr_close_days": 1.5164583333333332,
+    "open_issues": 17,
+    "closed_issues_sampled": 38,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8995
-  }
+    "readme_len": 10421
+  },
+  "slow_fetched_at": "2026-12-16T14:52:54.041657636Z",
+  "commits_etag": "\"b926d05c1a53c1eb58c1aa6accd3f610a375bea7523df074e22d5f5a921ace62\"",
+  "releases_etag": "\"397bd75816cb0bb36e1687c8ad16d6063d96a50fd765de4ae9661bff4f8b5201\""
 }

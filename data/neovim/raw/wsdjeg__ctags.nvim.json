@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/ctags.nvim",
-  "fetched_at": "2026-08-29T10:34:20.407437197Z",
+  "fetched_at": "2026-12-16T14:34:43.490993860Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,8 +9,8 @@
     "description": "ctags integration for neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-17T00:49:57Z",
-    "commits_90d": 1,
-    "releases_365d": 2,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 7.034965277777777,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3936
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:43.490993860Z",
+  "commits_etag": "\"5c5358dc0547fcb42ca9357b49c0648018f0d5c8262da1e002e08896b62428fe\"",
+  "releases_etag": "\"5cd63d50434ffdeec31424070dd050dba32f9b046bc4c9104eda262a75e3829b\""
 }

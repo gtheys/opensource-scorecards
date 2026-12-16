@@ -1,22 +1,22 @@
 {
   "slug": "betterbahn/betterbahn",
-  "fetched_at": "2026-09-28T04:28:17.299725810Z",
+  "fetched_at": "2026-12-16T15:01:28.312196125Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2533,
+    "stars": 2557,
     "forks": 186,
     "description": "BetterBahn is an open-source project that aims to improve the train travel experience in germany. The current focus is on split-ticketing. However, further functions are planned to follow in the future.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-06-10T10:46:15Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-04T18:40:05Z",
+    "commits_90d": 3,
     "releases_365d": 0,
-    "median_issue_close_days": 171.5524363425926,
-    "median_pr_close_days": 1.1431770833333332,
-    "open_issues": 10,
+    "median_issue_close_days": 205.89725115740742,
+    "median_pr_close_days": 2.6581712962962962,
+    "open_issues": 6,
     "closed_issues_sampled": 10,
-    "contributors_12mo": 9,
-    "top_author_commit_share": 0.43333333333333335,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "FunctionDJ",
       "account_created_at": "2017-12-26T22:19:52Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 3139
-  }
+    "readme_len": 3096
+  },
+  "slow_fetched_at": "2026-12-16T15:01:28.312196125Z",
+  "commits_etag": "\"28eaa0f4f1256a9afcd4ad34ca127665bcb449cf984dfec5a982eea32620d559\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

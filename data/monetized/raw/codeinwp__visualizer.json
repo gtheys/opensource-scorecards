@@ -1,29 +1,32 @@
 {
   "slug": "codeinwp/visualizer",
-  "fetched_at": "2026-09-28T04:37:01.888480865Z",
+  "fetched_at": "2026-12-16T15:08:16.556621778Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 108,
+    "stars": 107,
     "forks": 29,
     "description": "WordPress Visualizer plugin is a simple, easy to use and quite powerful tool to create, manage and embed interactive charts into your WordPress posts and pages.",
     "license_spdx": null,
-    "last_commit_at": "2026-09-11T18:59:26Z",
-    "commits_90d": 75,
-    "releases_365d": 12,
-    "median_issue_close_days": 42.53854166666667,
-    "median_pr_close_days": 1.784375,
-    "open_issues": 38,
+    "last_commit_at": "2026-12-11T07:31:02Z",
+    "commits_90d": 158,
+    "releases_365d": 15,
+    "median_issue_close_days": 8.584675925925925,
+    "median_pr_close_days": 0.1869097222222222,
+    "open_issues": 34,
     "closed_issues_sampled": 5,
-    "contributors_12mo": 14,
-    "top_author_commit_share": 0.2868525896414343,
+    "contributors_12mo": 15,
+    "top_author_commit_share": 0.35,
     "top_author": {
-      "login": "HardeepAsrani",
-      "account_created_at": "2012-10-25T14:45:24Z",
-      "other_repos_star_sum": 136
+      "login": "vytisbulkevicius",
+      "account_created_at": "2018-02-18T10:57:34Z",
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 54743
-  }
+    "readme_len": 25090
+  },
+  "slow_fetched_at": "2026-12-16T15:08:16.556621778Z",
+  "commits_etag": "\"4530cf447493b731dce0ed9e5917c1ee60450df0eaddfe2ae430844adbb62945\"",
+  "releases_etag": "\"7c6236606cb6172f80d23ed7137906d3678681c58870d0afb3a47cd9a0ac3a05\""
 }

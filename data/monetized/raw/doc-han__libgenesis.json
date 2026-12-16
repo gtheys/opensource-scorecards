@@ -1,6 +1,6 @@
 {
   "slug": "doc-han/libgenesis",
-  "fetched_at": "2026-09-28T04:43:58.732063060Z",
+  "fetched_at": "2026-12-16T15:13:42.732472106Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.7866319444444444,
-    "open_issues": 4,
+    "open_issues": 5,
     "closed_issues_sampled": 0,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 2890
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:13:42.732472106Z",
+  "commits_etag": "\"6c4d3288a2bb1e025c98a8909f03bd44b0beaad72f61b72d1129223df5917cdc\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

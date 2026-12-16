@@ -1,6 +1,6 @@
 {
   "slug": "tjdevries/vlog.nvim",
-  "fetched_at": "2026-08-29T10:31:16.180888847Z",
+  "fetched_at": "2026-12-16T14:28:37.066181993Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2379
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:37.066181993Z",
+  "commits_etag": "\"1b2ac13dec6b7502d8fc19235885be4ffa88ec9f7b71ed6b810d13a02baac5ca\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

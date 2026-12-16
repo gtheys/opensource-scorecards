@@ -1,22 +1,22 @@
 {
   "slug": "chthollyphile/folia-major",
-  "fetched_at": "2026-09-28T04:34:59.425878665Z",
+  "fetched_at": "2026-12-16T15:06:26.690224429Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3131,
-    "forks": 237,
-    "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器",
+    "stars": 14631,
+    "forks": 1550,
+    "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T07:14:19Z",
-    "commits_90d": 922,
+    "last_commit_at": "2026-12-14T01:45:29Z",
+    "commits_90d": 987,
     "releases_365d": 100,
-    "median_issue_close_days": 0.47506944444444443,
-    "median_pr_close_days": 0.027662037037037037,
-    "open_issues": 18,
-    "closed_issues_sampled": 19,
-    "contributors_12mo": 19,
-    "top_author_commit_share": 0.8675352877307275,
+    "median_issue_close_days": 2.1740856481481483,
+    "median_pr_close_days": 0.010162037037037037,
+    "open_issues": 168,
+    "closed_issues_sampled": 10,
+    "contributors_12mo": 15,
+    "top_author_commit_share": 0.9255429162357808,
     "top_author": {
       "login": "chthollyphile",
       "account_created_at": "2017-07-18T12:51:51Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 13645
-  }
+    "readme_len": 17478
+  },
+  "slow_fetched_at": "2026-12-16T15:06:26.690224429Z",
+  "commits_etag": "\"e186439bdc2c69f100f0d559e0620d91b2b490eec13eda306531ddd4b38190a2\"",
+  "releases_etag": "\"b79752b47a48ab7400278f55fb8e524d577a085b998a28c8a1da464f28239691\""
 }

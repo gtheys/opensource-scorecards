@@ -1,29 +1,32 @@
 {
   "slug": "adguardteam/adguardforios",
-  "fetched_at": "2026-09-28T04:18:24.500279753Z",
+  "fetched_at": "2026-12-16T14:53:21.569380453Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1704,
-    "forks": 241,
+    "stars": 1738,
+    "forks": 253,
     "description": "The most advanced ad blocker for iOS",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-08-26T11:12:55Z",
-    "commits_90d": 2,
-    "releases_365d": 10,
-    "median_issue_close_days": 10.432754629629631,
-    "median_pr_close_days": null,
-    "open_issues": 200,
-    "closed_issues_sampled": 50,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.6666666666666666,
+    "last_commit_at": "2026-12-16T06:43:21Z",
+    "commits_90d": 7,
+    "releases_365d": 13,
+    "median_issue_close_days": 12.535590277777779,
+    "median_pr_close_days": 39.085787037037036,
+    "open_issues": 211,
+    "closed_issues_sampled": 49,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.8181818181818182,
     "top_author": {
       "login": "Numci",
       "account_created_at": "2019-08-09T19:42:53Z",
       "other_repos_star_sum": 0
     },
-    "has_ci": false,
+    "has_ci": true,
     "has_tests": false,
-    "readme_len": 6021
-  }
+    "readme_len": 5834
+  },
+  "slow_fetched_at": "2026-12-16T14:53:21.569380453Z",
+  "commits_etag": "\"0d223f2308beb821ebfce665b38f813b3b5172f080bc99c43e9a5605d28072f4\"",
+  "releases_etag": "\"5bc78abc4208bdd913ce53967ed33742694be641156c24a0e6467989381ee1f2\""
 }

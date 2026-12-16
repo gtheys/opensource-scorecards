@@ -1,11 +1,11 @@
 {
   "slug": "tomasiser/vim-code-dark",
-  "fetched_at": "2026-08-29T10:31:31.683311509Z",
+  "fetched_at": "2026-12-16T14:28:59.192110549Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1000,
-    "forks": 175,
+    "stars": 1003,
+    "forks": 174,
     "description": "Dark color scheme for Vim and vim-airline, inspired by Dark+ in Visual Studio Code",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6446
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:59.192110549Z",
+  "commits_etag": "\"dffa6817642dbd482eac6cf32ac475b4000146da6fe28cbfe840f9c56ad662f6\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

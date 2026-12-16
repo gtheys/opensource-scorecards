@@ -1,0 +1,32 @@
+{
+  "slug": "powerfooi/roamgate",
+  "fetched_at": "2026-12-16T14:47:53.184996095Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 330,
+    "forks": 45,
+    "description": "A Herdr client for any screen. Control terminals, monitor coding agents, and review files and diffs from desktop or mobile.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-16T13:53:38Z",
+    "commits_90d": 262,
+    "releases_365d": 63,
+    "median_issue_close_days": 25.024270833333333,
+    "median_pr_close_days": 0.2959375,
+    "open_issues": 2,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 18,
+    "top_author_commit_share": 0.6794258373205742,
+    "top_author": {
+      "login": "powerfooI",
+      "account_created_at": "2017-03-02T07:26:00Z",
+      "other_repos_star_sum": 340
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 10416
+  },
+  "slow_fetched_at": "2026-12-16T14:47:53.184996095Z",
+  "commits_etag": "\"5f68c66a00dac888ef4ed3f9c835ab58903dba28b85a9cad44b06e9adb518a3b\"",
+  "releases_etag": "\"773cf414d32b5366785975c9e1af8cdf62f79936c9eee3412d04b1299805ffe4\""
+}

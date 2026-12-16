@@ -1,6 +1,6 @@
 {
   "slug": "thelazycat00/termfile-nvim",
-  "fetched_at": "2026-08-29T10:30:44.987590877Z",
+  "fetched_at": "2026-12-16T14:27:30.310898372Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": null,
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-22T16:12:30Z",
-    "commits_90d": 21,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.005613425925925926,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7352
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:30.310898372Z",
+  "commits_etag": "\"b3f3cd02adbffb6f4b67126b180fe479369f70b589afb70bbe5319ef4ab2d457\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

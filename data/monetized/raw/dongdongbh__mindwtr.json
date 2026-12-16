@@ -1,22 +1,22 @@
 {
   "slug": "dongdongbh/mindwtr",
-  "fetched_at": "2026-09-28T04:44:27.615540635Z",
+  "fetched_at": "2026-12-16T15:14:07.721785747Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2134,
-    "forks": 134,
+    "stars": 2616,
+    "forks": 184,
     "description": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-28T03:47:12Z",
+    "last_commit_at": "2026-12-16T15:07:23Z",
     "commits_90d": 1000,
     "releases_365d": 100,
-    "median_issue_close_days": 3.862673611111111,
-    "median_pr_close_days": 0.0016203703703703703,
-    "open_issues": 65,
-    "closed_issues_sampled": 47,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.989,
+    "median_issue_close_days": 10.648530092592592,
+    "median_pr_close_days": 0.3038888888888889,
+    "open_issues": 154,
+    "closed_issues_sampled": 43,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.992,
     "top_author": {
       "login": "dongdongbh",
       "account_created_at": "2015-02-20T03:06:11Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 16305
-  }
+    "readme_len": 17306
+  },
+  "slow_fetched_at": "2026-12-16T15:14:07.721785747Z",
+  "commits_etag": "\"deaa4814e92af8b33bf27269f412d6ec63e9a80a83692b76c2f2fece5f9e4d76\"",
+  "releases_etag": "\"28d25f58dc640589dc2b1ebf80dd3bd6af2639ba3319c6768b2187556d4bc608\""
 }

@@ -1,29 +1,32 @@
 {
   "slug": "bemasher/rtlamr",
-  "fetched_at": "2026-09-28T04:27:41.456831165Z",
+  "fetched_at": "2026-12-16T15:00:55.628548659Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2544,
-    "forks": 276,
+    "stars": 2565,
+    "forks": 279,
     "description": "An rtl-sdr receiver for Itron ERT compatible smart meters operating in the 900MHz ISM band.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-07-25T22:12:46Z",
-    "commits_90d": 3,
-    "releases_365d": 1,
-    "median_issue_close_days": 55.09364583333333,
-    "median_pr_close_days": 725.8940277777778,
-    "open_issues": 10,
-    "closed_issues_sampled": 42,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.75,
+    "last_commit_at": "2026-11-18T03:45:11Z",
+    "commits_90d": 17,
+    "releases_365d": 3,
+    "median_issue_close_days": 52.88736111111111,
+    "median_pr_close_days": 1.4255671296296297,
+    "open_issues": 6,
+    "closed_issues_sampled": 32,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.8148148148148148,
     "top_author": {
       "login": "bemasher",
       "account_created_at": "2009-04-30T21:24:56Z",
       "other_repos_star_sum": 3149
     },
     "has_ci": true,
-    "has_tests": false,
+    "has_tests": true,
     "readme_len": 6888
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:00:55.628548659Z",
+  "commits_etag": "\"7449d990a93d61ea750d245382218ea0daeac00342e24c5c2d59cadebba8f985\"",
+  "releases_etag": "\"4b1dd62c4cdc82b2d09d63e2cffce9a0d110399391675539f0b0e201b3457cc3\""
 }

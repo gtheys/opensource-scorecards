@@ -1,22 +1,22 @@
 {
   "slug": "dictionarry-hub/profilarr",
-  "fetched_at": "2026-09-28T04:43:10.571164663Z",
+  "fetched_at": "2026-12-16T15:13:12.476007170Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2654,
-    "forks": 56,
+    "stars": 2819,
+    "forks": 61,
     "description": "Configuration Management Platform for Radarr/Sonarr",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T00:41:28Z",
-    "commits_90d": 40,
-    "releases_365d": 14,
-    "median_issue_close_days": 1.6733217592592593,
-    "median_pr_close_days": 0.005185185185185185,
-    "open_issues": 32,
-    "closed_issues_sampled": 19,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.9880668257756563,
+    "last_commit_at": "2026-12-07T19:28:17Z",
+    "commits_90d": 101,
+    "releases_365d": 16,
+    "median_issue_close_days": 23.31515625,
+    "median_pr_close_days": 0.03141782407407408,
+    "open_issues": 18,
+    "closed_issues_sampled": 8,
+    "contributors_12mo": 11,
+    "top_author_commit_share": 0.9842233009708737,
     "top_author": {
       "login": "santiagosayshey",
       "account_created_at": "2021-12-30T09:48:45Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 11950
-  }
+    "readme_len": 12604
+  },
+  "slow_fetched_at": "2026-12-16T15:13:12.476007170Z",
+  "commits_etag": "\"42c39001379a4ca8d7eb48f2aa8408a383fe609ce69b05907fdef3e3d1968a24\"",
+  "releases_etag": "\"5c11b6e9f87cc6c7f11aeb45e9dd32d4b12691e71d9ec6b56422b8bcd7975d58\""
 }

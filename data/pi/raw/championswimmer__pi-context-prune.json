@@ -1,22 +1,22 @@
 {
   "slug": "championswimmer/pi-context-prune",
-  "fetched_at": "2026-09-12T07:50:46.741674735Z",
+  "fetched_at": "2026-12-16T14:42:38.939386788Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 237,
-    "forks": 24,
+    "stars": 258,
+    "forks": 31,
     "description": "Pi coding-agent extension for pruning tool-call trees",
-    "license_spdx": null,
-    "last_commit_at": "2026-09-04T01:43:06Z",
-    "commits_90d": 29,
-    "releases_365d": 0,
-    "median_issue_close_days": 8.884282407407408,
-    "median_pr_close_days": 2.343958333333333,
-    "open_issues": 9,
-    "closed_issues_sampled": 11,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.849624060150376,
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-14T14:14:58Z",
+    "commits_90d": 48,
+    "releases_365d": 2,
+    "median_issue_close_days": 67.37372685185186,
+    "median_pr_close_days": 0.4401967592592593,
+    "open_issues": 11,
+    "closed_issues_sampled": 19,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.8453038674033149,
     "top_author": {
       "login": "championswimmer",
       "account_created_at": "2012-01-13T07:41:40Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 26230
-  }
+    "readme_len": 29776
+  },
+  "slow_fetched_at": "2026-12-16T14:42:38.939386788Z",
+  "commits_etag": "\"191b30b0492be22550dac148825e849b92558cded3f0f5dd227c805d2e789049\"",
+  "releases_etag": "\"b7a6e7d028ca0e3a2ba5151c413901eb27d8ee4ab1c769635e0827546a52d665\""
 }

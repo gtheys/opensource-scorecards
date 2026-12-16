@@ -1,6 +1,6 @@
 {
   "slug": "t-b-t-nchos/fmp7.nvim",
-  "fetched_at": "2026-09-18T08:44:30.999763880Z",
+  "fetched_at": "2026-12-16T14:25:37.456078304Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 4069
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:37.456078304Z",
+  "commits_etag": "\"68d29398adb637474406e693b035aac574b593fb185324f335f5e6a6e5cb83ed\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

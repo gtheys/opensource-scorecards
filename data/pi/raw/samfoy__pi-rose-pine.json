@@ -1,15 +1,15 @@
 {
   "slug": "samfoy/pi-rose-pine",
-  "fetched_at": "2026-09-12T07:58:25.450209258Z",
+  "fetched_at": "2026-12-16T14:48:28.807382119Z",
   "status": "ok",
   "data": {
-    "archived": false,
+    "archived": true,
     "stars": 2,
     "forks": 0,
     "description": "Rosé Pine theme for pi",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-21T19:24:42Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-09-24T20:08:36Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 2.4285995370370372,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 547
-  }
+    "readme_len": 744
+  },
+  "slow_fetched_at": "2026-12-16T14:48:28.807382119Z",
+  "commits_etag": "\"ac8cc1d5b85021f34e55c690c6e70bef0b0cb17efb97ef0263c1cdc1d0fefff4\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

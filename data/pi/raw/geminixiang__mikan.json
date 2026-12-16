@@ -1,0 +1,32 @@
+{
+  "slug": "geminixiang/mikan",
+  "fetched_at": "2026-12-16T14:44:25.845980663Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 11,
+    "forks": 4,
+    "description": "Self-hosted AI coding agent for organizations: every Slack channel and DM gets its own sandboxed workspace, credentials, and memory.",
+    "license_spdx": "NOASSERTION",
+    "last_commit_at": "2026-12-15T07:36:51Z",
+    "commits_90d": 979,
+    "releases_365d": 100,
+    "median_issue_close_days": 0.030127314814814815,
+    "median_pr_close_days": 0.02546296296296296,
+    "open_issues": 7,
+    "closed_issues_sampled": 5,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "geminixiang",
+      "account_created_at": "2015-02-19T18:09:11Z",
+      "other_repos_star_sum": 45
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 8194
+  },
+  "slow_fetched_at": "2026-12-16T14:44:25.845980663Z",
+  "commits_etag": "\"234d249c05b56def5a3ac373bc444dc7709b13ea81894ae0dfd1b17a172d416a\"",
+  "releases_etag": "\"1a3d1f85ae2ea3a4b550b8b04261272db7d3e8b05704324564caf324e85181b7\""
+}

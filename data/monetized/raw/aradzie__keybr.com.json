@@ -1,22 +1,22 @@
 {
   "slug": "aradzie/keybr.com",
-  "fetched_at": "2026-09-28T04:23:50.191882500Z",
+  "fetched_at": "2026-12-16T14:57:53.212823843Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4749,
-    "forks": 463,
+    "stars": 4911,
+    "forks": 499,
     "description": "The smartest way to learn touch typing and improve your typing speed.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-22T14:18:12Z",
-    "commits_90d": 4,
+    "last_commit_at": "2026-09-28T18:39:32Z",
+    "commits_90d": 5,
     "releases_365d": 0,
-    "median_issue_close_days": 32.426747685185184,
-    "median_pr_close_days": 6.271435185185185,
-    "open_issues": 326,
-    "closed_issues_sampled": 19,
-    "contributors_12mo": 13,
-    "top_author_commit_share": 0.7936507936507936,
+    "median_issue_close_days": 84.62722800925926,
+    "median_pr_close_days": 4.432025462962963,
+    "open_issues": 343,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 10,
+    "top_author_commit_share": 0.7567567567567568,
     "top_author": {
       "login": "aradzie",
       "account_created_at": "2009-01-05T20:07:23Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2187
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:57:53.212823843Z",
+  "commits_etag": "\"455e285373c92fa712184694e88700455dd8ece04f9f9c477f2bb80406d7b814\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

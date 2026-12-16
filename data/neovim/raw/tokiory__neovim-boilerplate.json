@@ -1,10 +1,10 @@
 {
   "slug": "tokiory/neovim-boilerplate",
-  "fetched_at": "2026-08-29T10:31:29.960041813Z",
+  "fetched_at": "2026-12-16T14:28:56.161543005Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 133,
+    "stars": 135,
     "forks": 12,
     "description": "Modern Neovim Boilerplate ✨",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 5711
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:56.161543005Z",
+  "commits_etag": "\"1ef500ce6efad2eb5f8e827b09a5de37e1071343b13b430787b5e1ef850df814\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

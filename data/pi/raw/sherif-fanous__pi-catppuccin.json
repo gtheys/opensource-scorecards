@@ -1,15 +1,15 @@
 {
   "slug": "sherif-fanous/pi-catppuccin",
-  "fetched_at": "2026-09-12T07:58:37.835284790Z",
+  "fetched_at": "2026-12-16T14:48:38.562133437Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 6,
-    "forks": 0,
+    "forks": 1,
     "description": "Catppuccin themes for the Pi coding agent",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-04T23:29:16Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-10-13T20:20:29Z",
+    "commits_90d": 9,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 579
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:48:38.562133437Z",
+  "commits_etag": "\"65accef0b047085f3d4f47e8cb6db7fa7aa997fed70a5735bf845fe6b0103263\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

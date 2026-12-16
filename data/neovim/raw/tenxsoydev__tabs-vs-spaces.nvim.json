@@ -1,11 +1,11 @@
 {
   "slug": "tenxsoydev/tabs-vs-spaces.nvim",
-  "fetched_at": "2026-08-29T10:30:09.121746455Z",
+  "fetched_at": "2026-12-16T14:26:45.449143740Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 26,
-    "forks": 0,
+    "stars": 27,
+    "forks": 1,
     "description": "Hint and fix deviating indentation.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2945
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:45.449143740Z",
+  "commits_etag": "\"e1c9d81f1a3375f23f248a679f52e49dfd05a8d20e45eb890ed33cae079ef2a3\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

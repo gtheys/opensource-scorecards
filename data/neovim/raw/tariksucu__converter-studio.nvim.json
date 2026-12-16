@@ -1,0 +1,32 @@
+{
+  "slug": "tariksucu/converter-studio.nvim",
+  "fetched_at": "2026-12-16T14:26:33.217237734Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Convert files from Neovim: on your computer first (FFmpeg, LibreOffice, Pandoc, ImageMagick, Ghostscript, Tesseract), or with Converter Studio's desktop app and cloud when you choose.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-11-26T14:34:31Z",
+    "commits_90d": 2,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "tariksucu",
+      "account_created_at": "2021-07-01T13:53:01Z",
+      "other_repos_star_sum": 5
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 11135
+  },
+  "slow_fetched_at": "2026-12-16T14:26:33.217237734Z",
+  "commits_etag": "\"4ed875e8d24d2dbf3882f42003b23154d8eb7aa61e0e91e073128f04437c17d9\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+}

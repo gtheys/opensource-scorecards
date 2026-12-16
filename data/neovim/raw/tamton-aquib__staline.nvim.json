@@ -1,10 +1,10 @@
 {
   "slug": "tamton-aquib/staline.nvim",
-  "fetched_at": "2026-08-29T10:29:47.163227984Z",
+  "fetched_at": "2026-12-16T14:26:15.679162686Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 399,
+    "stars": 403,
     "forks": 21,
     "description": "A modern lightweight statusline and bufferline plugin for neovim in lua.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7022
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:15.679162686Z",
+  "commits_etag": "\"0f98a96b5c7424644d49dacd4a6d064d24b425fbc44e2a9faa8125ee5e773802\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

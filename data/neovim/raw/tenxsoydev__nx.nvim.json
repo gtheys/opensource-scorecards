@@ -1,6 +1,6 @@
 {
   "slug": "tenxsoydev/nx.nvim",
-  "fetched_at": "2026-08-29T10:30:07.331110044Z",
+  "fetched_at": "2026-12-16T14:26:43.256958606Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 21760
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:43.256958606Z",
+  "commits_etag": "\"a93164ee63e4a9c43ed6eac230fc59dbb0e70186d842ffd41efec4f703b4633e\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

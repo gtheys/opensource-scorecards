@@ -1,6 +1,6 @@
 {
   "slug": "codella/pi-packages",
-  "fetched_at": "2026-09-12T07:51:57.070191559Z",
+  "fetched_at": "2026-12-16T14:43:18.697225705Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3063
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:43:18.697225705Z",
+  "commits_etag": "\"3f213ed51037e4af58bb3e24921896e742f41bbfc094d948633e4183fffcc240\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

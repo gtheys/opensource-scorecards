@@ -1,6 +1,6 @@
 {
   "slug": "2nthony/sponsors-cli",
-  "fetched_at": "2026-09-28T04:16:10.009473177Z",
+  "fetched_at": "2026-12-16T14:51:19.182189019Z",
   "status": "ok",
   "data": {
     "archived": true,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 965
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:51:19.182189019Z",
+  "commits_etag": "\"b1c81e589c868ea4796c58006d6a7d5f0210bde0b10c8f52fb6c0d57c2dbadda\"",
+  "releases_etag": "\"df6872744443fc06f1026a97a0931faf863113a183548844fc9ea269fd574d71\""
 }

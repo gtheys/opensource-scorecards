@@ -1,0 +1,32 @@
+{
+  "slug": "shttty/compaction-recall",
+  "fetched_at": "2026-12-16T14:48:42.831811357Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Pi compacted-history recall tools and reproducible retrieval benchmarks",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T13:22:02Z",
+    "commits_90d": 134,
+    "releases_365d": 8,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "shttty",
+      "account_created_at": "2017-09-29T10:31:53Z",
+      "other_repos_star_sum": 7
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 7408
+  },
+  "slow_fetched_at": "2026-12-16T14:48:42.831811357Z",
+  "commits_etag": "\"9ebae7d3fed9a814c6ff4943a37ceb09697ee33c2a2a62e3eabc0275137da722\"",
+  "releases_etag": "\"b1060c57e1a2b5bacce42ebb317067b6f4759cbc7441d3827887bbe32285867b\""
+}

@@ -1,6 +1,6 @@
 {
   "slug": "theknightsofrohan/csvlens.nvim",
-  "fetched_at": "2026-08-29T10:30:33.023085186Z",
+  "fetched_at": "2026-12-16T14:27:18.112843152Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2906
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:18.112843152Z",
+  "commits_etag": "\"e51412bf9d6bbb025ef46448ee8e1b5fbcf8567ee5e6bf915f38c613c64e7c0b\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

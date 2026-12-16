@@ -1,10 +1,10 @@
 {
   "slug": "enms-automation/enms",
-  "fetched_at": "2026-09-28T04:48:21.182834514Z",
+  "fetched_at": "2026-12-16T15:17:18.110810942Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 844,
+    "stars": 847,
     "forks": 160,
     "description": "An enterprise-grade vendor-agnostic network automation platform.",
     "license_spdx": "GPL-3.0",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 9034
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:17:18.110810942Z",
+  "commits_etag": "\"940c65ec1811945ba1a70ba14c2e89fd7e35a4a7008581ac72dfd30643014475\"",
+  "releases_etag": "\"271bbf487c18b2272fa88e3c23f3f5234b677f62290401629274201068bcf969\""
 }

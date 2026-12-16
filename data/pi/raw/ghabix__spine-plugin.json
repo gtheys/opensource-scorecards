@@ -1,0 +1,32 @@
+{
+  "slug": "ghabix/spine-plugin",
+  "fetched_at": "2026-12-16T14:44:45.360991377Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 6,
+    "forks": 3,
+    "description": "Spine context-compilation SDK and plugins for Pi (@spinejit/pi-spinejit) and DeepSeek Harness (@spinejit/dsh-spinejit).",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-12-11T17:49:28Z",
+    "commits_90d": 132,
+    "releases_365d": 0,
+    "median_issue_close_days": 2.9100810185185186,
+    "median_pr_close_days": 4.340034722222223,
+    "open_issues": 8,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.8533333333333334,
+    "top_author": {
+      "login": "MrGhabi",
+      "account_created_at": "2020-09-13T14:16:43Z",
+      "other_repos_star_sum": 7
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 6344
+  },
+  "slow_fetched_at": "2026-12-16T14:44:45.360991377Z",
+  "commits_etag": "\"e67f9901acc8f1654e1ad94ec871907ff0e2ea4ad9f9b5f9c4007b805f30c87a\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

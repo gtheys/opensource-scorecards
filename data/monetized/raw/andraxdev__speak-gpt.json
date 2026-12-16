@@ -1,22 +1,22 @@
 {
   "slug": "andraxdev/speak-gpt",
-  "fetched_at": "2026-09-28T04:22:09.492137385Z",
+  "fetched_at": "2026-12-16T14:56:26.081109455Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 445,
-    "forks": 78,
+    "stars": 449,
+    "forks": 82,
     "description": "Your personal voice assistant based on OpenAI ChatGPT.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-07-19T19:06:42Z",
-    "commits_90d": 4,
-    "releases_365d": 5,
-    "median_issue_close_days": 0.41192708333333333,
-    "median_pr_close_days": 1.9516435185185186,
+    "commits_90d": 0,
+    "releases_365d": 4,
+    "median_issue_close_days": 0.4362847222222222,
+    "median_pr_close_days": 2.0070023148148146,
     "open_issues": 10,
-    "closed_issues_sampled": 42,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.92,
+    "closed_issues_sampled": 41,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9411764705882353,
     "top_author": {
       "login": "AndraxDev",
       "account_created_at": "2018-09-27T14:22:42Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7130
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:56:26.081109455Z",
+  "commits_etag": "\"c63dea51fc14b037df2445b8a1bfcb92b900a8b73a49fa85a631398f16b40b54\"",
+  "releases_etag": "\"f10219d25d1b0332c0ea2cf0472589ace836b136535bb74aafc9281689d50aef\""
 }

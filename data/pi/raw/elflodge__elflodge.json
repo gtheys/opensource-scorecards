@@ -1,0 +1,32 @@
+{
+  "slug": "elflodge/elflodge",
+  "fetched_at": "2026-12-16T14:44:04.105778019Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 12,
+    "forks": 2,
+    "description": "Hundreds of agents working unattended. One job API. Run sandboxed agents in parallel on your own machine, without a costly fleet of hosted sandboxes. Send a task or a whole batch; get structured results your code can use.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T16:36:35Z",
+    "commits_90d": 284,
+    "releases_365d": 13,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.03912615740740741,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "lodgekeeper",
+      "account_created_at": "2014-03-27T12:58:43Z",
+      "other_repos_star_sum": 9
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 18221
+  },
+  "slow_fetched_at": "2026-12-16T14:44:04.105778019Z",
+  "commits_etag": "\"4faa62cb7c2846b094bcf4645d5cd3c5662d011a6adee184bed58ba4b531a951\"",
+  "releases_etag": "\"169ec4950a477e23d311fce5d52557dc27b1e202697b0fdfe892a4baf0e576a8\""
+}

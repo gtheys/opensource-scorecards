@@ -1,10 +1,10 @@
 {
   "slug": "edoardo001/matebook-13-hackintosh",
-  "fetched_at": "2026-09-28T04:46:26.666964897Z",
+  "fetched_at": "2026-12-16T15:15:46.056497865Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 108,
+    "stars": 106,
     "forks": 13,
     "description": "Hackintosh Matebook 13",
     "license_spdx": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6474
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:15:46.056497865Z",
+  "commits_etag": "\"43353959fb32ed3024523d5f90885e0a58522e756c8ddad47d2eacabd8f64d17\"",
+  "releases_etag": "\"82e2d7697dd75fe08d8b7fda38adc9f81b7f45377c14b07b16d08f09413710fd\""
 }

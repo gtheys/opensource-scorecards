@@ -1,0 +1,32 @@
+{
+  "slug": "mavam/webfox",
+  "fetched_at": "2026-12-16T14:46:24.970455591Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 94,
+    "forks": 18,
+    "description": "The web, from your terminal. Search, extract pages, get grounded answers, and run deep research with your choice of providers. CLI, TypeScript library, and Pi extension.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-04T09:04:09Z",
+    "commits_90d": 20,
+    "releases_365d": 39,
+    "median_issue_close_days": 3.2275810185185185,
+    "median_pr_close_days": 0.022511574074074073,
+    "open_issues": 1,
+    "closed_issues_sampled": 5,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.9337349397590361,
+    "top_author": {
+      "login": "mavam",
+      "account_created_at": "2009-02-12T00:12:03Z",
+      "other_repos_star_sum": 3390
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 12823
+  },
+  "slow_fetched_at": "2026-12-16T14:46:24.970455591Z",
+  "commits_etag": "\"8a07ef90b06f65e01914bf0fc985e6f37586b2816d225ede5dbcfa3ad839b0aa\"",
+  "releases_etag": "\"6f5401407ac66025171f91edcca2c5386795284f8bb4916be27eebcfb838a70c\""
+}

@@ -1,10 +1,10 @@
 {
   "slug": "corpus-os/corpusos",
-  "fetched_at": "2026-09-28T04:38:04.015488023Z",
+  "fetched_at": "2026-12-16T15:09:00.254484034Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 205,
+    "stars": 207,
     "forks": 9,
     "description": "Open-source protocol suite standardizing LLM, Vector, Graph, and Embedding infrastructure across LangChain, LlamaIndex, AutoGen, CrewAI, Semantic Kernel, and MCP. 3,330+ conformance tests. One protocol. Any framework. Any provider.",
     "license_spdx": "Apache-2.0",
@@ -13,10 +13,10 @@
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0006712962962962962,
-    "open_issues": 6,
+    "open_issues": 5,
     "closed_issues_sampled": 0,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.994,
+    "top_author_commit_share": 0.9938775510204082,
     "top_author": {
       "login": "LOWVesspucci",
       "account_created_at": "2019-11-20T04:28:16Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 45689
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:09:00.254484034Z",
+  "commits_etag": "\"207a86f31c24ec7e6b680b98d3fb7819b5d62ac082da384bfe11894b5207ba7d\"",
+  "releases_etag": "\"7904a393c2298e2af90e160c9e2f00ffaefc2b2bc552d416c4c9e7ab04668928\""
 }

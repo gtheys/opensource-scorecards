@@ -1,29 +1,28 @@
 {
   "slug": "chroxify/haptic",
-  "fetched_at": "2026-09-28T04:34:54.526897965Z",
+  "fetched_at": "2026-12-16T15:06:23.832488469Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1706,
+    "stars": 1698,
     "forks": 54,
     "description": "A new local-first, privacy-focused and open-source home for your markdown notes",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2025-10-01T22:05:08Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.8229166666666666,
-    "median_pr_close_days": 0.5734027777777778,
-    "open_issues": 41,
+    "median_pr_close_days": 1.0969849537037037,
+    "open_issues": 40,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "chroxify",
-      "account_created_at": "2020-05-24T22:05:38Z",
-      "other_repos_star_sum": 2578
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 3767
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:06:23.832488469Z",
+  "commits_etag": "\"d2c6090c0cc4703fb1db93b031945d0e56dcd98a038aa33583ed3164f5b8b49e\"",
+  "releases_etag": "\"2984e8ae3ebfea1b7e65166b583671121d77246def53cf5b33192c8b18ac19e4\""
 }

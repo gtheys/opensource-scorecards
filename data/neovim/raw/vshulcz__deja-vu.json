@@ -1,0 +1,32 @@
+{
+  "slug": "vshulcz/deja-vu",
+  "fetched_at": "2026-12-16T14:31:59.130129201Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1926,
+    "forks": 270,
+    "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-16T13:39:55Z",
+    "commits_90d": 984,
+    "releases_365d": 86,
+    "median_issue_close_days": 0.6453935185185186,
+    "median_pr_close_days": 0.1776273148148148,
+    "open_issues": 35,
+    "closed_issues_sampled": 23,
+    "contributors_12mo": 122,
+    "top_author_commit_share": 0.62970498474059,
+    "top_author": {
+      "login": "vshulcz",
+      "account_created_at": "2022-02-13T20:01:17Z",
+      "other_repos_star_sum": 1998
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 34951
+  },
+  "slow_fetched_at": "2026-12-16T14:31:59.130129201Z",
+  "commits_etag": "\"cb0d82d1b7eb6d70331ede8285efd5cf0936f2299ccf3847ba4dfada41eb2b12\"",
+  "releases_etag": "\"88e8edf3ad88a5c550d4bf8ac4b8c763fe05293c364c1e1813d710f077e00e31\""
+}

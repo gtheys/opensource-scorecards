@@ -1,11 +1,11 @@
 {
   "slug": "clay-bios/lenovo-thinkpad-t450s-hackintosh-opencore",
-  "fetched_at": "2026-09-28T04:36:08.381575681Z",
+  "fetched_at": "2026-12-16T15:07:28.630352579Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 308,
-    "forks": 57,
+    "stars": 310,
+    "forks": 58,
     "description": "此仓库可以让你在macos中使用ThinkPad T450s T450 X250 X1C3的所有功能(不包括指纹、VGA)，且99%接近于白苹果的完美黑苹果。",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 10292
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:07:28.630352579Z",
+  "commits_etag": "\"ba89eb8e7bfa59933a6f90733e308ba39e67533b7aa6cdb9d0b6e56e8f350650\"",
+  "releases_etag": "\"10f8e1f9e927a7f22e6dad4c85d877eb9cecb195b71c61cff408f4de1d065fe8\""
 }

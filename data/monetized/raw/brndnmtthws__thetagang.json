@@ -1,22 +1,22 @@
 {
   "slug": "brndnmtthws/thetagang",
-  "fetched_at": "2026-09-28T04:30:56.347300722Z",
+  "fetched_at": "2026-12-16T15:03:24.988336965Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2737,
-    "forks": 397,
+    "stars": 2779,
+    "forks": 390,
     "description": "ThetaGang is an IBKR bot for collecting money",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-16T14:53:53Z",
-    "commits_90d": 24,
-    "releases_365d": 6,
-    "median_issue_close_days": 204.26979745370372,
-    "median_pr_close_days": 0.050653935185185184,
+    "last_commit_at": "2026-11-24T13:52:14Z",
+    "commits_90d": 14,
+    "releases_365d": 9,
+    "median_issue_close_days": 442.92267939814815,
+    "median_pr_close_days": 0.04861689814814815,
     "open_issues": 2,
     "closed_issues_sampled": 2,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.963855421686747,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9888888888888889,
     "top_author": {
       "login": "brndnmtthws",
       "account_created_at": "2012-12-26T19:48:39Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 27809
-  }
+    "readme_len": 24778
+  },
+  "slow_fetched_at": "2026-12-16T15:03:24.988336965Z",
+  "commits_etag": "\"0f0cc68294f6b60f8e1f275432d1e2e761e06221fd8bb8a8b6db68f00b01825a\"",
+  "releases_etag": "\"42b407acfe558eec16dc4c96986e2ce15131690b8a2374c667316e0e0e8ff718\""
 }

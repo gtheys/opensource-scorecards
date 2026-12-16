@@ -1,0 +1,32 @@
+{
+  "slug": "ghabix/pi-btw-cached",
+  "fetched_at": "2026-12-16T14:44:36.788473785Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "/btw side questions for Pi: ask about the main session while it runs, on the same prompt-cache prefix; runs no tools, saves nothing to history.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-11-19T05:06:32Z",
+    "commits_90d": 3,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 13.941365740740741,
+    "open_issues": 2,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.6666666666666666,
+    "top_author": {
+      "login": "GhabiX",
+      "account_created_at": "2024-04-09T07:24:26Z",
+      "other_repos_star_sum": 301
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 5126
+  },
+  "slow_fetched_at": "2026-12-16T14:44:36.788473785Z",
+  "commits_etag": "\"45fe112f99c966a7b4e41e78389382d7d00c457e5c7fa68c379c2b8cce504000\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

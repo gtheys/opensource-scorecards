@@ -1,22 +1,22 @@
 {
   "slug": "hypabolic/hypa",
-  "fetched_at": "2026-09-12T07:53:42.801224617Z",
+  "fetched_at": "2026-12-16T14:45:21.554280025Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 182,
-    "forks": 20,
+    "stars": 215,
+    "forks": 26,
     "description": null,
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-08-13T01:15:17Z",
-    "commits_90d": 38,
-    "releases_365d": 28,
-    "median_issue_close_days": 1.9736111111111112,
-    "median_pr_close_days": 0.028287037037037038,
-    "open_issues": 2,
-    "closed_issues_sampled": 23,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.9166666666666666,
+    "last_commit_at": "2026-10-24T22:33:47Z",
+    "commits_90d": 49,
+    "releases_365d": 40,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.03336226851851852,
+    "open_issues": 15,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 11,
+    "top_author_commit_share": 0.9194630872483222,
     "top_author": {
       "login": "matt-gribben",
       "account_created_at": "2013-09-24T15:20:53Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8154
-  }
+    "readme_len": 15389
+  },
+  "slow_fetched_at": "2026-12-16T14:45:21.554280025Z",
+  "commits_etag": "\"448b55edb99ae1e7411feb05fe0a5c0b7163e8070864b5dc42f39c7830127ad6\"",
+  "releases_etag": "\"68114f6a6afea72d6379c14d19d25731aab951c0c2aac783a4866db437f0c480\""
 }

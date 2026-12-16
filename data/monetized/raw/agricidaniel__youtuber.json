@@ -1,18 +1,18 @@
 {
   "slug": "agricidaniel/youtuber",
-  "fetched_at": "2026-09-28T04:19:08.020493083Z",
+  "fetched_at": "2026-12-16T14:54:08.800245440Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 65,
-    "forks": 14,
+    "stars": 87,
+    "forks": 18,
     "description": "A source-cited YouTube brain: creator growth & strategy, the developer API, and paid advertising. Unofficial; not affiliated with YouTube/Google.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-06-26T13:57:56Z",
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.008761574074074074,
+    "median_pr_close_days": 0.00875,
     "open_issues": 4,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5965
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:54:08.800245440Z",
+  "commits_etag": "\"a4605f14b3a5e1b74c44572c5881a9365d8785504d076147b226f662ae7cc76d\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

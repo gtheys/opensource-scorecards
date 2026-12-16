@@ -1,22 +1,22 @@
 {
   "slug": "chattermate/chattermate.chat",
-  "fetched_at": "2026-09-28T04:33:41.523218797Z",
+  "fetched_at": "2026-12-16T15:05:29.396968894Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 124,
-    "forks": 51,
-    "description": "Open-source AI customer support platform — AI chatbot with human handoff, Shopify & Slack integrations, visual workflow builder. Self-hosted alternative to Intercom & Zendesk. Apache-2.0.",
+    "stars": 203,
+    "forks": 79,
+    "description": "Open-source AI customer support chatbot with human handoff — omnichannel inbox (web, WhatsApp, Instagram, Messenger, Slack, email), AI lead capture, AI-generated help center, MCP tools and bring-your-own LLM. Self-hosted alternative to Intercom, Zendesk & Chatbase. Apache-2.0.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-23T06:24:19Z",
-    "commits_90d": 485,
-    "releases_365d": 19,
-    "median_issue_close_days": 3.675329861111111,
-    "median_pr_close_days": 0.09499421296296295,
+    "last_commit_at": "2026-12-16T08:48:21Z",
+    "commits_90d": 1000,
+    "releases_365d": 35,
+    "median_issue_close_days": 2.9127662037037036,
+    "median_pr_close_days": 0.1778587962962963,
     "open_issues": 6,
-    "closed_issues_sampled": 14,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.9293333333333333,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.997,
     "top_author": {
       "login": "chattermate",
       "account_created_at": "2025-01-28T06:54:48Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 27476
-  }
+    "readme_len": 41477
+  },
+  "slow_fetched_at": "2026-12-16T15:05:29.396968894Z",
+  "commits_etag": "\"2f41da00b628811b7fa8e859c1a7cfc98cfae54cc8be1e5da848a42675d3ddfc\"",
+  "releases_etag": "\"8feaca2dda740f0274103ffb9d655240588362dcc99643219796be0483aeac18\""
 }

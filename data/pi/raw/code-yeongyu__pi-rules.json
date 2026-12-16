@@ -1,22 +1,22 @@
 {
   "slug": "code-yeongyu/pi-rules",
-  "fetched_at": "2026-09-12T07:51:16.709125269Z",
+  "fetched_at": "2026-12-16T14:43:04.210130413Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 10,
+    "stars": 18,
     "forks": 6,
     "description": "Rule context loader extension for the pi coding agent",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-03T07:12:47Z",
-    "commits_90d": 24,
-    "releases_365d": 0,
+    "last_commit_at": "2026-10-25T23:06:44Z",
+    "commits_90d": 7,
+    "releases_365d": 1,
     "median_issue_close_days": 2.9483680555555556,
-    "median_pr_close_days": 2.4675636574074074,
-    "open_issues": 8,
-    "closed_issues_sampled": 1,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9230769230769231,
+    "median_pr_close_days": 3.5590625,
+    "open_issues": 2,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.9058823529411765,
     "top_author": {
       "login": "code-yeongyu",
       "account_created_at": "2015-02-23T03:17:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8559
-  }
+    "readme_len": 9288
+  },
+  "slow_fetched_at": "2026-12-16T14:43:04.210130413Z",
+  "commits_etag": "\"6c479cd4cdd7a9c4965e91d93010d735033586ed15eca9c4a1c6668c1f1b3ae2\"",
+  "releases_etag": "\"418c61c8dcbad3bf162dd508ab5e75662e80ea9e64c9f591513662f406f29780\""
 }

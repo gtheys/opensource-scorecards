@@ -1,6 +1,6 @@
 {
   "slug": "5t33z0/gigabyte-z490-vision-g-hackintosh-opencore",
-  "fetched_at": "2026-09-28T04:16:23.661972022Z",
+  "fetched_at": "2026-12-16T14:51:30.348955747Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,13 +8,13 @@
     "forks": 27,
     "description": "OpenCore EFI for running macOS on the Gigabyte Z490 Visison G with an Intel i9-10850K CPU. Supported macOS: Mojava to Tahoe",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-09-17T08:31:35Z",
-    "commits_90d": 14,
-    "releases_365d": 7,
-    "median_issue_close_days": 0.2973148148148148,
+    "last_commit_at": "2026-11-24T16:01:39Z",
+    "commits_90d": 16,
+    "releases_365d": 10,
+    "median_issue_close_days": 0.3314814814814815,
     "median_pr_close_days": null,
     "open_issues": 0,
-    "closed_issues_sampled": 45,
+    "closed_issues_sampled": 47,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": false,
     "has_tests": false,
-    "readme_len": 17390
-  }
+    "readme_len": 18574
+  },
+  "slow_fetched_at": "2026-12-16T14:51:30.348955747Z",
+  "commits_etag": "\"65f1cb8a70d0edb12475629ae35617972595a70012aacaa7229e8c3b30fc095f\"",
+  "releases_etag": "\"8d21f45159ef92e55f00bbffdc7cba7b199305317dbc9e3b60c646ed76145f00\""
 }

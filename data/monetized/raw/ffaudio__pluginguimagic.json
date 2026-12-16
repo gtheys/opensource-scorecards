@@ -1,6 +1,6 @@
 {
   "slug": "ffaudio/pluginguimagic",
-  "fetched_at": "2026-09-28T04:51:06.677499698Z",
+  "fetched_at": "2026-12-16T15:19:41.803277507Z",
   "status": "ok",
   "data": {
     "archived": true,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 3964
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:19:41.803277507Z",
+  "commits_etag": "\"56629d7803ed533c5ce85d06a9e301c65972ac45c7f53402911a1f2565f0149f\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

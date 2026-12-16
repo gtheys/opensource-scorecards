@@ -1,22 +1,22 @@
 {
   "slug": "brosssh/morphe-patches",
-  "fetched_at": "2026-09-28T04:31:08.343303361Z",
+  "fetched_at": "2026-12-16T15:03:38.303735273Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 341,
+    "stars": 358,
     "forks": 7,
     "description": "🧩 Distraction free Instagram + few patches for apps I care about",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-09-01T07:45:54Z",
-    "commits_90d": 11,
+    "commits_90d": 0,
     "releases_365d": 67,
     "median_issue_close_days": 3.64384837962963,
-    "median_pr_close_days": 8.703640046296297,
-    "open_issues": 13,
+    "median_pr_close_days": 7.031770833333333,
+    "open_issues": 21,
     "closed_issues_sampled": 26,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.5757575757575758,
+    "top_author_commit_share": 0.5723270440251572,
     "top_author": {
       "login": "brosssh",
       "account_created_at": "2018-11-11T12:47:27Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6343
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:03:38.303735273Z",
+  "commits_etag": "\"57fa5822fc156ea61cff9c5c866bebff30132dcde17622f372606997cb50e849\"",
+  "releases_etag": "\"95e653a557a66054ad4d33de516bd7dc119e21022b04d570297d8441c338b116\""
 }

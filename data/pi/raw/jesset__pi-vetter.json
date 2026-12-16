@@ -1,20 +1,20 @@
 {
   "slug": "jesset/pi-vetter",
-  "fetched_at": "2026-09-12T07:54:22.629122575Z",
+  "fetched_at": "2026-12-16T14:45:38.998136342Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 0,
+    "stars": 2,
     "forks": 0,
     "description": "Security vetting for Pi extension packages — an evidence-driven gate before you install or update.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-02T13:25:22Z",
-    "commits_90d": 57,
-    "releases_365d": 6,
-    "median_issue_close_days": 0.041666666666666664,
-    "median_pr_close_days": 0.01175347222222222,
-    "open_issues": 2,
-    "closed_issues_sampled": 41,
+    "last_commit_at": "2026-10-03T15:58:57Z",
+    "commits_90d": 2,
+    "releases_365d": 7,
+    "median_issue_close_days": 0.07446759259259259,
+    "median_pr_close_days": 0.05929398148148149,
+    "open_issues": 3,
+    "closed_issues_sampled": 38,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9711
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:45:38.998136342Z",
+  "commits_etag": "\"3407182bbca2a4477323d656a6655809c6e5c582412fc8e6ed742fbfb735685c\"",
+  "releases_etag": "\"b896243c4ce348271a57d83eb7dc7ba25569355647c62817fe1552ca3f4eaa9e\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "athul/hackathon-sponsor-searches",
-  "fetched_at": "2026-09-28T04:24:51.318178637Z",
+  "fetched_at": "2026-12-16T14:58:45.255857349Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 101,
+    "stars": 102,
     "forks": 15,
     "description": "Let these People Help you for your Next Hackathon",
     "license_spdx": null,
@@ -12,7 +12,7 @@
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 63.94346064814815,
+    "median_pr_close_days": 48.94368055555555,
     "open_issues": 2,
     "closed_issues_sampled": 0,
     "contributors_12mo": 0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1555
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:58:45.255857349Z",
+  "commits_etag": "\"fb2a9d1a9892f7d77777d9c90c0d89697604541c4f83bf8cdf2a1d91b251c8d1\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

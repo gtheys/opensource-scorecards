@@ -1,22 +1,22 @@
 {
   "slug": "uloco/bluloco.nvim",
-  "fetched_at": "2026-08-29T10:32:31.660265097Z",
+  "fetched_at": "2026-12-16T14:30:38.912983012Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 457,
-    "forks": 13,
+    "stars": 465,
+    "forks": 12,
     "description": "bluloco theme for neovim",
     "license_spdx": "LGPL-3.0",
-    "last_commit_at": "2026-08-27T18:52:10Z",
-    "commits_90d": 12,
-    "releases_365d": 0,
-    "median_issue_close_days": 365.1526446759259,
-    "median_pr_close_days": 0.054774305555555555,
+    "last_commit_at": "2026-11-26T11:59:00Z",
+    "commits_90d": 8,
+    "releases_365d": 2,
+    "median_issue_close_days": 124.45157407407407,
+    "median_pr_close_days": 0.028599537037037038,
     "open_issues": 11,
-    "closed_issues_sampled": 18,
+    "closed_issues_sampled": 13,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.68,
+    "top_author_commit_share": 0.8333333333333334,
     "top_author": {
       "login": "uloco",
       "account_created_at": "2014-09-18T09:00:15Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 9704
-  }
+    "readme_len": 10416
+  },
+  "slow_fetched_at": "2026-12-16T14:30:38.912983012Z",
+  "commits_etag": "\"dc4408c94c259b2ebba50a7f0700ff7b37db4a22992678b80200132f8f0e4c99\"",
+  "releases_etag": "\"c72dae209e05da62adab9554541383ed0814cee598632c79dc1f843552a36998\""
 }

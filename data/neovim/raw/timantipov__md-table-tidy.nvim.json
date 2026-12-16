@@ -1,15 +1,15 @@
 {
   "slug": "timantipov/md-table-tidy.nvim",
-  "fetched_at": "2026-08-29T10:31:05.851481708Z",
+  "fetched_at": "2026-12-16T14:28:23.285298671Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 23,
-    "forks": 3,
+    "stars": 24,
+    "forks": 4,
     "description": "A lightweight Neovim plugin for formatting markdown tables.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-12T08:54:31Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 23.833344907407408,
     "median_pr_close_days": 0.015347222222222222,
@@ -22,8 +22,11 @@
       "account_created_at": "2023-06-03T17:20:07Z",
       "other_repos_star_sum": 23
     },
-    "has_ci": true,
+    "has_ci": false,
     "has_tests": false,
     "readme_len": 1127
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:23.285298671Z",
+  "commits_etag": "\"f28e6c818195b35ff8f56b12dedff3784cf3757a6df3d854783f386c0816e970\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

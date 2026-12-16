@@ -1,11 +1,11 @@
 {
   "slug": "deep-symmetry/afterglow",
-  "fetched_at": "2026-09-28T04:42:00.493222915Z",
+  "fetched_at": "2026-12-16T15:12:14.294438940Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 471,
-    "forks": 24,
+    "stars": 472,
+    "forks": 26,
     "description": "A live-coding lighting controller, building on the Open Lighting Architecture with Clojure and bits of Overtone.",
     "license_spdx": "EPL-2.0",
     "last_commit_at": "2025-12-21T05:12:00Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 51729
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:12:14.294438940Z",
+  "commits_etag": "\"b3eac7c38560bfde09a4561c6bfa0f21e8621dddc811a7f680949fbe0a520a82\"",
+  "releases_etag": "\"e152e9e8f1aed987891d13083849dfb59f647deca337121d028f02461b988f8a\""
 }

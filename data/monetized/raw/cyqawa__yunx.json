@@ -1,22 +1,22 @@
 {
   "slug": "cyqawa/yunx",
-  "fetched_at": "2026-09-28T04:40:14.231929973Z",
+  "fetched_at": "2026-12-16T15:10:46.400838101Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3358,
-    "forks": 171,
-    "description": "✨一个安卓网盘解析下载app✨",
+    "stars": 10989,
+    "forks": 529,
+    "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T14:18:41Z",
-    "commits_90d": 138,
-    "releases_365d": 11,
-    "median_issue_close_days": 1.3956712962962963,
-    "median_pr_close_days": 0.004809027777777778,
-    "open_issues": 34,
-    "closed_issues_sampled": 40,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.9708029197080292,
+    "last_commit_at": "2026-12-15T03:36:49Z",
+    "commits_90d": 88,
+    "releases_365d": 15,
+    "median_issue_close_days": 8.009646990740741,
+    "median_pr_close_days": 1.1223032407407407,
+    "open_issues": 97,
+    "closed_issues_sampled": 26,
+    "contributors_12mo": 14,
+    "top_author_commit_share": 0.7252252252252253,
     "top_author": {
       "login": "CYQawa",
       "account_created_at": "2025-01-30T08:41:10Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 5229
-  }
+    "readme_len": 8593
+  },
+  "slow_fetched_at": "2026-12-16T15:10:46.400838101Z",
+  "commits_etag": "\"3fca168e50e22803ce4acfe27533dc3f2aaa06e189ff22ad122f2a987633ff97\"",
+  "releases_etag": "\"8d6fd1e8cfb7fad37bc4548f49e20c943c7001612c6455fb3c392609ffd4c859\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "udayvir-singh/hibiscus.nvim",
-  "fetched_at": "2026-08-29T10:32:17.359071630Z",
+  "fetched_at": "2026-12-16T14:29:57.946863105Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 106,
+    "stars": 105,
     "forks": 5,
     "description": ":hibiscus: Flavored Fennel Macros for Neovim",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 14795
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:57.946863105Z",
+  "commits_etag": "\"b74de7597e6b9fc9d720e8d40d894b94ac2b0dfe7cfaed0226a43ca52804fa0c\"",
+  "releases_etag": "\"ea1a2642e7037d38597dfa193928cc46db49bab6eadec18d0a6948aa198d5dca\""
 }

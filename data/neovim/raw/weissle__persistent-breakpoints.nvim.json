@@ -1,11 +1,11 @@
 {
   "slug": "weissle/persistent-breakpoints.nvim",
-  "fetched_at": "2026-08-29T10:33:29.743698466Z",
+  "fetched_at": "2026-12-16T14:33:20.869721224Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 260,
-    "forks": 15,
+    "stars": 265,
+    "forks": 16,
     "description": "Neovim plugin for persistent breakpoints.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3199
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:20.869721224Z",
+  "commits_etag": "\"ae76a6759e7a139ef2461f8dd93b9dcc55c4218cfdd58cce9d85d2b0a34c06eb\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

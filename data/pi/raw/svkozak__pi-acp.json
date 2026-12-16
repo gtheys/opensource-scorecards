@@ -1,22 +1,22 @@
 {
   "slug": "svkozak/pi-acp",
-  "fetched_at": "2026-09-12T07:59:11.239247437Z",
+  "fetched_at": "2026-12-16T14:49:02.267179636Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 668,
-    "forks": 160,
+    "stars": 827,
+    "forks": 237,
     "description": "ACP adapter for pi coding agent",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-30T21:58:25Z",
-    "commits_90d": 24,
-    "releases_365d": 20,
-    "median_issue_close_days": 10.643391203703704,
-    "median_pr_close_days": 9.330578703703704,
-    "open_issues": 75,
-    "closed_issues_sampled": 29,
-    "contributors_12mo": 9,
-    "top_author_commit_share": 0.8811188811188811,
+    "last_commit_at": "2026-12-14T23:50:01Z",
+    "commits_90d": 134,
+    "releases_365d": 23,
+    "median_issue_close_days": 70.33320601851852,
+    "median_pr_close_days": 63.55563657407407,
+    "open_issues": 44,
+    "closed_issues_sampled": 17,
+    "contributors_12mo": 34,
+    "top_author_commit_share": 0.498220640569395,
     "top_author": {
       "login": "svkozak",
       "account_created_at": "2017-09-14T00:12:57Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 7481
-  }
+    "readme_len": 12251
+  },
+  "slow_fetched_at": "2026-12-16T14:49:02.267179636Z",
+  "commits_etag": "\"d683da71450a4a4d5153ca78be3b9f5a929866f45c3085f3ae34304532a19264\"",
+  "releases_etag": "\"5bc0fd803c5e3c2689e56ae17ebabe675ceb1d7e41d562af14f4a4f5775583e5\""
 }

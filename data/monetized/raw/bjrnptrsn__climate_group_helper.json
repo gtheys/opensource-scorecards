@@ -1,19 +1,19 @@
 {
   "slug": "bjrnptrsn/climate_group_helper",
-  "fetched_at": "2026-09-28T04:29:29.986004458Z",
+  "fetched_at": "2026-12-16T15:02:27.293340796Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 120,
-    "forks": 12,
-    "description": "Climate Group Helper for Home Assistant: Control multiple thermostats, ACs and heaters as one.  Includes TRV calibration, window & presence control, schedule automation, and advanced sync modes.  A powerful HACS integration for serious home climate management.",
+    "stars": 164,
+    "forks": 16,
+    "description": "Climate Group Helper for Home Assistant: Orchestrate single or multiple TRVs, ACs, and heaters. Features a built-in custom Dashboard card, native TRV calibration, window & presence control, schedules, virtual presets, smart sync modes and more...",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-24T12:46:40Z",
-    "commits_90d": 12,
-    "releases_365d": 16,
-    "median_issue_close_days": 5.053559027777778,
+    "last_commit_at": "2026-12-15T12:28:58Z",
+    "commits_90d": 18,
+    "releases_365d": 31,
+    "median_issue_close_days": 1.8232986111111111,
     "median_pr_close_days": null,
-    "open_issues": 3,
+    "open_issues": 0,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 63546
-  }
+    "readme_len": 80339
+  },
+  "slow_fetched_at": "2026-12-16T15:02:27.293340796Z",
+  "commits_etag": "\"7623e83048f6f284d671083d47a0a6fd2c09a72bf8544a7856d85bf55ef68abf\"",
+  "releases_etag": "\"b3ad82500c6645803f5c5f75e35626e4f335f4f442c26aa2487b4c6dbc5200dc\""
 }

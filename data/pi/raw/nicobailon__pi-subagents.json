@@ -1,22 +1,22 @@
 {
   "slug": "nicobailon/pi-subagents",
-  "fetched_at": "2026-09-12T07:57:24.001746444Z",
+  "fetched_at": "2026-12-16T14:47:14.453630530Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3541,
-    "forks": 674,
+    "stars": 4366,
+    "forks": 890,
     "description": "Pi extension for async subagent delegation with truncation, artifacts, and session sharing",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T04:00:05Z",
-    "commits_90d": 1000,
+    "last_commit_at": "2026-12-12T04:49:09Z",
+    "commits_90d": 716,
     "releases_365d": 100,
-    "median_issue_close_days": 0.1658912037037037,
-    "median_pr_close_days": 0.0321875,
-    "open_issues": 4,
-    "closed_issues_sampled": 17,
-    "contributors_12mo": 71,
-    "top_author_commit_share": 0.8777555110220441,
+    "median_issue_close_days": 2.23744212962963,
+    "median_pr_close_days": 0.46349537037037036,
+    "open_issues": 38,
+    "closed_issues_sampled": 15,
+    "contributors_12mo": 135,
+    "top_author_commit_share": 0.764,
     "top_author": {
       "login": "nicobailon",
       "account_created_at": "2012-12-04T04:29:28Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 8332
-  }
+    "readme_len": 12611
+  },
+  "slow_fetched_at": "2026-12-16T14:47:14.453630530Z",
+  "commits_etag": "\"c770fe93471fb7d9a57ae71197b4d74186c5f13d2bf2a7f738325ae526cb0ba2\"",
+  "releases_etag": "\"e023e614d9237b12317ce9d5b2725a31b3316a18d14c4d8f3f40aac02687d38f\""
 }

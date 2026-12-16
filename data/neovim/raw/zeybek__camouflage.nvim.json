@@ -1,0 +1,32 @@
+{
+  "slug": "zeybek/camouflage.nvim",
+  "fetched_at": "2026-12-16T14:40:01.628850972Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 65,
+    "forks": 3,
+    "description": "Hide secrets like API keys, passwords and tokens in Neovim while screen sharing or streaming. Masks .env, JSON, YAML, TOML, XML, .http, Terraform/HCL and Dockerfiles with extmarks, without changing the file. Presentation mode, screen shield, picker and terminal masking.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-10-13T16:23:09Z",
+    "commits_90d": 66,
+    "releases_365d": 33,
+    "median_issue_close_days": 0.0025289351851851853,
+    "median_pr_close_days": 0.0005729166666666667,
+    "open_issues": 0,
+    "closed_issues_sampled": 22,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9935483870967742,
+    "top_author": {
+      "login": "zeybek",
+      "account_created_at": "2017-07-20T13:39:17Z",
+      "other_repos_star_sum": 336
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 10560
+  },
+  "slow_fetched_at": "2026-12-16T14:40:01.628850972Z",
+  "commits_etag": "\"1e47ba33c6199d20970b6eb2328d703882799863c64941bd6632c05a0f3b120f\"",
+  "releases_etag": "\"3e57f41dd45efb4d1521b7550f4f42abdde420e83b50e632808e60c696805e9f\""
+}

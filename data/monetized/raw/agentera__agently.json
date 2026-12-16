@@ -1,22 +1,22 @@
 {
   "slug": "agentera/agently",
-  "fetched_at": "2026-09-28T04:18:49.610629121Z",
+  "fetched_at": "2026-12-16T14:53:46.454503330Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1653,
-    "forks": 180,
+    "stars": 1680,
+    "forks": 188,
     "description": "[GenAI Application Development Framework]  🚀 Build GenAI application quick and easy 💬 Easy to interact with GenAI agent in code using structure data and chained-calls syntax 🧩 Use Event-Driven Flow *TriggerFlow* to manage complex GenAI working logic 🔀 Switch to any model without rewrite application code",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-12T18:15:29Z",
-    "commits_90d": 475,
-    "releases_365d": 15,
-    "median_issue_close_days": 6.017824074074074,
-    "median_pr_close_days": 0.00515625,
-    "open_issues": 17,
-    "closed_issues_sampled": 14,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.9918864097363083,
+    "last_commit_at": "2026-12-11T18:03:27Z",
+    "commits_90d": 85,
+    "releases_365d": 17,
+    "median_issue_close_days": 14.553344907407407,
+    "median_pr_close_days": 0.012829861111111111,
+    "open_issues": 20,
+    "closed_issues_sampled": 4,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.9858012170385395,
     "top_author": {
       "login": "Maplemx",
       "account_created_at": "2013-05-13T02:35:44Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 39188
-  }
+    "readme_len": 39948
+  },
+  "slow_fetched_at": "2026-12-16T14:53:46.454503330Z",
+  "commits_etag": "\"9bbc7c7a17cef00fc95904c2ea4eeee70a0eacf51b945b8aaeed540a2f4dd9c9\"",
+  "releases_etag": "\"cc2b15c4a453bbfcca400d3639ed9d12ae7e3cf4070bffd3cb66d1bf0241d8d5\""
 }

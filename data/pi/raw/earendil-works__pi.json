@@ -1,22 +1,22 @@
 {
   "slug": "earendil-works/pi",
-  "fetched_at": "2026-09-12T07:52:20.297278990Z",
+  "fetched_at": "2026-12-16T14:43:57.972316018Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 104245,
-    "forks": 13061,
+    "stars": 127377,
+    "forks": 16551,
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-11T17:42:45Z",
-    "commits_90d": 966,
+    "last_commit_at": "2026-12-16T14:37:18Z",
+    "commits_90d": 1000,
     "releases_365d": 100,
-    "median_issue_close_days": 0.00011574074074074075,
-    "median_pr_close_days": 0.00014467592592592592,
-    "open_issues": 207,
-    "closed_issues_sampled": 36,
-    "contributors_12mo": 55,
-    "top_author_commit_share": 0.2484472049689441,
+    "median_issue_close_days": 0.0001273148148148148,
+    "median_pr_close_days": 0.021516203703703704,
+    "open_issues": 320,
+    "closed_issues_sampled": 31,
+    "contributors_12mo": 10,
+    "top_author_commit_share": 0.751,
     "top_author": {
       "login": "badlogic",
       "account_created_at": "2010-12-08T02:32:47Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 6789
-  }
+    "readme_len": 11199
+  },
+  "slow_fetched_at": "2026-12-16T14:43:57.972316018Z",
+  "commits_etag": "\"6849553cdb425a9eab2f82ff7f9bc4e61dd5c4896f5478c15a2c71aa7057ff32\"",
+  "releases_etag": "\"f5c2baf446e26ca6d20f42c33621e84cf0eba37699c3b2f7e141ab0edd10f85a\""
 }

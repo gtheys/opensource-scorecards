@@ -1,6 +1,6 @@
 {
   "slug": "theitcor/moaivim",
-  "fetched_at": "2026-08-29T10:30:30.613552121Z",
+  "fetched_at": "2026-12-16T14:27:15.758657285Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-03-09T09:11:10Z",
     "commits_90d": 0,
-    "releases_365d": 5,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.6842013888888889,
     "open_issues": 0,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.9473684210526315,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "TheItcor",
       "account_created_at": "2024-05-26T14:51:17Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2983
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:15.758657285Z",
+  "commits_etag": "\"15ffc4f13ce91075c520845f1df0157d1500c67de7d06b35baae30a4c950d4fa\"",
+  "releases_etag": "\"0f39bb6fe7d73b2b1934c27d1aa7fa4fa1212f5771fb76b79b019a88369c446b\""
 }

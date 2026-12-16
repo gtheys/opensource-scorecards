@@ -1,10 +1,10 @@
 {
   "slug": "dubinc/dublet",
-  "fetched_at": "2026-09-28T04:45:52.027442379Z",
+  "fetched_at": "2026-12-16T15:15:15.994504711Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 50,
+    "stars": 52,
     "forks": 6,
     "description": "Mini link shortener built with the Dub Typescript SDK",
     "license_spdx": null,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 693
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:15:15.994504711Z",
+  "commits_etag": "\"e28c15205b7e6bcf70b3b81ba62c0e454debdd83bd96ffd6d492518418fcaeff\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

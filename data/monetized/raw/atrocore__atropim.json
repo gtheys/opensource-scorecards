@@ -1,22 +1,22 @@
 {
   "slug": "atrocore/atropim",
-  "fetched_at": "2026-09-28T04:24:59.940659144Z",
+  "fetched_at": "2026-12-16T14:58:53.562186803Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 207,
-    "forks": 33,
+    "stars": 215,
+    "forks": 36,
     "description": "AtroPIM is a flexible, highly configurable, modular, open-source product information management (PIM) system that extends the AtroCore data management and system integration platform.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-24T08:24:54Z",
-    "commits_90d": 56,
-    "releases_365d": 8,
+    "last_commit_at": "2026-12-14T16:06:04Z",
+    "commits_90d": 97,
+    "releases_365d": 13,
     "median_issue_close_days": 433.59910300925924,
-    "median_pr_close_days": 0.7653530092592593,
+    "median_pr_close_days": 0.06367476851851853,
     "open_issues": 3,
     "closed_issues_sampled": 20,
     "contributors_12mo": 9,
-    "top_author_commit_share": 0.3797909407665505,
+    "top_author_commit_share": 0.3993174061433447,
     "top_author": {
       "login": "rratsun",
       "account_created_at": "2017-11-14T12:42:00Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 17475
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:58:53.562186803Z",
+  "commits_etag": "\"4d108842fffb32b8f4b8ab1df4345c17181b9bb260fab9f6aff81979ddfd811c\"",
+  "releases_etag": "\"12452b59126c84170e008eb0f39c60a476d248565f7d284b44722ed534340c4f\""
 }

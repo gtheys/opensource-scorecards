@@ -1,10 +1,10 @@
 {
   "slug": "windwp/nvim-projectconfig",
-  "fetched_at": "2026-08-29T10:33:51.234933388Z",
+  "fetched_at": "2026-12-16T14:34:04.267157814Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 112,
+    "stars": 111,
     "forks": 11,
     "description": "neovim projectconfig",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.39892939814814815,
     "median_pr_close_days": 1.4537326388888887,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 2,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1559
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:04.267157814Z",
+  "commits_etag": "\"9e996ff6cea8d2160c3561710e502e442e853a1d7b8ab8ce170fbd94dd9075e5\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

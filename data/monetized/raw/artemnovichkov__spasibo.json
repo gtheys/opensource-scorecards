@@ -1,6 +1,6 @@
 {
   "slug": "artemnovichkov/spasibo",
-  "fetched_at": "2026-09-28T04:24:20.003687026Z",
+  "fetched_at": "2026-12-16T14:58:19.216620020Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2529
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:58:19.216620020Z",
+  "commits_etag": "\"2d8f01f5eb3d4145b5b1a438ee0169fbeab766d724ffdf6585747bf818c2854c\"",
+  "releases_etag": "\"7e15ac90e86a1f69769fd4e2f2f36e4e058454bd2535557f37f87d436c00b04f\""
 }

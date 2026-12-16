@@ -1,22 +1,22 @@
 {
   "slug": "narumiruna/pi-extensions",
-  "fetched_at": "2026-09-12T07:56:36.627882092Z",
+  "fetched_at": "2026-12-16T14:46:56.513870789Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 546,
-    "forks": 97,
-    "description": "A monorepo of Pi Coding Agent extensions",
+    "stars": 838,
+    "forks": 178,
+    "description": "A monorepo of Pi Coding Agent extensions (AI Slops)",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T07:40:58Z",
-    "commits_90d": 992,
+    "last_commit_at": "2026-12-16T10:15:15Z",
+    "commits_90d": 979,
     "releases_365d": 100,
-    "median_issue_close_days": 1.875653935185185,
-    "median_pr_close_days": 0.017986111111111112,
-    "open_issues": 11,
-    "closed_issues_sampled": 6,
-    "contributors_12mo": 15,
-    "top_author_commit_share": 0.9647177419354839,
+    "median_issue_close_days": 0.40728009259259257,
+    "median_pr_close_days": 0.02409722222222222,
+    "open_issues": 7,
+    "closed_issues_sampled": 7,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.9711340206185567,
     "top_author": {
       "login": "narumiruna",
       "account_created_at": "2013-06-12T15:22:08Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 14172
-  }
+    "readme_len": 19934
+  },
+  "slow_fetched_at": "2026-12-16T14:46:56.513870789Z",
+  "commits_etag": "\"c73b6b87afc0d8082f3e771811ee1a84c47cdf2189c646b9097a9a29bafaaf0a\"",
+  "releases_etag": "\"7589e8bffac9c6f56d552e8c0cb4ca165d248b02ca666aaa348f34bb0af10ad2\""
 }

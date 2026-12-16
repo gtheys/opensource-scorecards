@@ -1,6 +1,6 @@
 {
   "slug": "tumillanino/semgrep.nvim",
-  "fetched_at": "2026-08-29T10:32:05.589829393Z",
+  "fetched_at": "2026-12-16T14:29:45.928042608Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Semgrep integration for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-27T04:25:50Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.00045138888888888887,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6983
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:45.928042608Z",
+  "commits_etag": "\"3fd5d71dacee03cf6dcab4313bd420b8df441c01661de31de13796b7fd4f7252\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

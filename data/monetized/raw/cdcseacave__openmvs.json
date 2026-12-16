@@ -1,22 +1,22 @@
 {
   "slug": "cdcseacave/openmvs",
-  "fetched_at": "2026-09-28T04:33:25.228880725Z",
+  "fetched_at": "2026-12-16T15:05:14.000846873Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4136,
-    "forks": 989,
+    "stars": 4356,
+    "forks": 1007,
     "description": "open Structure-fom-Motion and Multi-View Stereo reconstruction library",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T05:53:42Z",
-    "commits_90d": 26,
-    "releases_365d": 2,
-    "median_issue_close_days": 3455.8621180555556,
-    "median_pr_close_days": 0.8278472222222222,
-    "open_issues": 6,
-    "closed_issues_sampled": 41,
+    "last_commit_at": "2026-12-12T17:53:52Z",
+    "commits_90d": 10,
+    "releases_365d": 1,
+    "median_issue_close_days": 3586.9739988425927,
+    "median_pr_close_days": 1.546863425925926,
+    "open_issues": 16,
+    "closed_issues_sampled": 22,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.96875,
+    "top_author_commit_share": 0.9672131147540983,
     "top_author": {
       "login": "cdcseacave",
       "account_created_at": "2012-11-15T07:10:14Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 2099
-  }
+    "readme_len": 2976
+  },
+  "slow_fetched_at": "2026-12-16T15:05:14.000846873Z",
+  "commits_etag": "\"495c0fc3513e61b5a54fd014594293650d641fe081e6864e58c3cd976ca2e159\"",
+  "releases_etag": "\"e9a354c0e3462367c6d938f69cb2cfe6f094eee4ec1dded004d4a3bf28565c66\""
 }

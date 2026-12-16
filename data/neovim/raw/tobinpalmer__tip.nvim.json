@@ -1,10 +1,10 @@
 {
   "slug": "tobinpalmer/tip.nvim",
-  "fetched_at": "2026-08-29T10:31:28.137147420Z",
+  "fetched_at": "2026-12-16T14:28:53.884085344Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 82,
+    "stars": 81,
     "forks": 2,
     "description": "A simple plugin to greet you with a tip when you launch Neovim",
     "license_spdx": "Unlicense",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 995
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:28:53.884085344Z",
+  "commits_etag": "\"fa126026150a0d01e0a12dc8329838d3a0d40d8350fa912ab26d38a1bdd690cd\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

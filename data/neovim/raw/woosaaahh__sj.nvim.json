@@ -1,10 +1,10 @@
 {
   "slug": "woosaaahh/sj.nvim",
-  "fetched_at": "2026-08-29T10:34:03.222165896Z",
+  "fetched_at": "2026-12-16T14:34:21.772188877Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 130,
+    "stars": 131,
     "forks": 3,
     "description": "Search based navigation combined with quick jump features.",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11994
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:21.772188877Z",
+  "commits_etag": "\"9ef28ce8a5def1acbb91108de53806282afe28e54c17a6bc44a2ffd81453d16c\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

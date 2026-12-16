@@ -1,15 +1,15 @@
 {
   "slug": "gintasz/neuralyzer",
-  "fetched_at": "2026-09-12T07:52:57.459518805Z",
+  "fetched_at": "2026-12-16T14:44:48.812008899Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 39,
+    "stars": 38,
     "forks": 1,
     "description": "AI agent harness tool allowing it to wipe its own session context and re-run the first message",
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-20T14:32:54Z",
-    "commits_90d": 11,
+    "commits_90d": 0,
     "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.001875,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2939
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:44:48.812008899Z",
+  "commits_etag": "\"81e7108becb1a26a0f50ef9907e418f5590f78a5ed396ba7dc10c528bf1ee7e7\"",
+  "releases_etag": "\"bebdf578bba0a5602be54a718773433e15a93ceaaab05dd045adde2c0862135e\""
 }

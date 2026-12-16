@@ -1,0 +1,32 @@
+{
+  "slug": "bubbleptr/pace",
+  "fetched_at": "2026-12-16T14:42:06.999647286Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 21,
+    "forks": 2,
+    "description": "Pace — the GUI for the Pi coding agent. Pi's extensibility, on a screen: sessions, trajectories, cost and token truth, and extension-registered surfaces. Electron + React.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-10-19T14:08:21Z",
+    "commits_90d": 258,
+    "releases_365d": 20,
+    "median_issue_close_days": 0.16304976851851852,
+    "median_pr_close_days": 0.028165509259259258,
+    "open_issues": 9,
+    "closed_issues_sampled": 6,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.991701244813278,
+    "top_author": {
+      "login": "bubbleptr",
+      "account_created_at": "2022-03-24T00:44:49Z",
+      "other_repos_star_sum": 343
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 7830
+  },
+  "slow_fetched_at": "2026-12-16T14:42:06.999647286Z",
+  "commits_etag": "\"8671fb8926b5daa67c729f9753f914fb10d54792146f0dfed32b1bf8249a9409\"",
+  "releases_etag": "\"1f054fc644c690f14efb4484fbd80baad3d7b0c66ce4353557925d4f28df0c21\""
+}

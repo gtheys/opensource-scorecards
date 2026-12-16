@@ -1,29 +1,32 @@
 {
   "slug": "crbnos/carbon",
-  "fetched_at": "2026-09-28T04:38:38.595850679Z",
+  "fetched_at": "2026-12-16T15:09:23.212570425Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2643,
-    "forks": 365,
-    "description": "Carbon is an open source ERP, MES and QMS for manufacturing. Perfect for complex assembly, contract manufacturing, high volume, and configure to order manufacturing.",
+    "stars": 2903,
+    "forks": 417,
+    "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-28T00:30:35Z",
-    "commits_90d": 990,
+    "last_commit_at": "2026-12-16T12:46:35Z",
+    "commits_90d": 999,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.025636574074074076,
-    "open_issues": 142,
+    "median_pr_close_days": 0.17387152777777778,
+    "open_issues": 151,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 15,
-    "top_author_commit_share": 0.21443089430894308,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.33733733733733734,
     "top_author": {
-      "login": "sidwebworks",
-      "account_created_at": "2019-11-24T16:37:43Z",
-      "other_repos_star_sum": 141
+      "login": "BettrCallRaul",
+      "account_created_at": "2024-09-08T10:54:08Z",
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
-    "has_tests": false,
-    "readme_len": 30347
-  }
+    "has_tests": true,
+    "readme_len": 32578
+  },
+  "slow_fetched_at": "2026-12-16T15:09:23.212570425Z",
+  "commits_etag": "\"2facd387901b4906a45b4123882ecdeee57b8653072d572b83200869ddefaeb5\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

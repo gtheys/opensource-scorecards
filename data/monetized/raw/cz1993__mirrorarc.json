@@ -1,18 +1,18 @@
 {
   "slug": "cz1993/mirrorarc",
-  "fetched_at": "2026-09-28T04:40:24.529086510Z",
+  "fetched_at": "2026-12-16T15:10:53.194048746Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 99,
+    "stars": 92,
     "forks": 0,
     "description": "Local-first, governed documentation for humans and AI agents—mirror Office, PDF, and GitHub sources into linked Markdown knowledge workspaces.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-07-20T23:54:51Z",
-    "commits_90d": 22,
+    "last_commit_at": "2026-10-04T16:43:15Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.02349537037037037,
+    "median_pr_close_days": 0.016707175925925927,
     "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 15191
-  }
+    "readme_len": 21339
+  },
+  "slow_fetched_at": "2026-12-16T15:10:53.194048746Z",
+  "commits_etag": "\"2e0a72223e2e9c4507693530b58ba0b3f9357c71b29cd85810852bf73f945a37\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

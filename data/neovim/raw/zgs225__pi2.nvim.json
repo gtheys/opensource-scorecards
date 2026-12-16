@@ -1,0 +1,32 @@
+{
+  "slug": "zgs225/pi2.nvim",
+  "fetched_at": "2026-12-16T14:40:05.723958739Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 25,
+    "forks": 4,
+    "description": "A coding agent for Neovim — chat, tool blocks, diff review, sessions and sub-agents, built on the pi engine.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-16T03:34:16Z",
+    "commits_90d": 405,
+    "releases_365d": 100,
+    "median_issue_close_days": 4.0844907407407405,
+    "median_pr_close_days": 0.017893518518518517,
+    "open_issues": 1,
+    "closed_issues_sampled": 1,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.8333333333333334,
+    "top_author": {
+      "login": "zgs225",
+      "account_created_at": "2013-02-07T12:17:03Z",
+      "other_repos_star_sum": 623
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 15585
+  },
+  "slow_fetched_at": "2026-12-16T14:40:05.723958739Z",
+  "commits_etag": "\"2b2edc68e10e2ad65afcd11290ecef3688e3cf8beeb2dda17b4f4a1b6143a734\"",
+  "releases_etag": "\"c2836e3cde8765ca84b9f78faceb5bb707da46dd10630029c3ff5ceaad6b50ea\""
+}

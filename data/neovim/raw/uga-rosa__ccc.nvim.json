@@ -1,11 +1,11 @@
 {
   "slug": "uga-rosa/ccc.nvim",
-  "fetched_at": "2026-08-29T10:32:21.108973462Z",
+  "fetched_at": "2026-12-16T14:30:07.848158034Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 979,
-    "forks": 21,
+    "stars": 993,
+    "forks": 22,
     "description": "Color picker and highlighter plugin for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 3.9185300925925928,
     "median_pr_close_days": 3.653275462962963,
-    "open_issues": 12,
+    "open_issues": 14,
     "closed_issues_sampled": 35,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 1764
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:30:07.848158034Z",
+  "commits_etag": "\"194b05fab8331e0740aa21ac3d902800fa1127e8d99559a1fc91fd3243cddf7f\"",
+  "releases_etag": "\"fa531549c73adf6c7d9509cec657b23d1a3ca83e088358337337142e0e123dce\""
 }

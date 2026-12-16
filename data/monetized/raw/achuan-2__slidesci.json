@@ -1,19 +1,19 @@
 {
   "slug": "achuan-2/slidesci",
-  "fetched_at": "2026-09-28T04:17:41.449438075Z",
+  "fetched_at": "2026-12-16T14:52:36.809839828Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2571,
-    "forks": 92,
+    "stars": 2698,
+    "forks": 99,
     "description": "PPT插件，支持素材库、AI助手、一键添加图片标题，复制粘贴位置、一键图片对齐、一键插入Markdown（加粗、超链接等行内样式、代码块、LaTeX等块级样式）、便捷导出图片！",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-22T14:36:53Z",
-    "commits_90d": 11,
-    "releases_365d": 10,
+    "last_commit_at": "2026-10-24T13:14:00Z",
+    "commits_90d": 39,
+    "releases_365d": 13,
     "median_issue_close_days": 5.112326388888889,
     "median_pr_close_days": 0.012384259259259258,
-    "open_issues": 4,
+    "open_issues": 3,
     "closed_issues_sampled": 46,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -23,7 +23,10 @@
       "other_repos_star_sum": 2338
     },
     "has_ci": false,
-    "has_tests": false,
-    "readme_len": 17658
-  }
+    "has_tests": true,
+    "readme_len": 23282
+  },
+  "slow_fetched_at": "2026-12-16T14:52:36.809839828Z",
+  "commits_etag": "\"8e5e96f1047a45cee3ae04eac90b93efa45fa9df67a8ebdc9dd46599ad00e767\"",
+  "releases_etag": "\"ade48f09798fdb2776bce3a8a95fd6753e7ba9b9f45b1c2b6e4d731bbe4a8148\""
 }

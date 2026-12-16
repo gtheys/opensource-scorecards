@@ -1,17 +1,17 @@
 {
   "slug": "bing-su/adetailer",
-  "fetched_at": "2026-09-28T04:29:13.053859355Z",
+  "fetched_at": "2026-12-16T15:02:12.703418387Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4793,
-    "forks": 396,
+    "stars": 4810,
+    "forks": 397,
     "description": "Auto detecting, masking and inpainting with detection model.",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-02-05T13:43:40Z",
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 21.865011574074074,
+    "median_issue_close_days": 21.443715277777777,
     "median_pr_close_days": 20.2479224537037,
     "open_issues": 2,
     "closed_issues_sampled": 38,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 8479
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:02:12.703418387Z",
+  "commits_etag": "\"fda0b1c6817633a9426d5ab34600d29c23356ee7879117f314f5f6369258b589\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

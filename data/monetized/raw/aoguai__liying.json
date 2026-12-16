@@ -1,20 +1,20 @@
 {
   "slug": "aoguai/liying",
-  "fetched_at": "2026-09-28T04:22:59.418583584Z",
+  "fetched_at": "2026-12-16T14:57:07.142968789Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3654,
-    "forks": 336,
+    "stars": 4247,
+    "forks": 419,
     "description": "LiYing is an automated photo processing program designed for automating the post-processing workflow of ID photos in general photo studios. | LiYing 是一套适用于自动化 完成一般照相馆后期证件照处理流程的照片自动处理的程序。",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-08-09T10:52:48Z",
-    "commits_90d": 1,
-    "releases_365d": 1,
-    "median_issue_close_days": 143.97707175925925,
+    "last_commit_at": "2026-11-08T09:51:13Z",
+    "commits_90d": 3,
+    "releases_365d": 3,
+    "median_issue_close_days": 130.11945601851852,
     "median_pr_close_days": 0.0016087962962962963,
-    "open_issues": 2,
-    "closed_issues_sampled": 11,
+    "open_issues": 1,
+    "closed_issues_sampled": 13,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 13645
-  }
+    "readme_len": 14664
+  },
+  "slow_fetched_at": "2026-12-16T14:57:07.142968789Z",
+  "commits_etag": "\"60c3b26f51b0521ab6b5eadcb8b98d5d67928f9c1ad2132310e1a9de1598166a\"",
+  "releases_etag": "\"f3c2c102d4b6413cc93248c8e9360fff10433673a62c4226bb58f671bc833441\""
 }

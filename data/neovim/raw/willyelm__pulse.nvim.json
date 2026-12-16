@@ -1,16 +1,16 @@
 {
   "slug": "willyelm/pulse.nvim",
-  "fetched_at": "2026-08-29T10:33:45.474777149Z",
+  "fetched_at": "2026-12-16T14:33:54.006097759Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 46,
+    "stars": 50,
     "forks": 1,
     "description": "A single command palette with prefix based pickers for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-04T22:34:11Z",
-    "commits_90d": 11,
-    "releases_365d": 34,
+    "last_commit_at": "2026-12-13T23:49:15Z",
+    "commits_90d": 86,
+    "releases_365d": 46,
     "median_issue_close_days": 0.13063657407407409,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 6749
-  }
+    "readme_len": 12773
+  },
+  "slow_fetched_at": "2026-12-16T14:33:54.006097759Z",
+  "commits_etag": "\"c6568bfb25b1defbd8ccd4502563070833dd98435dc6e9ba5b208a02a70c331b\"",
+  "releases_etag": "\"744324b0c9af410d11a3ceea916c716daef6744282c3aa8d107416df1ef8a185\""
 }

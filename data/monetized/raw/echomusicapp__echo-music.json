@@ -1,22 +1,22 @@
 {
   "slug": "echomusicapp/echo-music",
-  "fetched_at": "2026-09-28T04:46:20.817690280Z",
+  "fetched_at": "2026-12-16T15:15:40.245447713Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1468,
-    "forks": 146,
-    "description": "An YouTube Music Client",
+    "stars": 3285,
+    "forks": 354,
+    "description": "A free, open-source YouTube Music client for Android.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-09-27T00:15:37Z",
-    "commits_90d": 201,
-    "releases_365d": 11,
-    "median_issue_close_days": 5.691591435185185,
-    "median_pr_close_days": 0.18330439814814814,
-    "open_issues": 95,
-    "closed_issues_sampled": 48,
-    "contributors_12mo": 7,
-    "top_author_commit_share": 0.8805970149253731,
+    "last_commit_at": "2026-12-14T19:13:40Z",
+    "commits_90d": 599,
+    "releases_365d": 23,
+    "median_issue_close_days": 12.7265625,
+    "median_pr_close_days": 1.8400231481481482,
+    "open_issues": 117,
+    "closed_issues_sampled": 33,
+    "contributors_12mo": 36,
+    "top_author_commit_share": 0.626099706744868,
     "top_author": {
       "login": "iad1tya",
       "account_created_at": "2023-10-13T17:36:22Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 16033
-  }
+    "readme_len": 27849
+  },
+  "slow_fetched_at": "2026-12-16T15:15:40.245447713Z",
+  "commits_etag": "\"c5a28db656d6a38c74f0b32a7269aec3cdf88c3e950e21fe51b21fdfb19dc17b\"",
+  "releases_etag": "\"075c10681e77158ad6d1c2b7f9e923e04d1c8f506308ec6e1ee1fbe266d0dbda\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "tzachar/cmp-ai",
-  "fetched_at": "2026-08-29T10:32:14.398852709Z",
+  "fetched_at": "2026-12-16T14:29:55.346616726Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 277,
-    "forks": 52,
+    "stars": 274,
+    "forks": 50,
     "description": null,
     "license_spdx": "MIT",
-    "last_commit_at": "2026-02-08T09:54:47Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-11-17T09:55:16Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 0.9211226851851851,
-    "median_pr_close_days": 1.6887037037037036,
+    "median_issue_close_days": 0.9146701388888889,
+    "median_pr_close_days": 1.490787037037037,
     "open_issues": 5,
-    "closed_issues_sampled": 17,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "closed_issues_sampled": 18,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "marcmillien",
       "account_created_at": "2012-10-08T14:22:26Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 12265
-  }
+    "readme_len": 12898
+  },
+  "slow_fetched_at": "2026-12-16T14:29:55.346616726Z",
+  "commits_etag": "\"1564eb13577f3e666f7626f91c557ad26625aa4eb88c1b6edf5383b7389a5f91\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

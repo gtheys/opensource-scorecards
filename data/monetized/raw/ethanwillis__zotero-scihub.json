@@ -1,22 +1,22 @@
 {
   "slug": "ethanwillis/zotero-scihub",
-  "fetched_at": "2026-09-28T04:49:14.372627327Z",
+  "fetched_at": "2026-12-16T15:18:01.871790211Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4105,
-    "forks": 208,
+    "stars": 4224,
+    "forks": 213,
     "description": "A plugin that will automatically download PDFs of zotero items from sci-hub",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-26T11:31:07Z",
-    "commits_90d": 15,
-    "releases_365d": 1,
-    "median_issue_close_days": 311.2906076388889,
-    "median_pr_close_days": 0.6536111111111111,
+    "last_commit_at": "2026-11-02T03:43:49Z",
+    "commits_90d": 19,
+    "releases_365d": 2,
+    "median_issue_close_days": 332.14447916666666,
+    "median_pr_close_days": 1.0639699074074074,
     "open_issues": 26,
-    "closed_issues_sampled": 34,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.6875,
+    "closed_issues_sampled": 33,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.6842105263157895,
     "top_author": {
       "login": "ethanwillis",
       "account_created_at": "2010-01-14T20:56:24Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 5731
-  }
+    "readme_len": 5620
+  },
+  "slow_fetched_at": "2026-12-16T15:18:01.871790211Z",
+  "commits_etag": "\"08bb6594aa62fec335ada4adb1a71a7e299b6f1a9c1d77342a6e284d66bb3708\"",
+  "releases_etag": "\"41cd4951d32700b2bff8a89c30ed52f51cc560c4cd5d37d91f159461eb0e7f35\""
 }

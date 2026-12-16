@@ -1,6 +1,6 @@
 {
   "slug": "trevorhauter/gitportal.nvim",
-  "fetched_at": "2026-08-29T10:31:50.250378770Z",
+  "fetched_at": "2026-12-16T14:29:27.455994643Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 232
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:29:27.455994643Z",
+  "commits_etag": "\"948d238967783f0598476b2bff9441aebafe3154c6ff6533af6f2d7aaf2a342e\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

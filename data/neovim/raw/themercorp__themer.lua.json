@@ -1,10 +1,10 @@
 {
   "slug": "themercorp/themer.lua",
-  "fetched_at": "2026-08-29T10:30:52.003345836Z",
+  "fetched_at": "2026-12-16T14:27:37.318651152Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 262,
+    "stars": 261,
     "forks": 22,
     "description": "A simple, minimal highlighter plugin for neovim",
     "license_spdx": "GPL-3.0",
@@ -12,8 +12,8 @@
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 2.7527777777777778,
-    "median_pr_close_days": 0.852662037037037,
-    "open_issues": 7,
+    "median_pr_close_days": 0.8770254629629629,
+    "open_issues": 6,
     "closed_issues_sampled": 11,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 11135
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:37.318651152Z",
+  "commits_etag": "\"79baa72db85be047d6f11b36f75ed8f9889ae25250dfa97c1c27cde160de7113\"",
+  "releases_etag": "\"c4ab8e6fdcf070d51025362fcd783565002b88468f66da2507d0673bff731b9a\""
 }

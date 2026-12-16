@@ -1,15 +1,15 @@
 {
   "slug": "mavam/pi-terminal-theme",
-  "fetched_at": "2026-09-12T07:55:30.555325787Z",
+  "fetched_at": "2026-12-16T14:46:22.876824410Z",
   "status": "ok",
   "data": {
     "archived": true,
-    "stars": 13,
+    "stars": 12,
     "forks": 3,
     "description": "Pi theme that maps UI colors to ANSI 0..15.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-05T18:53:06Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 6,
     "median_issue_close_days": null,
     "median_pr_close_days": 7.185028935185185,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2108
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:22.876824410Z",
+  "commits_etag": "\"e2b9a9b269aca03606c41f89ead7b54d1df5f2db98269411b3a1e4417c63571b\"",
+  "releases_etag": "\"bfbb39489dcbb4660ea1a6b0813584b5b300c4429087a5817948a16587a4e63c\""
 }

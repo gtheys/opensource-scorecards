@@ -1,10 +1,10 @@
 {
   "slug": "svermeulen/text-to-colorscheme",
-  "fetched_at": "2026-09-25T09:17:22.103024599Z",
+  "fetched_at": "2026-12-16T14:25:20.112298130Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 317,
+    "stars": 319,
     "forks": 5,
     "description": "Neovim colorschemes generated on the fly with a text prompt using ChatGPT",
     "license_spdx": "MIT",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 10883
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:25:20.112298130Z",
+  "commits_etag": "\"69164944393aa9ad8dd5b5c924a74e8d193e3f19fc9ae155a41794fda28f8fae\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

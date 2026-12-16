@@ -1,22 +1,22 @@
 {
   "slug": "emperorclaw/emperorclaw",
-  "fetched_at": "2026-09-28T04:47:56.843477419Z",
+  "fetched_at": "2026-12-16T15:17:02.227165644Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 408,
-    "forks": 8,
+    "stars": 763,
+    "forks": 29,
     "description": "Introduce AI to your company workspace.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-27T19:33:59Z",
-    "commits_90d": 486,
-    "releases_365d": 71,
+    "last_commit_at": "2026-12-14T15:37:56Z",
+    "commits_90d": 521,
+    "releases_365d": 100,
     "median_issue_close_days": 0.026383101851851852,
-    "median_pr_close_days": 0.050248842592592595,
-    "open_issues": 0,
+    "median_pr_close_days": 0.025011574074074075,
+    "open_issues": 5,
     "closed_issues_sampled": 2,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.5501002004008017,
+    "top_author_commit_share": 0.9631578947368421,
     "top_author": {
       "login": "josezuma",
       "account_created_at": "2025-06-13T05:47:12Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 14688
-  }
+    "readme_len": 36148
+  },
+  "slow_fetched_at": "2026-12-16T15:17:02.227165644Z",
+  "commits_etag": "\"4521efbac246859be714a5bf1183f15eb860a1f5913197fd53d9e4f0e41ca797\"",
+  "releases_etag": "\"2fe35ca1f393e642c8883b68e70389f487e2d2f1fc314c39297e129c2181493c\""
 }

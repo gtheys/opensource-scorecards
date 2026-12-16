@@ -1,15 +1,15 @@
 {
   "slug": "thelazycat00/workspaces-nvim",
-  "fetched_at": "2026-08-29T10:30:47.414210547Z",
+  "fetched_at": "2026-12-16T14:27:33.000606430Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9,
+    "stars": 8,
     "forks": 0,
     "description": "Better buffer manager",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-06-05T12:12:47Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2414
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:33.000606430Z",
+  "commits_etag": "\"dfdeaf481d8360e0d808d3d0943992ffed5a47cea961bfaf4ed6f86f0a4096a9\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "aerkalov/ebooklib",
-  "fetched_at": "2026-09-28T04:18:44.428765245Z",
+  "fetched_at": "2026-12-16T14:53:42.576791305Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1814,
-    "forks": 262,
+    "stars": 1828,
+    "forks": 279,
     "description": "A versatile Python library for EPUB2/EPUB3 manipulation and processing.",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-07-27T22:24:49Z",
-    "commits_90d": 8,
+    "last_commit_at": "2026-11-01T13:53:14Z",
+    "commits_90d": 53,
     "releases_365d": 1,
-    "median_issue_close_days": 178.6684375,
-    "median_pr_close_days": 4.9369097222222225,
-    "open_issues": 111,
-    "closed_issues_sampled": 23,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.8181818181818182,
+    "median_issue_close_days": 176.39890046296296,
+    "median_pr_close_days": 7.281984953703704,
+    "open_issues": 120,
+    "closed_issues_sampled": 12,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.5967741935483871,
     "top_author": {
       "login": "aerkalov",
       "account_created_at": "2011-08-25T12:19:12Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 4678
-  }
+    "readme_len": 4773
+  },
+  "slow_fetched_at": "2026-12-16T14:53:42.576791305Z",
+  "commits_etag": "\"3b0530ea818f1558128d45a7bfce8da8d180001506f68c83145445d0d7473ae0\"",
+  "releases_etag": "\"a5b82ce8249897d68486ad92dd11bd187fc277e82a2108fd4587f3129cbc9067\""
 }

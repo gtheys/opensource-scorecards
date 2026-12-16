@@ -1,19 +1,19 @@
 {
   "slug": "classiebit/eventmie",
-  "fetched_at": "2026-09-28T04:36:04.843273562Z",
+  "fetched_at": "2026-12-16T15:07:26.306170283Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 191,
+    "stars": 188,
     "forks": 70,
     "description": "Run your own Events business with Eventmie on your hosting & domain. Open-source self-hosted eventbrite alternative.. Use it as an event ticket selling website or event management platform on your own domain.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-15T03:01:58Z",
-    "commits_90d": 1,
-    "releases_365d": 1,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": 235.01337962962964,
     "median_pr_close_days": 19.419155092592593,
-    "open_issues": 14,
+    "open_issues": 13,
     "closed_issues_sampled": 5,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 14247
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:07:26.306170283Z",
+  "commits_etag": "\"4c15cb1f2c07a376b0321bd0a7533c1a4befe97199b919ee116e9c826c8e0f21\"",
+  "releases_etag": "\"d1652c5f8fb3a59ede5cfc077e8dd73e212c9ffed362181c406f68d4e0139fd5\""
 }

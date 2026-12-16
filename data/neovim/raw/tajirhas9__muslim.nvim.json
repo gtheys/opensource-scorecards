@@ -1,10 +1,10 @@
 {
   "slug": "tajirhas9/muslim.nvim",
-  "fetched_at": "2026-08-29T10:29:38.020048861Z",
+  "fetched_at": "2026-12-16T14:26:02.330196580Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 38,
+    "stars": 37,
     "forks": 2,
     "description": "Get prayer time displayed in neovim",
     "license_spdx": "Apache-2.0",
@@ -16,7 +16,7 @@
     "open_issues": 0,
     "closed_issues_sampled": 6,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.95,
+    "top_author_commit_share": 0.9,
     "top_author": {
       "login": "tajirhas9",
       "account_created_at": "2017-08-29T08:20:16Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 4538
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:26:02.330196580Z",
+  "commits_etag": "\"c23c20fe660329bd0816c4a45d502d91b42ccc7c48ad8928a756a2d62956367d\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

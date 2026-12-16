@@ -1,22 +1,22 @@
 {
   "slug": "calcom/sans",
-  "fetched_at": "2026-09-28T04:32:24.203493532Z",
+  "fetched_at": "2026-12-16T15:04:28.704221953Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1623,
-    "forks": 52,
+    "stars": 1783,
+    "forks": 57,
     "description": "The home for our Cal Sans font.",
     "license_spdx": "OFL-1.1",
-    "last_commit_at": "2026-09-23T16:48:35Z",
-    "commits_90d": 40,
-    "releases_365d": 1,
-    "median_issue_close_days": 62.810949074074074,
-    "median_pr_close_days": 0.7544791666666667,
+    "last_commit_at": "2026-12-04T03:00:39Z",
+    "commits_90d": 43,
+    "releases_365d": 3,
+    "median_issue_close_days": 30.700763888888886,
+    "median_pr_close_days": 0.01662037037037037,
     "open_issues": 4,
-    "closed_issues_sampled": 19,
+    "closed_issues_sampled": 24,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.9117647058823529,
+    "top_author_commit_share": 0.9263157894736842,
     "top_author": {
       "login": "MarkFonts",
       "account_created_at": "2015-04-30T15:14:10Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 10576
-  }
+    "readme_len": 15834
+  },
+  "slow_fetched_at": "2026-12-16T15:04:28.704221953Z",
+  "commits_etag": "\"60d9b6f5f851a7ce1473a32459efc316a05a6bbecab227a37e99b968efe14ea7\"",
+  "releases_etag": "\"0f0d1fde422c544f0b8b1f3017d1338096b4362f9804e829c6068a009c28c1aa\""
 }

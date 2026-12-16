@@ -1,19 +1,19 @@
 {
   "slug": "stratos-linux/stratvim",
-  "fetched_at": "2026-09-25T09:16:52.482234141Z",
+  "fetched_at": "2026-12-16T14:24:51.731036031Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 16,
-    "forks": 6,
+    "forks": 7,
     "description": "An opinionated Neovim distribution made for StratOS Linux",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-29T13:39:35Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 2.308784722222222,
     "median_pr_close_days": 0.00016203703703703703,
-    "open_issues": 1,
+    "open_issues": 2,
     "closed_issues_sampled": 3,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 2795
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:24:51.731036031Z",
+  "commits_etag": "\"dcb6c54f3621b629da8d56a55e0552fc0ac783d39ad86ebb2583fbdeb3d6c6ab\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "dthcst/fregonator",
-  "fetched_at": "2026-09-28T04:45:25.238545982Z",
+  "fetched_at": "2026-12-16T15:14:52.235922112Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 60,
+    "stars": 61,
     "forks": 0,
     "description": "Free, open-source CCleaner alternative for Windows 10/11. No ads, no Pro version, no telemetry. 13 cleanup tasks in parallel. // Alternativa libre y gratuita a CCleaner.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-31T19:36:09Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 5,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6341
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:14:52.235922112Z",
+  "commits_etag": "\"121918d6a95b548fa2793fe91d782b117ae5047b9f45d161531826e81798ac71\"",
+  "releases_etag": "\"92d8789e2492bcbae632df53f5ad8b29159bb9f2db24868e39a420b71d0b761b\""
 }

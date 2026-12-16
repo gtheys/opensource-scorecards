@@ -1,0 +1,32 @@
+{
+  "slug": "zk-org/zk-nvim",
+  "fetched_at": "2026-12-16T14:40:21.601349175Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 875,
+    "forks": 70,
+    "description": "Neovim plugin for zk",
+    "license_spdx": "GPL-3.0",
+    "last_commit_at": "2026-11-18T10:18:20Z",
+    "commits_90d": 2,
+    "releases_365d": 10,
+    "median_issue_close_days": 8.016001157407407,
+    "median_pr_close_days": 10.406637731481482,
+    "open_issues": 2,
+    "closed_issues_sampled": 16,
+    "contributors_12mo": 7,
+    "top_author_commit_share": 0.5769230769230769,
+    "top_author": {
+      "login": "tjex",
+      "account_created_at": "2021-04-22T16:56:43Z",
+      "other_repos_star_sum": 12
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 19843
+  },
+  "slow_fetched_at": "2026-12-16T14:40:21.601349175Z",
+  "commits_etag": "\"0ee482f1bc346b8400a2980375c4ab08f4dec501c308a2dbec19dad0aa250197\"",
+  "releases_etag": "\"042a3ef1213fd79be62bf5bcb1a7ee8bec466f8af347a0444e8d6c9fb93ef4a1\""
+}

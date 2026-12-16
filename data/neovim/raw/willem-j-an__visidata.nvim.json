@@ -1,10 +1,10 @@
 {
   "slug": "willem-j-an/visidata.nvim",
-  "fetched_at": "2026-08-29T10:33:36.188716691Z",
+  "fetched_at": "2026-12-16T14:33:33.465061798Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 38,
+    "stars": 39,
     "forks": 2,
     "description": "A plugin for neovim to render pandas dataframes in nvim-dap using the power of visidata.",
     "license_spdx": "GPL-3.0",
@@ -21,5 +21,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1441
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:33:33.465061798Z",
+  "commits_etag": "\"ee4c95d5d35f83e87db229032e54d8303b7bfaca207208519750881dedcf8f9a\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

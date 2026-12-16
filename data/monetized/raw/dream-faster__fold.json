@@ -1,6 +1,6 @@
 {
   "slug": "dream-faster/fold",
-  "fetched_at": "2026-09-28T04:44:57.590736532Z",
+  "fetched_at": "2026-12-16T15:14:29.006028599Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9326
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:14:29.006028599Z",
+  "commits_etag": "\"5a02b6049475756b2049b273152e23a0ebe19d25d5627ae6cd78900821deefef\"",
+  "releases_etag": "\"070ee764d90e0d646f84775c404521b15dbeb646821bea461f148c15575fbe2e\""
 }

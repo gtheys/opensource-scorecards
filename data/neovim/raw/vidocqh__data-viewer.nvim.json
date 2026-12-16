@@ -1,11 +1,11 @@
 {
   "slug": "vidocqh/data-viewer.nvim",
-  "fetched_at": "2026-08-29T10:32:44.116860615Z",
+  "fetched_at": "2026-12-16T14:31:27.331157231Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 124,
-    "forks": 7,
+    "stars": 122,
+    "forks": 6,
     "description": "Table view for data files, csv, tsv",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -21,5 +21,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2742
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:31:27.331157231Z",
+  "commits_etag": "\"1128fa220fe2a03651d023c3196d477725e400c4393de5fb25e8900690a80b2d\"",
+  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
 }

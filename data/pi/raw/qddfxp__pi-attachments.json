@@ -1,0 +1,28 @@
+{
+  "slug": "qddfxp/pi-attachments",
+  "fetched_at": "2026-12-16T14:48:02.729131514Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 2,
+    "forks": 1,
+    "description": "pi extension — drop or paste a file path into the pi prompt and it becomes a real attachment: images attached inline, other files listed for the model to read on demand. Clipboard files, drag-and-drop, long-paste collapsing.",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-09-25T07:55:38Z",
+    "commits_90d": 16,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 18882
+  },
+  "slow_fetched_at": "2026-12-16T14:48:02.729131514Z",
+  "commits_etag": "\"bab90eec481aa8fa7d001067eddcc4a9db41ac092be21c6cf5727bfb22a74cba\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
+}

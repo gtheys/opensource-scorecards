@@ -1,19 +1,19 @@
 {
   "slug": "debiki/talkyard",
-  "fetched_at": "2026-09-28T04:41:24.738732625Z",
+  "fetched_at": "2026-12-16T15:11:44.095296376Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1812,
-    "forks": 128,
+    "stars": 1815,
+    "forks": 127,
     "description": "A community discussion platform: Brings together the main features from StackOverflow, Slack, Discourse, Reddit, and Disqus blog comments.",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-07-10T18:10:51Z",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "releases_365d": 3,
     "median_issue_close_days": null,
-    "median_pr_close_days": 41.99411458333333,
-    "open_issues": 126,
+    "median_pr_close_days": 45.06890046296296,
+    "open_issues": 123,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": true,
     "readme_len": 13736
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:11:44.095296376Z",
+  "commits_etag": "\"bb0fd569973203f7736d4123a27fa98e62984baac7c96c28503ef05d7488c388\"",
+  "releases_etag": "\"4744bace89bcaeedcba7543d41649f39c7d207266230f57622ccb917ae201dae\""
 }

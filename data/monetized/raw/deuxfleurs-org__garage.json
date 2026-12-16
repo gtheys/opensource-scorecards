@@ -1,22 +1,22 @@
 {
   "slug": "deuxfleurs-org/garage",
-  "fetched_at": "2026-09-28T04:42:31.239818924Z",
+  "fetched_at": "2026-12-16T15:12:41.004801885Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4596,
-    "forks": 177,
+    "stars": 5034,
+    "forks": 200,
     "description": "(Mirror) S3-compatible object store for small self-hosted geo-distributed deployments. Main repo: https://git.deuxfleurs.fr/Deuxfleurs/garage",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-27T09:55:31Z",
-    "commits_90d": 112,
+    "last_commit_at": "2026-12-14T15:16:39Z",
+    "commits_90d": 146,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 2,
     "closed_issues_sampled": 0,
     "contributors_12mo": 45,
-    "top_author_commit_share": 0.32272727272727275,
+    "top_author_commit_share": 0.23905723905723905,
     "top_author": {
       "login": "gwen-lg",
       "account_created_at": "2022-05-07T09:48:48Z",
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 1727
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:12:41.004801885Z",
+  "commits_etag": "\"32abea96029bc7f73b739bab37e7a3da39617c88be0cb1aa1117db063bb9ac2d\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "element-hq/synapse",
-  "fetched_at": "2026-09-28T04:47:23.608759879Z",
+  "fetched_at": "2026-12-16T15:16:36.779237987Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4655,
-    "forks": 615,
+    "stars": 4885,
+    "forks": 694,
     "description": "Synapse: Matrix homeserver written in Python/Twisted + Rust",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-25T11:32:11Z",
-    "commits_90d": 235,
-    "releases_365d": 64,
-    "median_issue_close_days": 41.26821759259259,
-    "median_pr_close_days": 12.967986111111111,
-    "open_issues": 2084,
-    "closed_issues_sampled": 1,
-    "contributors_12mo": 80,
-    "top_author_commit_share": 0.22192866578599735,
+    "last_commit_at": "2026-12-16T11:22:21Z",
+    "commits_90d": 297,
+    "releases_365d": 63,
+    "median_issue_close_days": 27.927164351851854,
+    "median_pr_close_days": 1.253767361111111,
+    "open_issues": 2121,
+    "closed_issues_sampled": 2,
+    "contributors_12mo": 92,
+    "top_author_commit_share": 0.2858926342072409,
     "top_author": {
       "login": "MadLittleMods",
       "account_created_at": "2011-01-12T01:31:16Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6691
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:16:36.779237987Z",
+  "commits_etag": "\"806c6a381c274bf8ca96f8b7736e2fca01d9e6600f6ae878579550cb2e783024\"",
+  "releases_etag": "\"56a6b5d9630ea7ba25f6da81743cd9d0ac36aedf2f801e27ca34d40767920d19\""
 }

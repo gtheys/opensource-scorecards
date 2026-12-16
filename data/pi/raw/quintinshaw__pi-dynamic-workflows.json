@@ -1,22 +1,22 @@
 {
   "slug": "quintinshaw/pi-dynamic-workflows",
-  "fetched_at": "2026-09-12T07:58:09.178698754Z",
+  "fetched_at": "2026-12-16T14:48:04.926977830Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 510,
-    "forks": 101,
+    "stars": 621,
+    "forks": 117,
     "description": "Claude Code–style dynamic workflows for Pi: code-mode subagents with real model routing, journaled resume, git-worktree isolation, cost accounting, an interactive /workflows TUI, an /ultracode standing opt-in, and deep research.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-10T09:10:27Z",
-    "commits_90d": 118,
-    "releases_365d": 57,
-    "median_issue_close_days": 9.301793981481481,
-    "median_pr_close_days": 1.4691087962962963,
-    "open_issues": 13,
-    "closed_issues_sampled": 17,
-    "contributors_12mo": 27,
-    "top_author_commit_share": 0.7705882352941177,
+    "last_commit_at": "2026-12-14T15:43:14Z",
+    "commits_90d": 56,
+    "releases_365d": 69,
+    "median_issue_close_days": 2.5188483796296297,
+    "median_pr_close_days": 0.8882928240740742,
+    "open_issues": 6,
+    "closed_issues_sampled": 12,
+    "contributors_12mo": 38,
+    "top_author_commit_share": 0.6763485477178424,
     "top_author": {
       "login": "QuintinShaw",
       "account_created_at": "2019-10-10T05:05:12Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 28272
-  }
+    "readme_len": 46112
+  },
+  "slow_fetched_at": "2026-12-16T14:48:04.926977830Z",
+  "commits_etag": "\"23ff12669e912194527c2ee3d93bfeac018c0bec0fc81a0444a8a86119b9a5ad\"",
+  "releases_etag": "\"2e1a8946f7dbd75fc39ba299613393dd1d909e9052e50d06786d7de0eb71b32e\""
 }

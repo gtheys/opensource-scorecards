@@ -1,16 +1,16 @@
 {
   "slug": "wsdjeg/git.nvim",
-  "fetched_at": "2026-08-29T10:34:27.999297612Z",
+  "fetched_at": "2026-12-16T14:34:51.175090154Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 12,
+    "stars": 14,
     "forks": 0,
     "description": "git.nvim is a plugin to use git command in neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-26T13:12:49Z",
-    "commits_90d": 6,
-    "releases_365d": 2,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": 0.02630787037037037,
     "median_pr_close_days": 0.6410474537037036,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 21904
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:51.175090154Z",
+  "commits_etag": "\"e9659f5c4f7372329a8318308ddef1d5c5b6ab455139667abcfb6525ecb62c0d\"",
+  "releases_etag": "\"6b8ead835738bb34fe33792f2d7acd69fab88bceaeeae97644a7dc890cb52f21\""
 }

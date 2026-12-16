@@ -1,6 +1,6 @@
 {
   "slug": "marv1nnnnn/pi-workstation",
-  "fetched_at": "2026-09-12T07:55:24.901976013Z",
+  "fetched_at": "2026-12-16T14:46:20.960897831Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3639
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:46:20.960897831Z",
+  "commits_etag": "\"23ae9576dcd073fac12b9e4815d0b0cca1294edc6de8a1edec945f796ffa41c6\"",
+  "releases_etag": "\"a36604661eddafe390954d9bb0990679f0fcad69cef5d948e4c129a209404bc9\""
 }

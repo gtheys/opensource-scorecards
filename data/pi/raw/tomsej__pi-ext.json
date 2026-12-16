@@ -1,19 +1,19 @@
 {
   "slug": "tomsej/pi-ext",
-  "fetched_at": "2026-09-12T08:00:03.008341037Z",
+  "fetched_at": "2026-12-16T14:49:37.613578754Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 72,
-    "forks": 6,
+    "stars": 80,
+    "forks": 10,
     "description": "Extensions, skills, and themes for Pi coding agent",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-03T17:02:30Z",
-    "commits_90d": 80,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 0.008078703703703703,
     "median_pr_close_days": 0.012881944444444444,
-    "open_issues": 3,
+    "open_issues": 5,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11706
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:49:37.613578754Z",
+  "commits_etag": "\"e8856170859b284e139603498861ab9bdbba20d1c97ab4e527fba0a62355b0aa\"",
+  "releases_etag": "\"cfd8eea16184c715da8a3960e013c64f87ba62723dbbc73937f61b88612f3743\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "wsdjeg/mru.nvim",
-  "fetched_at": "2026-08-29T10:34:30.548854872Z",
+  "fetched_at": "2026-12-16T14:34:53.553070125Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,8 +9,8 @@
     "description": "MRU(Most Recently Used) Files for Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-14T23:38:43Z",
-    "commits_90d": 6,
-    "releases_365d": 4,
+    "commits_90d": 0,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 7.029027777777777,
     "open_issues": 1,
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": true,
     "readme_len": 6285
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:34:53.553070125Z",
+  "commits_etag": "\"7fb9bc85e562cb4c20357ada65ca44efcbc1dd5291001f5d706caf53fa24612d\"",
+  "releases_etag": "\"a035fb2fb110e9cd7f883b21f6ca9a8517c1325e6e1cd9a641351c830f298df3\""
 }

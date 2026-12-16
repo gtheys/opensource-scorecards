@@ -1,6 +1,6 @@
 {
   "slug": "diegoveloper/quickprinter",
-  "fetched_at": "2026-09-28T04:43:28.939581765Z",
+  "fetched_at": "2026-12-16T15:13:23.537330327Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -25,5 +25,8 @@
     "has_ci": false,
     "has_tests": false,
     "readme_len": 16459
-  }
+  },
+  "slow_fetched_at": "2026-12-16T15:13:23.537330327Z",
+  "commits_etag": "\"d44d69c129b7848f95731dfd56ed35fa007287f93516004d647f7ba01ee8106b\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }

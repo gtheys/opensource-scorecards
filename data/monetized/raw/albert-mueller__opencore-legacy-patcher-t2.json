@@ -1,29 +1,32 @@
 {
   "slug": "albert-mueller/opencore-legacy-patcher-t2",
-  "fetched_at": "2026-09-28T04:19:52.662428494Z",
+  "fetched_at": "2026-12-16T14:54:43.087254850Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 121,
-    "forks": 9,
+    "stars": 46,
+    "forks": 4,
     "description": "Breathe new life into otherwise unsupported Macs",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-09-27T23:20:47Z",
-    "commits_90d": 1000,
-    "releases_365d": 42,
-    "median_issue_close_days": 1.8099189814814816,
-    "median_pr_close_days": 0.003425925925925926,
-    "open_issues": 62,
-    "closed_issues_sampled": 34,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.7951807228915663,
+    "last_commit_at": "2026-12-16T12:10:51Z",
+    "commits_90d": 928,
+    "releases_365d": 21,
+    "median_issue_close_days": 0.4368518518518518,
+    "median_pr_close_days": 0.001863425925925926,
+    "open_issues": 36,
+    "closed_issues_sampled": 19,
+    "contributors_12mo": 8,
+    "top_author_commit_share": 0.9073275862068966,
     "top_author": {
-      "login": "albert-mueller",
+      "login": "albert-steinhof",
       "account_created_at": "2025-12-01T15:43:56Z",
-      "other_repos_star_sum": 130
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
-    "has_tests": true,
-    "readme_len": 23065
-  }
+    "has_tests": false,
+    "readme_len": 21557
+  },
+  "slow_fetched_at": "2026-12-16T14:54:43.087254850Z",
+  "commits_etag": "\"f89fc8ce50d16b5f5c121ccd030ea170ea7ed911e2110955d4bb9b2fe704dded\"",
+  "releases_etag": "\"7d6d074f216633e7342e61d0f884e38618d3edd92116c7afd3647e23d5a47535\""
 }

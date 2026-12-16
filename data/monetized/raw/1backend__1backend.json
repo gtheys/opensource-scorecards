@@ -1,22 +1,22 @@
 {
   "slug": "1backend/1backend",
-  "fetched_at": "2026-09-28T04:15:35.998214180Z",
+  "fetched_at": "2026-12-16T14:50:52.353008957Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2347,
-    "forks": 120,
+    "stars": 2358,
+    "forks": 122,
     "description": "Build AI (or any) apps with scalable microservices & microfrontends.",
     "license_spdx": "AGPL-3.0",
     "last_commit_at": "2026-05-27T20:38:16Z",
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 384.6803009259259,
     "median_pr_close_days": 0.003449074074074074,
-    "open_issues": 2,
+    "open_issues": 4,
     "closed_issues_sampled": 7,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9545454545454546,
+    "top_author_commit_share": 0.9398496240601504,
     "top_author": {
       "login": "crufter",
       "account_created_at": "2011-11-14T15:22:50Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6788
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:50:52.353008957Z",
+  "commits_etag": "\"d4120ba73faa4856986500ea9b5c89cc8360d6e1eba2f85447bb75c4d57977a9\"",
+  "releases_etag": "\"5a727abea2a5e00a6ab209c1dc5d239f644695c1a3832e9996d949c0dc614956\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "theknightsofrohan/hexer.nvim",
-  "fetched_at": "2026-08-29T10:30:34.908976684Z",
+  "fetched_at": "2026-12-16T14:27:21.112606063Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-04-28T05:59:00Z",
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 78.03450231481482,
     "median_pr_close_days": 59.07927083333333,
     "open_issues": 0,
     "closed_issues_sampled": 4,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8571428571428571,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "theKnightsOfRohan",
       "account_created_at": "2022-09-30T21:41:14Z",
@@ -25,5 +25,8 @@
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6249
-  }
+  },
+  "slow_fetched_at": "2026-12-16T14:27:21.112606063Z",
+  "commits_etag": "\"e0f98a01da524e70b69b35da950e04668750e5ca668d8baad098bd9b3bc92309\"",
+  "releases_etag": "\"9681252aabee854b37f5295c9af55bcb18c66ef756ff9b21094155619be9d6d9\""
 }

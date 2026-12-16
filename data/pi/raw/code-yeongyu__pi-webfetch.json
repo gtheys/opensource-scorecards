@@ -1,22 +1,22 @@
 {
   "slug": "code-yeongyu/pi-webfetch",
-  "fetched_at": "2026-09-12T07:51:23.604097861Z",
+  "fetched_at": "2026-12-16T14:43:06.870655853Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 9,
     "forks": 3,
     "description": "Web fetch tool extension for the pi coding agent",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-26T16:24:11Z",
-    "commits_90d": 17,
-    "releases_365d": 0,
-    "median_issue_close_days": null,
-    "median_pr_close_days": 0.0013715277777777777,
-    "open_issues": 2,
-    "closed_issues_sampled": 0,
+    "last_commit_at": "2026-10-25T23:07:43Z",
+    "commits_90d": 4,
+    "releases_365d": 1,
+    "median_issue_close_days": 0.011643518518518518,
+    "median_pr_close_days": 0.002355324074074074,
+    "open_issues": 0,
+    "closed_issues_sampled": 1,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.975609756097561,
+    "top_author_commit_share": 0.9777777777777777,
     "top_author": {
       "login": "code-yeongyu",
       "account_created_at": "2015-02-23T03:17:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": true,
-    "readme_len": 3876
-  }
+    "readme_len": 3985
+  },
+  "slow_fetched_at": "2026-12-16T14:43:06.870655853Z",
+  "commits_etag": "\"08f413722ed0e0a4b6bd08644b9e3407cae48107d6be5eabf67f3b7f0598aa2f\"",
+  "releases_etag": "\"ddf5b5332d005f5f659de32195921e650e4206edfca4c5915b3fb7ce5ad1cdf9\""
 }

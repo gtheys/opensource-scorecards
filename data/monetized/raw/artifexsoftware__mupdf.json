@@ -1,22 +1,22 @@
 {
   "slug": "artifexsoftware/mupdf",
-  "fetched_at": "2026-09-28T04:24:23.392996086Z",
+  "fetched_at": "2026-12-16T14:58:21.206843978Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2981,
-    "forks": 498,
+    "stars": 3097,
+    "forks": 519,
     "description": "mupdf mirror",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-09-24T17:44:51Z",
-    "commits_90d": 232,
+    "last_commit_at": "2026-12-16T12:31:15Z",
+    "commits_90d": 247,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 511.21544560185185,
     "open_issues": 14,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.37058152793614596,
+    "contributors_12mo": 13,
+    "top_author_commit_share": 0.4083885209713024,
     "top_author": {
       "login": "robinwatts",
       "account_created_at": "2012-08-23T15:35:05Z",
@@ -24,6 +24,9 @@
     },
     "has_ci": true,
     "has_tests": false,
-    "readme_len": 1405
-  }
+    "readme_len": 1372
+  },
+  "slow_fetched_at": "2026-12-16T14:58:21.206843978Z",
+  "commits_etag": "\"b76a7dc9e57e4133f16289c4ee7f89ebe82d99097f01057b1a50dd37927c73fd\"",
+  "releases_etag": "\"ba821d2500f47e21d93cef316eadee33dcd7d8e4923afa083fcb506aab0f92e3\""
 }
