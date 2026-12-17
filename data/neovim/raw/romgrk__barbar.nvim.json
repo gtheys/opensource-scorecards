@@ -1,11 +1,11 @@
 {
   "slug": "romgrk/barbar.nvim",
-  "fetched_at": "2026-12-15T23:57:47.942306476Z",
+  "fetched_at": "2026-12-17T10:39:13.068248749Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2733,
-    "forks": 96,
+    "forks": 97,
     "description": "The neovim tabline plugin.",
     "license_spdx": null,
     "last_commit_at": "2026-06-10T23:25:38Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 3.690028935185185,
     "median_pr_close_days": 1.0558333333333332,
-    "open_issues": 36,
+    "open_issues": 37,
     "closed_issues_sampled": 34,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.6666666666666666,
@@ -27,6 +27,6 @@
     "readme_len": 21635
   },
   "slow_fetched_at": "2026-12-11T20:28:05.589287627Z",
-  "commits_etag": "\"20c1cd50bd24fe9a8e75c6949689276c7bec928eab5935419cff8e19cef35d90\"",
-  "releases_etag": "\"5fb11f4a1a86003c005d7ab08c6c976c42af54c05dd36425320fa1de6c452e0b\""
+  "commits_etag": "\"3f645848c07bd995177db0acb930c0289fae549a28fd5003ee66d813cde0580d\"",
+  "releases_etag": "\"f9cc9721ac91ecd98e67050e8c6587922e3fb649e16fc284363aa895ad797018\""
 }

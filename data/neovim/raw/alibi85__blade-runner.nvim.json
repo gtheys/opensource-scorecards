@@ -1,16 +1,16 @@
 {
   "slug": "alibi85/blade-runner.nvim",
-  "fetched_at": "2026-12-15T23:09:42.333067622Z",
+  "fetched_at": "2026-12-17T09:53:18.242902567Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 50,
+    "stars": 51,
     "forks": 3,
     "description": "Neon-noir Blade Runner colorscheme for Neovim, MacVim/Vim 9, Ghostty (with cross-platform GPU bloom shader), and macOS Terminal.app.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-14T07:18:10Z",
     "commits_90d": 52,
-    "releases_365d": 1,
+    "releases_365d": 2,
     "median_issue_close_days": 0.7197337962962963,
     "median_pr_close_days": 0.2466898148148148,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 9320
   },
   "slow_fetched_at": "2026-12-09T16:48:09.271859795Z",
-  "commits_etag": "\"013f5aa4934736928209137be0e859356c82b6a51476ff0a83355fa50ac1fc9a\"",
-  "releases_etag": "\"bddfc050dfbe0740978cf5afdf5ad6b543ec965273366a402d8bf90a84c6625e\""
+  "commits_etag": "\"6910bf42e5a61370e126250b920b889d8830da0c6d01e35bfe29576e8d5b03e8\"",
+  "releases_etag": "\"b41b19a420f77653ee4daa8f695662f2a1fa7d05c22389a3aeda72ac984620d1\""
 }

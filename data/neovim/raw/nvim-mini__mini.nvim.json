@@ -1,6 +1,6 @@
 {
   "slug": "nvim-mini/mini.nvim",
-  "fetched_at": "2026-12-15T23:49:54.386989599Z",
+  "fetched_at": "2026-12-17T10:30:18.981261137Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 0.2816550925925926,
     "median_pr_close_days": 0.14194444444444446,
-    "open_issues": 40,
+    "open_issues": 41,
     "closed_issues_sampled": 31,
     "contributors_12mo": 8,
     "top_author_commit_share": 0.8560411311053985,
@@ -27,6 +27,6 @@
     "readme_len": 19543
   },
   "slow_fetched_at": "2026-12-11T20:17:15.665234454Z",
-  "commits_etag": "\"4c5c1a10c8e96d74ee007e59df7964baf2da492167574cf3af2876665e2594e4\"",
-  "releases_etag": "\"cda07e72aad7797acf6afdec935adbde4b3073c987a4c6af87516c1ab6617998\""
+  "commits_etag": "\"3d0131ed14349399dcdb6822215f56748b610ee1afb980bae0d9da4a494cd66c\"",
+  "releases_etag": "\"f481fc33314de64797b86a1ea0f75115d370f8cefec4ea93ad67923d217b41a8\""
 }

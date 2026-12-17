@@ -1,6 +1,6 @@
 {
   "slug": "nvimdev/guard.nvim",
-  "fetched_at": "2026-12-15T23:51:11.536313761Z",
+  "fetched_at": "2026-12-17T10:31:46.374879804Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-01-31T09:24:42Z",
     "commits_90d": 0,
-    "releases_365d": 3,
+    "releases_365d": 1,
     "median_issue_close_days": 3.8858449074074075,
     "median_pr_close_days": 0.005115740740740741,
     "open_issues": 0,
     "closed_issues_sampled": 13,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.7142857142857143,
+    "top_author_commit_share": 0.3333333333333333,
     "top_author": {
       "login": "xiaoshihou514",
       "account_created_at": "2022-06-29T14:14:37Z",
@@ -27,6 +27,6 @@
     "readme_len": 4046
   },
   "slow_fetched_at": "2026-12-11T20:18:58.440523283Z",
-  "commits_etag": "\"c80ce19c681c740f6e40eebeec69b90f1744621f5f9dff21ea676a9dc89cc2f1\"",
-  "releases_etag": "\"f35fcd2a0e0b131f419334fffee50583e18714be3f885b8d9bd02b9ba80c441c\""
+  "commits_etag": "\"837dce4b4d211558aa8fc012d722f473d6d96fc551322a6f899faff470afbc73\"",
+  "releases_etag": "\"5f832c4afde170455d32681cdf0a290eb93d23e44de9c039826494d50ab12af1\""
 }

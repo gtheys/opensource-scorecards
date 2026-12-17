@@ -1,6 +1,6 @@
 {
   "slug": "mistweaverco/kulala.nvim",
-  "fetched_at": "2026-12-15T23:43:54.759992549Z",
+  "fetched_at": "2026-12-17T10:24:17.434876894Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 86,
     "median_issue_close_days": 0.9978703703703704,
     "median_pr_close_days": 0.0003587962962962963,
-    "open_issues": 2,
+    "open_issues": 3,
     "closed_issues_sampled": 27,
     "contributors_12mo": 7,
     "top_author_commit_share": 0.9385474860335196,
@@ -27,6 +27,6 @@
     "readme_len": 16550
   },
   "slow_fetched_at": "2026-12-15T23:43:54.759992549Z",
-  "commits_etag": "\"697f3242f4861b25106e49c73af61428be5637f030ce3d3d6eb8cceea8942516\"",
-  "releases_etag": "\"65f36bab8a1182d3decfeade12aa10e0001f04c72b50ea794e6a4d79b39f559a\""
+  "commits_etag": "\"3dfa311010d34d962ed080acab8a82300edde149ab3483ae583e3211d20d0451\"",
+  "releases_etag": "\"195f98fc697bedf8e9c7df73bd46eb2935773c61a39cd9941c90b69987210078\""
 }

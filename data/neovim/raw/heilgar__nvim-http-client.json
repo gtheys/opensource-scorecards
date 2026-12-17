@@ -1,6 +1,6 @@
 {
   "slug": "heilgar/nvim-http-client",
-  "fetched_at": "2026-12-15T23:26:30.469538095Z",
+  "fetched_at": "2026-12-17T10:10:27.358080018Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "heilgar",
-      "account_created_at": "2012-11-01T00:10:22Z",
-      "other_repos_star_sum": 97
+      "login": "kojidev",
+      "account_created_at": "2016-03-06T22:00:43Z",
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9870
   },
   "slow_fetched_at": "2026-12-13T18:06:04.178875945Z",
-  "commits_etag": "\"48616a7e2510e17795e0efd73ac1e3d8d860e2a59a223adcced25b7a70768492\"",
-  "releases_etag": "\"8132503b33d141fce31e1b4726714fe8df7569518c4130b69cb99df8a55092b6\""
+  "commits_etag": "\"03e0a645195aacb309201c845e4e1e80de7b6ed00677c7872edc842eba1ffb76\"",
+  "releases_etag": "\"383cc3ac4fdf8371791ba60dbcc4c67ae03e376d629f2d822fd2b7f29d2011d0\""
 }

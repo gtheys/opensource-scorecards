@@ -1,6 +1,6 @@
 {
   "slug": "stsewd/tree-sitter-comment",
-  "fetched_at": "2026-12-16T14:24:54.603513472Z",
+  "fetched_at": "2026-12-17T10:45:33.501911428Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 21,
     "description": "Tree-sitter grammar for comment tags like TODO, FIXME(user).",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-16T15:34:02Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 10.400324074074074,
     "median_pr_close_days": 0.9395486111111111,
     "open_issues": 10,
     "closed_issues_sampled": 23,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "alexandretrotel",
-      "account_created_at": "2022-09-14T12:23:50Z",
-      "other_repos_star_sum": 64
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 3165
   },
   "slow_fetched_at": "2026-12-16T14:24:54.603513472Z",
-  "commits_etag": "\"80bb6daddc5968e96d187fe7e71c72b68d408cb976421d1f8b0bb6b897d8ca23\"",
-  "releases_etag": "\"155a8f0f0296e71bce38b85b317f28cdc6f1f8312751c60890efab80bad6c27f\""
+  "commits_etag": "\"7a54ca51501f5eeb6eb3c142be028e3ae32e9e106809ce35461767f98ab5f31b\"",
+  "releases_etag": "\"c43ec128627a1e38951510c4ba8463a3002ffe1d584ff192435a24c712c8f7b1\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/nvim-puppeteer",
-  "fetched_at": "2026-12-15T23:15:10.860254556Z",
+  "fetched_at": "2026-12-17T09:58:45.704426129Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-09-09T18:38:45Z",
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 0.10618055555555556,
+    "median_issue_close_days": 0.15208333333333332,
     "median_pr_close_days": 0.042199074074074076,
-    "open_issues": 1,
-    "closed_issues_sampled": 16,
+    "open_issues": 0,
+    "closed_issues_sampled": 17,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9333333333333333,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 4811
   },
   "slow_fetched_at": "2026-12-13T17:52:22.185898277Z",
-  "commits_etag": "\"293cfd155625c7a8419781336ec55c16d3f526b3097c0cf141fe5c52687b541f\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"40e79c280f196c2f002f0ba6eb14b3b28fac0ba4748479838e385d1ed33707f4\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

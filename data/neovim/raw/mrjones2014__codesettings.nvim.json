@@ -1,6 +1,6 @@
 {
   "slug": "mrjones2014/codesettings.nvim",
-  "fetched_at": "2026-12-15T23:46:00.908414927Z",
+  "fetched_at": "2026-12-17T10:25:59.999558372Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "⚙️ Load project-local settings (like .vscode/settings.json) into Neovim 0.11+ native LSP settings easily.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-15T20:03:06Z",
-    "commits_90d": 53,
-    "releases_365d": 11,
+    "commits_90d": 47,
+    "releases_365d": 10,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.005694444444444445,
     "open_issues": 3,
     "closed_issues_sampled": 0,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.9622641509433962,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "mrjones2014",
       "account_created_at": "2014-09-03T23:51:58Z",
@@ -27,6 +27,6 @@
     "readme_len": 29103
   },
   "slow_fetched_at": "2026-12-15T23:46:00.908414927Z",
-  "commits_etag": "\"1cffb251c7d4d251406acacf73e0a5ee8a530aec40e847d053a7cd7f197467bb\"",
-  "releases_etag": "\"40db01e9b04ed27724f19a8c9c241b5e05d41914b9e0618abe72a53aa07dd982\""
+  "commits_etag": "\"fbf7e6f0763af26c344f592a72aabeed06d99a8ac728eef8beedbb630db93d71\"",
+  "releases_etag": "\"85439fc60c58cb34f89364bed83e24dc33958dbcc44a71d47925d536023897f6\""
 }

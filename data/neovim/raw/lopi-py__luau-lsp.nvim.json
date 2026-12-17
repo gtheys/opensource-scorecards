@@ -1,11 +1,11 @@
 {
   "slug": "lopi-py/luau-lsp.nvim",
-  "fetched_at": "2026-12-15T23:38:13.523052999Z",
+  "fetched_at": "2026-12-17T10:20:04.233874052Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 97,
-    "forks": 14,
+    "forks": 15,
     "description": "A luau-lsp extension to improve your experience in neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-17T07:07:43Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.5831597222222222,
     "median_pr_close_days": 0.16839699074074074,
-    "open_issues": 1,
+    "open_issues": 2,
     "closed_issues_sampled": 37,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 8295
   },
   "slow_fetched_at": "2026-12-15T23:38:13.523052999Z",
-  "commits_etag": "\"cf333ebdd002701d18a2858e32ca044f94b56fe3da08927a53a3acabcc62d181\"",
-  "releases_etag": "\"6672eaeda3218c8cf6a1883e6bdaa82f3ba73b727660a2418b07997a54d608f1\""
+  "commits_etag": "\"e9541e12af3da5f9e5ca17b6b517ca89580c65d7a18248c0b7111f852b8c9380\"",
+  "releases_etag": "\"42b264b46c1d93e62f35fbd28b04c0517c591162beb22909de4e217b1bba2a1c\""
 }

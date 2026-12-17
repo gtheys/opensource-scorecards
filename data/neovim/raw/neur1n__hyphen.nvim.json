@@ -1,6 +1,6 @@
 {
   "slug": "neur1n/hyphen.nvim",
-  "fetched_at": "2026-12-15T23:47:53.994074931Z",
+  "fetched_at": "2026-12-17T10:28:10.058138717Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "A Neovim plugin for showing TeX-style hyphenation breakpoints in text.",
     "license_spdx": "MulanPSL-2.0",
-    "last_commit_at": "2026-06-15T14:36:42Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-16T07:09:51Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 9470
   },
   "slow_fetched_at": "2026-11-17T12:31:14.033899311Z",
-  "commits_etag": "\"e8bf0151a2dc18e18e681ff4d2f6df66a24bd4771ca03dfe0070a8482279fbda\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"ac64f4b71848c1df80240b046097c67fe99f9b22fb72ea342e68001616cb2ab6\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

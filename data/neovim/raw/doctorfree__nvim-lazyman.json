@@ -1,11 +1,11 @@
 {
   "slug": "doctorfree/nvim-lazyman",
-  "fetched_at": "2026-12-15T23:19:58.849926135Z",
+  "fetched_at": "2026-12-17T10:03:43.403057748Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 441,
-    "forks": 18,
+    "forks": 17,
     "description": "Neovim configuration manager and Lazy/Lua/Mason based Neovim config. Manage multiple Neovim configurations with the lazyman command.  ☕",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 49119
   },
   "slow_fetched_at": "2026-12-13T17:57:39.676234124Z",
-  "commits_etag": "\"267c644479f681507e06fc021177e2193fecca03f4d8f77788ea56c9fabd04d3\"",
-  "releases_etag": "\"c87a9aa7942fce2e179aa1e94a986c58868a04de3ff08365efc1e34a04484290\""
+  "commits_etag": "\"6075a28bff35422767cbb158628d0733fa8f9d570e499410767a1064a1a96de4\"",
+  "releases_etag": "\"15473132b3eca53d6ebd182798bd1b0a01a3954e2d24b8eea709f53346edb0b1\""
 }

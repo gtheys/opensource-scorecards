@@ -1,10 +1,10 @@
 {
   "slug": "folke/persistence.nvim",
-  "fetched_at": "2026-12-15T23:23:29.423447899Z",
+  "fetched_at": "2026-12-17T10:07:21.599832059Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1014,
+    "stars": 1015,
     "forks": 48,
     "description": "💾  Simple session management for Neovim",
     "license_spdx": "Apache-2.0",
@@ -23,6 +23,6 @@
     "readme_len": 2040
   },
   "slow_fetched_at": "2026-12-13T18:02:26.954489173Z",
-  "commits_etag": "\"b4385e733b32df9f72bfd2636823db60fa6c39f8c285404a3f4716513b39ee62\"",
-  "releases_etag": "\"64449d01b78b890c2d77c4f52ed3ef4b9ad8765912a761458b63baa743b2c60c\""
+  "commits_etag": "\"53eebe394fa6a27c6687d08fba02cedc690e6945997219aa97176709237fd316\"",
+  "releases_etag": "\"d1180254d87624eae78c4de62c68cd830ffc678456657d54535fd26b437eda8a\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "chrisgrieser/nvim-various-textobjs",
-  "fetched_at": "2026-12-15T23:15:38.320228497Z",
+  "fetched_at": "2026-12-17T09:59:12.328122296Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 769,
-    "forks": 34,
+    "forks": 32,
     "description": "Bundle of more than 30 new text objects for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-27T23:34:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 25683
   },
   "slow_fetched_at": "2026-12-13T17:52:49.616016643Z",
-  "commits_etag": "\"bbb67bbbbd27df2fd1c5cb8c229ea9e63e5a8e74f495cb248dd7f85bc4e79531\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"df35381913c303f6aa47f25cfc7d2bd7fbb21ad7df523ec396ccce3761b67ad8\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

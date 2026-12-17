@@ -1,11 +1,11 @@
 {
   "slug": "saadparwaiz1/cmp_luasnip",
-  "fetched_at": "2026-12-15T23:58:32.807985080Z",
+  "fetched_at": "2026-12-17T10:40:08.490780943Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 771,
-    "forks": 50,
+    "forks": 49,
     "description": "luasnip completion source for nvim-cmp",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 1480
   },
   "slow_fetched_at": "2026-12-12T18:55:28.099609134Z",
-  "commits_etag": "\"a4fbc8ed80d40aaefef87bb7be806d411564f17d360754254163c9ec2f800a60\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"9c3c09717173114712ecc9996d3c5e429ae8bdaf901f59c852ab6418195d032a\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

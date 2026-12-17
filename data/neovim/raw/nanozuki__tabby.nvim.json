@@ -1,11 +1,11 @@
 {
   "slug": "nanozuki/tabby.nvim",
-  "fetched_at": "2026-12-15T23:47:05.975995457Z",
+  "fetched_at": "2026-12-17T10:27:04.947484707Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 775,
-    "forks": 35,
+    "forks": 34,
     "description": "A declarative, highly configurable, and neovim style tabline plugin. Use your nvim tabs as a workspace multiplexer!",
     "license_spdx": "MIT",
     "last_commit_at": "2026-01-07T20:21:00Z",
@@ -22,11 +22,11 @@
       "account_created_at": "2013-04-20T06:50:06Z",
       "other_repos_star_sum": 903
     },
-    "has_ci": true,
+    "has_ci": false,
     "has_tests": false,
     "readme_len": 26417
   },
-  "slow_fetched_at": "2026-11-16T11:58:45.176178941Z",
-  "commits_etag": "\"e0753bf1518e8b808f6739a5a8ab6080290b20de5335be2ac2ec16354ce1ac1a\"",
-  "releases_etag": "\"9d614b36b00f7c6245313829c6820b2014a87154a2c674930faf4495290e1a26\""
+  "slow_fetched_at": "2026-12-17T10:27:04.947484707Z",
+  "commits_etag": "\"9af68f1f2f032b2562bfd5a09ae040ca2f1a20ce60f908c8289162fd8d4d154f\"",
+  "releases_etag": "\"e018257156b9862b434e893efb26382aae0161cf91554bec4da4d90cd998fb1a\""
 }

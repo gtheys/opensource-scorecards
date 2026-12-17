@@ -1,6 +1,6 @@
 {
   "slug": "soulis-1256/eagle.nvim",
-  "fetched_at": "2026-12-16T14:24:02.251462800Z",
+  "fetched_at": "2026-12-17T10:44:40.188577578Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 7.405798611111111,
     "median_pr_close_days": 0.011753472222222222,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 19,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8333333333333334,
@@ -27,6 +27,6 @@
     "readme_len": 7968
   },
   "slow_fetched_at": "2026-12-12T18:59:47.549471200Z",
-  "commits_etag": "\"c4bec6246abebb6637f843855e4ef2166a81fba7125b2f7581428cb073412efa\"",
-  "releases_etag": "\"0cb4e47c085abc59040277aef3a3f32c4d1372eefc3ed623603aa76dfcb24964\""
+  "commits_etag": "\"e69ac152b0f9b418ccd77a50fb246b33cd25bf5c2ffb536a3e8b8420507bb452\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

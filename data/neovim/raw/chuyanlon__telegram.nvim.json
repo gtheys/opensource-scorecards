@@ -1,6 +1,6 @@
 {
   "slug": "chuyanlon/telegram.nvim",
-  "fetched_at": "2026-12-15T23:15:58.909275337Z",
+  "fetched_at": "2026-12-17T09:59:33.269656181Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,7 +12,7 @@
     "commits_90d": 0,
     "releases_365d": 15,
     "median_issue_close_days": 3.7219675925925926,
-    "median_pr_close_days": 0.0004050925925925926,
+    "median_pr_close_days": 0.0005555555555555556,
     "open_issues": 11,
     "closed_issues_sampled": 20,
     "contributors_12mo": 2,
@@ -27,6 +27,6 @@
     "readme_len": 21333
   },
   "slow_fetched_at": "2026-12-13T17:53:13.219452453Z",
-  "commits_etag": "\"f1cf9cae2a081cc892bba1dc5a12c904182644b615881d127937f1d8f01f571b\"",
-  "releases_etag": "\"d476ab38fbe2812fa167405813169b774100b2278aa46079cd7cab2504bb9d03\""
+  "commits_etag": "\"e1e55c341f6ec53ed6ce9ee641c97e37ea0677bf673741eab2abb8ff385d9d02\"",
+  "releases_etag": "\"1fb317f83dd440a5b153087c1beb67aac604b94df20d8d8bfd6ede810a6ae996\""
 }

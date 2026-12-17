@@ -1,10 +1,10 @@
 {
   "slug": "numtostr/comment.nvim",
-  "fetched_at": "2026-12-15T23:49:22.329483579Z",
+  "fetched_at": "2026-12-17T10:29:41.818933209Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4656,
+    "stars": 4658,
     "forks": 193,
     "description": ":brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 11407
   },
   "slow_fetched_at": "2026-12-11T20:16:32.117390640Z",
-  "commits_etag": "\"37a4f5375466ecb26313f565210b04f4484244320891d3a80b33ee3b5f43f6be\"",
-  "releases_etag": "\"03ff449100abd15fb1316f6977cc384d8fe3846c94798110eb395b4337fbaac8\""
+  "commits_etag": "\"4045f8019e013aa5016c6cbad034f17b874e35001b129a73812779aa31fb2015\"",
+  "releases_etag": "\"2d4303bd6dacedc15853d89594c45db6b4c1c673f2bf7edc277ae81333b22ed2\""
 }

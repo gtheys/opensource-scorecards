@@ -1,6 +1,6 @@
 {
   "slug": "sqve/sort.nvim",
-  "fetched_at": "2026-12-16T14:24:12.512666284Z",
+  "fetched_at": "2026-12-17T10:44:50.733934735Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 4,
     "description": "Sorting plugin for Neovim that supports line-wise and delimiter sorting.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-17T13:24:24Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-17T10:37:27Z",
+    "commits_90d": 1,
     "releases_365d": 4,
     "median_issue_close_days": 0.5021122685185185,
-    "median_pr_close_days": 0.18612268518518518,
+    "median_pr_close_days": 0.1599537037037037,
     "open_issues": 0,
     "closed_issues_sampled": 14,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8636363636363636,
+    "top_author_commit_share": 0.8695652173913043,
     "top_author": {
       "login": "sQVe",
       "account_created_at": "2012-09-05T12:42:29Z",
@@ -27,6 +27,6 @@
     "readme_len": 5734
   },
   "slow_fetched_at": "2026-12-12T18:59:58.737852567Z",
-  "commits_etag": "\"d918b4e93771787edb8bff15a98760baa3283a1b48277a2f7da72f9c3d39a716\"",
-  "releases_etag": "\"97b2ffd5dbf16e9bfed34fbbccb78264b0e6e3fc6d76d87b9e3f086111da2ba0\""
+  "commits_etag": "\"c13277897ba7dfb04b0f8f8dc87e06dd6c97dd1ae6f5ae5f90ab3b8953ddf60b\"",
+  "releases_etag": "\"6f2171196f1fde1da5e175ee6f101ee15a539824e27ea57fbac6b1b63588ae7f\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "azratul/live-share.nvim",
-  "fetched_at": "2026-12-15T23:11:42.013976684Z",
+  "fetched_at": "2026-12-17T09:55:19.041632546Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 299,
+    "stars": 300,
     "forks": 6,
     "description": "Real-time pair programming and collaborative editing for Neovim, inspired by VS Code Live Share.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 18098
   },
   "slow_fetched_at": "2026-12-13T17:48:40.993078171Z",
-  "commits_etag": "\"fe368a550691a637a7f8547e572f7b5cda8718b2459180862ea192a6bbe13e2e\"",
-  "releases_etag": "\"11cb3ff657c81a7a7490de308d1c09c97eeb6725ccaac14f00add994fce80d5f\""
+  "commits_etag": "\"5cf87ac307712d885a0408a9d4a048afffa186125c14494f9802bf8a073c3cf5\"",
+  "releases_etag": "\"2672fed3178670f539acc8b38ef70c7923c46fc7c3b930a5498dc452622799e8\""
 }

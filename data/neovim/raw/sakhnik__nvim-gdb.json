@@ -1,11 +1,11 @@
 {
   "slug": "sakhnik/nvim-gdb",
-  "fetched_at": "2026-12-15T23:59:15.394785807Z",
+  "fetched_at": "2026-12-17T10:41:01.376258249Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 783,
-    "forks": 43,
+    "forks": 42,
     "description": "Neovim thin wrapper for GDB, LLDB, PDB/PDB++ and BashDB",
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-15T06:57:06Z",
@@ -27,6 +27,6 @@
     "readme_len": 6999
   },
   "slow_fetched_at": "2026-12-12T18:56:13.557626255Z",
-  "commits_etag": "\"ee02df48fa68e02d4375d909713ffea2380007b2a1bfd4c741939deca4d194cf\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"de9ec23671edcc1c2e973b2e058fd7b7e5aefb0fd619572ef2a7fcc28a80b958\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

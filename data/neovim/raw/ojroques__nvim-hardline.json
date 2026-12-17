@@ -1,11 +1,11 @@
 {
   "slug": "ojroques/nvim-hardline",
-  "fetched_at": "2026-12-15T23:52:04.422030649Z",
+  "fetched_at": "2026-12-17T10:32:41.871610646Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 212,
-    "forks": 27,
+    "forks": 26,
     "description": "A simple Neovim statusline",
     "license_spdx": "BSD-2-Clause",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 4085
   },
   "slow_fetched_at": "2026-12-11T20:20:09.919342572Z",
-  "commits_etag": "\"ba3545655d090ec96f85ce003cc5039765a3b9a03dc268cf352a28ff13185e9f\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"3085cf7bc61d550388afdb465ec3d75e3edba7cf24b88ae605683e7bdc2386de\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "david-kunz/jester",
-  "fetched_at": "2026-12-15T23:18:44.514754295Z",
+  "fetched_at": "2026-12-17T10:02:26.778694233Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 212,
+    "stars": 210,
     "forks": 12,
     "description": "A Neovim plugin to easily run and debug Jest tests",
     "license_spdx": "Unlicense",
@@ -23,6 +23,6 @@
     "readme_len": 2712
   },
   "slow_fetched_at": "2026-12-13T17:56:17.275245628Z",
-  "commits_etag": "\"4fd209410ce5872c870454000e9ebf86122e9fb36ccfb505dfc593bda97e951e\"",
-  "releases_etag": "\"48476575b62e6c9db3884bc1908e81ae5520831c99e1be0e99a2d663d223a884\""
+  "commits_etag": "\"6d81e2970c8a656d04faff02fa2b15d268e0030e72e7c107b58f7d831e1d0a13\"",
+  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
 }
