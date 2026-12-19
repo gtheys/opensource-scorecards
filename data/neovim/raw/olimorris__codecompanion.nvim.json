@@ -1,6 +1,6 @@
 {
   "slug": "olimorris/codecompanion.nvim",
-  "fetched_at": "2026-12-17T10:33:10.969962554Z",
+  "fetched_at": "2026-12-19T09:51:34.701077337Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "✨ AI Coding, Vim Style",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-14T08:31:44Z",
-    "commits_90d": 90,
-    "releases_365d": 48,
+    "commits_90d": 88,
+    "releases_365d": 47,
     "median_issue_close_days": 0.7577777777777778,
     "median_pr_close_days": 0.16635416666666666,
     "open_issues": 16,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 78,
-    "top_author_commit_share": 0.7417475728155339,
+    "contributors_12mo": 76,
+    "top_author_commit_share": 0.7470588235294118,
     "top_author": {
       "login": "olimorris",
       "account_created_at": "2014-11-02T11:41:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 10596
   },
   "slow_fetched_at": "2026-12-11T20:20:46.334224681Z",
-  "commits_etag": "\"0ff9a77235b28acb87c8f2983fcd3e4d784188c0ad0997dee0da02e94e0354d2\"",
-  "releases_etag": "\"0595eba80aadc8978505a294f009f55578af6f13ee5aa3bb900ea1f6a498ca1d\""
+  "commits_etag": "\"95a8e554862acd341f74c836fcf4bb2a735bd93d92f0c62e6f0aa0b04d813190\"",
+  "releases_etag": "\"0ab57ecd12f840c0267cc03eea795ce28179b74991f2af30d8e1501df05d1744\""
 }

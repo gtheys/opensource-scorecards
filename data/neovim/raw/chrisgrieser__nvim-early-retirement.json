@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/nvim-early-retirement",
-  "fetched_at": "2026-12-17T09:58:28.600822193Z",
+  "fetched_at": "2026-12-19T09:20:51.771224704Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Send buffers into early retirement by automatically closing them after x minutes of inactivity.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-18T17:24:05Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.6666608796296296,
     "median_pr_close_days": 0.055983796296296295,
@@ -27,6 +27,6 @@
     "readme_len": 3627
   },
   "slow_fetched_at": "2026-12-13T17:52:03.063099133Z",
-  "commits_etag": "\"e820c5c309b11ad50843bd9196cabbed0fa32351d5d8fd988ac76a7258c43de3\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"eef68bed68e1bae85c71bd552de61b24ffb76137befed3244b2741b130619d04\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

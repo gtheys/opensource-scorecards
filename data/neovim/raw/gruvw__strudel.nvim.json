@@ -1,10 +1,10 @@
 {
   "slug": "gruvw/strudel.nvim",
-  "fetched_at": "2026-12-17T10:09:35.691444552Z",
+  "fetched_at": "2026-12-19T09:30:56.746149380Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 506,
+    "stars": 507,
     "forks": 32,
     "description": "A Neovim based strudel.cc controller, live coding using Strudel from Neovim.",
     "license_spdx": "AGPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 12637
   },
   "slow_fetched_at": "2026-12-13T18:05:03.513964073Z",
-  "commits_etag": "\"6eb72fc2404f29763c77937b28484b2986b6b20f97f9a2858d8a5f385af9b9ba\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"a24a2cbe82dadb3622a8e17438adce9b45ed130db52031d5b49def904d9e1661\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

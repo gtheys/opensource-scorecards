@@ -1,6 +1,6 @@
 {
   "slug": "ms-jpq/coq_nvim",
-  "fetched_at": "2026-12-17T10:26:28.236153305Z",
+  "fetched_at": "2026-12-19T09:45:58.704657057Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-09T23:53:49Z",
-    "commits_90d": 17,
+    "commits_90d": 15,
     "releases_365d": 0,
     "median_issue_close_days": 7.125625,
     "median_pr_close_days": 0.1585300925925926,
@@ -27,6 +27,6 @@
     "readme_len": 11950
   },
   "slow_fetched_at": "2026-12-17T10:26:28.236153305Z",
-  "commits_etag": "\"796b8512ed2b63d408e0fab239d055fdd83a8efd4b1379b92e4335aaa3101cde\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"235c66e7cc2baf2b4a80fccfb9a284e09746f177a7b88ca79930c268da938415\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

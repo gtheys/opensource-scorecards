@@ -1,6 +1,6 @@
 {
   "slug": "akinsho/toggleterm.nvim",
-  "fetched_at": "2026-12-17T09:52:39.295015314Z",
+  "fetched_at": "2026-12-19T09:15:33.914814895Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
-    "median_issue_close_days": 3.1104861111111113,
-    "median_pr_close_days": 31.034212962962965,
-    "open_issues": 94,
-    "closed_issues_sampled": 37,
+    "median_issue_close_days": 3.3930960648148147,
+    "median_pr_close_days": 53.07254050925926,
+    "open_issues": 93,
+    "closed_issues_sampled": 36,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
     "top_author": null,
@@ -23,6 +23,6 @@
     "readme_len": 22502
   },
   "slow_fetched_at": "2026-12-13T17:45:46.098633124Z",
-  "commits_etag": "\"c3d0c673af8d09c8f1da0a0007975caec48ef1ad3bc1f4de5f036d67700db56d\"",
-  "releases_etag": "\"96809cafb16ed414b0f05dac17026ac8e679fcffeeec95bee5ed72a2fcf5578e\""
+  "commits_etag": "\"b18afb5215780abcd68546bcd0bba83f11276aae800588b723f3953e4ad2b78e\"",
+  "releases_etag": "\"e600a3c4edde51baf2fc0bdbe8e67076823a4d6cf3219e360a0c5870d814cd1f\""
 }

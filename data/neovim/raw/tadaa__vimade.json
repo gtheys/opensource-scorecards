@@ -1,6 +1,6 @@
 {
   "slug": "tadaa/vimade",
-  "fetched_at": "2026-12-17T10:46:12.367517509Z",
+  "fetched_at": "2026-12-19T10:02:10.558381707Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Vimade let's you dim, fade, tint, animate, and customize colors in your windows and buffers for (Neo)vim",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-29T14:26:55Z",
-    "commits_90d": 3,
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 947.5449710648147,
     "median_pr_close_days": 8.486649305555556,
@@ -27,6 +27,6 @@
     "readme_len": 37913
   },
   "slow_fetched_at": "2026-12-16T14:25:45.025930575Z",
-  "commits_etag": "\"9b904c588f6a946115043e0937602f7cfab2fe86a569b03120adfd82333c20b2\"",
-  "releases_etag": "\"9aa763a6b904804ff1b94d8e6a836de34945986cd078c56c63eb26aa9c851fc2\""
+  "commits_etag": "\"eefbf5fdf72525f426b7c3c6f97ba76255ce25e5ecf30d99755cb0a953fb01b9\"",
+  "releases_etag": "\"208f081a493680c578f7ab7e206465e36b9688682b123c60a5c96f7c703f76a2\""
 }

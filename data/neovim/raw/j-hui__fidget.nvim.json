@@ -1,6 +1,6 @@
 {
   "slug": "j-hui/fidget.nvim",
-  "fetched_at": "2026-12-17T10:12:33.258518500Z",
+  "fetched_at": "2026-12-19T09:33:39.955800804Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-09-03T00:32:08Z",
     "commits_90d": 0,
     "releases_365d": 1,
-    "median_issue_close_days": 111.03430555555556,
-    "median_pr_close_days": 18.35136574074074,
-    "open_issues": 17,
-    "closed_issues_sampled": 31,
+    "median_issue_close_days": 114.90344328703705,
+    "median_pr_close_days": 22.924062499999998,
+    "open_issues": 16,
+    "closed_issues_sampled": 30,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.75,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 18565
   },
   "slow_fetched_at": "2026-12-13T18:08:22.437748823Z",
-  "commits_etag": "\"a4d4e5b67c894022c4818ad1a7e96e1eb1d13d802b36611c8d9f328849db2874\"",
-  "releases_etag": "\"5ad983684cd10d98f60e625e801a81a718ad3799045df0e81bad365403cf392e\""
+  "commits_etag": "\"ce09418028de40e6875d91bc64389bec7345ee87aa3da6be98e0623bb6335a7b\"",
+  "releases_etag": "\"e65180ffb9dce96409c61aa3ab12360f41dc3743bb5a5f92eb8597b8fea80cd5\""
 }

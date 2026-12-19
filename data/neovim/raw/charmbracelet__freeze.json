@@ -1,19 +1,19 @@
 {
   "slug": "charmbracelet/freeze",
-  "fetched_at": "2026-12-17T09:57:59.449133024Z",
+  "fetched_at": "2026-12-19T09:20:23.785433818Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4938,
-    "forks": 114,
+    "stars": 4940,
+    "forks": 113,
     "description": "Generate images of code and terminal output 📸",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-16T13:57:32Z",
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 196.59046296296296,
-    "median_pr_close_days": 0.18631944444444445,
-    "open_issues": 81,
+    "median_pr_close_days": 0.2003125,
+    "open_issues": 79,
     "closed_issues_sampled": 3,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.5,
@@ -27,6 +27,6 @@
     "readme_len": 10706
   },
   "slow_fetched_at": "2026-12-13T17:51:31.392057299Z",
-  "commits_etag": "\"e1f38918f8c409ca3629d7023ba26607a87a6632c2ff3403ad36b66549c5d539\"",
-  "releases_etag": "\"14611b4ff153bf86e5c2719fcb9e5e4047a73b394125a9e06577a7858150ee0d\""
+  "commits_etag": "\"3cfac69c573259203d2859d9dd0d2eca9d4d97fe715decc7e690ce419b49f7b5\"",
+  "releases_etag": "\"50e18dbe81528932a3a5e817d29b6bed380f089d107ad3a2e136c584a7be85a1\""
 }

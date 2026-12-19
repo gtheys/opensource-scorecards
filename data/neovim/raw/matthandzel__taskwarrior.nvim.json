@@ -1,10 +1,10 @@
 {
   "slug": "matthandzel/taskwarrior.nvim",
-  "fetched_at": "2026-12-17T10:22:08.341612012Z",
+  "fetched_at": "2026-12-19T09:42:11.157373834Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 36,
+    "stars": 37,
     "forks": 1,
     "description": "Edit Taskwarrior tasks as markdown in Neovim. Inspired by oil.nvim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 21407
   },
   "slow_fetched_at": "2026-12-15T23:41:02.365604618Z",
-  "commits_etag": "\"dacaddc28c63fca2534962f0b3620085e9ebb46b4ae55dc8bada1cfade52838f\"",
-  "releases_etag": "\"f72268666f793e2a000a4fabf62d9a894b12114d25f1dd1ea92bbd708ae1de2d\""
+  "commits_etag": "\"5f352aa37db170c69bc6c6149926dde54f04646c84b8b82f1642b2ac18711977\"",
+  "releases_etag": "\"01f06a0e4b3dd975b8e18eb84d5363c49412d5c0cdf32385f3d1f194f6e76644\""
 }

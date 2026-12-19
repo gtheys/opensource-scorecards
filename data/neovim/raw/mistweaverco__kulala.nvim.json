@@ -1,22 +1,22 @@
 {
   "slug": "mistweaverco/kulala.nvim",
-  "fetched_at": "2026-12-17T10:24:17.434876894Z",
+  "fetched_at": "2026-12-19T09:44:04.973478069Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 61,
+    "stars": 63,
     "forks": 16,
     "description": "A fully-featured ⚡️ HTTP/GraphQL/gRPC/Websocket-client 🐼 interface 🖥️ for Neovim ❤️, that supports the Jetbrains .http spec (with full scripting support).",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-14T18:17:02Z",
-    "commits_90d": 38,
-    "releases_365d": 86,
-    "median_issue_close_days": 0.9978703703703704,
+    "last_commit_at": "2026-12-17T11:52:50Z",
+    "commits_90d": 39,
+    "releases_365d": 87,
+    "median_issue_close_days": 0.9499131944444444,
     "median_pr_close_days": 0.0003587962962962963,
-    "open_issues": 3,
-    "closed_issues_sampled": 27,
+    "open_issues": 2,
+    "closed_issues_sampled": 26,
     "contributors_12mo": 7,
-    "top_author_commit_share": 0.9385474860335196,
+    "top_author_commit_share": 0.9388888888888889,
     "top_author": {
       "login": "gorillamoe",
       "account_created_at": "2012-01-27T14:19:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 16550
   },
   "slow_fetched_at": "2026-12-15T23:43:54.759992549Z",
-  "commits_etag": "\"3dfa311010d34d962ed080acab8a82300edde149ab3483ae583e3211d20d0451\"",
-  "releases_etag": "\"195f98fc697bedf8e9c7df73bd46eb2935773c61a39cd9941c90b69987210078\""
+  "commits_etag": "\"702e4760edf72e60c8918836c71040d57bf69feba62bf5b4524eeaa53046f943\"",
+  "releases_etag": "\"4a857e7ea9737e752281178fb68da1553f67c1b6163ea3d99ec40d41a879a91e\""
 }

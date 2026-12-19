@@ -417,6 +417,7 @@ repos:
   - folke/lazydev.nvim
   - folke/noice.nvim
   - folke/persistence.nvim
+  - folke/sidekick.nvim
   - folke/snacks.nvim
   - folke/todo-comments.nvim
   - folke/tokyonight.nvim
@@ -450,6 +451,7 @@ repos:
   - gennaro-tedesco/nvim-peekup
   - gennaro-tedesco/nvim-possession
   - georgeharker/comment-tasks.nvim
+  - georgekiritsis/folio.nvim
   - georgesalkhouri/nvim-aider
   - gfanto/fzf-lsp.nvim
   - ggandor/flit.nvim
@@ -518,6 +520,7 @@ repos:
   - iamironz/android-nvim-plugin
   - iamt4nk/smm.nvim
   - ibhagwan/fzf-lua
+  - ice345/markdown-table-wrap.nvim
   - idanarye/nvim-buffls
   - idanarye/nvim-channelot
   - idanarye/nvim-moonicipal
@@ -1050,6 +1053,7 @@ repos:
   - ptdewey/pendulum-nvim
   - ptdewey/yankbank-nvim
   - pwntester/octo.nvim
+  - pyeprog/termode.nvim
   - pyman666/agent-buffer.nvim
   - qaptor-nvim/chocolatier.nvim
   - quarto-dev/quarto-nvim

@@ -1,6 +1,6 @@
 {
   "slug": "sustech-data/neopyter",
-  "fetched_at": "2026-12-17T10:45:49.739591330Z",
+  "fetched_at": "2026-12-19T10:01:50.096003976Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,10 +10,10 @@
     "license_spdx": "BSD-3-Clause",
     "last_commit_at": "2026-12-15T09:24:55Z",
     "commits_90d": 2,
-    "releases_365d": 1,
+    "releases_365d": 2,
     "median_issue_close_days": 41.60443287037037,
     "median_pr_close_days": 0.18913194444444445,
-    "open_issues": 5,
+    "open_issues": 4,
     "closed_issues_sampled": 23,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.9166666666666666,
@@ -27,6 +27,6 @@
     "readme_len": 18044
   },
   "slow_fetched_at": "2026-12-16T14:25:14.506328786Z",
-  "commits_etag": "\"84f48092b24d61c7038712c2d75e7c626ec122b853c29df5b6e6807a8f8d25b1\"",
-  "releases_etag": "\"7587062928685d03d3203e6b0495262d5e55e3d7d614943f8a68f0b8756a8600\""
+  "commits_etag": "\"570ea6ed644ab0ebaa65d3c45a64cbbe64a31374bad44f5516634578032f5cd6\"",
+  "releases_etag": "\"a7b031b64280d735fa85c8cf79efe00f1bc796e3ad531623f880601fa9c14629\""
 }

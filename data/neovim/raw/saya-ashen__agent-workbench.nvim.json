@@ -1,6 +1,6 @@
 {
   "slug": "saya-ashen/agent-workbench.nvim",
-  "fetched_at": "2026-12-17T10:41:43.335708649Z",
+  "fetched_at": "2026-12-19T09:58:25.747943394Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A workspace-aware Neovim workbench for coding agents, currently powered by pi.dev.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-25T05:08:13Z",
-    "commits_90d": 5,
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.008125,
@@ -27,6 +27,6 @@
     "readme_len": 19029
   },
   "slow_fetched_at": "2026-12-12T18:56:54.988774118Z",
-  "commits_etag": "\"f2e84434281553dc2963d70074a6417179590bc20015c3b120ddac59d164d91b\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"0af5e3476190d9d2972b860d128e8b2b9be9a5fa84d022bd16719163a11eaaf3\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

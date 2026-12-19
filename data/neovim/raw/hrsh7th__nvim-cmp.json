@@ -1,10 +1,10 @@
 {
   "slug": "hrsh7th/nvim-cmp",
-  "fetched_at": "2026-12-17T10:11:05.246846478Z",
+  "fetched_at": "2026-12-19T09:32:19.408924277Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9546,
+    "stars": 9543,
     "forks": 446,
     "description": "A completion plugin for neovim coded in Lua.",
     "license_spdx": "MIT",
@@ -12,8 +12,8 @@
     "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": 146.5550173611111,
-    "median_pr_close_days": 30.565329861111113,
-    "open_issues": 312,
+    "median_pr_close_days": 27.313159722222224,
+    "open_issues": 311,
     "closed_issues_sampled": 26,
     "contributors_12mo": 9,
     "top_author_commit_share": 0.3076923076923077,
@@ -27,6 +27,6 @@
     "readme_len": 5029
   },
   "slow_fetched_at": "2026-12-13T18:06:46.389751213Z",
-  "commits_etag": "\"9f6eec60c34c3dcc375e4b3471f653431bfa738b38ca25ab0353e02885d0a9ac\"",
-  "releases_etag": "\"a848b5732373dcdb0bb28c2cb95b068dcd1d830f1c8b7e1b430601e07d71eb74\""
+  "commits_etag": "\"85653ff4cb17bf334b48ba9020d4a454aaaa932a345582e1e60aeb51a10fa9e3\"",
+  "releases_etag": "\"c9b1b0ea69bc82b9a6c05c28a46a2c39417b0a6e70c13a4b0c5e027fe2675a20\""
 }

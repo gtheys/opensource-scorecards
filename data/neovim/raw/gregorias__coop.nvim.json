@@ -1,6 +1,6 @@
 {
   "slug": "gregorias/coop.nvim",
-  "fetched_at": "2026-12-17T10:09:33.619120468Z",
+  "fetched_at": "2026-12-19T09:30:54.487276122Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A Neovim plugin for readable concurrency with coroutines.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-13T09:42:23Z",
-    "commits_90d": 5,
+    "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": 0.9792708333333333,
     "median_pr_close_days": 0.39417824074074076,
@@ -27,6 +27,6 @@
     "readme_len": 16381
   },
   "slow_fetched_at": "2026-12-13T18:05:00.953565305Z",
-  "commits_etag": "\"2fee27ebe723ba1129132940a023b502a16340437d28c50643f8f90feda502b4\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"398b83eba7037b6443e25a2ac6682433125a7a54f9c35e1cdb0df15cf8cb09d3\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

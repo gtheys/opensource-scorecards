@@ -1,10 +1,10 @@
 {
   "slug": "iabdelkareem/csharp.nvim",
-  "fetched_at": "2026-12-17T10:11:14.640684625Z",
+  "fetched_at": "2026-12-19T09:32:26.412901074Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 272,
+    "stars": 271,
     "forks": 14,
     "description": "Neovim plugin written in Lua, powered by omnisharp-roslyn, that aims to enhance the development experience for .NET developers.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 8618
   },
   "slow_fetched_at": "2026-12-13T18:06:54.376096929Z",
-  "commits_etag": "\"41246a402e69fa593fc72577b1895fef4abb9e1cef9c9eadbc934ce7202d202c\"",
-  "releases_etag": "\"a45b0c3cc55e9047b1ffa42a0161f5ec40bf563c8c258277cbedc6c572bf6e3c\""
+  "commits_etag": "\"ebe2942ff2d85745aa6acf686334591d7d18f8dcef7ee835ec87739b9d27beac\"",
+  "releases_etag": "\"d600b1c17f6ec3eb2e0405bf50ff3e66e691c8b8082b3da59781579377f1ce51\""
 }

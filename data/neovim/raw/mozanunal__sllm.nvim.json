@@ -1,10 +1,10 @@
 {
   "slug": "mozanunal/sllm.nvim",
-  "fetched_at": "2026-12-17T10:25:20.878714235Z",
+  "fetched_at": "2026-12-19T09:45:01.277169686Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 114,
+    "stars": 113,
     "forks": 9,
     "description": "Integrate ChatGPT-style LLMs into Neovim: ask questions, keep multi-file context, pull diagnostics / command output, and chat without leaving your editor. Highly configurable, async, lua-only plugin.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 3788
   },
   "slow_fetched_at": "2026-12-15T23:45:15.921689411Z",
-  "commits_etag": "\"e98372602c206243326345fc9dbd193f2b402c4002b2de3b216f726ef312a788\"",
-  "releases_etag": "\"e18ae8f67eb934e41b547536d6358eef9fa5ba5ff027182aede15fafc6f2c1e3\""
+  "commits_etag": "\"83fab7b3626646ba7ed53065be2c07ddd3737841e72a4c197e34a22d3ddbbedb\"",
+  "releases_etag": "\"85049ad7cd07cb0cc476a44c8cf568f18ff158afa211c4876383af419d4d109d\""
 }

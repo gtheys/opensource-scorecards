@@ -1,6 +1,6 @@
 {
   "slug": "dmmulroy/tsc.nvim",
-  "fetched_at": "2026-12-17T10:03:21.661001649Z",
+  "fetched_at": "2026-12-19T09:25:20.427754386Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,18 +15,18 @@
     "median_pr_close_days": 3.917552083333333,
     "open_issues": 7,
     "closed_issues_sampled": 24,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.3333333333333333,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "nounder",
-      "account_created_at": "2011-05-03T14:48:03Z",
-      "other_repos_star_sum": 192
+      "login": "dmmulroy",
+      "account_created_at": "2012-11-09T02:59:48Z",
+      "other_repos_star_sum": 11676
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 8981
   },
   "slow_fetched_at": "2026-12-13T17:57:17.869147776Z",
-  "commits_etag": "\"2d548172da8636d1e5e0905d210950a7e8ed4f32bcf2e1a9eb49627add2e3a1d\"",
-  "releases_etag": "\"fd0577cf866a11ba99b7baf6263adb33b328ea9590c6a72a6d3b390425c8d0f4\""
+  "commits_etag": "\"a1200952cfc3643b6d0949d11331e9c7a47101cf63971ff9847c0c9596c5283b\"",
+  "releases_etag": "\"040c0407effad2ca0c56f9c3ab45345b39ba5b0f7777690833a2e737476fcbb2\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "a7lavinraj/fyler.nvim",
-  "fetched_at": "2026-12-17T09:51:08.946544756Z",
+  "fetched_at": "2026-12-19T09:14:12.588488483Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A neovim file manager which can edit file system like a buffer with tree view",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-11-28T08:48:04Z",
-    "commits_90d": 8,
+    "commits_90d": 7,
     "releases_365d": 0,
     "median_issue_close_days": 2.114988425925926,
     "median_pr_close_days": 0.018796296296296297,
@@ -27,6 +27,6 @@
     "readme_len": 2808
   },
   "slow_fetched_at": "2026-12-13T17:44:10.979489546Z",
-  "commits_etag": "\"32eea12c47384964d8b6a39e9f55e58f8acd786089ffd1d40ae6daceaa3d4154\"",
-  "releases_etag": "\"a635b6e3dfd239ca3dd7e4324f377456476600c0ec2ff7284807bc23aa725ab3\""
+  "commits_etag": "\"161ee0353e4d607a08c3ff3ac30cfdbc3bbdb33c13b9646df7b090cceb1fc7a1\"",
+  "releases_etag": "\"67e5da3c92af5ba9fd19228e65b292eba4c8b5d15a0b100548190ded94a90475\""
 }

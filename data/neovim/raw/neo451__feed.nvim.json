@@ -1,10 +1,10 @@
 {
   "slug": "neo451/feed.nvim",
-  "fetched_at": "2026-12-17T10:27:43.349004363Z",
+  "fetched_at": "2026-12-19T09:46:51.981080798Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 210,
+    "stars": 209,
     "forks": 4,
     "description": "Neovim feed reader, rss, atom and jsonfeed, all in lua",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 4523
   },
   "slow_fetched_at": "2026-12-17T10:27:43.349004363Z",
-  "commits_etag": "\"78271d3a429a93e71f00416ed23e04dc1912bc3276ac9e95a66732d174c4e743\"",
-  "releases_etag": "\"036a0fe1f7dc2c6caf4be9beb991c0a7af8c71aaf8f2a5d85e6da6f10e09c83e\""
+  "commits_etag": "\"05af2ed4b749bce6b1189baa73360cc79b6a70125ee9049d1a37ec1fff373732\"",
+  "releases_etag": "\"1ba6396e83eb980ed611e9da231f2a58dbc4db5a1da23937395705cb735c4313\""
 }

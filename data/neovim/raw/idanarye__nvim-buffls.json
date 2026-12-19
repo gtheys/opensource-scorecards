@@ -1,6 +1,6 @@
 {
   "slug": "idanarye/nvim-buffls",
-  "fetched_at": "2026-12-17T10:11:26.189708388Z",
+  "fetched_at": "2026-12-19T09:32:39.059578156Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Add LSP functionality to specific Neovim buffers",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-10T11:21:58Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-17T14:16:49Z",
+    "commits_90d": 2,
     "releases_365d": 1,
     "median_issue_close_days": 7.481712962962963,
     "median_pr_close_days": 0.009525462962962963,
@@ -27,6 +27,6 @@
     "readme_len": 1916
   },
   "slow_fetched_at": "2026-12-13T18:07:06.195961116Z",
-  "commits_etag": "\"0944205d1ffc6917e6e82c2eb44a8ab48f178684dc2ca97eef5ba47f1759b756\"",
-  "releases_etag": "\"e6cef4282edb2d9ecfeda45fc6767c36ec618d34724074127ce2f8e74b97015e\""
+  "commits_etag": "\"7b9ba88146302c2e1dd883fb808d8b358c4a21886d09851940a7942a604ef909\"",
+  "releases_etag": "\"66ec7a8e954b8a1fa99d7b7cd086662e4f3bde823455de03f0f10d49ff6a6584\""
 }

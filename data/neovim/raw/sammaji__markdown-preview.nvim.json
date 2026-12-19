@@ -1,6 +1,6 @@
 {
   "slug": "sammaji/markdown-preview.nvim",
-  "fetched_at": "2026-12-17T10:41:23.448088640Z",
+  "fetched_at": "2026-12-19T09:58:08.858515761Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "markdown preview for vim & neovim (fork of iamcco/markdown-preview.nvim).",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-28T09:50:08Z",
-    "commits_90d": 37,
+    "commits_90d": 34,
     "releases_365d": 6,
     "median_issue_close_days": 4.756238425925926,
     "median_pr_close_days": 0.08064814814814815,
@@ -27,6 +27,6 @@
     "readme_len": 8644
   },
   "slow_fetched_at": "2026-12-12T18:56:34.685693644Z",
-  "commits_etag": "\"d34ef6bd2ff9f1ba2acb41ba4f5f8ce7b05cb52abe7d888be20c2079d8cce008\"",
-  "releases_etag": "\"f2b581d0cdd3a913f1d7dbe164beea342d7114eebd654fef07bb86a3a12c03a8\""
+  "commits_etag": "\"1cb8e95617237d8f74c236ee640bb7ba8638e4435c8f10378248dc100bb24cb4\"",
+  "releases_etag": "\"8b1cea54bf8f07d470e3a430e52f5a3ea55f01342753c931c38e51d66073ebd6\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "bluz71/vim-nightfly-colors",
-  "fetched_at": "2026-12-17T09:56:48.288396551Z",
+  "fetched_at": "2026-12-19T09:19:18.296695493Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 53,
     "description": "A dark midnight theme for modern Neovim & classic Vim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-03T05:36:53Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-19T06:47:45Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 0.7835648148148149,
     "median_pr_close_days": 0.45510416666666664,
     "open_issues": 0,
     "closed_issues_sampled": 34,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9090909090909091,
+    "top_author_commit_share": 0.9166666666666666,
     "top_author": {
       "login": "bluz71",
       "account_created_at": "2015-03-09T02:07:02Z",
@@ -27,6 +27,6 @@
     "readme_len": 19026
   },
   "slow_fetched_at": "2026-12-13T17:50:15.619706732Z",
-  "commits_etag": "\"07115b0e4ec0b6b41ac2e7e4679e84bb50016f71d9198d52bd5fc530823677b5\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"80eb3a33a365a584d74e008e0020bdaf268af1aac4816fc504ab810243dca9c3\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

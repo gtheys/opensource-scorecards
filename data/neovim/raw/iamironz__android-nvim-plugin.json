@@ -1,10 +1,10 @@
 {
   "slug": "iamironz/android-nvim-plugin",
-  "fetched_at": "2026-12-17T10:11:16.266835228Z",
+  "fetched_at": "2026-12-19T09:32:27.829576111Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 92,
+    "stars": 91,
     "forks": 5,
     "description": "Neovim plugin for Android and KMP: build, run, logcat, AVD management, and Gradle tasks.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8461
   },
   "slow_fetched_at": "2026-12-13T18:06:56.174686251Z",
-  "commits_etag": "\"558fdc89fd5b28109f24de0b77176e53be74f7b172f243e65a6d02891dcca2d8\"",
-  "releases_etag": "\"c25087dcf5db3a90a8635b8fb4a89aae0fdf9dcf3088398c7436fe2a6f80b15a\""
+  "commits_etag": "\"7b201ca51ca620d9c1c02f21a0b1088a649fd9f8a6d3aad5ab04cd30a4f1c3fb\"",
+  "releases_etag": "\"cb80627055ac48ac2dc7e60694fd099a27a596cae8af81c942bdc92e8acbd016\""
 }

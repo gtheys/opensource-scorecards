@@ -1,6 +1,6 @@
 {
   "slug": "kdheepak/lazygit.nvim",
-  "fetched_at": "2026-12-17T10:16:01.345918146Z",
+  "fetched_at": "2026-12-19T09:36:44.503763671Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Plugin for calling lazygit from within neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-20T04:15:40Z",
-    "commits_90d": 2,
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 1.548125,
     "median_pr_close_days": 0.6275347222222223,
@@ -27,6 +27,6 @@
     "readme_len": 9342
   },
   "slow_fetched_at": "2026-12-15T23:32:51.374400296Z",
-  "commits_etag": "\"2f3551324804d4cb404ad5b5237313c03b2be35ab8f71822ce3152e12c3717e6\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"cac3e6cf3f24aa83c4ae7c50246d059c9175f780dd57a0c45feec7ab1b65efc8\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

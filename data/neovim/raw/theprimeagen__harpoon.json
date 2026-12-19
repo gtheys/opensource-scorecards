@@ -1,10 +1,10 @@
 {
   "slug": "theprimeagen/harpoon",
-  "fetched_at": "2026-12-17T10:47:36.033670773Z",
+  "fetched_at": "2026-12-19T10:03:26.933244607Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9244,
+    "stars": 9243,
     "forks": 492,
     "description": null,
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 34.756267361111114,
     "median_pr_close_days": 342.4362789351852,
-    "open_issues": 147,
+    "open_issues": 148,
     "closed_issues_sampled": 26,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 8732
   },
   "slow_fetched_at": "2026-12-16T14:27:43.013291162Z",
-  "commits_etag": "\"4c6fe2f58f5b655327ff59d18ca12a9e291935c38820278ad14c9d5ae083e50f\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"49eaef35f1dd522f0c2ca5d496468cf20eccba3f3571f38b5f779ce20e506009\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

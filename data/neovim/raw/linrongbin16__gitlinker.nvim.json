@@ -1,11 +1,11 @@
 {
   "slug": "linrongbin16/gitlinker.nvim",
-  "fetched_at": "2026-12-17T10:19:27.403982702Z",
+  "fetched_at": "2026-12-19T09:39:45.283519611Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 286,
-    "forks": 18,
+    "forks": 17,
     "description": "Maintained fork of ruifm's gitlinker, refactored with bug fixes, ssh aliases, blame support and other improvements.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-08T09:58:56Z",
@@ -27,6 +27,6 @@
     "readme_len": 34468
   },
   "slow_fetched_at": "2026-12-15T23:37:25.243280745Z",
-  "commits_etag": "\"4ac378f6db78876f93605a51abfc3da28afbfab19093330c83f792eda3437e0e\"",
-  "releases_etag": "\"8efd207b6423cf362e819356399e106a91cdff94dc2ca136d6f3a1cc3f89d7c7\""
+  "commits_etag": "\"faa189be0869d3c7708e75d12f05da316bb100b2f9ff15f79084dcac520797c3\"",
+  "releases_etag": "\"9e17b6e22aa443a7fdc616a071ae7c2d702c5c47ed4d1664ca4ae6f9aaf59de3\""
 }

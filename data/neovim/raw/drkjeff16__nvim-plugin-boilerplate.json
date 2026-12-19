@@ -1,6 +1,6 @@
 {
   "slug": "drkjeff16/nvim-plugin-boilerplate",
-  "fetched_at": "2026-12-17T10:04:02.912053128Z",
+  "fetched_at": "2026-12-19T09:25:54.892529792Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "An annotated Neovim plugin template with pre-commit, StyLua and selene configs, GitHub actions and more.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-11T22:45:13Z",
-    "commits_90d": 5,
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 3339
   },
   "slow_fetched_at": "2026-12-13T17:58:02.124556809Z",
-  "commits_etag": "\"7b6a89ef84aa5160602e550dc4c3b4c808dd3751a4a3e00cc6f15b8c463873da\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"5b11e35f76b57c57228d0550a48dd3f87341ddcac16ae2ceeaba048cddccb9bf\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

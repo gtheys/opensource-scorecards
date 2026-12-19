@@ -1,6 +1,6 @@
 {
   "slug": "leo-alvarenga/quoth.nvim",
-  "fetched_at": "2026-12-17T10:18:37.291036902Z",
+  "fetched_at": "2026-12-19T09:39:00.734590295Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 0,
     "description": "A robust, highly configurable, dependency-free random quote provider, capable of lazy-loading quotes on demand and supports custom quote tables and filters",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-17T11:15:34Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.00018518518518518518,
     "open_issues": 0,
     "closed_issues_sampled": 0,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "leo-alvarenga",
-      "account_created_at": "2019-04-16T23:15:00Z",
-      "other_repos_star_sum": 28
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": false,
     "readme_len": 8210
   },
   "slow_fetched_at": "2026-12-15T23:36:17.802445881Z",
-  "commits_etag": "\"18ce87ce94ef6e86749b5d0d74634d91a5a2475556fd6f540fb091fcbfb96265\"",
-  "releases_etag": "\"9267d05395694643990832b6a3994eb23019582f9bff34cba72037354fe14202\""
+  "commits_etag": "\"ebe501ffb2d90b925c0c25a7f2fd080f8dec2af4c8fbcb6bd1d4377f22c90cc3\"",
+  "releases_etag": "\"9f0cd7dd29a2d0c6af62e97efcc57af3ce2c1e52d54149c58eacf48e125b638c\""
 }

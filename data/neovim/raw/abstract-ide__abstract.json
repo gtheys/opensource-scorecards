@@ -1,10 +1,10 @@
 {
   "slug": "abstract-ide/abstract",
-  "fetched_at": "2026-12-17T09:51:32.859500299Z",
+  "fetched_at": "2026-12-19T09:14:33.603661585Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 215,
+    "stars": 214,
     "forks": 14,
     "description": "neovim as an IDE",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 3262
   },
   "slow_fetched_at": "2026-12-13T17:44:35.889102822Z",
-  "commits_etag": "\"21c1aab525de504e3218cdab3a50399ac4bc7030f0531203e8ce8baaf0808d0c\"",
-  "releases_etag": "\"c9f175300cf8ca905fda6196b6166414da1822f1b824345559c2b17f602bf555\""
+  "commits_etag": "\"5c294070006ed0738cd6d792f7430ca20510da4ac167a873c611f5852e6af30e\"",
+  "releases_etag": "\"3ee55942df4375ca810695af980ba0e8a97eb12674689a1a5805fdb013059bb8\""
 }

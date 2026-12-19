@@ -1,15 +1,15 @@
 {
   "slug": "kiyoon/jupynium.nvim",
-  "fetched_at": "2026-12-17T10:16:49.933168220Z",
+  "fetched_at": "2026-12-19T09:37:27.472472140Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 780,
+    "stars": 778,
     "forks": 16,
     "description": "Selenium-automated Jupyter Notebook that is synchronised with Neovim in real-time.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-20T02:59:41Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": 3.74787037037037,
     "median_pr_close_days": 0.0071643518518518514,
@@ -27,6 +27,6 @@
     "readme_len": 23700
   },
   "slow_fetched_at": "2026-12-15T23:33:54.113602471Z",
-  "commits_etag": "\"d26128b7203c941fcb7e8b232d6d42e9ea436cd955917825b3922c701af6d676\"",
-  "releases_etag": "\"2067e38b45bfe78289735c355869d13cfc69b18d5a8fd9372f35d7540cda1375\""
+  "commits_etag": "\"ca97e0402abc5de8775d24988f159d793af6762b480cf3efe743f07e686216fd\"",
+  "releases_etag": "\"4b95dc3027b9359b9272effe42e35c8fc7d9f2370bb5b24bff2cda3abf37e4d3\""
 }

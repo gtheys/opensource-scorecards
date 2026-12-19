@@ -1,6 +1,6 @@
 {
   "slug": "longyinstudio/suda.nvim",
-  "fetched_at": "2026-12-17T10:20:02.970822255Z",
+  "fetched_at": "2026-12-19T09:40:17.292473938Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Transparent privilege elevation for Neovim without virtual URI hacks.  优雅透明的 Neovim Sudo 提权读写插件，不依赖虚拟 URI，无缝兼容 LSP。",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-09T12:28:35Z",
-    "commits_90d": 5,
+    "last_commit_at": "2026-12-18T14:12:39Z",
+    "commits_90d": 6,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 1906
   },
   "slow_fetched_at": "2026-12-15T23:38:11.160947152Z",
-  "commits_etag": "\"f70faecbc6ff0a174269a8f1c75e2d648b2071a1b8c6e6bf61d2513eaabb443e\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"9ba1e966fdeb755b1047933588b6193f25c0b939f0d53192052a2b53e3ad41f1\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "emrearmagan/dockyard.nvim",
-  "fetched_at": "2026-12-17T10:05:26.867180490Z",
+  "fetched_at": "2026-12-19T09:27:09.998356653Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A Neovim plugin to manage Docker containers, images, networks, and logs directly from your editor.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-18T16:09:38Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 8.952314814814814,
@@ -27,6 +27,6 @@
     "readme_len": 7748
   },
   "slow_fetched_at": "2026-12-13T17:59:39.289238196Z",
-  "commits_etag": "\"7474b6055366638426692caede4cdda7babb8c283cd183042f836fa9c1b0c751\"",
-  "releases_etag": "\"82ba23b1613362dd239d9c2e42c1e32f5a05580084fae51068238947ad725a2f\""
+  "commits_etag": "\"5cd469436cebe3c17d6d7eaf61f90bff6b8238ec4796e3b7f52158752ee80dd5\"",
+  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
 }
