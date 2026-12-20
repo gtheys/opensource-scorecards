@@ -1,10 +1,10 @@
 {
   "slug": "gbprod/cutlass.nvim",
-  "fetched_at": "2026-12-19T09:29:41.479925182Z",
+  "fetched_at": "2026-12-20T09:41:03.612255618Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 232,
+    "stars": 233,
     "forks": 8,
     "description": "Plugin that adds a 'cut' operation separate from 'delete' ",
     "license_spdx": "WTFPL",
@@ -23,6 +23,6 @@
     "readme_len": 5085
   },
   "slow_fetched_at": "2026-12-13T18:03:29.228825685Z",
-  "commits_etag": "\"86c14d910c4007971c838d5bf8ee5dd3f89d2265df9cdc5e215d74c103f4f9bc\"",
-  "releases_etag": "\"a5666359fbf2c427312767ce6bd75605cc9d8305e088657cd90f07fb561c1309\""
+  "commits_etag": "\"52658cb10a7f1e2c1ec59fceefed96c86a815e6549df5f25245ee6059788abe2\"",
+  "releases_etag": "\"f57167959a3f64e5f308ce5649f1ad44671b1de0f9cc3d9994365a64789930bb\""
 }

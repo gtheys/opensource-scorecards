@@ -1,6 +1,6 @@
 {
   "slug": "soulis-1256/eagle.nvim",
-  "fetched_at": "2026-12-19T10:00:51.580413596Z",
+  "fetched_at": "2026-12-20T10:13:51.122414565Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 8,
     "description": "A Neovim plugin that provides a floating window for diagnostics and LSP information.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-17T12:50:15Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-12-19T14:57:10Z",
+    "commits_90d": 2,
     "releases_365d": 0,
-    "median_issue_close_days": 5.9748321759259255,
+    "median_issue_close_days": 4.543865740740741,
     "median_pr_close_days": 0.011753472222222222,
-    "open_issues": 1,
-    "closed_issues_sampled": 20,
+    "open_issues": 0,
+    "closed_issues_sampled": 21,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8571428571428571,
+    "top_author_commit_share": 0.875,
     "top_author": {
       "login": "soulis-1256",
       "account_created_at": "2022-11-15T12:23:57Z",
@@ -27,6 +27,6 @@
     "readme_len": 7968
   },
   "slow_fetched_at": "2026-12-12T18:59:47.549471200Z",
-  "commits_etag": "\"ada319d8f6dc1e5ac30e63a3cea62bfbdd5b3028f0502af763217964034df94f\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"b90d1bcfd432d81fb0f970b0c345b333e67277acde3af160480fd47581272ac8\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

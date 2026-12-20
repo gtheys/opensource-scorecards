@@ -1,6 +1,6 @@
 {
   "slug": "chrisgrieser/nvim-chainsaw",
-  "fetched_at": "2026-12-19T09:20:48.152867570Z",
+  "fetched_at": "2026-12-20T09:31:33.309892998Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 0,
     "closed_issues_sampled": 13,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9705882352941176,
+    "top_author_commit_share": 0.9629629629629629,
     "top_author": {
       "login": "chrisgrieser",
       "account_created_at": "2020-10-22T10:50:35Z",
@@ -27,6 +27,6 @@
     "readme_len": 20996
   },
   "slow_fetched_at": "2026-12-13T17:51:59.018106354Z",
-  "commits_etag": "\"5350f7ca10c0a52eab0caf518a60de6ce5fefd46ff4ec5a732331a5124b7db49\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"026209145ed51b5bc294a951b7c4757de9a2409a0d68b3271dad60cba1ce961f\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

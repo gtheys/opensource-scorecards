@@ -1,11 +1,11 @@
 {
   "slug": "benlubas/molten-nvim",
-  "fetched_at": "2026-12-19T09:18:45.335661378Z",
+  "fetched_at": "2026-12-20T09:29:23.580035628Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1256,
-    "forks": 75,
+    "forks": 76,
     "description": "A neovim plugin for interactively running code with the jupyter kernel. Fork of magma-nvim with improvements in image rendering, performance, and more",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-07-03T00:35:18Z",
@@ -27,6 +27,6 @@
     "readme_len": 27918
   },
   "slow_fetched_at": "2026-12-13T17:49:34.456109603Z",
-  "commits_etag": "\"cf46f5be0b917fbaf36dfea36539349dacfed4544b8f8df9aa4de034a67ce0df\"",
-  "releases_etag": "\"c56c016efa18b3e83e9e42e5e980e17e67d9dd335bc02d581943427715052095\""
+  "commits_etag": "\"e2246386c056904d95c3679014824a1b02303e437151b7f461f4f7c0352cee44\"",
+  "releases_etag": "\"3108ba9c3d1c40e1bdbf15944619faa156f45e381b6ccb5d3e6eeda6e11b2eff\""
 }

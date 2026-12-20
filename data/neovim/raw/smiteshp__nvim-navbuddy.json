@@ -1,22 +1,22 @@
 {
   "slug": "smiteshp/nvim-navbuddy",
-  "fetched_at": "2026-12-19T10:00:11.649180967Z",
+  "fetched_at": "2026-12-20T10:13:11.063106066Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 883,
-    "forks": 40,
+    "forks": 41,
     "description": "A simple popup display that provides breadcrumbs feature using LSP server",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-13T02:04:03Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-12-20T01:14:22Z",
+    "commits_90d": 3,
     "releases_365d": 0,
-    "median_issue_close_days": 4.702997685185185,
-    "median_pr_close_days": 1.1338194444444445,
-    "open_issues": 33,
-    "closed_issues_sampled": 31,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "median_issue_close_days": 4.7566898148148145,
+    "median_pr_close_days": 1.0443402777777777,
+    "open_issues": 32,
+    "closed_issues_sampled": 32,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "SmiteshP",
       "account_created_at": "2018-09-10T16:58:40Z",
@@ -27,6 +27,6 @@
     "readme_len": 9594
   },
   "slow_fetched_at": "2026-12-16T00:01:52.325299550Z",
-  "commits_etag": "\"f4510b29b6104b6a782ef04b5a5459cd3c340e7c47157a4449e0e91b6bf4e5af\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"08b4dab99f7e8396807cf892e3871be796ae174374667909449f8406d9e7ecae\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

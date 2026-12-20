@@ -1,10 +1,10 @@
 {
   "slug": "rachartier/tiny-glimmer.nvim",
-  "fetched_at": "2026-12-19T09:53:58.760174105Z",
+  "fetched_at": "2026-12-20T10:06:36.478942940Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 440,
+    "stars": 441,
     "forks": 7,
     "description": "A Neovim plugin that adds smooth, customizable animations to text operations like yank, paste, search, undo/redo, and more.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 24411
   },
   "slow_fetched_at": "2026-12-11T20:24:18.894176178Z",
-  "commits_etag": "\"a75c695c5c03aaf63574cc221321d7952914b085e37c5325293c61bd80d95a85\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"921b0dfc1a26cf49dedf5ffd949a22bc4e686603fb133dbdafa655ca4476de60\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

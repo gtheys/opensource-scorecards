@@ -1,6 +1,6 @@
 {
   "slug": "disrupted/blink-cmp-conventional-commits",
-  "fetched_at": "2026-12-19T09:25:04.616508273Z",
+  "fetched_at": "2026-12-20T09:36:05.188716858Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "benner",
-      "account_created_at": "2010-09-19T19:47:59Z",
-      "other_repos_star_sum": 6
+      "login": "hareki",
+      "account_created_at": "2021-03-25T15:07:15Z",
+      "other_repos_star_sum": 2
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4275
   },
   "slow_fetched_at": "2026-12-13T17:57:00.998886299Z",
-  "commits_etag": "\"34bafe36400f289721a4936389d7dd0c24556090312ad2806890ac4a48a1255b\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"6a17f9573b52afcf51fc3c187e363291df3e1f3a7cdaffbfac3243744319decb\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "christian-sc26/rex-theme.nvim",
-  "fetched_at": "2026-12-19T09:21:41.382909960Z",
+  "fetched_at": "2026-12-20T09:32:28.312001764Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 6,
-    "forks": 1,
+    "forks": 2,
     "description": "Neovim ↔ Rex theme sync: every Rex theme as a colorscheme, every colorscheme in Rex, separate dark/light slots",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-02T21:57:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 6067
   },
   "slow_fetched_at": "2026-11-30T13:51:03.824130231Z",
-  "commits_etag": "\"886c7249baeb55b2d3f444fd955618b1723692502d15c3bbb6b80d82dee63a9b\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"083c37708d2ee9147bc3a9996b37f5f47342f34fc9803ca3b81ce14c630d80cf\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

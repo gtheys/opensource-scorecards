@@ -1,19 +1,19 @@
 {
   "slug": "nwiizo/signalbox.nvim",
-  "fetched_at": "2026-12-19T09:50:46.452657686Z",
+  "fetched_at": "2026-12-20T10:03:10.660898539Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "description": "Attention-first Neovim control surface for persistent Herdr coding agents",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-11-19T10:37:44Z",
-    "commits_90d": 5,
-    "releases_365d": 11,
+    "last_commit_at": "2026-12-19T11:40:37Z",
+    "commits_90d": 6,
+    "releases_365d": 12,
     "median_issue_close_days": 52.46799768518518,
-    "median_pr_close_days": null,
-    "open_issues": 1,
+    "median_pr_close_days": 140.15900462962964,
+    "open_issues": 2,
     "closed_issues_sampled": 10,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 30945
   },
   "slow_fetched_at": "2026-12-11T20:19:33.303559038Z",
-  "commits_etag": "\"085a17f0bf8a6c933c261fcc11eaa5dc2a3bcfee3de2a72b3b4fba6460852391\"",
-  "releases_etag": "\"30300330b50d76aaa4d11cc93ab5670ce90a7394a992364f1e0de17f7a386267\""
+  "commits_etag": "\"7166b15bec8e3e4d822eed18b9d101b87e7b6a8da9fd16f8f18a0a88f3a4466e\"",
+  "releases_etag": "\"a08868dcf54a4028ea1ba4b055d23e2633a0cd7f9496baa13c972b4efa81a73b\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "nvim-lua/plenary.nvim",
-  "fetched_at": "2026-12-19T09:49:00.708459182Z",
+  "fetched_at": "2026-12-20T10:01:12.564542883Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3589,
-    "forks": 347,
+    "stars": 3590,
+    "forks": 348,
     "description": "plenary: full; complete; entire; absolute; unqualified. All the lua functions I don't want to write twice.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-04-10T05:52:46Z",
@@ -13,20 +13,20 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.139502314814815,
     "median_pr_close_days": 124.22309027777777,
-    "open_issues": 159,
+    "open_issues": 160,
     "closed_issues_sampled": 19,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "Conni2461",
-      "account_created_at": "2015-10-21T14:23:28Z",
-      "other_repos_star_sum": 56
+      "login": "lcian",
+      "account_created_at": "2016-02-15T19:47:52Z",
+      "other_repos_star_sum": 13
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 11585
   },
   "slow_fetched_at": "2026-12-11T20:17:03.129913834Z",
-  "commits_etag": "\"f6c70fce06d16df13098b6a4f3333a7fc9b0d97e2ede1f4ab71e4fba8fb9fe63\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"970b479de6e9ddb561cb042a99178f1efb75a7c080a15d4247cc450e3516cb63\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

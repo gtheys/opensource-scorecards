@@ -1,11 +1,11 @@
 {
   "slug": "vim-airline/vim-airline",
-  "fetched_at": "2026-12-19T10:05:24.220191470Z",
+  "fetched_at": "2026-12-20T10:18:31.488269373Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 17955,
-    "forks": 1098,
+    "stars": 17956,
+    "forks": 1099,
     "description": "lean & mean status/tabline for vim that's light as air",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-28T11:06:28Z",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 580.9047800925925,
     "median_pr_close_days": 3.4560416666666667,
-    "open_issues": 38,
+    "open_issues": 39,
     "closed_issues_sampled": 25,
     "contributors_12mo": 11,
     "top_author_commit_share": 0.5526315789473685,
@@ -27,6 +27,6 @@
     "readme_len": 18586
   },
   "slow_fetched_at": "2026-12-16T14:31:46.082814516Z",
-  "commits_etag": "\"c89ad9c53c55081822a69006baf9ea2af34bd06e4fdd57c922b5d72b5ad2e70b\"",
-  "releases_etag": "\"2b004bf7a5ad58cb0083107f2ccb4983e5232671c704caa23ab41308f4c0f514\""
+  "commits_etag": "\"6c636909c69f63dd39909294ee37095da06f3d94d1ff2348706ec36c8be0d3f5\"",
+  "releases_etag": "\"20107db90adf125c68c2afc57bda3083c39d037f8a2e240f44a9ffe21aa9f232\""
 }

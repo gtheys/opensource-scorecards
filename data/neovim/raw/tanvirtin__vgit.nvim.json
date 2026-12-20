@@ -1,6 +1,6 @@
 {
   "slug": "tanvirtin/vgit.nvim",
-  "fetched_at": "2026-12-19T10:02:40.608999519Z",
+  "fetched_at": "2026-12-20T10:15:43.781526952Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,7 +12,7 @@
     "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 0.4456597222222222,
-    "median_pr_close_days": 0.6253645833333332,
+    "median_pr_close_days": 0.29537615740740736,
     "open_issues": 16,
     "closed_issues_sampled": 14,
     "contributors_12mo": 5,
@@ -27,6 +27,6 @@
     "readme_len": 16162
   },
   "slow_fetched_at": "2026-12-16T14:26:27.625515367Z",
-  "commits_etag": "\"ff17dbca9c821e8d2c903cfe546dde009ca504671ac5c530f742388686a716f2\"",
-  "releases_etag": "\"338f5fc2e640f1e005fb751d14ae1c0392d5a1c3f4171276bf28fac6e59dffc8\""
+  "commits_etag": "\"567a890ec88eef72c103b3f638dac62fa1977e61d8c1fe4936087eaa9015864d\"",
+  "releases_etag": "\"2d3cbc86beab7dacde7d1062e404cb5c10a0cf3e354dd80097875f1f096f0b21\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "stevearc/conform.nvim",
-  "fetched_at": "2026-12-19T10:01:18.551017331Z",
+  "fetched_at": "2026-12-20T10:14:17.127367594Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5515,
+    "stars": 5514,
     "forks": 337,
     "description": "Lightweight yet powerful formatter plugin for Neovim",
     "license_spdx": "MIT",
@@ -15,8 +15,8 @@
     "median_pr_close_days": 19.175520833333334,
     "open_issues": 102,
     "closed_issues_sampled": 11,
-    "contributors_12mo": 44,
-    "top_author_commit_share": 0.22807017543859648,
+    "contributors_12mo": 43,
+    "top_author_commit_share": 0.21818181818181817,
     "top_author": {
       "login": "stevearc",
       "account_created_at": "2010-12-02T16:02:29Z",
@@ -27,6 +27,6 @@
     "readme_len": 60632
   },
   "slow_fetched_at": "2026-12-16T14:24:32.711364979Z",
-  "commits_etag": "\"fc29d697f2eae6f289e2e63aaa9c14bdf39772c46b50cdbc1876df94d43d0811\"",
-  "releases_etag": "\"5d1392693f2248f9cba4b9bef8303149d5c30cb0057a861cf85cf29052ccfee1\""
+  "commits_etag": "\"ca206e98f25b537fa97496ca31044cd5182bb77569d56a0b4a08f9499a25dac8\"",
+  "releases_etag": "\"89cbd3bc399bc3268ff24771cc777cd3bf323c916f3a872df455782324dfef8a\""
 }

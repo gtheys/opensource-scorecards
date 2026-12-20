@@ -1,6 +1,6 @@
 {
   "slug": "hat0uma/csvview.nvim",
-  "fetched_at": "2026-12-19T09:31:21.769520235Z",
+  "fetched_at": "2026-12-20T09:42:44.638072286Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,10 +13,10 @@
     "releases_365d": 1,
     "median_issue_close_days": 4.70925925925926,
     "median_pr_close_days": 0.05900462962962963,
-    "open_issues": 18,
+    "open_issues": 19,
     "closed_issues_sampled": 21,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.7272727272727273,
+    "top_author_commit_share": 0.7,
     "top_author": {
       "login": "hat0uma",
       "account_created_at": "2019-09-19T16:11:24Z",
@@ -27,6 +27,6 @@
     "readme_len": 13967
   },
   "slow_fetched_at": "2026-12-13T18:05:34.249836887Z",
-  "commits_etag": "\"f57551b07c451a0d1e1f928d4be4fce13b799610f67c64833af8cf1abea294ff\"",
-  "releases_etag": "\"beb504a56bb61ee08d6987c370679f05d7935ba1916d4f67dd13a9aa3b4f5311\""
+  "commits_etag": "\"af15f30dd90a001c1109b21c921069e22a5b80d10df4bedca6575e800c34946a\"",
+  "releases_etag": "\"a6fccb6a79442b71572b9581b6463564427926d5ee39856df1c32f24eab523ff\""
 }

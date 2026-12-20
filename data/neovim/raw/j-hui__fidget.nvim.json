@@ -1,6 +1,6 @@
 {
   "slug": "j-hui/fidget.nvim",
-  "fetched_at": "2026-12-19T09:33:39.955800804Z",
+  "fetched_at": "2026-12-20T09:45:05.685649505Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 22.924062499999998,
     "open_issues": 16,
     "closed_issues_sampled": 30,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.75,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.7727272727272727,
     "top_author": {
       "login": "j-hui",
       "account_created_at": "2015-04-04T19:20:26Z",
@@ -27,6 +27,6 @@
     "readme_len": 18565
   },
   "slow_fetched_at": "2026-12-13T18:08:22.437748823Z",
-  "commits_etag": "\"ce09418028de40e6875d91bc64389bec7345ee87aa3da6be98e0623bb6335a7b\"",
-  "releases_etag": "\"e65180ffb9dce96409c61aa3ab12360f41dc3743bb5a5f92eb8597b8fea80cd5\""
+  "commits_etag": "\"253d3d733d8a1c064fd495169422ad9a3a3a2ccc6cf941734ba581c35720339a\"",
+  "releases_etag": "\"01f0f038108751db582b81c67691d97bcb14edd9f212d21af25081e3d386f4cb\""
 }

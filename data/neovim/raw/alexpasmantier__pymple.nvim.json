@@ -1,6 +1,6 @@
 {
   "slug": "alexpasmantier/pymple.nvim",
-  "fetched_at": "2026-12-19T09:16:03.051891645Z",
+  "fetched_at": "2026-12-20T09:26:34.085218041Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 7,
     "description": "Refactor Python imports on file move/rename in Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2025-12-20T00:27:45Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 3.3173553240740743,
     "median_pr_close_days": 0.0006655092592592592,
     "open_issues": 4,
     "closed_issues_sampled": 12,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "mtfrsantos",
-      "account_created_at": "2019-12-20T20:27:08Z",
-      "other_repos_star_sum": 1
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 8979
   },
   "slow_fetched_at": "2026-12-13T17:46:22.615221715Z",
-  "commits_etag": "\"d1dfaba84a4dd64865605c33b45e5eeff4f3a18465c952d80703b4c79a77f9ab\"",
-  "releases_etag": "\"52a91ba6e6c0ff3a52182c7a9b4a9d5d1925e1e0225ea25f7c3ba21d6f3934e2\""
+  "commits_etag": "\"5d1bb243ffdc32debaae5df11978a2dbefdb5b65add82f87042e19c3f14db08e\"",
+  "releases_etag": "\"1533c24006a21422991f3c8cdbd7930b977660915b7f68d975bb82c0fdddb447\""
 }

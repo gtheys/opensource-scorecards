@@ -1,6 +1,6 @@
 {
   "slug": "mordechaihadad/bob",
-  "fetched_at": "2026-12-19T09:44:46.482940492Z",
+  "fetched_at": "2026-12-20T09:56:42.266289943Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 4,
     "median_issue_close_days": 54.83614004629629,
     "median_pr_close_days": 6.949780092592593,
-    "open_issues": 11,
+    "open_issues": 12,
     "closed_issues_sampled": 38,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.9603174603174603,
@@ -27,6 +27,6 @@
     "readme_len": 19001
   },
   "slow_fetched_at": "2026-12-15T23:44:53.925580981Z",
-  "commits_etag": "\"7b15103af409f587bfb97e00f0cdab051560154b2ab05834cd68f25cccd389a6\"",
-  "releases_etag": "\"2a04521fa338ff0a1311896c3f185356b29bdb9851599041aa835f4c045dd82a\""
+  "commits_etag": "\"5bdaa4c2dc12d64858c4585af368489054cb17dc81343dc9cd9d8c586c17349f\"",
+  "releases_etag": "\"5db383d9bb56d2ecda28ec1a3c27b008fa7008ec9fff9f3854516c70f78a9cab\""
 }

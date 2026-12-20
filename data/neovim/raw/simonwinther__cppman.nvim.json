@@ -1,11 +1,11 @@
 {
   "slug": "simonwinther/cppman.nvim",
-  "fetched_at": "2026-12-19T09:59:57.214854958Z",
+  "fetched_at": "2026-12-20T10:12:57.017610582Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 23,
-    "forks": 3,
+    "forks": 4,
     "description": "Neovim popup UI for cppman, with searchable C++ reference docs and in-buffer navigation",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-13T09:34:10Z",
@@ -13,7 +13,7 @@
     "releases_365d": 13,
     "median_issue_close_days": 10.575925925925926,
     "median_pr_close_days": 0.0019444444444444444,
-    "open_issues": 1,
+    "open_issues": 2,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 5911
   },
   "slow_fetched_at": "2026-12-12T18:58:45.160333324Z",
-  "commits_etag": "\"1ff56baa880397850eb64c9a6fab036fce4ebb3c310c81699d530acde1e6b9e9\"",
-  "releases_etag": "\"9515082aebac4717e9b60faefcc6d3f963d224f00e5f2816ebc03047d1987b98\""
+  "commits_etag": "\"18f6998766482027a33ecafebae66c8c7581cc2a56cd6f53f9b6d8165a6041e6\"",
+  "releases_etag": "\"f506a04c76307f469d5e892a1a947d997225e5c6734713f0a9e80b0c283c9e84\""
 }

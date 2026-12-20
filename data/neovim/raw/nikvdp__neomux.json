@@ -1,6 +1,6 @@
 {
   "slug": "nikvdp/neomux",
-  "fetched_at": "2026-12-19T09:47:43.831518217Z",
+  "fetched_at": "2026-12-20T09:59:44.287797241Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -22,11 +22,11 @@
       "account_created_at": "2013-06-09T03:16:20Z",
       "other_repos_star_sum": 1637
     },
-    "has_ci": true,
+    "has_ci": false,
     "has_tests": false,
     "readme_len": 22724
   },
-  "slow_fetched_at": "2026-11-19T12:19:26.454110211Z",
-  "commits_etag": "\"f1b9a1488e305a495b3ceb298af4a62e7743c5fb715e89bc75aee0e6373a7bad\"",
-  "releases_etag": "\"2f544246388f52fdd4f27e53c41553b88f99078b161226f71bafc16817c4f009\""
+  "slow_fetched_at": "2026-12-20T09:59:44.287797241Z",
+  "commits_etag": "\"5db46145d93908c3eb6bbddd1877f1cf53fccef7c834d267300c89c271c0d5ae\"",
+  "releases_etag": "\"4abe2652d554c65ee6a4a18e7ac1e0648b7132bbcb741a08a48290b06d849abb\""
 }

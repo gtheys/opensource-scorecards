@@ -1,11 +1,11 @@
 {
   "slug": "oskarnurm/koda.nvim",
-  "fetched_at": "2026-12-19T09:51:55.623308469Z",
+  "fetched_at": "2026-12-20T10:04:24.101058270Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 376,
-    "forks": 23,
+    "forks": 24,
     "description": "Code's quiet companion. A minimalist theme for Neovim, written in Lua.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-01T15:18:50Z",
@@ -27,6 +27,6 @@
     "readme_len": 8579
   },
   "slow_fetched_at": "2026-12-11T20:21:16.846475634Z",
-  "commits_etag": "\"7d59c4b5c8ac6a173c305369fd73432b1b030026547eb1656a62dbc75cf6997a\"",
-  "releases_etag": "\"7f989f79d8a61a7c11974a1cfab47d41ccd986e24b788bcf7e8a0d87e35f6ede\""
+  "commits_etag": "\"542255c1bfc2e097453437a1b2425768591599e8cc6a26f21178b48fb54ea98a\"",
+  "releases_etag": "\"2ee313f55bbc9e85968d46b9bc2aaec9f2622cc89c1c1b5b13ff35c6bcbbf12e\""
 }

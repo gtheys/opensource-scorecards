@@ -1,15 +1,15 @@
 {
   "slug": "pyman666/agent-buffer.nvim",
-  "fetched_at": "2026-12-19T09:53:39.967382534Z",
+  "fetched_at": "2026-12-20T10:06:16.641358447Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 24,
+    "stars": 25,
     "forks": 1,
-    "description": "Run agent as a native buffer",
+    "description": "Run any agent as a native terminal buffer",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T01:49:32Z",
-    "commits_90d": 36,
+    "last_commit_at": "2026-12-20T06:32:45Z",
+    "commits_90d": 38,
     "releases_365d": 3,
     "median_issue_close_days": 1.8454166666666667,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 13959
   },
   "slow_fetched_at": "2026-12-11T20:23:54.603141822Z",
-  "commits_etag": "\"02667f458abca9f6e5de43a8de42959a6806121677941e8f169bdc556987a3b6\"",
-  "releases_etag": "\"b6756dc47dea58f64f23b7c7eb7706c5cef7ac22b2676f64670fceeacbb4c2ae\""
+  "commits_etag": "\"2009b81a8d63582bc747c601c21fbe197ee345d46db7d6d63383dfcb568903f7\"",
+  "releases_etag": "\"e372a4583aad8b6e3f2e1219335725ddac97505b9f9dc69eb8a552ba71729488\""
 }

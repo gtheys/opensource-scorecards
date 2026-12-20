@@ -1,22 +1,22 @@
 {
   "slug": "shortcuts/no-neck-pain.nvim",
-  "fetched_at": "2026-12-19T09:59:27.791496913Z",
+  "fetched_at": "2026-12-20T10:12:26.492918101Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 976,
+    "stars": 977,
     "forks": 31,
     "description": "☕ Dead simple yet super extensible zen mode plugin to protect your neck.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-09T16:30:59Z",
-    "commits_90d": 18,
-    "releases_365d": 10,
+    "commits_90d": 15,
+    "releases_365d": 9,
     "median_issue_close_days": 403.9658738425926,
     "median_pr_close_days": 0.008894675925925926,
     "open_issues": 2,
     "closed_issues_sampled": 24,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.8333333333333334,
+    "top_author_commit_share": 0.8181818181818182,
     "top_author": {
       "login": "shortcuts",
       "account_created_at": "2016-07-27T19:16:32Z",
@@ -27,6 +27,6 @@
     "readme_len": 23645
   },
   "slow_fetched_at": "2026-12-12T18:58:11.952857767Z",
-  "commits_etag": "\"8d9b5a87a230d15aefff99b9dfab2f403c2f4f294d94cdcf834b1d6b172db37d\"",
-  "releases_etag": "\"6977cd67d048499cff71ab82025a4fc8efe63a622a6458646c79239b0ffa042a\""
+  "commits_etag": "\"c04dc562218a0c4c3ba225781192e0965130b949978d16c4653c8e270fc0c85e\"",
+  "releases_etag": "\"1847e8eba3b45c5d506ade6e0fb520899b6c4f67d919c6ef8c80d847cf648b7a\""
 }

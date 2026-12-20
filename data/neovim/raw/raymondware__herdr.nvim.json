@@ -1,10 +1,10 @@
 {
   "slug": "raymondware/herdr.nvim",
-  "fetched_at": "2026-12-19T09:55:01.400912365Z",
+  "fetched_at": "2026-12-20T10:07:44.675600046Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 8,
     "forks": 0,
     "description": "Neovim plugin for Herdr: floating TUI, live AI-agent status, workspace views, background polling, and Lualine integration.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 22920
   },
   "slow_fetched_at": "2026-12-11T20:25:55.232216655Z",
-  "commits_etag": "\"365558c0f9ced9eda4a96bae9b9a834152a0e5fee1f5b701e724c7271c0e90da\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"22d366a445e63bdfe93e41c184ebaf62e0dcb3351df23f49546f046fc9ea0a22\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

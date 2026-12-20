@@ -1,6 +1,6 @@
 {
   "slug": "kiyoon/telescope-insert-path.nvim",
-  "fetched_at": "2026-12-19T09:37:33.883910097Z",
+  "fetched_at": "2026-12-20T09:49:10.748400329Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 5,
     "description": "Insert file path on the current buffer using Telescope.nvim",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-20T07:34:31Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 3.373854166666667,
     "median_pr_close_days": 11.288229166666667,
     "open_issues": 1,
     "closed_issues_sampled": 7,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "kiyoon",
-      "account_created_at": "2015-06-20T17:30:29Z",
-      "other_repos_star_sum": 1185
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2509
   },
   "slow_fetched_at": "2026-12-15T23:34:07.211012066Z",
-  "commits_etag": "\"565da41847c174cbd5299cd9b247b936d0cb4cc11c7792ccf40bcb11fd757f31\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"2229ec1d4e83b3e6cab90da1405edae286398dc6c70a152a1ee894e48238ae63\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

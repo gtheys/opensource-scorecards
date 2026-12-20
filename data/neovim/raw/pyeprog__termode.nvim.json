@@ -1,15 +1,15 @@
 {
   "slug": "pyeprog/termode.nvim",
-  "fetched_at": "2026-12-19T09:53:37.955708874Z",
+  "fetched_at": "2026-12-20T10:06:15.496329288Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2,
     "forks": 0,
     "description": "yet another terminal plugin for nvim, but smoother than baby skin",
-    "license_spdx": "MIT",
-    "last_commit_at": "2026-12-13T05:57:58Z",
-    "commits_90d": 9,
+    "license_spdx": "NOASSERTION",
+    "last_commit_at": "2026-12-20T04:04:48Z",
+    "commits_90d": 10,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 16874
   },
   "slow_fetched_at": "2026-12-19T09:53:37.955708874Z",
-  "commits_etag": "\"65347f054d7ec4015576997157dc12d1870ae42a9e801a43eaaddb62e453a784\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"853ce728460230c66755f23f4d4da73b20481dfbdf4913f0ff05a8b4e201da67\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "kurama622/llm.nvim",
-  "fetched_at": "2026-12-19T09:38:14.653767948Z",
+  "fetched_at": "2026-12-20T09:49:51.750260168Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 483,
-    "forks": 37,
+    "forks": 36,
     "description": "A large language model (LLM) plugin for Neovim, provides commands to interact with LLM (like ChatGPT, Copilot, ChatGLM, kimi, deepseek, openrouter and local llms). Support Github models.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-06-20T06:12:19Z",
@@ -27,6 +27,6 @@
     "readme_len": 32182
   },
   "slow_fetched_at": "2026-12-15T23:35:07.082217728Z",
-  "commits_etag": "\"7da81870a8743595279dc393a114acf5e2c172c76af59132737618f35ce8311d\"",
-  "releases_etag": "\"2e6af3c23a11fb2ab66efc787c32d069be49dbec327b3efe70f5c5768a069e84\""
+  "commits_etag": "\"bcfcc2ed8a5ae3b978898d7610e64c2d62e251a779745e99dcfbc99dbcd15ac3\"",
+  "releases_etag": "\"cfc098c1c365d6463566d140297df3e8294ea785f8b094b30a6a6dd62f3c3e21\""
 }

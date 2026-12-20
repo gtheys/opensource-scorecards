@@ -1,6 +1,6 @@
 {
   "slug": "pwntester/octo.nvim",
-  "fetched_at": "2026-12-19T09:53:33.357584929Z",
+  "fetched_at": "2026-12-20T10:06:09.660801993Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-11-25T21:11:39Z",
     "commits_90d": 24,
     "releases_365d": 0,
-    "median_issue_close_days": 36.39052083333333,
-    "median_pr_close_days": 6.06082175925926,
-    "open_issues": 256,
-    "closed_issues_sampled": 13,
+    "median_issue_close_days": 59.42758680555555,
+    "median_pr_close_days": 6.060943287037038,
+    "open_issues": 255,
+    "closed_issues_sampled": 14,
     "contributors_12mo": 34,
     "top_author_commit_share": 0.376,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 64468
   },
   "slow_fetched_at": "2026-12-11T20:23:47.391849815Z",
-  "commits_etag": "\"a0f126fe4eeff6c94e54299092bdf1f25eb5a595f4d498fdafd45880d2cdfb4c\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"7fe0e784c7c4e3e38afc3bbb2b697f00d62c9a28190b239e0ede4ca8491e9081\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

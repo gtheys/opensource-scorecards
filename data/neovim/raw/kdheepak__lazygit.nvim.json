@@ -1,6 +1,6 @@
 {
   "slug": "kdheepak/lazygit.nvim",
-  "fetched_at": "2026-12-19T09:36:44.503763671Z",
+  "fetched_at": "2026-12-20T09:48:18.791375894Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,18 +15,18 @@
     "median_pr_close_days": 0.6275347222222223,
     "open_issues": 50,
     "closed_issues_sampled": 18,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.4,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "klement",
-      "account_created_at": "2012-05-03T09:41:37Z",
-      "other_repos_star_sum": 0
+      "login": "soulshined",
+      "account_created_at": "2015-02-28T09:00:34Z",
+      "other_repos_star_sum": 111
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9342
   },
   "slow_fetched_at": "2026-12-15T23:32:51.374400296Z",
-  "commits_etag": "\"cac3e6cf3f24aa83c4ae7c50246d059c9175f780dd57a0c45feec7ab1b65efc8\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"2c75d266b1b74e8b90328f11eaf543256b5f1f50c217d06ab8f74ff06db827fc\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

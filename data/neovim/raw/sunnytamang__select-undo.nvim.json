@@ -1,10 +1,10 @@
 {
   "slug": "sunnytamang/select-undo.nvim",
-  "fetched_at": "2026-12-19T10:01:45.131381774Z",
+  "fetched_at": "2026-12-20T10:14:44.847447436Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 128,
+    "stars": 129,
     "forks": 4,
     "description": "undo specific lines or partial selections without affecting the rest of the file",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4709
   },
   "slow_fetched_at": "2026-12-16T14:25:08.226659481Z",
-  "commits_etag": "\"656b43b040cba620022bba3d5275caf53b0001cc115f1eaacc21d35c4e48bdbd\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"130621c29da17fc4ac10b9c3b6d79f76c1278a05b8a22b9444747cc511a43634\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

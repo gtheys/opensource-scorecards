@@ -1,10 +1,10 @@
 {
   "slug": "folke/trouble.nvim",
-  "fetched_at": "2026-12-19T09:29:07.784783496Z",
+  "fetched_at": "2026-12-20T09:40:28.079134987Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7003,
+    "stars": 7004,
     "forks": 222,
     "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 23697
   },
   "slow_fetched_at": "2026-12-13T18:02:45.280766392Z",
-  "commits_etag": "\"f8e619c73262b69fad049fde3f17f3db9cb579a851c2d7d1dc667d3499a4a2c2\"",
-  "releases_etag": "\"6322a043404d533ed55793efb4a7a9deb599a4aba3f977cf64944c363b754829\""
+  "commits_etag": "\"91ecdfe5bd861b71b66f54869f211596a6ba347836452ee566a801e8955a35e9\"",
+  "releases_etag": "\"b8b7a53f3a6fac24be0ddfdcd3b8dd1dd2255a29d5a273b48ac19706a2fda267\""
 }

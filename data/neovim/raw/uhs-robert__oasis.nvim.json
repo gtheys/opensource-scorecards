@@ -1,6 +1,6 @@
 {
   "slug": "uhs-robert/oasis.nvim",
-  "fetched_at": "2026-12-19T10:04:53.398668168Z",
+  "fetched_at": "2026-12-20T10:17:58.211771192Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.015787037037037037,
     "open_issues": 1,
     "closed_issues_sampled": 29,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.9890710382513661,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.9917808219178083,
     "top_author": {
       "login": "uhs-robert",
       "account_created_at": "2024-07-15T21:50:36Z",
@@ -27,6 +27,6 @@
     "readme_len": 45384
   },
   "slow_fetched_at": "2026-12-16T14:30:17.183570792Z",
-  "commits_etag": "\"b497b2caa0651c1ea23792c84e92b489710cccc1adc8718255936692de63902f\"",
-  "releases_etag": "\"5b85787777c28970368f0f77ec1f1b4ed8f6cf7574bb5dd4bbc323af77603efa\""
+  "commits_etag": "\"a13a96f8e1e82a80d1d8abd0d1e1d5b1a16acc532eb1a07eb31513f2c94db117\"",
+  "releases_etag": "\"27a384a63c2072f134d21e749f061932b976f58b385a82e1559d5954504d888a\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "kova1max/float-claude.nvim",
-  "fetched_at": "2026-12-19T09:38:03.165813442Z",
+  "fetched_at": "2026-12-20T09:49:41.096014076Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "description": "Neovim: ask Claude Code about the file or selection from a cursor-anchored popup",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 19353
   },
   "slow_fetched_at": "2026-12-15T23:34:49.988479117Z",
-  "commits_etag": "\"7a8bb9049f9567237be722b62829e87cafe32dad1f6b35ef4c5b045768d2e5e0\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"aae3a7704cf1480818990f22db826b8b9dfb6b82155453b54c1d603ae7fdece3\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }

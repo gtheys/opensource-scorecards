@@ -1,6 +1,6 @@
 {
   "slug": "senal-d-a-gunaratna/matugen.nvim",
-  "fetched_at": "2026-12-19T09:59:00.530297661Z",
+  "fetched_at": "2026-12-20T10:11:57.570231333Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 3,
     "description": "Matugen color palette integration for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-02T13:41:11Z",
-    "commits_90d": 12,
+    "last_commit_at": "2026-12-19T14:08:30Z",
+    "commits_90d": 13,
     "releases_365d": 0,
     "median_issue_close_days": 0.862662037037037,
     "median_pr_close_days": 0.45101851851851854,
     "open_issues": 1,
     "closed_issues_sampled": 8,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8,
+    "top_author_commit_share": 0.8125,
     "top_author": {
       "login": "Senal-D-A-Gunaratna",
       "account_created_at": "2025-09-07T14:19:24Z",
@@ -27,6 +27,6 @@
     "readme_len": 7877
   },
   "slow_fetched_at": "2026-12-12T18:57:37.768514511Z",
-  "commits_etag": "\"ab9f661d213cc9442354ef11f2b2364354166ec2a2245f0a8e8dce4bf81bae12\"",
-  "releases_etag": "\"9d32565cc443920b06d34d8b000bf455e2ec047c9cd012ad61fc52971b3fddce\""
+  "commits_etag": "\"411a2c3d5a84f81f4b39df59b6e6ba9100043e1592199d32c7dd84e6d48d111c\"",
+  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
 }
