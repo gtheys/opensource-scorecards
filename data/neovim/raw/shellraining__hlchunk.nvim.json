@@ -1,22 +1,22 @@
 {
   "slug": "shellraining/hlchunk.nvim",
-  "fetched_at": "2026-12-20T10:12:22.876823963Z",
+  "fetched_at": "2026-12-21T11:26:15.138618039Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 923,
-    "forks": 46,
+    "forks": 47,
     "description": "This is the lua implementation of nvim-hlchunk, you can use this neovim plugin to highlight your indent line and the current chunk (context) your cursor stayed",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-08-06T11:16:46Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-21T10:51:29Z",
+    "commits_90d": 20,
     "releases_365d": 0,
-    "median_issue_close_days": 5.933315972222222,
-    "median_pr_close_days": 4.307326388888889,
-    "open_issues": 38,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.8,
+    "median_issue_close_days": 436.5704050925926,
+    "median_pr_close_days": 0.8502662037037036,
+    "open_issues": 22,
+    "closed_issues_sampled": 23,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.8611111111111112,
     "top_author": {
       "login": "shellRaining",
       "account_created_at": "2022-08-19T07:58:06Z",
@@ -27,6 +27,6 @@
     "readme_len": 5991
   },
   "slow_fetched_at": "2026-12-12T18:58:08.098450907Z",
-  "commits_etag": "\"364af85281bb1389cecb93a70320779d4c4648dab9f7231bbb6d81df51badb52\"",
-  "releases_etag": "\"1de6197a66579851fcbb4669c4f7217ad29642df42bc09a099a84097b1ee1360\""
+  "commits_etag": "\"06ab6c1ed4f04f20b0f929b7e33238c7be8cc7ab6f673cf957cb5fba8d79881c\"",
+  "releases_etag": "\"35d06b2055305c3a01a39ebfcec0de4f6167a3b29e2ee9c19ae002afeef3681d\""
 }

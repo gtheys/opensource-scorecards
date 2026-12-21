@@ -1,16 +1,16 @@
 {
   "slug": "georgekiritsis/folio.nvim",
-  "fetched_at": "2026-12-20T09:41:31.802934314Z",
+  "fetched_at": "2026-12-21T10:53:29.952398468Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3,
+    "stars": 5,
     "forks": 0,
     "description": "A lua jupyter notebooks plugin for Neovim: edit .ipynb with real Vim, run cells on a Jupyter kernel, see outputs and braille matplotlib plots inline.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-17T16:59:33Z",
-    "commits_90d": 56,
-    "releases_365d": 4,
+    "last_commit_at": "2026-12-20T16:43:12Z",
+    "commits_90d": 59,
+    "releases_365d": 7,
     "median_issue_close_days": 1.5566782407407407,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 26532
   },
   "slow_fetched_at": "2026-12-19T09:30:08.217665144Z",
-  "commits_etag": "\"8ec0edbdd5b20dfb323324f3375a839e4768337e2851827557e351f667bf0d6c\"",
-  "releases_etag": "\"875e632f98276d0a6be7b6486cf14812f008bccee05c02b2b14719ce7efe5a74\""
+  "commits_etag": "\"c01a306d037983c8f4bbaaa61f27a0e98a15e40a057a6aaee2d47f73d7650e6d\"",
+  "releases_etag": "\"bad92f8ec74363c61181f61685bc9d6585cc56d0989ec0d7bce4f6349baedf62\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "pewpewnor/dove.nvim",
-  "fetched_at": "2026-12-20T10:05:11.530504903Z",
+  "fetched_at": "2026-12-21T11:18:48.045432415Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Use Lua to define and execute arbitrary shell commands or Lua code to run anything anywhere without reloading Neovim.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-10-23T03:38:20Z",
-    "commits_90d": 37,
+    "commits_90d": 33,
     "releases_365d": 0,
     "median_issue_close_days": 0.0028356481481481483,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 14752
   },
   "slow_fetched_at": "2026-12-11T20:22:24.410243156Z",
-  "commits_etag": "\"bd79fcbf393a4c10a49ffe211da9848233604a5afcd3a1126093cb42e93bae93\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"73283e1021441a1635c574ea5c6b884462fc5b5bcb0ea94db92d44fc6bac8462\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

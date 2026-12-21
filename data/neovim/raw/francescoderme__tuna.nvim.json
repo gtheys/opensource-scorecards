@@ -1,6 +1,6 @@
 {
   "slug": "francescoderme/tuna.nvim",
-  "fetched_at": "2026-12-20T09:40:47.359647431Z",
+  "fetched_at": "2026-12-21T10:52:39.120461113Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-12-17T12:55:58Z",
     "commits_90d": 130,
     "releases_365d": 3,
-    "median_issue_close_days": 0.7761226851851852,
+    "median_issue_close_days": 1.171712962962963,
     "median_pr_close_days": 0.35983796296296294,
-    "open_issues": 1,
-    "closed_issues_sampled": 8,
+    "open_issues": 0,
+    "closed_issues_sampled": 9,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9952153110047847,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 18871
   },
   "slow_fetched_at": "2026-12-13T18:03:06.728132113Z",
-  "commits_etag": "\"364aa5c566ed41bc64b1c66f3e085e63f999333738e2a3ef8489a649b0b65be7\"",
-  "releases_etag": "\"84f37844fc81185d0201d88582ae11c93a78e06c17b65c0e8365eb99403560ac\""
+  "commits_etag": "\"50f35212bfd0477d631c61a859f1fcaadaca05910d10a8055c2702dcf7acc5b7\"",
+  "releases_etag": "\"d800e892112126d68960e56edb284a5b37d868b25e79afea1e0f6f0d0cf2dd39\""
 }

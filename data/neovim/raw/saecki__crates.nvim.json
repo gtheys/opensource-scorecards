@@ -1,6 +1,6 @@
 {
   "slug": "saecki/crates.nvim",
-  "fetched_at": "2026-12-20T10:10:06.388520999Z",
+  "fetched_at": "2026-12-21T11:23:52.417451988Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 44,
     "description": "A neovim plugin that helps managing crates.io dependencies",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-12T19:03:37Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-20T23:29:29Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 1.151747685185185,
-    "median_pr_close_days": 0.261712962962963,
+    "median_issue_close_days": 1.07625,
+    "median_pr_close_days": 0.18633101851851852,
     "open_issues": 10,
     "closed_issues_sampled": 19,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.7142857142857143,
+    "top_author_commit_share": 0.75,
     "top_author": {
       "login": "saecki",
       "account_created_at": "2018-09-05T15:29:33Z",
@@ -27,6 +27,6 @@
     "readme_len": 2111
   },
   "slow_fetched_at": "2026-12-12T18:55:32.552725541Z",
-  "commits_etag": "\"0b08508ee933168c17143686e7b528fabd26b6c643460326b17997a380c67833\"",
-  "releases_etag": "\"ee143cf6560b1399edb2880ce1e8f57a3158f421803e99d7971c61fd26ee48b1\""
+  "commits_etag": "\"70edf9bc9c9a4b4e5aabd32f614297ac4bc931364ec92b37fc8bdf852c5a7ea0\"",
+  "releases_etag": "\"0c452c4cdb2a468b5aa15e356fbc1975aed62d7e23c6126fd0d2c0635faea47c\""
 }

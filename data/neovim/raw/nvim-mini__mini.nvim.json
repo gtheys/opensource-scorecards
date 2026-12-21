@@ -1,22 +1,22 @@
 {
   "slug": "nvim-mini/mini.nvim",
-  "fetched_at": "2026-12-20T10:01:22.012136267Z",
+  "fetched_at": "2026-12-21T11:14:49.125165284Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9716,
+    "stars": 9717,
     "forks": 320,
     "description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-18T10:04:09Z",
-    "commits_90d": 110,
+    "commits_90d": 108,
     "releases_365d": 2,
     "median_issue_close_days": 0.3999189814814815,
     "median_pr_close_days": 0.15727430555555555,
     "open_issues": 38,
     "closed_issues_sampled": 30,
     "contributors_12mo": 7,
-    "top_author_commit_share": 0.8575129533678757,
+    "top_author_commit_share": 0.856020942408377,
     "top_author": {
       "login": "echasnovski",
       "account_created_at": "2016-12-31T14:13:38Z",
@@ -27,6 +27,6 @@
     "readme_len": 19543
   },
   "slow_fetched_at": "2026-12-11T20:17:15.665234454Z",
-  "commits_etag": "\"e2b39d2f014a4f2f46ff202b2555f875d22a66b6532333bfc2e32274ff21e8d4\"",
-  "releases_etag": "\"825f470d53941f3c800d105a33e4dfecdd3ea821291ee840c361f8fa51cb4b21\""
+  "commits_etag": "\"f0e821b74a2cc42acc4a46244d3854af6d021cfaceb87106cde5e21b77704fc9\"",
+  "releases_etag": "\"85d5f752a82876f9635dfd21aecfb9aec9704449d8aaf60301d8e15c27537aff\""
 }

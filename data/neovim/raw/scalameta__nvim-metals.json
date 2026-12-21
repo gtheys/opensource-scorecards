@@ -1,6 +1,6 @@
 {
   "slug": "scalameta/nvim-metals",
-  "fetched_at": "2026-12-20T10:11:28.537267090Z",
+  "fetched_at": "2026-12-21T11:25:19.786327420Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.7130092592592593,
     "open_issues": 22,
     "closed_issues_sampled": 16,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.6470588235294118,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.6428571428571429,
     "top_author": {
       "login": "ckipp01",
       "account_created_at": "2015-08-26T02:59:54Z",
@@ -27,6 +27,6 @@
     "readme_len": 4868
   },
   "slow_fetched_at": "2026-12-12T18:57:06.877699763Z",
-  "commits_etag": "\"350db130cda5160ad9e6da4ca5ee797bef7257f4bc3609435dea8baf5dd61e28\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"476b22a1c9483277fe1b72d27464fad34765f0a379cb26a31e8452e16e7ea9ef\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

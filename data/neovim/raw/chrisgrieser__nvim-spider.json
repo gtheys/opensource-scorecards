@@ -1,10 +1,10 @@
 {
   "slug": "chrisgrieser/nvim-spider",
-  "fetched_at": "2026-12-20T09:32:10.437698068Z",
+  "fetched_at": "2026-12-21T10:43:15.829484710Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 908,
+    "stars": 909,
     "forks": 18,
     "description": "Use the w, e, b motions like a spider. Move by subwords and skip insignificant punctuation.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 11707
   },
   "slow_fetched_at": "2026-12-13T17:52:40.313437997Z",
-  "commits_etag": "\"fde8525938c9cd779bdbc37aab072c63721432dbaf3e6e59a2242c7514587aae\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"c167ca21e754255002f4d42675b78d2da3a38bad5be2f3505cfc95b6b5e5101a\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

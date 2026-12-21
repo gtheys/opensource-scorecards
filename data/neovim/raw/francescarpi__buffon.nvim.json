@@ -1,6 +1,6 @@
 {
   "slug": "francescarpi/buffon.nvim",
-  "fetched_at": "2026-12-20T09:40:43.838664223Z",
+  "fetched_at": "2026-12-21T10:52:35.814510042Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 2,
     "description": "Neovim plugin for navigating between buffers",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T18:43:03Z",
-    "commits_90d": 10,
+    "last_commit_at": "2026-12-20T13:52:11Z",
+    "commits_90d": 14,
     "releases_365d": 3,
     "median_issue_close_days": 0.5503356481481482,
-    "median_pr_close_days": 0.003859953703703704,
+    "median_pr_close_days": 0.004346064814814815,
     "open_issues": 4,
     "closed_issues_sampled": 10,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 9505
   },
   "slow_fetched_at": "2026-12-13T18:03:03.047616074Z",
-  "commits_etag": "\"461c1e42c2d1ff7c9cae2cc38e1f4a92577f8a5b24034915a22175d23ea9c1c1\"",
-  "releases_etag": "\"db9db4c18574ac9bc56fd561f0c01e0133b884b728e581cfe78ac8420c7cd2c8\""
+  "commits_etag": "\"eab26c37500b96d00674285d9598bd42342590eff0bd202bb8f5260cc73bf07f\"",
+  "releases_etag": "\"2fc660e53ee6cb3c19b984caa3423f7b741a5d6be4d38029be7146ae0c74fd9e\""
 }

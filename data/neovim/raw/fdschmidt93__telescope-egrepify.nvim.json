@@ -1,6 +1,6 @@
 {
   "slug": "fdschmidt93/telescope-egrepify.nvim",
-  "fetched_at": "2026-12-20T09:39:12.615959770Z",
+  "fetched_at": "2026-12-21T10:50:48.456287009Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 17,
     "description": "Variable user customization for telescope.live_grep to set rg flags on-the-fly",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-21T08:20:47Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.7848321759259259,
     "median_pr_close_days": 0.06292824074074074,
     "open_issues": 11,
     "closed_issues_sampled": 22,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "mezdelex",
-      "account_created_at": "2020-01-17T09:25:01Z",
-      "other_repos_star_sum": 87
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7169
   },
   "slow_fetched_at": "2026-12-13T18:00:47.603165203Z",
-  "commits_etag": "\"05ba89dba875e7e76e65879053d2aeaf4fa1067a8ae93ab1f929981cfe8793c4\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"2ac66187eebc59a1a23b1f458025b0554b8bd86842f7cfcafb9c3326692f4767\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

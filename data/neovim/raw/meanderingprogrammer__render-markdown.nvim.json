@@ -1,6 +1,6 @@
 {
   "slug": "meanderingprogrammer/render-markdown.nvim",
-  "fetched_at": "2026-12-20T09:54:24.628969978Z",
+  "fetched_at": "2026-12-21T11:07:34.393261866Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 5,
     "median_issue_close_days": 6.805046296296296,
     "median_pr_close_days": 28.51388888888889,
-    "open_issues": 19,
+    "open_issues": 20,
     "closed_issues_sampled": 27,
     "contributors_12mo": 7,
     "top_author_commit_share": 0.9259259259259259,
@@ -27,6 +27,6 @@
     "readme_len": 90944
   },
   "slow_fetched_at": "2026-12-15T23:41:44.404007910Z",
-  "commits_etag": "\"419f52395db4ca2d84457b92a34c1fbac44dcba099456b2f0df151a03a71f250\"",
-  "releases_etag": "\"56c0fc411adfb2d55887bdf0634ef771e8d10dac1fe09576a623af4f36d861ba\""
+  "commits_etag": "\"b03bb780e9796203f64d06b6452dfa79ce7095fea207aff47c06752d9574700d\"",
+  "releases_etag": "\"8e09ee689a9cee494779d006c2b3b6afc07aeb63ba64a4eda5b62440a9ca3a42\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "ms-jpq/sad",
-  "fetched_at": "2026-12-20T09:58:06.537590384Z",
+  "fetched_at": "2026-12-21T11:11:27.433848341Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2064,
-    "forks": 32,
+    "stars": 2065,
+    "forks": 33,
     "description": "CLI search and replace | Space Age seD",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-06T20:50:32Z",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 54.59924189814815,
     "median_pr_close_days": 7.521284722222222,
-    "open_issues": 29,
+    "open_issues": 30,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 6761
   },
   "slow_fetched_at": "2026-12-17T10:26:36.718947497Z",
-  "commits_etag": "\"db26b686a389b485014b482ccd752aba8944a895df34367e2a5df93d7ef2fde4\"",
-  "releases_etag": "\"8f30f224340d7aa06df88572071369657fd4714fd03b4db0ff821bfac0a1c4ea\""
+  "commits_etag": "\"40b91fdaef00a8ba482615a0f35947839c57a6df959fd182ab0e8c09c3fdd5e8\"",
+  "releases_etag": "\"1934047288997c58d3e5c20487c11dfb9cc60a546db6b678fb58853b046d6020\""
 }

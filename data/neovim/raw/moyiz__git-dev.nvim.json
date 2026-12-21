@@ -1,6 +1,6 @@
 {
   "slug": "moyiz/git-dev.nvim",
-  "fetched_at": "2026-12-20T09:56:57.606792721Z",
+  "fetched_at": "2026-12-21T11:10:13.259063999Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Open remote git repositories in the comfort of Neovim.",
     "license_spdx": "BSD-3-Clause",
     "last_commit_at": "2026-09-22T08:25:14Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 6.299988425925926,
     "median_pr_close_days": 0.17427083333333335,
@@ -27,6 +27,6 @@
     "readme_len": 22996
   },
   "slow_fetched_at": "2026-12-15T23:45:13.184492661Z",
-  "commits_etag": "\"b7b8d03d0c4248419ada21866ab9dddeb3a109742c6ba6441edf827d5af0150c\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"d5b1818641d0af444f4bb85858844cb2f7d797cb03cb2645ad8753bdd0ac86b4\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

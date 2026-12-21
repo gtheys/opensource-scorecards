@@ -1,22 +1,22 @@
 {
   "slug": "nvim-flutter/flutter-tools.nvim",
-  "fetched_at": "2026-12-20T10:00:55.588532224Z",
+  "fetched_at": "2026-12-21T11:14:23.166634218Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1430,
-    "forks": 120,
+    "forks": 121,
     "description": "Tools to help create flutter apps in neovim using the native lsp",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-22T19:14:35Z",
-    "commits_90d": 28,
+    "last_commit_at": "2026-12-21T10:02:56Z",
+    "commits_90d": 29,
     "releases_365d": 1,
     "median_issue_close_days": 579.2552430555555,
-    "median_pr_close_days": 0.0007986111111111112,
+    "median_pr_close_days": 0.0009606481481481482,
     "open_issues": 3,
     "closed_issues_sampled": 21,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.75,
+    "contributors_12mo": 11,
+    "top_author_commit_share": 0.7346938775510204,
     "top_author": {
       "login": "sidlatau",
       "account_created_at": "2013-07-09T12:26:56Z",
@@ -27,6 +27,6 @@
     "readme_len": 23370
   },
   "slow_fetched_at": "2026-12-11T20:16:41.203296971Z",
-  "commits_etag": "\"f4c1aec795a132ada912ca500feccce81fce60e94f703aaaac96a56d5cca0f1a\"",
-  "releases_etag": "\"fba52a651eaa9580a6f09ef2d3edd04822054c7cff8f55c546d864049be01bab\""
+  "commits_etag": "\"28655f3fd91ad1076b166f5e9efb04e2b0d740f0ec7fc2674c253d4ad8817fb5\"",
+  "releases_etag": "\"27dbbb5abb4a636b9e9d68cb1e6f3f802692ced0a1431a6f873005618b63ad83\""
 }

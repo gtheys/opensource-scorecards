@@ -1,6 +1,6 @@
 {
   "slug": "t-b-t-nchos/fmp7.nvim",
-  "fetched_at": "2026-12-20T10:15:06.012211957Z",
+  "fetched_at": "2026-12-21T11:29:14.493425135Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "A plugin to control FMP7 (Frequency Modulation Music Driver) from Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-06-10T15:05:18Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-20T14:51:42Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 1.1944560185185185,
     "median_pr_close_days": 1.0524305555555555,
@@ -27,6 +27,6 @@
     "readme_len": 4069
   },
   "slow_fetched_at": "2026-12-16T14:25:37.456078304Z",
-  "commits_etag": "\"06da54808ff02b3a2433c82ea20838d81d840cd4a975f530c453ea3425eb55c8\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"816ada8320f2c6c417046da0d5845c83e1d0be9e368278a9b3bd4aeba835d542\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "owen-dechow/videre.nvim",
-  "fetched_at": "2026-12-20T10:04:35.807917536Z",
+  "fetched_at": "2026-12-21T11:18:11.220048185Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 300,
+    "stars": 301,
     "forks": 7,
     "description": "JSON/YAML/TOML explorer using Neovim's terminal interface.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 10863
   },
   "slow_fetched_at": "2026-12-11T20:21:34.128674590Z",
-  "commits_etag": "\"ac9b0f2dc3386c7fcf1e5d11a97f7851c09bfc351d73174e9413757cb5231f0a\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"2247c03f097868d9031e7464f8a02ae321d112687713b381dc2fd04081eb3be6\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

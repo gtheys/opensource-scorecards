@@ -1,22 +1,22 @@
 {
   "slug": "vshulcz/deja-vu",
-  "fetched_at": "2026-12-20T10:18:38.299091890Z",
+  "fetched_at": "2026-12-21T11:32:58.485621049Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1956,
+    "stars": 1961,
     "forks": 286,
     "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T10:01:13Z",
+    "last_commit_at": "2026-12-21T01:02:00Z",
     "commits_90d": 984,
     "releases_365d": 88,
-    "median_issue_close_days": 1.754398148148148,
-    "median_pr_close_days": 1.5461111111111112,
-    "open_issues": 36,
+    "median_issue_close_days": 1.907818287037037,
+    "median_pr_close_days": 1.3272627314814813,
+    "open_issues": 14,
     "closed_issues_sampled": 20,
-    "contributors_12mo": 130,
-    "top_author_commit_share": 0.5940996948118006,
+    "contributors_12mo": 135,
+    "top_author_commit_share": 0.5798575788402849,
     "top_author": {
       "login": "vshulcz",
       "account_created_at": "2022-02-13T20:01:17Z",
@@ -27,6 +27,6 @@
     "readme_len": 34951
   },
   "slow_fetched_at": "2026-12-16T14:31:59.130129201Z",
-  "commits_etag": "\"10f7fa46707322a38b6005587520a522ca862429bcb0b92c9a433f085932b72c\"",
-  "releases_etag": "\"4e26f740acd45a6aa055173438c9076de263ba5db5affd0060052202d367eff5\""
+  "commits_etag": "\"35ce4d5cd4931714cdade961066a2387200f09838a832aba1196a121b769da23\"",
+  "releases_etag": "\"7dd581070a7960300ffac9691911c39955eb24c51cd434ddc8526627f5b59078\""
 }

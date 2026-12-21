@@ -1,10 +1,10 @@
 {
   "slug": "aaronik/treewalker.nvim",
-  "fetched_at": "2026-12-20T09:24:51.465402977Z",
+  "fetched_at": "2026-12-21T10:35:36.711505778Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 623,
+    "stars": 624,
     "forks": 19,
     "description": "A neovim plugin for moving around your code in a syntax tree aware manner",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 11039
   },
   "slow_fetched_at": "2026-12-13T17:44:23.535680139Z",
-  "commits_etag": "\"9290f64d768a2b96e966ee94fe3d6fc659ada4e21addb386779fd28f79d06350\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"2fc3a9b2c2d389ae6f3d50e65e1641f32b23dbcc7f81c637c73f03c62a242655\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

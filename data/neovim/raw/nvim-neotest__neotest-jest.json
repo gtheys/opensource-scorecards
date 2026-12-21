@@ -1,6 +1,6 @@
 {
   "slug": "nvim-neotest/neotest-jest",
-  "fetched_at": "2026-12-20T10:01:46.671248885Z",
+  "fetched_at": "2026-12-21T11:15:15.333390520Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 14.830601851851851,
     "open_issues": 5,
     "closed_issues_sampled": 25,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.75,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "MisanthropicBit",
       "account_created_at": "2012-06-13T11:11:26Z",
@@ -27,6 +27,6 @@
     "readme_len": 7649
   },
   "slow_fetched_at": "2026-12-11T20:17:46.772958650Z",
-  "commits_etag": "\"b43683e0786012d3d7a7309e81873545bec1adb5efcc230db188243ed35a4cb0\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"d874249d97d9abdb7d9c103fdae9baf28fb4468845c14ebb67466b4495104e64\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

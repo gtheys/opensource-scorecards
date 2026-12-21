@@ -1,6 +1,6 @@
 {
   "slug": "stefanbartl/color_my_ascii.nvim",
-  "fetched_at": "2026-12-20T10:14:05.181883500Z",
+  "fetched_at": "2026-12-21T11:28:07.563258468Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 0,
     "description": "A Neovim plugin for colorful highlighting of ASCII art in Markdown code blocks with automatic language detection, custom highlights, and predefined color schemes.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-18T17:21:47Z",
-    "commits_90d": 71,
+    "last_commit_at": "2026-12-20T15:00:15Z",
+    "commits_90d": 70,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.98989898989899,
+    "top_author_commit_share": 0.9899497487437185,
     "top_author": {
       "login": "WKDSteve",
       "account_created_at": "2019-05-23T10:13:50Z",
@@ -27,6 +27,6 @@
     "readme_len": 6294
   },
   "slow_fetched_at": "2026-12-12T19:00:06.653151650Z",
-  "commits_etag": "\"8c0714502d195944253a5aedf710148b6d45bbb6e921906c50400cce3f807e32\"",
-  "releases_etag": "\"6cc205d9d518f9468669a0793b450812287c4d07653a8eee99c4883373676398\""
+  "commits_etag": "\"856eb051d9fad3e26085a13f9669e80c35765b3a7cee1fb4201a5ee0e6d8015a\"",
+  "releases_etag": "\"a42bd68f64f59aaa08f78b47b7c47fc62d87987368a5c0677f3be0cf79d23976\""
 }

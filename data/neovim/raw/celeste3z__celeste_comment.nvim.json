@@ -1,6 +1,6 @@
 {
   "slug": "celeste3z/celeste_comment.nvim",
-  "fetched_at": "2026-12-20T09:31:05.169640827Z",
+  "fetched_at": "2026-12-21T10:42:08.588196853Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Batteries-included comment plugin for neovim with supports of line comment, block comment, textobjects, real sticky cursor and more!",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-16T08:10:05Z",
-    "commits_90d": 19,
+    "commits_90d": 17,
     "releases_365d": 12,
     "median_issue_close_days": 2.6237731481481483,
     "median_pr_close_days": 0.001412037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 20932
   },
   "slow_fetched_at": "2026-12-13T17:51:27.385409411Z",
-  "commits_etag": "\"468b997479d3d7079a5a0f5ae89ab997601a1e3990c261e6dade8f0c0e421f7f\"",
-  "releases_etag": "\"316a780769a8529060146f16c55aed214d1902f1cee1fe29da1c4c514a0ce34e\""
+  "commits_etag": "\"be6a17448c5b076364db744f900e347a03ad5886cd0f31a36d95cdf9698c91ed\"",
+  "releases_etag": "\"184ce8ce970842d61d22d558dd7b8dbb31a63a900323113556b7e27a0e89634b\""
 }

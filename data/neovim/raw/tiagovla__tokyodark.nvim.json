@@ -1,10 +1,10 @@
 {
   "slug": "tiagovla/tokyodark.nvim",
-  "fetched_at": "2026-12-20T10:16:47.558932097Z",
+  "fetched_at": "2026-12-21T11:31:00.038359780Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 618,
+    "stars": 619,
     "forks": 23,
     "description": "A clean dark theme written in Lua for Neovim.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 1768
   },
   "slow_fetched_at": "2026-12-16T14:28:14.402931947Z",
-  "commits_etag": "\"9e65a3400f15f4909734e8e61ff1362db08cfc096da5b50a01b36d9fe063b53d\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"13a77f1d2e2a70203453ee0106fd88eba098903cc63e5a1e7ead14107bc23746\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

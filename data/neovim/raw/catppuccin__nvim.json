@@ -1,22 +1,22 @@
 {
   "slug": "catppuccin/nvim",
-  "fetched_at": "2026-12-20T09:30:51.456917437Z",
+  "fetched_at": "2026-12-21T10:41:54.127738476Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7686,
+    "stars": 7687,
     "forks": 341,
     "description": "🍨 Soothing pastel theme for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T16:06:54Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-12-20T22:07:04Z",
+    "commits_90d": 2,
     "releases_365d": 1,
     "median_issue_close_days": 2.0714930555555555,
     "median_pr_close_days": 0.7272569444444444,
-    "open_issues": 14,
+    "open_issues": 13,
     "closed_issues_sampled": 13,
     "contributors_12mo": 13,
-    "top_author_commit_share": 0.41379310344827586,
+    "top_author_commit_share": 0.4,
     "top_author": {
       "login": "comfysage",
       "account_created_at": "2020-07-06T15:54:31Z",
@@ -27,6 +27,6 @@
     "readme_len": 38320
   },
   "slow_fetched_at": "2026-12-13T17:51:13.760722555Z",
-  "commits_etag": "\"2a36154473b3d2e79fe0a9f035faec7ca07b275a349187a4437d7460609b6be9\"",
-  "releases_etag": "\"887bd7980a6dd670483550e8bd91307522d6274359c7707a34f419ac926e37aa\""
+  "commits_etag": "\"b7657b98689b1fd76ed55a3d457225c521a063d5a953230be929d07117dc47cb\"",
+  "releases_etag": "\"ad601caf8da64bdd7f6f860b292a6ea7443a81b9b9f7dc9f67f045ef5b9828d2\""
 }

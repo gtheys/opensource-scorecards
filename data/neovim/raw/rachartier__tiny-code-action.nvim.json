@@ -1,10 +1,10 @@
 {
   "slug": "rachartier/tiny-code-action.nvim",
-  "fetched_at": "2026-12-20T10:06:32.255425168Z",
+  "fetched_at": "2026-12-21T11:20:10.797915714Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 508,
+    "stars": 509,
     "forks": 24,
     "description": "A Neovim plugin that provides a simple way to run and visualize code actions with Telescope.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 16249
   },
   "slow_fetched_at": "2026-12-11T20:24:12.918548772Z",
-  "commits_etag": "\"252a511ebb7f0ab3905016b8cc6d989b3766773a1b2a92df8cc2ec27065f8f9c\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"b2c5860a69aa4c6e38ae674659d2d4e0a793e3087dd5ac87e71c6fcb2aabe47f\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "mr-u0b0dy/crazy-coverage.nvim",
-  "fetched_at": "2026-12-20T09:57:10.471304916Z",
+  "fetched_at": "2026-12-21T11:10:26.441260606Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 22,
-    "forks": 4,
+    "forks": 5,
     "description": "Neovim plugin for displaying code coverage",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-18T03:06:37Z",
@@ -13,7 +13,7 @@
     "releases_365d": 11,
     "median_issue_close_days": 11.79494212962963,
     "median_pr_close_days": 0.023142361111111114,
-    "open_issues": 4,
+    "open_issues": 5,
     "closed_issues_sampled": 15,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.956140350877193,
@@ -27,6 +27,6 @@
     "readme_len": 6735
   },
   "slow_fetched_at": "2026-12-15T23:45:32.602747655Z",
-  "commits_etag": "\"fc719218f751faea194b2938507690a550e1e5729888d136d9923247cf66e650\"",
-  "releases_etag": "\"d7feb66ce823ff7e2c9d13b0bbde9d476eb5c561f653ce0cd144a5689e5a7da3\""
+  "commits_etag": "\"28a9118a49edea22ffd7dc0c79fd94e726349fdc94e239436ca1e208a663b3fd\"",
+  "releases_etag": "\"962cd5fd9d8f8b36450438012ef6ab5413dc7052c06191409f79a52816d9547d\""
 }

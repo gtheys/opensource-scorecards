@@ -1,10 +1,10 @@
 {
   "slug": "ranger/ranger",
-  "fetched_at": "2026-12-20T10:07:02.264450235Z",
+  "fetched_at": "2026-12-21T11:20:41.703353631Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 17483,
+    "stars": 17486,
     "forks": 946,
     "description": "A VIM-inspired filemanager for the console",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 7439
   },
   "slow_fetched_at": "2026-12-11T20:24:52.396328296Z",
-  "commits_etag": "\"ff619540e18c4f230cab7149cfb1c6df7edbbb7e9585fad4975dc115d5536dda\"",
-  "releases_etag": "\"e647c033e54908763bfa1a113f567504d45a6d52841985a28f713e3fd6c2b580\""
+  "commits_etag": "\"fdf43c26e45d5173a11b5f006c548cb48840eda50dc62ade9ed5961936c0c394\"",
+  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
 }
