@@ -1,6 +1,6 @@
 {
   "slug": "mrcjkb/haskell-tools.nvim",
-  "fetched_at": "2026-12-21T11:10:31.097780957Z",
+  "fetched_at": "2026-12-22T10:48:10.337021704Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 23,
     "description": " 🦥 Supercharge your Haskell experience in neovim!",
     "license_spdx": "GPL-2.0",
-    "last_commit_at": "2026-12-19T00:14:42Z",
-    "commits_90d": 40,
+    "last_commit_at": "2026-12-22T00:17:48Z",
+    "commits_90d": 41,
     "releases_365d": 16,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.004496527777777778,
@@ -27,6 +27,6 @@
     "readme_len": 30886
   },
   "slow_fetched_at": "2026-12-15T23:45:38.680904596Z",
-  "commits_etag": "\"da422793b0a94049f8da5c06e0e785c107b3ba7f0756e4bc6adee53f449b20de\"",
-  "releases_etag": "\"9b0ca304a6036854bc753be445a99f76958c8f0a2dd4383ebc82d86528f83a76\""
+  "commits_etag": "\"c3a202df4b8e3239a51f803b535ee6f1da8764ac8862d410f83bc3538478f4db\"",
+  "releases_etag": "\"27c947ef0a535cd289767a2fa7fd754f51a6c668495d81218a8eda69433e7119\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "tmux/tmux",
-  "fetched_at": "2026-12-21T11:31:15.106339481Z",
+  "fetched_at": "2026-12-22T11:08:42.911253948Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 51008,
-    "forks": 3107,
+    "stars": 51032,
+    "forks": 3123,
     "description": "tmux source code",
     "license_spdx": "ISC",
-    "last_commit_at": "2026-12-21T11:25:16Z",
-    "commits_90d": 990,
+    "last_commit_at": "2026-12-22T09:12:21Z",
+    "commits_90d": 997,
     "releases_365d": 7,
-    "median_issue_close_days": 3.5722222222222224,
-    "median_pr_close_days": 0.7616550925925926,
-    "open_issues": 29,
-    "closed_issues_sampled": 11,
-    "contributors_12mo": 15,
-    "top_author_commit_share": 0.783,
+    "median_issue_close_days": 2.0761805555555553,
+    "median_pr_close_days": 0.7213136574074074,
+    "open_issues": 27,
+    "closed_issues_sampled": 10,
+    "contributors_12mo": 14,
+    "top_author_commit_share": 0.785,
     "top_author": {
       "login": "nicm",
       "account_created_at": "2010-06-13T17:35:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 2897
   },
   "slow_fetched_at": "2026-12-16T14:28:41.987214719Z",
-  "commits_etag": "\"cc2572116fe8db07315406353b168252339a8d219978e5b2e9766e9cbc52a0de\"",
-  "releases_etag": "\"efd307fb3b3fbe44466d7a6a7129cae745e36e8ea67647eb94f269155ebaf6ec\""
+  "commits_etag": "\"f0be5eb10cd85e77fe2e410ffde3204ebd1d50deecd7dcfc60c9b8d67c70de51\"",
+  "releases_etag": "\"fce6861be994351c1b1e6cd4f7c8ca4848435bb0b828fb5f6f1d41e04b50a821\""
 }

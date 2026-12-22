@@ -1,6 +1,6 @@
 {
   "slug": "bekaboo/dropbar.nvim",
-  "fetched_at": "2026-12-21T10:40:16.493917497Z",
+  "fetched_at": "2026-12-22T10:19:47.048453232Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 49,
     "description": "IDE-like breadcrumbs, out of the box",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-21T09:59:00Z",
-    "commits_90d": 12,
-    "releases_365d": 1,
-    "median_issue_close_days": 3.917777777777778,
-    "median_pr_close_days": 11.745335648148147,
-    "open_issues": 11,
-    "closed_issues_sampled": 33,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.7142857142857143,
+    "last_commit_at": "2026-12-21T11:28:02Z",
+    "commits_90d": 14,
+    "releases_365d": 2,
+    "median_issue_close_days": 4.780746527777778,
+    "median_pr_close_days": 10.838373842592592,
+    "open_issues": 8,
+    "closed_issues_sampled": 32,
+    "contributors_12mo": 6,
+    "top_author_commit_share": 0.6875,
     "top_author": {
       "login": "Bekaboo",
       "account_created_at": "2020-12-25T06:20:27Z",
@@ -27,6 +27,6 @@
     "readme_len": 59177
   },
   "slow_fetched_at": "2026-12-13T17:49:27.953114008Z",
-  "commits_etag": "\"4d68d19abca6c2159b00f1f495489f2806c945aa9ce15a130bb31099370d06ee\"",
-  "releases_etag": "\"676a35e3fa5e22f0c37723e057d403662178e4fa2d03acb967f391d385c4aec4\""
+  "commits_etag": "\"3914abe1dceed38cfe4f3bfac6b06f009a8abf9388f1faccddac0f5d9ac7102a\"",
+  "releases_etag": "\"58131b39f05db10c365b5f38f98144b06bd7749853de9053f5f8d63947330626\""
 }

@@ -1,17 +1,17 @@
 {
   "slug": "pyman666/agent-buffer.nvim",
-  "fetched_at": "2026-12-21T11:19:55.771296942Z",
+  "fetched_at": "2026-12-22T10:57:36.088721276Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 25,
+    "stars": 26,
     "forks": 3,
     "description": "Run any coding agent as a native terminal buffer, with agent-to-agent messaging",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-21T09:32:01Z",
-    "commits_90d": 48,
+    "last_commit_at": "2026-12-22T04:21:22Z",
+    "commits_90d": 49,
     "releases_365d": 3,
-    "median_issue_close_days": 1.8454166666666667,
+    "median_issue_close_days": 5.814895833333333,
     "median_pr_close_days": 0.40913194444444445,
     "open_issues": 0,
     "closed_issues_sampled": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13959
   },
   "slow_fetched_at": "2026-12-11T20:23:54.603141822Z",
-  "commits_etag": "\"b51035ad894791b6e778ec8886dbcda3579e67127fa89bec20d9979fde3818a8\"",
-  "releases_etag": "\"82723fd12eadbf6e32d39549aac01bf9505109f94fe1064b4127eee0f8bc35d0\""
+  "commits_etag": "\"61045b608ea67e0ecfe7abf1b27c7497d7f2c48bf5d7431662974f663286413f\"",
+  "releases_etag": "\"8e446f41493e3a4f0ca5482d12befbd064ccaf6f6b60eb93a6effead13ad7a7a\""
 }

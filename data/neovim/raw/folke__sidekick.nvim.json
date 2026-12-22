@@ -1,22 +1,22 @@
 {
   "slug": "folke/sidekick.nvim",
-  "fetched_at": "2026-12-21T10:51:55.057142890Z",
+  "fetched_at": "2026-12-22T10:30:37.551657136Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2848,
-    "forks": 184,
+    "stars": 2847,
+    "forks": 185,
     "description": "Your Neovim AI sidekick",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-13T14:04:37Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-12-21T21:49:00Z",
+    "commits_90d": 3,
     "releases_365d": 2,
     "median_issue_close_days": 37.96680555555555,
     "median_pr_close_days": 24.2803125,
     "open_issues": 61,
     "closed_issues_sampled": 37,
     "contributors_12mo": 6,
-    "top_author_commit_share": 0.84375,
+    "top_author_commit_share": 0.8484848484848485,
     "top_author": {
       "login": "folke",
       "account_created_at": "2010-05-31T14:14:10Z",
@@ -27,6 +27,6 @@
     "readme_len": 31720
   },
   "slow_fetched_at": "2026-12-19T09:28:50.002158772Z",
-  "commits_etag": "\"a2d90a8b9e6649dd8a541baa9ac8beda5c9d388746d8dde55719ffbd24c2b3e5\"",
-  "releases_etag": "\"0df84ee520a838f58948322a57afcc12bdba85b24654ffbd03c29d2b61bb606c\""
+  "commits_etag": "\"aa69af1941518b8cbdb09edfd4c7bd966fd99280480052ffcdfaa2d22c053747\"",
+  "releases_etag": "\"aca5ee3f18b3b9dedf8c686ad8e311655695732cb2233c1b6913921c3c28d5aa\""
 }

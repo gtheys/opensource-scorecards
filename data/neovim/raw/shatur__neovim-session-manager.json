@@ -1,10 +1,10 @@
 {
   "slug": "shatur/neovim-session-manager",
-  "fetched_at": "2026-12-21T11:26:07.368155850Z",
+  "fetched_at": "2026-12-22T11:03:41.395643841Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 614,
+    "stars": 615,
     "forks": 61,
     "description": "A simple wrapper around :mksession.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 7708
   },
   "slow_fetched_at": "2026-12-12T18:57:59.930149355Z",
-  "commits_etag": "\"39455d0c43340453c6064d1deee88c0b630bd51b8ba01b6655e28915fc64a9c4\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"cdecb02ae2c04e38b67a062463c45e71785771bda7b84bdb4adde07bccccd4a2\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "tanloong/interlaced.nvim",
-  "fetched_at": "2026-12-21T11:29:46.263517346Z",
+  "fetched_at": "2026-12-22T11:07:18.025985437Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim plugin for aligning bilingual parallel texts",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-10-26T00:00:52Z",
-    "commits_90d": 15,
+    "commits_90d": 14,
     "releases_365d": 0,
     "median_issue_close_days": 0.0337037037037037,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 19671
   },
   "slow_fetched_at": "2026-12-16T14:26:21.722155845Z",
-  "commits_etag": "\"448b48f7219944d750883985c80bff010a7a962b47104002eaad24048a9f4a9d\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"4831653d61bf4f8123141ce30d92f85322fb267b1a83b54d2e0d460ad501eb64\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

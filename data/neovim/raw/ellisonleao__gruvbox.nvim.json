@@ -1,10 +1,10 @@
 {
   "slug": "ellisonleao/gruvbox.nvim",
-  "fetched_at": "2026-12-21T10:49:26.618578638Z",
+  "fetched_at": "2026-12-22T10:28:26.108252550Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2640,
+    "stars": 2642,
     "forks": 242,
     "description": "Lua port of the most famous vim colorscheme",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 21.16056712962963,
     "median_pr_close_days": 20.222060185185185,
-    "open_issues": 28,
+    "open_issues": 29,
     "closed_issues_sampled": 19,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.5384615384615384,
@@ -27,6 +27,6 @@
     "readme_len": 3562
   },
   "slow_fetched_at": "2026-12-13T17:59:18.457589241Z",
-  "commits_etag": "\"c48e7a8b1c4057bae75ae5b221bbb02cfbd5db60d7acddac966ef9918f573dca\"",
-  "releases_etag": "\"145dc9b6143c2fb34a72d78400f43c8c2d6dabb0fc7a5b162adda9a1dd40f74f\""
+  "commits_etag": "\"6b98afb01611fc3128d1f6850c4ce92567df6d48e420441538a310257756d41e\"",
+  "releases_etag": "\"468578458fab8457f785cfaa7eb74bcc7c30ae33ee9f120085fd84d622294c29\""
 }

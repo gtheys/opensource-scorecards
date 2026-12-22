@@ -1,6 +1,6 @@
 {
   "slug": "artart222/codeart",
-  "fetched_at": "2026-12-21T10:38:28.332792875Z",
+  "fetched_at": "2026-12-22T10:18:02.041509674Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 19,
     "median_issue_close_days": 12.999814814814815,
     "median_pr_close_days": 0.04912037037037037,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 19,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9971181556195965,
@@ -27,6 +27,6 @@
     "readme_len": 17506
   },
   "slow_fetched_at": "2026-12-13T17:47:34.715121250Z",
-  "commits_etag": "\"b69b230e716ac45e7a9eba33757532bae3173c395f2410c036002c80ebd3ea98\"",
-  "releases_etag": "\"2c50767a63405dd5913da1320abf034b02ba531f52206c0eb81d04ae881eb38c\""
+  "commits_etag": "\"16c0d8594ebd1bb2a13976e3b100e41769059ad3d2978fcced710e40b243335a\"",
+  "releases_etag": "\"f9b7f617b2cad4cb1731cedeeb2664de011ac2419e521001555917c8367f778c\""
 }

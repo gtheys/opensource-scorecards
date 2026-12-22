@@ -1,10 +1,10 @@
 {
   "slug": "jpwol/thorn.nvim",
-  "fetched_at": "2026-12-21T10:59:43.802850367Z",
+  "fetched_at": "2026-12-22T10:37:43.975235588Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 137,
+    "stars": 138,
     "forks": 6,
     "description": "A dark and light minimal green theme for Neovim",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 10,
     "median_issue_close_days": 0.34319444444444447,
     "median_pr_close_days": 0.001724537037037037,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 3,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.92,
@@ -27,6 +27,6 @@
     "readme_len": 10440
   },
   "slow_fetched_at": "2026-12-15T23:31:12.521704242Z",
-  "commits_etag": "\"173486974bc15fbcebea3972b4ea6f806a924335ea545378a4815f882d909843\"",
-  "releases_etag": "\"18b94831f1639e3354febb6963c71894ec85a1e2e65930b14c41a4d6dbeac5f6\""
+  "commits_etag": "\"f9bc598783ffbb042599d22be1f6741955e6cf4cf53549bfbc2030f478a960d1\"",
+  "releases_etag": "\"ba6858eff45ba9832bf388a45acc2b5bf90f98dcde32f2d290ee9d206fed7961\""
 }

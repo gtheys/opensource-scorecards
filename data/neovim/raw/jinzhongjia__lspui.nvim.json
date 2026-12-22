@@ -1,6 +1,6 @@
 {
   "slug": "jinzhongjia/lspui.nvim",
-  "fetched_at": "2026-12-21T10:59:05.844650747Z",
+  "fetched_at": "2026-12-22T10:37:08.063315723Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 12.714039351851852,
     "median_pr_close_days": 0.8877546296296296,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 15,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 6705
   },
   "slow_fetched_at": "2026-12-15T23:30:22.647738090Z",
-  "commits_etag": "\"1987fc41f0617bf895dc7698d76f2f0582b4235038332788b51d4c73bfd02387\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"88d53f2e661f3762d3778ce558eb5803656590e0be07792dc242d5ed1b13b15f\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

@@ -1,20 +1,20 @@
 {
   "slug": "filosottile/age",
-  "fetched_at": "2026-12-21T10:51:07.755370558Z",
+  "fetched_at": "2026-12-22T10:29:52.690635389Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 25009,
-    "forks": 713,
+    "stars": 25024,
+    "forks": 716,
     "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
     "license_spdx": "BSD-3-Clause",
     "last_commit_at": "2026-12-01T13:59:55Z",
     "commits_90d": 20,
     "releases_365d": 4,
-    "median_issue_close_days": 41.8939525462963,
-    "median_pr_close_days": 9.588559027777778,
-    "open_issues": 30,
-    "closed_issues_sampled": 28,
+    "median_issue_close_days": 39.95758101851852,
+    "median_pr_close_days": 9.588935185185186,
+    "open_issues": 29,
+    "closed_issues_sampled": 29,
     "contributors_12mo": 15,
     "top_author_commit_share": 0.8188976377952756,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 12207
   },
   "slow_fetched_at": "2026-12-13T18:01:39.650589571Z",
-  "commits_etag": "\"ed44248fb9526aa68d46bec7da9c2a8d4bb00447cf5290b3edfac6cc7e1f67c9\"",
-  "releases_etag": "\"a1b9ee69f79390915bfbdaec0fe54143c3f9bcea93fb0a537bf8f1551edb58d8\""
+  "commits_etag": "\"abc0fd1df7d3d100834670cf6706597fd12a0d72f8c90ca7ac21c7d3e7554825\"",
+  "releases_etag": "\"529b6031c325b8fcbfc232f76a867662472f47a7789b8e0bd0fbabfb4bb57876\""
 }

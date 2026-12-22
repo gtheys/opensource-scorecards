@@ -1,11 +1,11 @@
 {
   "slug": "sustech-data/neopyter",
-  "fetched_at": "2026-12-21T11:28:56.924859381Z",
+  "fetched_at": "2026-12-22T11:06:28.934892974Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 177,
-    "forks": 10,
+    "forks": 11,
     "description": "The  bridge between Neovim and Jupyterlab",
     "license_spdx": "BSD-3-Clause",
     "last_commit_at": "2026-12-15T09:24:55Z",
@@ -27,6 +27,6 @@
     "readme_len": 18044
   },
   "slow_fetched_at": "2026-12-16T14:25:14.506328786Z",
-  "commits_etag": "\"1b5247112412b4e329c5e766561bb1c520074ee6fc5f15c552f179affa106087\"",
-  "releases_etag": "\"29c27541a8ea339730fb7c1269de329f445ccd64ac56cb65ae119b73118001b7\""
+  "commits_etag": "\"b73a54fc36db7af2073a5cb04bcea216e3a3591843e1b3788dc3dc426d5801f0\"",
+  "releases_etag": "\"f11e787ece873cfedeb0b11a6d999ee7121b8a98176f2a63cbdb6a823a68f492\""
 }

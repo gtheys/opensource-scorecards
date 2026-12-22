@@ -1,6 +1,6 @@
 {
   "slug": "hedyhli/outline.nvim",
-  "fetched_at": "2026-12-21T10:55:10.658009528Z",
+  "fetched_at": "2026-12-22T10:33:32.282025434Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 48,
     "description": "Fancy code outline sidebar to visualize and navigate code symbols in a tree hierarchy",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-19T09:20:09Z",
-    "commits_90d": 8,
+    "last_commit_at": "2026-12-21T12:58:52Z",
+    "commits_90d": 10,
     "releases_365d": 1,
-    "median_issue_close_days": 31.29429398148148,
+    "median_issue_close_days": 37.84736111111111,
     "median_pr_close_days": 3.9450925925925926,
-    "open_issues": 37,
+    "open_issues": 35,
     "closed_issues_sampled": 27,
-    "contributors_12mo": 10,
-    "top_author_commit_share": 0.47619047619047616,
+    "contributors_12mo": 11,
+    "top_author_commit_share": 0.42857142857142855,
     "top_author": {
       "login": "hedyhli",
       "account_created_at": "2019-04-27T07:22:03Z",
@@ -27,6 +27,6 @@
     "readme_len": 47713
   },
   "slow_fetched_at": "2026-12-13T18:05:54.326870892Z",
-  "commits_etag": "\"21bcce2efe86bfff82dc6fb5743d279b6956d25d4b3c33c188dc97c1a7f454b7\"",
-  "releases_etag": "\"ac719d43aa5dd368cb6719735e1e6abdf94442536141a2c6245732626499e49e\""
+  "commits_etag": "\"bd8b6e0a208dc100541149f0c2a1aa24feb1205aca5de2e2eece600b449b8f50\"",
+  "releases_etag": "\"b717aa957e9a2747f192f44f52171119611f13f86520d35b83be2ea1850d900f\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "tris203/precognition.nvim",
-  "fetched_at": "2026-12-21T11:31:50.368171709Z",
+  "fetched_at": "2026-12-22T11:09:17.064951121Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1394,
-    "forks": 18,
+    "stars": 1393,
+    "forks": 19,
     "description": "💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-06T09:56:45Z",
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 439.62958333333336,
     "median_pr_close_days": 0.28130787037037036,
-    "open_issues": 11,
+    "open_issues": 12,
     "closed_issues_sampled": 15,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.8846153846153846,
@@ -27,6 +27,6 @@
     "readme_len": 6402
   },
   "slow_fetched_at": "2026-12-16T14:29:35.651605964Z",
-  "commits_etag": "\"6655bd39dccc099e4b2a81ed1a9b99cf03b7a2b82b4dd03b71ac5db97b09446d\"",
-  "releases_etag": "\"225230fc900500c100b182c7481451c3d607401d6537d61b2287a4f4891022c8\""
+  "commits_etag": "\"d6f02f44b9f9ce966c1518efd3d839440587b1c7254c096f2473629951fe6090\"",
+  "releases_etag": "\"588528d9e9b839a41a446560999e9dd06ce8ebf91d5f92b07696d8629bcbc1fd\""
 }

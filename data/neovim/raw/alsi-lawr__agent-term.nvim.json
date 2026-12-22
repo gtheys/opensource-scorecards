@@ -1,11 +1,11 @@
 {
   "slug": "alsi-lawr/agent-term.nvim",
-  "fetched_at": "2026-12-21T10:37:33.100181606Z",
+  "fetched_at": "2026-12-22T10:17:08.035301693Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 8,
-    "forks": 0,
+    "forks": 1,
     "description": "Run agentic TUIs inside Neovim with persistent float/panel views and editor-context helpers.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-07-23T01:00:05Z",
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 0.06139467592592593,
     "median_pr_close_days": 0.002025462962962963,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 14134
   },
   "slow_fetched_at": "2026-12-13T17:46:31.401366079Z",
-  "commits_etag": "\"5f1f9c6b6b82c34186dc41f267e4d16383f7c2bf85c7d2d9cb574e39f3d7b0a6\"",
-  "releases_etag": "\"fab30aafa1978102266309b935c0ca181ac35fed13d3679e97408e914f82dc4f\""
+  "commits_etag": "\"f75484caf7cee77042c97dae3db84593c0ef20f1afc6bceb198b9262fd22ea30\"",
+  "releases_etag": "\"569747a88bbd1f777c7083bc6c918d279cbd1b156abcaa9982bd667c8e071cdb\""
 }

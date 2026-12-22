@@ -1,11 +1,11 @@
 {
   "slug": "tanvirtin/vgit.nvim",
-  "fetched_at": "2026-12-21T11:29:49.993684879Z",
+  "fetched_at": "2026-12-22T11:07:21.381700600Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 848,
-    "forks": 26,
+    "forks": 27,
     "description": "Visual git plugin for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-19T02:21:26Z",
@@ -18,15 +18,15 @@
     "contributors_12mo": 5,
     "top_author_commit_share": 0.2,
     "top_author": {
-      "login": "MaxFangX",
-      "account_created_at": "2014-06-13T21:18:12Z",
-      "other_repos_star_sum": 26
+      "login": "jmichelsen",
+      "account_created_at": "2011-07-13T22:22:04Z",
+      "other_repos_star_sum": 8
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 16162
   },
   "slow_fetched_at": "2026-12-16T14:26:27.625515367Z",
-  "commits_etag": "\"3d736b964b5d465ec0641dcf73769d537dca37da89d66642bf7bd917edc51b41\"",
-  "releases_etag": "\"8e6fb64cd965288e983b1ebd0ad5c8eb681d2255dbf097afa69ea4f338c2bbf5\""
+  "commits_etag": "\"e61feaadcab4ed9df283b7e873f0fae53d5fa69ab940c1f5a7877085205c4a19\"",
+  "releases_etag": "\"58eeff93933c593fb7f716a59899ac206625199dcc53a91b0f508f2b5e83508c\""
 }

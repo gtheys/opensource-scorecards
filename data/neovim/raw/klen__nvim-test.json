@@ -1,10 +1,10 @@
 {
   "slug": "klen/nvim-test",
-  "fetched_at": "2026-12-21T11:02:12.163983067Z",
+  "fetched_at": "2026-12-22T10:40:07.554580938Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 197,
+    "stars": 196,
     "forks": 25,
     "description": "A Neovim wrapper for running tests",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4651
   },
   "slow_fetched_at": "2026-12-15T23:34:27.050258575Z",
-  "commits_etag": "\"c4cac575ac6b05a6c1f11716309fce805e1e2123e210ca5a632177a87b380fca\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"8558d295b70cd7d6675ad518f41fda11b393664371eb96ef6140e8fd8c0f6ff8\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

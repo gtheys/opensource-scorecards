@@ -1,10 +1,10 @@
 {
   "slug": "azorng/goose.nvim",
-  "fetched_at": "2026-12-21T10:39:28.612002633Z",
+  "fetched_at": "2026-12-22T10:19:00.451429429Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 318,
+    "stars": 317,
     "forks": 13,
     "description": "seamless neovim integration with goose - work with a powerful AI agent without leaving your editor",
     "license_spdx": "Apache-2.0",
@@ -16,7 +16,7 @@
     "open_issues": 6,
     "closed_issues_sampled": 17,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.6153846153846154,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "azorng",
       "account_created_at": "2017-05-11T13:29:42Z",
@@ -27,6 +27,6 @@
     "readme_len": 14045
   },
   "slow_fetched_at": "2026-12-13T17:48:36.808711807Z",
-  "commits_etag": "\"30ae08c19991363ec5688f8bc69f5b253a7949b9e6f4d108aa7277c4a78125a3\"",
-  "releases_etag": "\"14a81494e4e956c533ec600652543f052dd47b5b0511d6b6b16b52195f44d65f\""
+  "commits_etag": "\"d9a4a4d1acac01ed0735f2108ead0a502bac3f0448f1b62348933c60013cb11a\"",
+  "releases_etag": "\"348fcca40947a24113d234c5cf385795577772f43134217306029a8863c718a4\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "nickjvandyke/opencode.nvim",
-  "fetched_at": "2026-12-21T11:13:03.594028342Z",
+  "fetched_at": "2026-12-22T10:50:45.641944167Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3951,
     "forks": 162,
-    "description": "Neovim 🤝 OpenCode in the flow that you already know.",
+    "description": "Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T03:32:25Z",
-    "commits_90d": 13,
+    "last_commit_at": "2026-12-21T22:41:03Z",
+    "commits_90d": 37,
     "releases_365d": 28,
     "median_issue_close_days": 21.686331018518516,
     "median_pr_close_days": 2.758472222222222,
     "open_issues": 6,
     "closed_issues_sampled": 24,
     "contributors_12mo": 32,
-    "top_author_commit_share": 0.8758620689655172,
+    "top_author_commit_share": 0.8857142857142857,
     "top_author": {
       "login": "nickjvandyke",
       "account_created_at": "2015-10-26T09:17:51Z",
@@ -27,6 +27,6 @@
     "readme_len": 12872
   },
   "slow_fetched_at": "2026-12-19T09:47:36.774513760Z",
-  "commits_etag": "\"f5979e23b17e32da522ecc2fec46bcfc0773ae5f8b827a99ec8485b9da01324d\"",
-  "releases_etag": "\"85ddf11a33c6da978058b8a76bbfe954a4ccc74d8b99988fd5d0fe64b00c1699\""
+  "commits_etag": "\"8e280ba397506393880373d5fe04be66ff21a8325964fac58b8803d72c8738e4\"",
+  "releases_etag": "\"fbbe3b99f5b56ca8b352f14614e6c6c4bdd1dca9d72e003afb4e5887356cfb58\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "monaqa/dial.nvim",
-  "fetched_at": "2026-12-21T11:09:49.877096745Z",
+  "fetched_at": "2026-12-22T10:47:31.549260998Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 24,
     "description": "enhanced increment/decrement plugin for Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-21T14:33:07Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.6569155092592593,
     "median_pr_close_days": 0.7162615740740741,
     "open_issues": 20,
     "closed_issues_sampled": 24,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "monaqa",
-      "account_created_at": "2019-03-24T13:09:54Z",
-      "other_repos_star_sum": 1579
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 16180
   },
   "slow_fetched_at": "2026-12-15T23:44:44.029604553Z",
-  "commits_etag": "\"7f4a66850d8d05d28680d7e5c874112f991bd3212b2899f7574304a738a26acc\"",
-  "releases_etag": "\"63d7971dd13110432ab71facd1124bfbcede06319e4e64629055cd272ba2c3ed\""
+  "commits_etag": "\"8c3b993f021f803e0aa989510f0695cccb43779ace0f496e6cd3a1073fe57ef0\"",
+  "releases_etag": "\"2b9a24afa9b2b99a9d4084b9217cb5863f2773d3aabb7fd7a0051a03ff87de18\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "tomasky/bookmarks.nvim",
-  "fetched_at": "2026-12-21T11:31:28.468160318Z",
+  "fetched_at": "2026-12-22T11:08:55.636035446Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A Bookmarks Plugin With Global File Store  For Neovim Written In Lua.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-10T03:28:39Z",
-    "commits_90d": 12,
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 2.4918287037037037,
     "median_pr_close_days": 25.640480324074073,
@@ -27,6 +27,6 @@
     "readme_len": 4975
   },
   "slow_fetched_at": "2026-12-16T14:29:02.429625126Z",
-  "commits_etag": "\"64f65f46bb467c714e29d2360fd96cc537097d2ab789fb89d2cffed54b2430c5\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"94d6a100aec52b8d4be606916529f595d0b9ab8e93dd1e67134acdb5bd2aa310\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

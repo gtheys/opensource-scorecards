@@ -1,10 +1,10 @@
 {
   "slug": "smoka7/hop.nvim",
-  "fetched_at": "2026-12-21T11:27:20.058546103Z",
+  "fetched_at": "2026-12-22T11:04:52.672528788Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 807,
+    "stars": 806,
     "forks": 52,
     "description": "Neovim motions on speed!",
     "license_spdx": "NOASSERTION",
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "bxhart",
-      "account_created_at": "2021-10-16T18:00:05Z",
-      "other_repos_star_sum": 0
+      "login": "bootleq",
+      "account_created_at": "2009-11-22T07:43:31Z",
+      "other_repos_star_sum": 116
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 5380
   },
   "slow_fetched_at": "2026-12-12T18:59:10.915591586Z",
-  "commits_etag": "\"ba21d5119dc176f80456df5b0ca6f9e4e02275cc669fd25b632b4e1403f3938b\"",
-  "releases_etag": "\"de355dc548d9dc8c7a208c95cb4d7f770286487eb34bf2963fcae6e2ec2d80a2\""
+  "commits_etag": "\"14fde173bba809c2d1d3172a72f9e5fa707793ecf224a23b18fecfa6081a8d59\"",
+  "releases_etag": "\"64067d3fad7559d3af4fa23d05378f4c2dad2b5cde85d7546a80add5ffe4f522\""
 }

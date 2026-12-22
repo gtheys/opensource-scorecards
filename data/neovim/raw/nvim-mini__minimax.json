@@ -1,10 +1,10 @@
 {
   "slug": "nvim-mini/minimax",
-  "fetched_at": "2026-12-21T11:14:55.411848064Z",
+  "fetched_at": "2026-12-22T10:52:33.466588749Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 503,
+    "stars": 504,
     "forks": 40,
     "description": "Neovim config generator based on MINI",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 7816
   },
   "slow_fetched_at": "2026-12-11T20:17:24.468500442Z",
-  "commits_etag": "\"e8f9382eeb6965cb3b9bd765365ac3c83376605cefae6367cfeec27f34774745\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"a32e1dc619c9c58f9f1415a64a287ac0a934e1d7b1e78e337deced7d886da1d4\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

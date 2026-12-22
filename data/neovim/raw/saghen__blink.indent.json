@@ -1,10 +1,10 @@
 {
   "slug": "saghen/blink.indent",
-  "fetched_at": "2026-12-21T11:24:06.106032690Z",
+  "fetched_at": "2026-12-22T11:01:41.812720222Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 235,
+    "stars": 236,
     "forks": 9,
     "description": "Performant indent guides for neovim",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4630
   },
   "slow_fetched_at": "2026-12-12T18:55:46.144748539Z",
-  "commits_etag": "\"e49e5a8b9dc9ca3ceae3775ea38892f29c5db932189e6ed0cb0c916e7e09c87a\"",
-  "releases_etag": "\"1dd27c26f4fda3781db27e788d426a5a96fb077c6e6d25ceef559746efe159d8\""
+  "commits_etag": "\"f8fde59eb54bca40b9cdff5f1983bc92db58c1f80828ce4f1aae36d29735c1b9\"",
+  "releases_etag": "\"d7c0496dc990b36b7bb95f31750d500f110319f6e616dc75fe9961b322f0c75d\""
 }

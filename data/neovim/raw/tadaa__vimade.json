@@ -1,6 +1,6 @@
 {
   "slug": "tadaa/vimade",
-  "fetched_at": "2026-12-21T11:29:19.557253581Z",
+  "fetched_at": "2026-12-22T11:06:51.755990192Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 947.5449710648147,
     "median_pr_close_days": 8.486649305555556,
-    "open_issues": 8,
+    "open_issues": 9,
     "closed_issues_sampled": 46,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.7,
@@ -27,6 +27,6 @@
     "readme_len": 37913
   },
   "slow_fetched_at": "2026-12-16T14:25:45.025930575Z",
-  "commits_etag": "\"91da10e90b35b312b8489974766ec15871d233de47ffe5433d1e2568bc963d52\"",
-  "releases_etag": "\"f97a5ccaf317469ec0118ac70ae929f88cfad13ebdb68ebc210b5fbe79cb181a\""
+  "commits_etag": "\"51cae44c59398dee234c282c47729c45aa53db0cf5595efd231eb6ec8633b99e\"",
+  "releases_etag": "\"eefb5a468fce0b4b6cb0c670cb46a69de320d318ca6e033de0836dd1fe264a45\""
 }

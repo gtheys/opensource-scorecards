@@ -1,11 +1,11 @@
 {
   "slug": "rebelot/heirline.nvim",
-  "fetched_at": "2026-12-21T11:21:35.252831146Z",
+  "fetched_at": "2026-12-22T10:59:10.681717221Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1296,
-    "forks": 43,
+    "forks": 44,
     "description": "Heirline.nvim is a no-nonsense Neovim Statusline plugin designed around recursive inheritance to be exceptionally fast and versatile.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 3281
   },
   "slow_fetched_at": "2026-12-11T20:26:07.099761063Z",
-  "commits_etag": "\"f28ac25f450861e6900d29664072522debed14f2d4b2736024d20749d8fa1178\"",
-  "releases_etag": "\"f63c4365092a48b29435158623b9a2bbf3ef1c2af7dcbc6b4ad9f13d59627091\""
+  "commits_etag": "\"23616dcd082182b62a51c3efde046fd83f04fa10b0177ad6429407e71cd9b281\"",
+  "releases_etag": "\"60a951f35791bee5059d4e881a7138ea5699ca3ff70cb104a91aa64f245084e1\""
 }

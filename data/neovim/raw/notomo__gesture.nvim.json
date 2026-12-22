@@ -1,15 +1,15 @@
 {
   "slug": "notomo/gesture.nvim",
-  "fetched_at": "2026-12-21T11:14:07.010307500Z",
+  "fetched_at": "2026-12-22T10:51:45.189257998Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 545,
-    "forks": 2,
+    "forks": 3,
     "description": "Mouse gesture plugin for neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-10T23:20:31Z",
-    "commits_90d": 3,
+    "last_commit_at": "2026-12-21T23:40:36Z",
+    "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": 0.7823958333333333,
     "median_pr_close_days": 0.005393518518518519,
@@ -27,6 +27,6 @@
     "readme_len": 2113
   },
   "slow_fetched_at": "2026-12-11T20:16:18.267449949Z",
-  "commits_etag": "\"758e9fa4440a68187af0b9b9a1a8c9b1222c36b00bf33adfeff8fbc1a2a8b987\"",
-  "releases_etag": "\"bc80d78cbe6e3b93f417cb50053fa6722e69bc0dcdd19feba35a8deaab7966c6\""
+  "commits_etag": "\"41f4fd051b78b63cce09893e511ff7147229b08f693054ffd0aa05a66dd76c15\"",
+  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "nvim-treesitter/nvim-treesitter-context",
-  "fetched_at": "2026-12-21T11:15:55.515944626Z",
+  "fetched_at": "2026-12-22T10:53:34.036541751Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3251,
+    "stars": 3252,
     "forks": 246,
     "description": "Show code context",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-16T09:06:37Z",
-    "commits_90d": 15,
+    "last_commit_at": "2026-12-22T09:54:12Z",
+    "commits_90d": 20,
     "releases_365d": 0,
-    "median_issue_close_days": 140.29722800925924,
-    "median_pr_close_days": 0.31636574074074075,
-    "open_issues": 19,
-    "closed_issues_sampled": 12,
-    "contributors_12mo": 11,
-    "top_author_commit_share": 0.4166666666666667,
+    "median_issue_close_days": 146.7423611111111,
+    "median_pr_close_days": 0.430787037037037,
+    "open_issues": 18,
+    "closed_issues_sampled": 11,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.3448275862068966,
     "top_author": {
       "login": "lewis6991",
       "account_created_at": "2014-06-16T15:50:05Z",
@@ -27,6 +27,6 @@
     "readme_len": 9459
   },
   "slow_fetched_at": "2026-12-11T20:18:37.584138065Z",
-  "commits_etag": "\"19f006c7a6737f5a45592e3dbff07b063f216ea72db620d34d667c090fd0344d\"",
-  "releases_etag": "\"6623a36afdaeb238ebdcd2f1bfb0e807b1820834822b36a4aaff27095ffddfff\""
+  "commits_etag": "\"19c081887f3950010e19d29f188fd791c45d9a118bbcb8cfe72dc630dfe1c42f\"",
+  "releases_etag": "\"8e16948bcaf35e4ab44d2a659ffa371821ca86c4c8de2d68d03915ef9ad6b9f9\""
 }

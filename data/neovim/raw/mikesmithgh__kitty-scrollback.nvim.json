@@ -1,6 +1,6 @@
 {
   "slug": "mikesmithgh/kitty-scrollback.nvim",
-  "fetched_at": "2026-12-21T11:08:43.950486403Z",
+  "fetched_at": "2026-12-22T10:46:27.340150420Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "😽 Open your Kitty scrollback buffer with Neovim. Ameowzing!",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-09-23T22:37:21Z",
-    "commits_90d": 6,
+    "commits_90d": 2,
     "releases_365d": 10,
     "median_issue_close_days": 11.378431712962964,
     "median_pr_close_days": 0.32188078703703704,
@@ -27,6 +27,6 @@
     "readme_len": 62143
   },
   "slow_fetched_at": "2026-12-15T23:43:14.065523300Z",
-  "commits_etag": "\"42a8efe9bcbdf04db0aeb4bb0b8b0b9879e49a5825c36693acd3f1948f91894b\"",
-  "releases_etag": "\"f3979de4df757f1928fff168f3be59acf544d5f3948ee01d9160e0b5628aeb89\""
+  "commits_etag": "\"e5b300b5d775214c10eb5b8212c64d72bfbb861af655b057b7a86fe47c454eeb\"",
+  "releases_etag": "\"4d36ef993ba32d7cfb0b4b594d96c3ab0e327344019fcde6b513015518e910aa\""
 }

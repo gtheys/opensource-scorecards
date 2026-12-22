@@ -1,6 +1,6 @@
 {
   "slug": "uhs-robert/sshfs.nvim",
-  "fetched_at": "2026-12-21T11:32:22.728430191Z",
+  "fetched_at": "2026-12-22T11:09:46.226932306Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "📡 sshfs.nvim integrates with Neovim, using SSH and SSHFS to manage remote systems as if they were your local files.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-19T02:32:35Z",
-    "commits_90d": 10,
+    "commits_90d": 8,
     "releases_365d": 2,
     "median_issue_close_days": 6.8519502314814815,
     "median_pr_close_days": 0.38981481481481484,
@@ -27,6 +27,6 @@
     "readme_len": 17772
   },
   "slow_fetched_at": "2026-12-16T14:30:30.682027839Z",
-  "commits_etag": "\"02b3f4b1ed798a8585d6f78ce8c45d339ac4a11d411be997cf8f39d37ed433eb\"",
-  "releases_etag": "\"037b5b575f6012064b7f3bcbbb49830d409d24e0521c080e88e8e8b04fd7e2d0\""
+  "commits_etag": "\"5e98cef7a85dc5f0bd76e7c1494255ad93db1dc28dc0dd60d01d91b53ba8c920\"",
+  "releases_etag": "\"0b003373196bae3ffe662518865089718be34468a78cc5a050cb6d22e79505b4\""
 }
