@@ -1,10 +1,10 @@
 {
   "slug": "onsails/lspkind.nvim",
-  "fetched_at": "2026-12-22T10:55:33.594279485Z",
+  "fetched_at": "2026-12-24T11:07:26.211399610Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1694,
+    "stars": 1695,
     "forks": 42,
     "description": "VS Code–style pictograms for Neovim completion items",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "onsails",
-      "account_created_at": "2009-07-21T12:24:20Z",
-      "other_repos_star_sum": 1973
+      "login": "eeeXun",
+      "account_created_at": "2019-12-08T12:48:44Z",
+      "other_repos_star_sum": 306
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4512
   },
   "slow_fetched_at": "2026-12-11T20:21:09.949165533Z",
-  "commits_etag": "\"89309f02cce217433582df7c9f5edfbe80f0be90d95f05028892658895898b3d\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"1c6c24419dba63aa3e57777cf6a742f009835dc0c76052bf904bf2c75589dc82\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

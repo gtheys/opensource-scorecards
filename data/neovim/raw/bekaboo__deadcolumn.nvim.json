@@ -1,6 +1,6 @@
 {
   "slug": "bekaboo/deadcolumn.nvim",
-  "fetched_at": "2026-12-22T10:19:44.992903590Z",
+  "fetched_at": "2026-12-24T10:29:08.254465101Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,21 +8,25 @@
     "forks": 10,
     "description": "A neovim plugin that shows colorcolumn dynamically",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": null,
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-22T13:02:50Z",
+    "commits_90d": 1,
     "releases_365d": 1,
     "median_issue_close_days": 4.465121527777778,
     "median_pr_close_days": 2.1528935185185185,
     "open_issues": 0,
     "closed_issues_sampled": 22,
-    "contributors_12mo": 0,
-    "top_author_commit_share": 0.0,
-    "top_author": null,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "Bekaboo",
+      "account_created_at": "2020-12-25T06:20:27Z",
+      "other_repos_star_sum": 2247
+    },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 11237
   },
   "slow_fetched_at": "2026-12-13T17:49:25.180985799Z",
-  "commits_etag": "\"c1b3a1cd541d37c7a8954793c9aade80984af453a607638b654fd8c3f937ed04\"",
-  "releases_etag": "\"e7e4d15b98cec0c6d896aa7b43d93c9ece13b23e88c65532a1a12d8eb5869043\""
+  "commits_etag": "\"8825d0ff2b1a20c6fb6e2a51529d2428fc500cff34d723e5e6e3b12c305b13f5\"",
+  "releases_etag": "\"825a5649110384d60cb48dcd73592f3825d45df546dc0e1a5b2684828ba4f157\""
 }

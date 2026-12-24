@@ -1,6 +1,6 @@
 {
   "slug": "kawre/leetcode.nvim",
-  "fetched_at": "2026-12-22T10:38:51.680296894Z",
+  "fetched_at": "2026-12-24T10:50:00.212317346Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,20 +13,20 @@
     "releases_365d": 0,
     "median_issue_close_days": 8.405150462962963,
     "median_pr_close_days": 0.4231423611111111,
-    "open_issues": 75,
+    "open_issues": 76,
     "closed_issues_sampled": 22,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "phanen",
-      "account_created_at": "2021-09-28T13:06:19Z",
-      "other_repos_star_sum": 71
+      "login": "tr1xem",
+      "account_created_at": "2022-02-22T01:17:01Z",
+      "other_repos_star_sum": 535
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 12322
   },
   "slow_fetched_at": "2026-12-15T23:32:42.991098850Z",
-  "commits_etag": "\"0fcda98ec6f40b4651151722cf2c70862973f9557928df75faa652b54304aca4\"",
-  "releases_etag": "\"628a325ad23e6c10ed7a2153ed56d7f8a2d9d52905b1e41676badab80da9c013\""
+  "commits_etag": "\"8e0689c0f97a817122c28864b018036233ecdae354104ec92c2dcae5dbe0ed80\"",
+  "releases_etag": "\"71c62f00e5bdba1b43dafc315ae9283ef184ec1d736acca0246d5f9dc462f036\""
 }

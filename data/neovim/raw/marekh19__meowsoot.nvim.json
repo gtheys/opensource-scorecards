@@ -1,6 +1,6 @@
 {
   "slug": "marekh19/meowsoot.nvim",
-  "fetched_at": "2026-12-22T10:44:21.582183339Z",
+  "fetched_at": "2026-12-24T10:55:38.259911909Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A pink–cyan–lavender Neovim colorscheme. Strings are yellow, functions are pink, types are lavender — and green never reaches code. Pure Lua, zero deps, 22 plugin integrations, AAA contrast. Matching Ghostty / Kitty / Alacritty / WezTerm / Tmux / Fish configs.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-11T22:04:19Z",
-    "commits_90d": 15,
+    "commits_90d": 12,
     "releases_365d": 11,
     "median_issue_close_days": 1.5483506944444445,
     "median_pr_close_days": 0.002181712962962963,
@@ -27,6 +27,6 @@
     "readme_len": 20489
   },
   "slow_fetched_at": "2026-12-15T23:40:25.636938228Z",
-  "commits_etag": "\"adc986db77ca9a9a731ad77c89c8b92b7a7f75c459f819a471cbc018c570a0ac\"",
-  "releases_etag": "\"35f2606e2ca440b2d2723d24f62ecc57da39fb793cfc6486aa5179622ee01570\""
+  "commits_etag": "\"00383dc9ed56f12d10f3879ebf0b9d60a99573e8ab6c2f53bc874a5c348c8545\"",
+  "releases_etag": "\"11a308d4ec09aa2ec8b979fc5f46b012a8b9792cc7520a8d3ce705d15d3efe18\""
 }

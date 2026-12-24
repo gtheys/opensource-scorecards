@@ -1,6 +1,6 @@
 {
   "slug": "jpease/hex-outdated.nvim",
-  "fetched_at": "2026-12-22T10:37:39.905419707Z",
+  "fetched_at": "2026-12-24T10:48:45.881646737Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "A Neovim plugin that shows Hex dependency status inline in your Elixir mix.exs. Each dependency's latest version and   status appears as virtual text as you type, with one-key upgrades and a versions browser.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-22T00:34:33Z",
-    "commits_90d": 43,
+    "last_commit_at": "2026-12-22T19:46:11Z",
+    "commits_90d": 44,
     "releases_365d": 3,
     "median_issue_close_days": 0.02795138888888889,
     "median_pr_close_days": 0.01662037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 11317
   },
   "slow_fetched_at": "2026-12-15T23:31:06.748626778Z",
-  "commits_etag": "\"c32893842d377ffe7e377984c6db6dfa39baa72413eb7274bdcf5300ff76a733\"",
-  "releases_etag": "\"63981d2a064a7bfe9f260f87ff811b0d5e23c7b9528119cd52a23679a9986121\""
+  "commits_etag": "\"fdeebde8d5174e4763c8f805f1331d1bd4033f5862ab728d294171f5bf114850\"",
+  "releases_etag": "\"87df6dd99186163f697eef9b7800b42333a649f23a14c97a638d15beb1429c07\""
 }

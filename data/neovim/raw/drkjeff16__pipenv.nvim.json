@@ -1,6 +1,6 @@
 {
   "slug": "drkjeff16/pipenv.nvim",
-  "fetched_at": "2026-12-22T10:27:25.503745814Z",
+  "fetched_at": "2026-12-24T10:37:24.710680133Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 1,
     "description": "Asynchronous Pipenv management from within Neovim.",
     "license_spdx": "GPL-2.0",
-    "last_commit_at": "2026-12-19T01:19:46Z",
-    "commits_90d": 10,
+    "last_commit_at": "2026-12-22T21:53:54Z",
+    "commits_90d": 11,
     "releases_365d": 22,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.009450231481481481,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9948717948717949,
+    "top_author_commit_share": 0.9948979591836735,
     "top_author": {
       "login": "DrKJeff16",
       "account_created_at": "2020-09-29T00:05:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 16617
   },
   "slow_fetched_at": "2026-12-13T17:58:03.905258813Z",
-  "commits_etag": "\"e19b6d7ccf1eae109bad94792fd7c18dd6b685cf4a6716a29afbd83a2ef74257\"",
-  "releases_etag": "\"4b1ee6d68988d9c7693a940c38844591ca7acfd581a8ecef79e735ea10252976\""
+  "commits_etag": "\"5b30cde1c62d62bf1fbe56f5c00d42530f820c25855f82220381e75b7a79298b\"",
+  "releases_etag": "\"ba39751b5957aa6fe243e36914a494bea42a2fa74c1449999e76443baba1068d\""
 }

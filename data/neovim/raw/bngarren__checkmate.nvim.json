@@ -1,10 +1,10 @@
 {
   "slug": "bngarren/checkmate.nvim",
-  "fetched_at": "2026-12-22T10:20:35.437754639Z",
+  "fetched_at": "2026-12-24T10:29:59.296765929Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 378,
+    "stars": 379,
     "forks": 8,
     "description": "A full-featured, Markdown-based Neovim todo plugin",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 36560
   },
   "slow_fetched_at": "2026-12-13T17:50:20.091501333Z",
-  "commits_etag": "\"e3171a622e9606991908735baa98f41d5268a91b7a3c7a638c4d509fdd053477\"",
-  "releases_etag": "\"1293adf87d6c8ed7bb958cd999b8db25490bc9a43d59ff46cb78cda394e0da0a\""
+  "commits_etag": "\"6ac87304b2aa9ff2a0eccdee514f0be7f881ea52c9187d5e0c38007b17317498\"",
+  "releases_etag": "\"ee3df29f024db465b93f743caf63d7b422854270d89f55732374e63044b34fe3\""
 }

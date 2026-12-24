@@ -1,6 +1,6 @@
 {
   "slug": "evwilson/spelunk.nvim",
-  "fetched_at": "2026-12-22T10:29:20.812419631Z",
+  "fetched_at": "2026-12-24T10:39:33.466274899Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Create and manage bookmarks as stacks in Neovim with a friendly UI.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-23T14:42:38Z",
-    "commits_90d": 1,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 2.2521875,
     "median_pr_close_days": 0.0011342592592592593,
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "Hanwn",
-      "account_created_at": "2017-07-28T09:27:51Z",
-      "other_repos_star_sum": 68
+      "login": "EvWilson",
+      "account_created_at": "2016-05-21T18:33:22Z",
+      "other_repos_star_sum": 208
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 6572
   },
   "slow_fetched_at": "2026-12-13T18:00:27.023328862Z",
-  "commits_etag": "\"7e4908513d90e4c0646f990ec40c09f622b1ba605af01486066bd1ecbff5ec86\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"f27bfb8f237bb36e5ba51ed0888a8f5f6194b6ba3c7a95466a2051a185c0b11d\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

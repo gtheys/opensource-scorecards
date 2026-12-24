@@ -1,6 +1,6 @@
 {
   "slug": "leblocks/treetags.nvim",
-  "fetched_at": "2026-12-22T10:41:15.703890453Z",
+  "fetched_at": "2026-12-24T10:52:24.507964700Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,13 +8,13 @@
     "forks": 1,
     "description": "cached locals treesitter query for ctags like experience",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-19T14:17:12Z",
-    "commits_90d": 108,
-    "releases_365d": 5,
+    "last_commit_at": "2026-12-23T06:51:01Z",
+    "commits_90d": 104,
+    "releases_365d": 6,
     "median_issue_close_days": 5.424265046296297,
-    "median_pr_close_days": 0.06645833333333333,
-    "open_issues": 5,
-    "closed_issues_sampled": 10,
+    "median_pr_close_days": 0.5087037037037037,
+    "open_issues": 2,
+    "closed_issues_sampled": 12,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 14922
   },
   "slow_fetched_at": "2026-12-15T23:36:04.408745342Z",
-  "commits_etag": "\"183b83966e23996f5594944d0407c7cb0a838a4d8c55dc60edbb8e36d282a383\"",
-  "releases_etag": "\"4d96f569655cee3129ac4925ba16d18bef1b3cd24a90fc8d180d32f76a69b7b9\""
+  "commits_etag": "\"b22f0d194edebc027c51da4149a9d4f73552cf81625f19a153eab86e633e0013\"",
+  "releases_etag": "\"d9ffff9a2a7f42aa759751abf5e10aa0e6a7cdacfb8c9cdd7b18c9cbabc842c1\""
 }

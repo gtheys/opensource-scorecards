@@ -1,6 +1,6 @@
 {
   "slug": "nghiant03/jove.nvim",
-  "fetched_at": "2026-12-22T10:50:37.631233846Z",
+  "fetched_at": "2026-12-24T11:02:02.136777839Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Jupyter Notebook editing and output rendering inside Neovim. Jupyter Lab experience in your favourite editor.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-10T15:03:36Z",
-    "commits_90d": 124,
+    "commits_90d": 97,
     "releases_365d": 19,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.8904166666666666,
@@ -27,6 +27,6 @@
     "readme_len": 13317
   },
   "slow_fetched_at": "2026-12-19T09:47:27.221933840Z",
-  "commits_etag": "\"449cd1fe208d487ebb57b72edab4823b82c46c801b1f245b9727f77d42c46d7e\"",
-  "releases_etag": "\"3be75f848686bcba90a2ffa5ce33ac3432f1326e3470ec3346ff72fe7dda64d5\""
+  "commits_etag": "\"d2dab59340ed0e94715b2ec7f47cbdae46053a9a60af657ec992c8886bc1ae57\"",
+  "releases_etag": "\"5482fdc87b229adeb39c1178eb3043364a533b6d7db8f70833fa46a7d70ddfb9\""
 }

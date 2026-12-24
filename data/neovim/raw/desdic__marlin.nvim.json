@@ -1,6 +1,6 @@
 {
   "slug": "desdic/marlin.nvim",
-  "fetched_at": "2026-12-22T10:26:25.295736373Z",
+  "fetched_at": "2026-12-24T10:36:16.337583333Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 2,
     "description": "Smooth sailing through buffers of interest in neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-26T06:14:20Z",
-    "commits_90d": 0,
-    "releases_365d": 1,
+    "last_commit_at": "2026-12-24T08:52:41Z",
+    "commits_90d": 2,
+    "releases_365d": 2,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.004068287037037037,
+    "median_pr_close_days": 0.001736111111111111,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 11379
   },
   "slow_fetched_at": "2026-12-13T17:56:51.229537903Z",
-  "commits_etag": "\"8ffd2915b3c084d50f20152e503fe227ee897947692f7e6d0ed09058707ba749\"",
-  "releases_etag": "\"3fe2b6dee0655b75c5ea7de643592c7bad130558982032ae57f4ab274b1ee2f2\""
+  "commits_etag": "\"4f310b1e5f7b9166ee1a18e33c79c2451ba9f79e6e04e868158032813db4bd9d\"",
+  "releases_etag": "\"b6483b89e94ab2456f5e9585c1001413a7344cadebf3a36e76f3869b5064d832\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "abidibo/nvim-httpyac",
-  "fetched_at": "2026-12-22T10:15:14.640081740Z",
+  "fetched_at": "2026-12-24T10:24:51.213487383Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-31T08:43:30Z",
     "commits_90d": 0,
-    "releases_365d": 5,
+    "releases_365d": 4,
     "median_issue_close_days": null,
     "median_pr_close_days": 8.213148148148148,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.8333333333333334,
+    "top_author_commit_share": 0.7777777777777778,
     "top_author": {
       "login": "abidibo",
       "account_created_at": "2010-10-18T14:50:50Z",
@@ -27,6 +27,6 @@
     "readme_len": 6344
   },
   "slow_fetched_at": "2026-12-13T17:44:34.125542605Z",
-  "commits_etag": "\"ead399db2240f14d43e062976753ad999ba2f433285104413a133bef4059ccdf\"",
-  "releases_etag": "\"2043282ef5f9d9926245c6718595466cd6f97c88715dd323856cb66b01d4a080\""
+  "commits_etag": "\"47ad3aeefcb59eff239cd1263d101f9fd27c990456d4c5b25134dc6edee455c5\"",
+  "releases_etag": "\"26f944861b864cf961d17fce0884560a5df61c606935c71439a42fb0587b8889\""
 }

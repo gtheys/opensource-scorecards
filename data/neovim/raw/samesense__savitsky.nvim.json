@@ -1,6 +1,6 @@
 {
   "slug": "samesense/savitsky.nvim",
-  "fetched_at": "2026-12-22T11:02:17.473075692Z",
+  "fetched_at": "2026-12-24T11:14:44.772347784Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9583333333333334,
+    "top_author_commit_share": 0.9565217391304348,
     "top_author": {
       "login": "samesense",
       "account_created_at": "2010-03-15T18:35:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 3027
   },
   "slow_fetched_at": "2026-12-12T18:56:25.032974535Z",
-  "commits_etag": "\"69445ca3bbebfba7f9530fb03dc88d3927c5f594bb844366009b099b4423af06\"",
-  "releases_etag": "\"ad211682cf47a19622804116aedfa973ca4e06b175ed4f2c22ed5d2c1e167f71\""
+  "commits_etag": "\"40d959933aa44fd56a1e3feba572e82b361080ebc2162920407f8255a05df3ee\"",
+  "releases_etag": "\"c41088755c1d94d8c00fa8f579c62e0e06b8e656513ef8a8f966db0fef3df4c7\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "hebercosfer/telescope-controlk.nvim",
-  "fetched_at": "2026-12-22T10:33:29.892186462Z",
+  "fetched_at": "2026-12-24T10:44:13.296212412Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "A Telescope locator in the style of Qt Creator's Locator",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-20T15:32:11Z",
-    "commits_90d": 138,
+    "last_commit_at": "2026-12-22T14:43:52Z",
+    "commits_90d": 140,
     "releases_365d": 8,
     "median_issue_close_days": 6.797233796296296,
-    "median_pr_close_days": 0.023819444444444445,
+    "median_pr_close_days": 0.024444444444444446,
     "open_issues": 0,
     "closed_issues_sampled": 1,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 22492
   },
   "slow_fetched_at": "2026-12-12T18:31:01.852456323Z",
-  "commits_etag": "\"74a85d9324e53b33928a2b4bc7421a4d1aff0804d6f56ea270a9a800b7f785f6\"",
-  "releases_etag": "\"1af8eddfb7e761709de77595343273d9622718e2ad0716870f86e7739c0b303f\""
+  "commits_etag": "\"72ce2b2f0857d97c9cc1538ff9732a29be301aca917196bcb66e5a1ba4eed249\"",
+  "releases_etag": "\"035ee88bbf20ce432e30fd95fd5ad4f003f44d9fa6a8d0c755765174fac8da5b\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "rockerboo/boo-colorscheme-nvim",
-  "fetched_at": "2026-12-22T11:00:24.473034406Z",
+  "fetched_at": "2026-12-24T11:12:44.512598804Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 294,
+    "stars": 293,
     "forks": 15,
     "description": "Boo is a colorscheme for Neovim with handcrafted support for LSP, Tree-sitter.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 3318
   },
   "slow_fetched_at": "2026-12-11T20:27:47.004456782Z",
-  "commits_etag": "\"19a4c669036d951a4fc190af5da7c78821355e36b6fc5553d2d398211f28febe\"",
-  "releases_etag": "\"1ed15633caa6d0e020bce09a23258a6a4f6ca6a8b7327f86c8c3af03b39cf284\""
+  "commits_etag": "\"6f8167ac0dda99e1cc67fbe83a132c7c80000eebc604999dbff27617b8b36da6\"",
+  "releases_etag": "\"4b95717f6760dc3975df4f6787f1399599f00b1088f0fb81fd2751a8533662f6\""
 }

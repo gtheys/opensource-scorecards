@@ -1,6 +1,6 @@
 {
   "slug": "neovim/nvim-lspconfig",
-  "fetched_at": "2026-12-22T10:50:17.074019227Z",
+  "fetched_at": "2026-12-24T11:01:41.193482691Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,10 +13,10 @@
     "releases_365d": 9,
     "median_issue_close_days": 2.4438368055555557,
     "median_pr_close_days": 0.4906481481481481,
-    "open_issues": 40,
+    "open_issues": 42,
     "closed_issues_sampled": 10,
-    "contributors_12mo": 188,
-    "top_author_commit_share": 0.09701492537313433,
+    "contributors_12mo": 185,
+    "top_author_commit_share": 0.09505703422053231,
     "top_author": {
       "login": "justinmk",
       "account_created_at": "2012-01-20T17:37:03Z",
@@ -27,6 +27,6 @@
     "readme_len": 9629
   },
   "slow_fetched_at": "2026-12-17T10:27:59.695983058Z",
-  "commits_etag": "\"e22c41162a05cfc51c126b3bed8d183ce75e1ae53c00dc31138447f19969f4be\"",
-  "releases_etag": "\"0d2066e74131c14d13171fe5d27ea151e5fbcd6c93c9bf635d78af5a91ef64f4\""
+  "commits_etag": "\"4bd375946632f545ddfb8600580087ecaa089ce80ccd903e3852186672846c2c\"",
+  "releases_etag": "\"81142bdab6222bb3a5978a2b219a32c76b232f0b9b9c91d295b1504852ac5225\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "harrisoncramer/gitlab.nvim",
-  "fetched_at": "2026-12-22T10:33:10.604497462Z",
+  "fetched_at": "2026-12-24T10:43:51.743855364Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 406,
-    "forks": 67,
+    "forks": 68,
     "description": "Manage Gitlab resources in Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-14T04:31:46Z",
-    "commits_90d": 5,
+    "commits_90d": 2,
     "releases_365d": 5,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.003125,
@@ -27,6 +27,6 @@
     "readme_len": 15214
   },
   "slow_fetched_at": "2026-12-13T18:05:27.630407354Z",
-  "commits_etag": "\"ecea4541b537ad7118e87ecb264490477ab96c2f99af88df5659fe4623c29bf7\"",
-  "releases_etag": "\"2e0a85c6b20c8783c50844e59328c3d4557f159b295698c49625d18ad0fe4876\""
+  "commits_etag": "\"2a75e0a2fdf782e55ba6a55bd0e6021dc3a57b989efe3ac281691b877c8b6ea1\"",
+  "releases_etag": "\"167f3f334a1b8de18a144e0b4d2d118168b62c4232b524438142874a1fc0988a\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "kassio/neoterm",
-  "fetched_at": "2026-12-22T10:38:48.148402791Z",
+  "fetched_at": "2026-12-24T10:49:56.306464758Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1332,
+    "stars": 1331,
     "forks": 111,
     "description": "Wrapper of some vim/neovim's :terminal functions.",
     "license_spdx": "NOASSERTION",
@@ -23,6 +23,6 @@
     "readme_len": 6351
   },
   "slow_fetched_at": "2026-12-15T23:32:38.499373686Z",
-  "commits_etag": "\"0091a8c1e2fe7b0207c524b55308236749bf4a38a39672a223527fbb48a7137e\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"685d867f6eed32b0ad50e3ba553cae4b5640e85b5aa1a63699889806d4d5eb94\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "allendang/nvim-expand-expr",
-  "fetched_at": "2026-12-22T10:17:06.640706238Z",
+  "fetched_at": "2026-12-24T10:26:32.425557575Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 35,
+    "stars": 34,
     "forks": 0,
     "description": "Expand and repeat expression to multiple lines for neovim.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 1032
   },
   "slow_fetched_at": "2026-12-13T17:46:29.813369074Z",
-  "commits_etag": "\"957fbdcb7fb68c4d017da015fe1a10a9b08c5ecea0c9e73076352c6b8aba598e\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"8ef23ca95d8180ece434ee5e511e7dc0c0ebd1c357fcb8055c2e5c3b43fa77c9\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

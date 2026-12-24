@@ -1,6 +1,6 @@
 {
   "slug": "rifen/timescope",
-  "fetched_at": "2026-12-22T10:59:41.210008774Z",
+  "fetched_at": "2026-12-24T11:12:00.991679141Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 7,
     "median_issue_close_days": 2.4024363425925928,
     "median_pr_close_days": 0.017332175925925924,
-    "open_issues": 9,
+    "open_issues": 10,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 8285
   },
   "slow_fetched_at": "2026-12-11T20:26:51.678430866Z",
-  "commits_etag": "\"55829e2416bb4417b7d3687552e0728834a0f1491d822a121a6174c58815f3b8\"",
-  "releases_etag": "\"3bb7e5930502daa7cf439ee29b18124c1c304e23ae1c575027a3fbae0bdf86d8\""
+  "commits_etag": "\"4a5b444c6dc6f65d5d0d6bfb8138c6499ae2529747a0b79eb4ac53d5a1d9558a\"",
+  "releases_etag": "\"a538036b0bcee88f5ffd1369d1b643ed6926e1d6e0d06011780ea5d222aa5d9d\""
 }

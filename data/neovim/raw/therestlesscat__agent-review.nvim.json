@@ -1,6 +1,6 @@
 {
   "slug": "therestlesscat/agent-review.nvim",
-  "fetched_at": "2026-12-22T11:08:13.859295820Z",
+  "fetched_at": "2026-12-24T11:20:51.223269065Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 2.6389872685185187,
     "median_pr_close_days": null,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 31844
   },
   "slow_fetched_at": "2026-12-16T14:27:46.707263115Z",
-  "commits_etag": "\"6111e15e249fa83eeff7bcd72481b98fab3b3923cfb0fbdb3aeb775174c6c78d\"",
-  "releases_etag": "\"41c107df23657bdd9c472f08ea45338aac0498c46399ba429333af496a259f3c\""
+  "commits_etag": "\"259c74588c911bb62c2c4fc1d9b0cc4254795179f373d241c972160d2a29b8d6\"",
+  "releases_etag": "\"fdfb80cdbad614cf28dc04d18633353a77e6df75a8194883e1716fa4cda7cd1c\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "jbyuki/one-small-step-for-vimkind",
-  "fetched_at": "2026-12-22T10:36:31.488109046Z",
+  "fetched_at": "2026-12-24T10:47:31.676811628Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 553,
+    "stars": 554,
     "forks": 18,
     "description": "Debug adapter for Neovim plugins",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 6819
   },
   "slow_fetched_at": "2026-12-15T23:29:29.635421693Z",
-  "commits_etag": "\"fb87ed5ff0c53f6ab86fdf73ed9993ce2d93e5855b90820327a5bd7c8e335897\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"1051f95467214bff4da049848d1766be5775f6e32439c129672fc47b4dda715f\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

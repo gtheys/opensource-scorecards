@@ -1,10 +1,10 @@
 {
   "slug": "ibhagwan/fzf-lua",
-  "fetched_at": "2026-12-22T10:34:28.147946872Z",
+  "fetched_at": "2026-12-24T10:45:18.363587142Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4522,
+    "stars": 4519,
     "forks": 275,
     "description": "Improved fzf.vim written in lua",
     "license_spdx": "MIT",
@@ -13,10 +13,10 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.9478935185185184,
     "median_pr_close_days": 0.6466956018518519,
-    "open_issues": 8,
+    "open_issues": 9,
     "closed_issues_sampled": 16,
     "contributors_12mo": 32,
-    "top_author_commit_share": 0.4861878453038674,
+    "top_author_commit_share": 0.48476454293628807,
     "top_author": {
       "login": "phanen",
       "account_created_at": "2021-09-28T13:06:19Z",
@@ -27,6 +27,6 @@
     "readme_len": 75222
   },
   "slow_fetched_at": "2026-12-13T18:07:00.844627639Z",
-  "commits_etag": "\"078cb925a97fc3386696de34a859f6aa6b8b45f02a98764fd61fcaa8edc650bd\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"e3c51f034d836d01afdf574087a9d3940666d87597e5995a533478b999ef9067\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

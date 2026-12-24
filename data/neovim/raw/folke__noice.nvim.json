@@ -1,11 +1,11 @@
 {
   "slug": "folke/noice.nvim",
-  "fetched_at": "2026-12-22T10:30:27.103924840Z",
+  "fetched_at": "2026-12-24T10:40:49.502875711Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 5835,
-    "forks": 186,
+    "forks": 187,
     "description": "💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 51.125028935185185,
     "median_pr_close_days": 212.87751157407408,
-    "open_issues": 44,
+    "open_issues": 47,
     "closed_issues_sampled": 46,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 40029
   },
   "slow_fetched_at": "2026-12-13T18:02:19.144827684Z",
-  "commits_etag": "\"3d3a84e9c60248a010916cd8eb9c55d5c747842af96dcc35340d6599f0d78c59\"",
-  "releases_etag": "\"d13ddc86b376a4c00c4320ba0493e0a80447947743150a8d827eed1154df51ae\""
+  "commits_etag": "\"fdbac47e1a16ebe72a5e403ee4fc0f0efd89306ff2b1aaa88145cb398c12bbcf\"",
+  "releases_etag": "\"57b58ce4f4e15a83f10e093bc2c3358995d2d00eba6092d968042f1696beaed7\""
 }

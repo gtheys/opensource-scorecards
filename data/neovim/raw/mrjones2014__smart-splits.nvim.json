@@ -1,10 +1,10 @@
 {
   "slug": "mrjones2014/smart-splits.nvim",
-  "fetched_at": "2026-12-22T10:48:49.715395834Z",
+  "fetched_at": "2026-12-24T11:00:06.644964486Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1761,
+    "stars": 1763,
     "forks": 81,
     "description": "🧠 Smart, seamless, directional navigation and resizing of Neovim + terminal multiplexer splits. Supports Zellij, Tmux, Wezterm, and Kitty. Think about splits in terms of \"up/down/left/right\".",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 21661
   },
   "slow_fetched_at": "2026-12-15T23:46:14.871015521Z",
-  "commits_etag": "\"3b27e9707da4a118de6a36ad58864196bfcb3ab6b1b79a50afb288231adee3f1\"",
-  "releases_etag": "\"c5225869987a6eb841d51d70726584c7dc02bc82f4c633be2150c4573f159952\""
+  "commits_etag": "\"56f89c773c98d8ca2a8b736678ccd69d594da60ff2d7a34e0915a5ea262194c4\"",
+  "releases_etag": "\"10c87f87c866cddb90c50dcb8feceac8a23c24ef046634f97b4ccb412451e9ef\""
 }

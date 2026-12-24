@@ -1,6 +1,6 @@
 {
   "slug": "imngzx/jisho.nvim",
-  "fetched_at": "2026-12-22T10:34:49.098453192Z",
+  "fetched_at": "2026-12-24T10:45:39.993461187Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A plugin that helps people learns japanese with using Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-22T07:54:01Z",
-    "commits_90d": 16,
+    "commits_90d": 10,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 5928
   },
   "slow_fetched_at": "2026-12-13T18:07:21.412019036Z",
-  "commits_etag": "\"28a460f3b79726cced9aeb819f34039e44ca762954b291a913c8801a9924f3f2\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"635e8caf9d52e765fdc8a7a2e4cac2743d9558fa2a7c857e247b2259a6b43d19\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "uhs-robert/oasis.nvim",
-  "fetched_at": "2026-12-22T11:09:41.366635439Z",
+  "fetched_at": "2026-12-24T11:22:17.908293538Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 162,
+    "stars": 161,
     "forks": 10,
     "description": "🌵 A collection of 16 desert-inspired high contrast Neovim colorschemes. Let there be light in the desert and dark in the oasis.",
     "license_spdx": "MIT",
@@ -16,7 +16,7 @@
     "open_issues": 1,
     "closed_issues_sampled": 28,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9918032786885246,
+    "top_author_commit_share": 0.9917582417582418,
     "top_author": {
       "login": "uhs-robert",
       "account_created_at": "2024-07-15T21:50:36Z",
@@ -27,6 +27,6 @@
     "readme_len": 45384
   },
   "slow_fetched_at": "2026-12-16T14:30:17.183570792Z",
-  "commits_etag": "\"2dfc2e472908e2bcad5f0f52c7e08c784a01a96b3ebc414300259c7d69d998cc\"",
-  "releases_etag": "\"6d777e76f7d1de69d3005bb61e24c2983854ec3b34069b4a78c0e8559ad42028\""
+  "commits_etag": "\"966b70a25659ff59caeaf72d8115ac630d2e85a91af3902c902fdf2b316d418d\"",
+  "releases_etag": "\"a53792f106ae1bef7b52dcd06797468167d125488df3984b46ef5e08ab3235dc\""
 }

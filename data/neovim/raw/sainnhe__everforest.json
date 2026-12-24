@@ -1,11 +1,11 @@
 {
   "slug": "sainnhe/everforest",
-  "fetched_at": "2026-12-22T11:01:53.643706288Z",
+  "fetched_at": "2026-12-24T11:14:18.723377889Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 4309,
-    "forks": 144,
+    "forks": 145,
     "description": "🌲 Comfortable & Pleasant Color Scheme for Vim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-14T11:54:27Z",
@@ -16,7 +16,7 @@
     "open_issues": 6,
     "closed_issues_sampled": 36,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.5,
+    "top_author_commit_share": 0.4,
     "top_author": {
       "login": "antoineco",
       "account_created_at": "2013-01-17T19:03:15Z",
@@ -27,6 +27,6 @@
     "readme_len": 4631
   },
   "slow_fetched_at": "2026-12-12T18:56:00.266300179Z",
-  "commits_etag": "\"be36edbb5c0ee1f7ceff100d254c1e3cd2a39a32f5a922b52d361fc512cdf4c1\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"f0bf636d0499848959f0a23682ed4e41010d5b88d2215e9d645a5538b9f56043\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

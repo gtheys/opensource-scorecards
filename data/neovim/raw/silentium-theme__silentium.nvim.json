@@ -1,6 +1,6 @@
 {
   "slug": "silentium-theme/silentium.nvim",
-  "fetched_at": "2026-12-22T11:04:08.317438210Z",
+  "fetched_at": "2026-12-24T11:16:42.316226996Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 3,
     "description": "Pragmatic, logical and monochrome theme for Neovim.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-24T09:43:16Z",
-    "commits_90d": 4,
+    "last_commit_at": "2026-12-24T10:43:01Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 2.8097916666666665,
-    "median_pr_close_days": 0.06886574074074074,
-    "open_issues": 2,
+    "median_pr_close_days": 0.07313657407407408,
+    "open_issues": 1,
     "closed_issues_sampled": 4,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.6808510638297872,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "arkriny",
       "account_created_at": "2022-03-19T11:00:28Z",
@@ -27,6 +27,6 @@
     "readme_len": 3599
   },
   "slow_fetched_at": "2026-12-12T18:58:26.342258154Z",
-  "commits_etag": "\"1e30a3984854769f7ad95d4ae6f0447d13b4827d8723fda56710fdf1e596931a\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"78b2d294f438b2e6d741b1a476c10c10930af468783ff2e11ca93cebbf488c4f\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

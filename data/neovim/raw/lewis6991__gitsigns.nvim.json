@@ -1,20 +1,20 @@
 {
   "slug": "lewis6991/gitsigns.nvim",
-  "fetched_at": "2026-12-22T10:41:32.553015115Z",
+  "fetched_at": "2026-12-24T10:52:41.127901969Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7331,
-    "forks": 318,
+    "stars": 7334,
+    "forks": 317,
     "description": "Git integration for buffers",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-15T10:17:59Z",
     "commits_90d": 49,
     "releases_365d": 2,
-    "median_issue_close_days": 2.0273842592592595,
-    "median_pr_close_days": 0.06212962962962963,
-    "open_issues": 32,
-    "closed_issues_sampled": 35,
+    "median_issue_close_days": 2.1028125,
+    "median_pr_close_days": 0.46986689814814814,
+    "open_issues": 31,
+    "closed_issues_sampled": 34,
     "contributors_12mo": 22,
     "top_author_commit_share": 0.8253012048192772,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 10607
   },
   "slow_fetched_at": "2026-12-15T23:36:29.734512769Z",
-  "commits_etag": "\"dcc8cd3f6ab16d38411cca5ba7c90208003f74885b3f7f1a62f25988bda1b599\"",
-  "releases_etag": "\"5bca097a3bcfa94cd0fa341fe3c9782a45449329b4c29f66c28a36eaff9d0621\""
+  "commits_etag": "\"0d17fd3c0a9fec9c781adb83320aaa9808117dd42f87ea8ebbcca95ca596e794\"",
+  "releases_etag": "\"f24ebcf3a3288e9c60cf434c9bfc30108c2353df26b5c8ebd60ab8f103cc877d\""
 }

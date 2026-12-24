@@ -1,6 +1,6 @@
 {
   "slug": "sontungexpt/url-open",
-  "fetched_at": "2026-12-22T11:05:13.986866433Z",
+  "fetched_at": "2026-12-24T11:17:47.500941145Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 11,
     "description": "A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Nix, and GitHub (no netrw required).",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-22T07:20:32Z",
-    "commits_90d": 147,
+    "last_commit_at": "2026-12-23T06:57:20Z",
+    "commits_90d": 155,
     "releases_365d": 15,
     "median_issue_close_days": 165.31819444444446,
     "median_pr_close_days": 0.0038888888888888888,
@@ -27,6 +27,6 @@
     "readme_len": 38381
   },
   "slow_fetched_at": "2026-12-12T18:59:37.156493020Z",
-  "commits_etag": "\"e3de1b72c5ca740b984aca6352b3e5ee1177ed7d59b77a95a5eb5f4e59053249\"",
-  "releases_etag": "\"9c1f06991e8dda84eb6a137f487e81749f99a0635a63486d2e6de68d81a160b0\""
+  "commits_etag": "\"6bb0e4f2607f42deeae6d33f7a39c16f4e7db0bc1f9b2d90bc8a012951117bcf\"",
+  "releases_etag": "\"4023b54ec50cbfe0b6675ee60ce91b39a9d93e65a785d0e908096d52bb11cd25\""
 }

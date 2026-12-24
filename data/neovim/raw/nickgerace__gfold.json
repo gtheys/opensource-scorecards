@@ -1,6 +1,6 @@
 {
   "slug": "nickgerace/gfold",
-  "fetched_at": "2026-12-22T10:50:42.170996094Z",
+  "fetched_at": "2026-12-24T11:02:06.901558247Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-10-30T17:33:14Z",
     "commits_90d": 3,
-    "releases_365d": 3,
+    "releases_365d": 2,
     "median_issue_close_days": 135.62255787037037,
     "median_pr_close_days": 0.023391203703703702,
     "open_issues": 8,
     "closed_issues_sampled": 13,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9615384615384616,
+    "top_author_commit_share": 0.9545454545454546,
     "top_author": {
       "login": "nickgerace",
       "account_created_at": "2018-05-16T01:21:07Z",
@@ -27,6 +27,6 @@
     "readme_len": 9165
   },
   "slow_fetched_at": "2026-12-19T09:47:32.956866488Z",
-  "commits_etag": "\"788b2cde4104f2ead8d882df7de11fb12a608bb3d1e1b8b8764805a1f192cb90\"",
-  "releases_etag": "\"9673f5565d7073e176c48b285560afd8cb10c5e2e4ada46ed7636a406e455c8e\""
+  "commits_etag": "\"313573857e0974502874042b749e430c1d0c52253497191347b3629284586862\"",
+  "releases_etag": "\"4ce07bdf5e6b68a9b304648f6520c7d322332898542b9696eb3cc646c3917a3a\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "crivotz/nv-ide",
-  "fetched_at": "2026-12-22T10:24:33.898989059Z",
+  "fetched_at": "2026-12-24T10:34:04.422810317Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 648,
+    "stars": 647,
     "forks": 57,
     "description": "Neovim custom configuration, oriented for full stack developers (Ruby on Rails, ruby, php, html, css, SCSS, javascript)",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 3772
   },
   "slow_fetched_at": "2026-12-13T17:54:38.221715378Z",
-  "commits_etag": "\"03dcb2d4db31fe8fe44dd94640a32f080cca8dd4b501f7709f46857e5d457e7a\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"b402d8f2f2abfc669a554d933ec7ad0f9e6c2e32affd53fc11212847bc69caf4\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

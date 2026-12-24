@@ -1,10 +1,10 @@
 {
   "slug": "rmagatti/goto-preview",
-  "fetched_at": "2026-12-22T11:00:13.670956207Z",
+  "fetched_at": "2026-12-24T11:12:34.571452195Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1061,
+    "stars": 1060,
     "forks": 35,
     "description": "A small Neovim plugin for previewing definitions using floating windows.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 7001
   },
   "slow_fetched_at": "2026-12-11T20:27:34.511733490Z",
-  "commits_etag": "\"3228aa361d03439b3d01afe68a4e2426c424773a860b33bea2f1f51e18afd9e6\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"6b862d5253c793ddd4fe71777fb607d289a08b9a4c540b8438f55ba0c21c0b7d\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

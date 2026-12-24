@@ -1,6 +1,6 @@
 {
   "slug": "milanglacier/minuet-ai.nvim",
-  "fetched_at": "2026-12-22T10:46:31.123817013Z",
+  "fetched_at": "2026-12-24T10:57:48.366726073Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 70,
     "description": "💃 Dance with Intelligence in Your Code. Minuet offers code completion as-you-type from popular LLMs including OpenAI, Gemini, Claude, Ollama, Llama.cpp, Codestral, and more.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-18T00:12:14Z",
-    "commits_90d": 10,
+    "last_commit_at": "2026-12-24T09:21:01Z",
+    "commits_90d": 12,
     "releases_365d": 3,
-    "median_issue_close_days": 1.5853587962962963,
-    "median_pr_close_days": 0.8933449074074074,
-    "open_issues": 16,
+    "median_issue_close_days": 1.9685474537037035,
+    "median_pr_close_days": 1.1397337962962961,
+    "open_issues": 15,
     "closed_issues_sampled": 26,
     "contributors_12mo": 7,
-    "top_author_commit_share": 0.9512195121951219,
+    "top_author_commit_share": 0.952,
     "top_author": {
       "login": "milanglacier",
       "account_created_at": "2018-12-09T07:04:07Z",
@@ -27,6 +27,6 @@
     "readme_len": 75047
   },
   "slow_fetched_at": "2026-12-15T23:43:18.923110989Z",
-  "commits_etag": "\"81a8ddb4615692e09d83215140bf361d407274c81bf3280b3e9fb3d2dad353a0\"",
-  "releases_etag": "\"5a6336413a44a80eb70dfde869c30477c79204231a6f1afbf47396680bd4ad39\""
+  "commits_etag": "\"42995c2cde52918347a6b7be33861dcfed63fdf6f93e25768f7154656a2e881c\"",
+  "releases_etag": "\"52cfa37c0fb2ec57acbab554fc74be5926db8bfe6f6540410d0397d4feccd9a9\""
 }

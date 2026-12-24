@@ -1,6 +1,6 @@
 {
   "slug": "dense-analysis/neural",
-  "fetched_at": "2026-12-22T10:26:16.913434510Z",
+  "fetched_at": "2026-12-24T10:36:07.031783775Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 25.684936342592593,
     "median_pr_close_days": 10.018773148148147,
-    "open_issues": 18,
+    "open_issues": 21,
     "closed_issues_sampled": 28,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 7400
   },
   "slow_fetched_at": "2026-12-13T17:56:40.456816098Z",
-  "commits_etag": "\"4816eec1dd99aed2c1d604a5ee599f436237e609baa8bdbb3bc05ac426a0e617\"",
-  "releases_etag": "\"eb290c7cfec48a58e3826415e91074b1be5ba2702bc7ff9d1f6365ff17a58f22\""
+  "commits_etag": "\"42f2a9327aa76e00c72f18dd10fda2b0db45e3a384db78f64a406f3859b1e6f7\"",
+  "releases_etag": "\"ed873abd1170fc8c4063564341f2ecb456d0b28f0b10dad464d871f3c2d0056d\""
 }

@@ -1,20 +1,20 @@
 {
   "slug": "stevearc/overseer.nvim",
-  "fetched_at": "2026-12-22T11:06:04.751419224Z",
+  "fetched_at": "2026-12-24T11:18:39.213366501Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1962,
-    "forks": 112,
+    "stars": 1963,
+    "forks": 114,
     "description": "A task runner and job management plugin for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-13T15:47:19Z",
     "commits_90d": 4,
     "releases_365d": 1,
-    "median_issue_close_days": 13.472291666666667,
-    "median_pr_close_days": 20.4871875,
-    "open_issues": 94,
-    "closed_issues_sampled": 13,
+    "median_issue_close_days": 13.565497685185186,
+    "median_pr_close_days": 20.000920138888887,
+    "open_issues": 95,
+    "closed_issues_sampled": 14,
     "contributors_12mo": 16,
     "top_author_commit_share": 0.4827586206896552,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 10615
   },
   "slow_fetched_at": "2026-12-16T14:24:43.084248129Z",
-  "commits_etag": "\"a9280691304ac5188a95ca0cf5233d13bf9f8e85f53d6946d40fe1fe580108e3\"",
-  "releases_etag": "\"7888fdf04c1d9b10d16addd543fab79396ed01c9143ad47b8cf39ec91ea50186\""
+  "commits_etag": "\"f2fd59fce96badd77a204e2032bc514fe6274a4376d5c1d48592958a8797fa13\"",
+  "releases_etag": "\"f726fb8f3773e90a3fbcef1fd582f38ddff3593f42d577032ee69b22936bb514\""
 }

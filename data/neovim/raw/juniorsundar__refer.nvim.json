@@ -1,6 +1,6 @@
 {
   "slug": "juniorsundar/refer.nvim",
-  "fetched_at": "2026-12-22T10:38:12.619589586Z",
+  "fetched_at": "2026-12-24T10:49:20.820109257Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 4,
     "description": "Picker that doesn't get in your way",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-01T05:55:07Z",
-    "commits_90d": 4,
+    "last_commit_at": "2026-12-22T20:07:24Z",
+    "commits_90d": 5,
     "releases_365d": 9,
     "median_issue_close_days": 4.38818287037037,
     "median_pr_close_days": 4.924554398148148,
     "open_issues": 2,
     "closed_issues_sampled": 3,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9727272727272728,
+    "top_author_commit_share": 0.972972972972973,
     "top_author": {
       "login": "juniorsundar",
       "account_created_at": "2017-01-06T16:40:34Z",
@@ -27,6 +27,6 @@
     "readme_len": 17447
   },
   "slow_fetched_at": "2026-12-15T23:31:51.069364545Z",
-  "commits_etag": "\"0f743867b9d82fedcf9413af670eda9bb1ff067c090ce3471b4697a4fed49e04\"",
-  "releases_etag": "\"0c10114851ac86fa25a7e274ba8573fc5d56c3d02b51f1ef333c09f8f6a3e8d3\""
+  "commits_etag": "\"5b57052f28e468954eef427019561fea1025b30fbd06c6260c7693b14aedeaad\"",
+  "releases_etag": "\"2a18b90c8d3a3485d13fa0b0a38a0522d847f6850b77242658581166b3978f5a\""
 }

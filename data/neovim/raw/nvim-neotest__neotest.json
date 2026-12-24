@@ -1,10 +1,10 @@
 {
   "slug": "nvim-neotest/neotest",
-  "fetched_at": "2026-12-22T10:52:48.787008163Z",
+  "fetched_at": "2026-12-24T11:04:25.697358988Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3124,
+    "stars": 3123,
     "forks": 191,
     "description": "An extensible framework for interacting with tests within NeoVim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 17783
   },
   "slow_fetched_at": "2026-12-11T20:17:42.117884234Z",
-  "commits_etag": "\"42a99ee2d3aa620cf70c9fb5f2656a399d756e066d7be23868f1909f4fe5da6b\"",
-  "releases_etag": "\"bb07f3b8993c889a64c51b7f6da8fd3423379ca392266ccf5931b5f563a349cd\""
+  "commits_etag": "\"e14fbf802468ad670e2d8b48c22ab4f027fa3f7967cc63c369f7e318243fe0f2\"",
+  "releases_etag": "\"d04bba33569005bc693ccb1d7ac70780c29a22ddef5ebc4eb6e7482ed537a4d8\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "magicduck/grug-far.nvim",
-  "fetched_at": "2026-12-22T10:44:06.133733984Z",
+  "fetched_at": "2026-12-24T10:55:22.761934501Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2040,
-    "forks": 58,
+    "forks": 59,
     "description": "Find And Replace plugin for neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-21T22:19:32Z",
-    "commits_90d": 6,
+    "last_commit_at": "2026-12-24T00:32:33Z",
+    "commits_90d": 12,
     "releases_365d": 0,
     "median_issue_close_days": 6.36957175925926,
-    "median_pr_close_days": 0.12708333333333333,
-    "open_issues": 1,
+    "median_pr_close_days": 0.08344907407407408,
+    "open_issues": 2,
     "closed_issues_sampled": 25,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.4936708860759494,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.49382716049382713,
     "top_author": {
       "login": "MagicDuck",
       "account_created_at": "2009-06-14T07:45:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 28054
   },
   "slow_fetched_at": "2026-12-15T23:40:01.546415191Z",
-  "commits_etag": "\"a77e1b76e348192df7e506985e1bf7d7a73034fb442ecab799d419bee51b62be\"",
-  "releases_etag": "\"6c3b0b9dc7571e22d71e233224db7f51360d5341e296b802bf5027c0f22c48d5\""
+  "commits_etag": "\"43e7c0e5b9d487fd5b8ce44fd00c958b233aa6938ca9145c85b23e3e5cce1050\"",
+  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
 }

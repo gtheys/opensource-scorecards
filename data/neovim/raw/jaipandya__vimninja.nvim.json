@@ -1,6 +1,6 @@
 {
   "slug": "jaipandya/vimninja.nvim",
-  "fetched_at": "2026-12-22T10:35:51.627859693Z",
+  "fetched_at": "2026-12-24T10:46:49.334779406Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,9 +8,9 @@
     "forks": 0,
     "description": "A Vim coach for Neovim: spots slow habits as you edit and shows the faster way. Plus a daily review, the free lessons and Vim golf, played in your own config.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-09T18:01:52Z",
-    "commits_90d": 7,
-    "releases_365d": 5,
+    "last_commit_at": "2026-12-23T08:53:23Z",
+    "commits_90d": 8,
+    "releases_365d": 6,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 10912
   },
   "slow_fetched_at": "2026-12-08T14:51:58.132256645Z",
-  "commits_etag": "\"133e021ce70e6ee378d09e5aec21b5643125d3bd895073984e99cc89fcf62306\"",
-  "releases_etag": "\"3b4b39dbd096bd269ac512a9ed056e8ba08702303550f3d2f1c8e5cb50968081\""
+  "commits_etag": "\"730bd3f2245bcac54641c0ef976b785d1da62845c833fe2a7a04f0445a3f4563\"",
+  "releases_etag": "\"dc4823c04946ede8f32928572d957e481f18260d53f9339bb92dab81efcdb7c5\""
 }
