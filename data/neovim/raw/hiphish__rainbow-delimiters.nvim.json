@@ -1,6 +1,6 @@
 {
   "slug": "hiphish/rainbow-delimiters.nvim",
-  "fetched_at": "2026-12-24T10:44:34.246701642Z",
+  "fetched_at": "2026-12-25T10:54:50.069626090Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 15.350885416666667,
     "median_pr_close_days": 8.382488425925926,
-    "open_issues": 25,
+    "open_issues": 26,
     "closed_issues_sampled": 28,
     "contributors_12mo": 10,
     "top_author_commit_share": 0.8142857142857143,
@@ -27,6 +27,6 @@
     "readme_len": 8392
   },
   "slow_fetched_at": "2026-12-13T18:06:17.059719546Z",
-  "commits_etag": "\"e1759ea866df828de2645653af6ddca6b0de9f006393d753b2521b97fedc472c\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"cd5e30f686cd9db2a8e8ad4f37043937099fa581870f4704e693ceff949873ba\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

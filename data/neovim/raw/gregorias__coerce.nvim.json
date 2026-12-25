@@ -1,6 +1,6 @@
 {
   "slug": "gregorias/coerce.nvim",
-  "fetched_at": "2026-12-24T10:43:25.984154271Z",
+  "fetched_at": "2026-12-25T10:53:43.736657449Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 8,
     "description": "A Neovim plugin for changing keyword case.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-12-21T07:19:14Z",
-    "commits_90d": 24,
+    "last_commit_at": "2026-12-25T10:20:11Z",
+    "commits_90d": 26,
     "releases_365d": 0,
     "median_issue_close_days": 2.8697453703703704,
     "median_pr_close_days": 0.38068287037037035,
@@ -27,6 +27,6 @@
     "readme_len": 9464
   },
   "slow_fetched_at": "2026-12-13T18:04:58.112737254Z",
-  "commits_etag": "\"07508ef4cb263e1d8d62f9111ab6907ac930b24ede131754671b146a324fb289\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"5ed841a58929f36a5d7d528f5d170c23057b342c9b3a76ed3491aa34c63f0eb9\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

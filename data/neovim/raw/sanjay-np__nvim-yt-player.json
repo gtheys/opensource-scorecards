@@ -1,6 +1,6 @@
 {
   "slug": "sanjay-np/nvim-yt-player",
-  "fetched_at": "2026-12-24T11:14:58.583138783Z",
+  "fetched_at": "2026-12-25T11:24:36.142652814Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 0,
     "description": "nvim-yt-player is a Neovim plugin for playing YouTube audio directly from Neovim using mpv + yt-dlp via IPC socket. Features include a premium ASCII visualizer UI, interactive search picker, queue editor, SponsorBlock integration, and full playback controls.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-18T06:51:33Z",
-    "commits_90d": 10,
+    "last_commit_at": "2026-12-25T10:55:33Z",
+    "commits_90d": 18,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.17182291666666666,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9545454545454546,
+    "top_author_commit_share": 0.9615384615384616,
     "top_author": {
       "login": "sanjay-np",
       "account_created_at": "2017-05-19T09:46:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 20455
   },
   "slow_fetched_at": "2026-12-12T18:56:40.159793103Z",
-  "commits_etag": "\"2daa6e7c12cc215df05cee157f03bdf00f6c354d3647a8e5d5b5f7d63c53e3a1\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"6259a9c931d05fbfea8ddc69d9b3c5e9bfcea3490588b87fe7b9a6f79dc4a01a\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

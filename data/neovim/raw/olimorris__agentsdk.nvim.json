@@ -1,0 +1,32 @@
+{
+  "slug": "olimorris/agentsdk.nvim",
+  "fetched_at": "2026-12-25T11:17:11.083321835Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 15,
+    "forks": 1,
+    "description": "📦️ The SDK for connecting Neovim plugins to LLMs and agents, over HTTP and ACP",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-25T10:06:23Z",
+    "commits_90d": 46,
+    "releases_365d": 4,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.00855324074074074,
+    "open_issues": 2,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "olimorris",
+      "account_created_at": "2014-11-02T11:41:08Z",
+      "other_repos_star_sum": 9620
+    },
+    "has_ci": true,
+    "has_tests": true,
+    "readme_len": 2956
+  },
+  "slow_fetched_at": "2026-12-25T11:17:11.083321835Z",
+  "commits_etag": "\"cdf1523775d3b6b3939a87698847da2e30798c5353c07536934b79cf37528177\"",
+  "releases_etag": "\"03b38c1b0951ccd3490884e52f1c877dad2688c087b28c00f71dcc737c7af154\""
+}

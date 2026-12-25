@@ -1,6 +1,6 @@
 {
   "slug": "letieu/jira.nvim",
-  "fetched_at": "2026-12-24T10:52:38.825915564Z",
+  "fetched_at": "2026-12-25T11:02:59.634556397Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "I got tired of opening my browser for Jira",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-26T02:56:04Z",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "releases_365d": 19,
     "median_issue_close_days": 15.655972222222223,
     "median_pr_close_days": 0.006273148148148148,
     "open_issues": 4,
     "closed_issues_sampled": 14,
     "contributors_12mo": 9,
-    "top_author_commit_share": 0.7681159420289855,
+    "top_author_commit_share": 0.78125,
     "top_author": {
       "login": "letieu",
       "account_created_at": "2019-08-01T10:14:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 7878
   },
   "slow_fetched_at": "2026-12-15T23:36:26.412577684Z",
-  "commits_etag": "\"84743424ed83d8952ddfe45bcf10310e75a455006f6596e225a8543828c1c24a\"",
-  "releases_etag": "\"cc80ef25b449917973735f0fa9f7a473d6ab6ffd1e550e7e240a1b50055bde74\""
+  "commits_etag": "\"fc38e9c7880d8d7e2effb858ef260fab643a1c474bec8ac586cdfa026a9d4f48\"",
+  "releases_etag": "\"088837ea4e96238c2bbf9855c67ea59c29bd56c01c24b6132b430f5b9a756023\""
 }

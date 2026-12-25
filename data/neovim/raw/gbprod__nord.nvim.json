@@ -1,6 +1,6 @@
 {
   "slug": "gbprod/nord.nvim",
-  "fetched_at": "2026-12-24T10:42:06.742858274Z",
+  "fetched_at": "2026-12-25T10:52:29.756097580Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "gbprod",
-      "account_created_at": "2013-03-02T20:23:41Z",
-      "other_repos_star_sum": 3081
+      "login": "ironbars",
+      "account_created_at": "2015-11-21T19:17:29Z",
+      "other_repos_star_sum": 5
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7186
   },
   "slow_fetched_at": "2026-12-13T18:03:31.283291922Z",
-  "commits_etag": "\"6bc5c65b05bd87c661d9a5b64b1c02f0d4f8d169f480173d29af55dfa53c3e63\"",
-  "releases_etag": "\"987798290611cf39044b3d42559b86862781df85b9feeb1c50a427e1c56c9071\""
+  "commits_etag": "\"94ebbd64878e94ecc2580c0f4a6545a6042586b4f6f660e7feea7ae7d582c311\"",
+  "releases_etag": "\"426b8e168e2441e169d858f1be5d0f82545b6bcfceb65e2de2b8e43fd3d1c276\""
 }

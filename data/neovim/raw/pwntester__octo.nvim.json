@@ -1,11 +1,11 @@
 {
   "slug": "pwntester/octo.nvim",
-  "fetched_at": "2026-12-24T11:09:27.948189315Z",
+  "fetched_at": "2026-12-25T11:19:25.175836076Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3429,
-    "forks": 253,
+    "forks": 254,
     "description": "Edit and review GitHub issues and pull requests from the comfort of your favorite editor",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-25T21:11:39Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 59.42758680555555,
     "median_pr_close_days": 6.060943287037038,
-    "open_issues": 256,
+    "open_issues": 261,
     "closed_issues_sampled": 14,
     "contributors_12mo": 34,
     "top_author_commit_share": 0.376,
@@ -27,6 +27,6 @@
     "readme_len": 64468
   },
   "slow_fetched_at": "2026-12-11T20:23:47.391849815Z",
-  "commits_etag": "\"8ba9cd7d65d02266ccbbb642b1ded3f705f45e1836fb6ab5363da03c88b009b2\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"f8e00e939799fb403291369f771da9da84f480f27c4ac7731bb9d3f8bc5767c4\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

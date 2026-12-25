@@ -1,6 +1,6 @@
 {
   "slug": "irdis/swimd",
-  "fetched_at": "2026-12-24T10:46:08.574690291Z",
+  "fetched_at": "2026-12-25T10:56:19.180963798Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -24,9 +24,9 @@
     },
     "has_ci": false,
     "has_tests": true,
-    "readme_len": 2501
+    "readme_len": 3091
   },
-  "slow_fetched_at": "2026-11-24T14:13:11.181315790Z",
-  "commits_etag": "\"ced1dd2f6df92b93a0105fcfa3f50dcbae810181fda6f23ba3ff868a06a6d351\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "slow_fetched_at": "2026-12-25T10:56:19.180963798Z",
+  "commits_etag": "\"06dde661b55d48d7c0aa2c337b90b714e69bde3ceba191805a50ac1a83c90215\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

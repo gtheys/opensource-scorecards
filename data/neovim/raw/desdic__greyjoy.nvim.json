@@ -1,6 +1,6 @@
 {
   "slug": "desdic/greyjoy.nvim",
-  "fetched_at": "2026-12-24T10:36:11.959356191Z",
+  "fetched_at": "2026-12-25T10:46:56.937395270Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 4,
     "description": "Launcher for Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-24T11:57:34Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 0.6917245370370371,
     "median_pr_close_days": 0.002199074074074074,
     "open_issues": 0,
     "closed_issues_sampled": 5,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "desdic",
-      "account_created_at": "2015-07-08T19:22:11Z",
-      "other_repos_star_sum": 260
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13080
   },
   "slow_fetched_at": "2026-12-13T17:56:45.945258270Z",
-  "commits_etag": "\"71496b3c8ad46b1cc2ee7a3c982939f6089f95c92b1319ae7eeeab3da02954ab\"",
-  "releases_etag": "\"1b8c60bb8021b624a44efa366834c3267164ddde43c77986e6d85f42b096ef84\""
+  "commits_etag": "\"4568f361eccfd0cf09ab6b17377ab5de1adfd2b6fcea3919447c8bd4f97b2ef2\"",
+  "releases_etag": "\"57c4df04aa5e98ca5b1bb485efc579203d1fd691581e6acb8498e3076514d5bc\""
 }

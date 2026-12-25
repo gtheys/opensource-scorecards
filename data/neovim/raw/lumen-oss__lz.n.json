@@ -1,10 +1,10 @@
 {
   "slug": "lumen-oss/lz.n",
-  "fetched_at": "2026-12-24T10:54:37.928389428Z",
+  "fetched_at": "2026-12-25T11:05:01.096505508Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 306,
+    "stars": 307,
     "forks": 16,
     "description": "🦥 A dead simple lazy-loading Lua library for Neovim plugins.",
     "license_spdx": "GPL-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 22195
   },
   "slow_fetched_at": "2026-12-15T23:39:04.336706046Z",
-  "commits_etag": "\"74a9f314252acb0e7ac7d16195ac5169d55830fa7d951a7dd5bd6cf4733c2740\"",
-  "releases_etag": "\"14036214c1829fed6013a8b980ca9d3d12c4f4caab46cd5db2e926f304951dc4\""
+  "commits_etag": "\"fe73e1ef85323e8be46c2ad3191f9204ee76c79bb5dceda8b51c343ed10263b1\"",
+  "releases_etag": "\"047319c0475dcc098d6cff4f642ff58ae66065e088f3f2edb6b6c3e8379b2e58\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "refine-sh/refine.nvim",
-  "fetched_at": "2026-12-24T11:11:40.248211729Z",
+  "fetched_at": "2026-12-25T11:21:24.344207608Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 0,
     "description": "Local-first AI grammar checker and writing assistant for Neovim. Private, offline grammar and fluency suggestions from an on-device LLM, powered by Refine for macOS.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-23T06:02:39Z",
-    "commits_90d": 7,
-    "releases_365d": 2,
+    "last_commit_at": "2026-12-24T19:18:18Z",
+    "commits_90d": 13,
+    "releases_365d": 3,
     "median_issue_close_days": 21.53193287037037,
     "median_pr_close_days": 0.005162037037037037,
     "open_issues": 0,
     "closed_issues_sampled": 1,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9444444444444444,
+    "top_author_commit_share": 0.9523809523809523,
     "top_author": {
       "login": "runjuu",
       "account_created_at": "2015-04-18T03:40:56Z",
@@ -27,6 +27,6 @@
     "readme_len": 11875
   },
   "slow_fetched_at": "2026-12-11T20:26:23.805911142Z",
-  "commits_etag": "\"680485227191ef95be33dee94921e78e763e1b520ba10f09fdd5c0d6d20401c5\"",
-  "releases_etag": "\"58a97179d6a9afeeff954155c82cfd001ac6b945645edf233f28e16f44fa8597\""
+  "commits_etag": "\"9207ed383efbe68d67ff69cffc9b7b0c7e89056ab71d318bd60e4afa488729a6\"",
+  "releases_etag": "\"1357f2cbaeae3ba4447d7e4dd4e1c64841e8ac14d3475cbfe4f6fae579989147\""
 }

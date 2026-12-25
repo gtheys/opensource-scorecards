@@ -1,6 +1,6 @@
 {
   "slug": "dlants/magenta.nvim",
-  "fetched_at": "2026-12-24T10:36:26.469425741Z",
+  "fetched_at": "2026-12-25T10:47:10.401694326Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A tool-use-focused LLM plugin for neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-21T20:32:21Z",
-    "commits_90d": 188,
+    "commits_90d": 180,
     "releases_365d": 0,
     "median_issue_close_days": 701.9103935185185,
     "median_pr_close_days": 0.017546296296296296,
@@ -27,6 +27,6 @@
     "readme_len": 17979
   },
   "slow_fetched_at": "2026-12-13T17:57:03.152806887Z",
-  "commits_etag": "\"b916ae49bbcd1165420c9ae9e5803e34879df1f0a25ecccc7ef07aa082c5ffb9\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"c393cf3eabb4bc52f62d57e8d540eb29aa06b448cc58407544ff102f47ed9167\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

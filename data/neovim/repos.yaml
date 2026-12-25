@@ -68,6 +68,7 @@ repos:
   - akioweh/lsp-document-highlight.nvim
   - akmadan23/local-session.nvim
   - akrawchyk/awesome-vim
+  - akythedev/iz.nvim
   - al1-ce/just.nvim
   - alanfortlink/blackjack.nvim
   - alec-gibson/nvim-tetris
@@ -341,6 +342,7 @@ repos:
   - doodleesc/translator.nvim
   - dpezto/chezmoi-template.nvim
   - dracula/vim
+  - drealform/contrepoint.nvim
   - drkjeff16/boolean-toggle.nvim
   - drkjeff16/nvim-luaref
   - drkjeff16/nvim-plugin-boilerplate
@@ -682,6 +684,7 @@ repos:
   - kr40/nvim-macros
   - krady21/compiler-explorer.nvim
   - krissen/blink-cmp-bibtex
+  - kristiandupont/schemalint
   - kryptamine/gruber-darker-renaissance
   - kurama622/clean-diagnostic
   - kurama622/llm.nvim
@@ -737,6 +740,7 @@ repos:
   - lucastavaresa/simpleindentguides.nvim
   - lucastavaresa/singlecomment.nvim
   - ludopinelli/comment-box.nvim
+  - luigimorel/schemalint.nvim
   - luisiacc/gruvbox-baby
   - lukas-reineke/cmp-under-comparator
   - lukas-reineke/indent-blankline.nvim
@@ -1001,6 +1005,7 @@ repos:
   - olical/aniseed
   - olical/conjure
   - olical/nfnl
+  - olimorris/agentsdk.nvim
   - olimorris/codecompanion.nvim
   - olimorris/onedarkpro.nvim
   - olimorris/persisted.nvim
@@ -1202,6 +1207,7 @@ repos:
   - shatur/neovim-session-manager
   - shatur/neovim-tasks
   - shaunsingh/nord.nvim
+  - shellheim/ashaar.nvim
   - shellraining/hlchunk.nvim
   - shortcuts/no-neck-pain.nvim
   - sidofc/carbon.nvim

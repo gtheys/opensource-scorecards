@@ -1,11 +1,11 @@
 {
   "slug": "stevearc/aerial.nvim",
-  "fetched_at": "2026-12-24T11:18:21.617582674Z",
+  "fetched_at": "2026-12-25T11:27:58.248301720Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2376,
-    "forks": 122,
+    "stars": 2378,
+    "forks": 123,
     "description": "Neovim plugin for a code outline window",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-09T20:43:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 27053
   },
   "slow_fetched_at": "2026-12-12T19:00:17.162775795Z",
-  "commits_etag": "\"120078e89646723808fadf7b60d33f3463a8f10b649b12f79f26f8f99736ca0a\"",
-  "releases_etag": "\"00c3b18eb280c25ed37a00ce81a38c900d7f679b45f135e7da84b9d8a89b4457\""
+  "commits_etag": "\"0de28ab9cd045406ea35d6e622c111467e95b58062f66284e43d0fd084659bb1\"",
+  "releases_etag": "\"3d627c8290070b6d2233aea4918302481925ab7661fd2df4c3659992111266f7\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "nvim-telescope/telescope.nvim",
-  "fetched_at": "2026-12-24T11:04:50.948488914Z",
+  "fetched_at": "2026-12-25T11:15:05.720137244Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 19994,
+    "stars": 19999,
     "forks": 987,
     "description": "Find, Filter, Preview, Pick. All lua, all the time.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 31334
   },
   "slow_fetched_at": "2026-12-11T20:18:13.944448397Z",
-  "commits_etag": "\"f03ed438900cae11062bb46f34867d674fb674b365e73a8e2fe4806e55e3dc24\"",
-  "releases_etag": "\"e71bd5b0d3ff00a074fed3164b6afac616368241a76bb529d120c8d783e277cb\""
+  "commits_etag": "\"8058e1cb28c4bac7037b3a2a20602652f945bfe7cfb583af87602bdc2a45a9c9\"",
+  "releases_etag": "\"9a3e648ba98017b769242f6e34e2b406aa92c44183c71ba371a3f2c79b6ae6be\""
 }

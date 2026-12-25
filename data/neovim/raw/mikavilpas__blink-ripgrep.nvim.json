@@ -1,6 +1,6 @@
 {
   "slug": "mikavilpas/blink-ripgrep.nvim",
-  "fetched_at": "2026-12-24T10:57:26.276785024Z",
+  "fetched_at": "2026-12-25T11:07:52.402143402Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,10 +9,10 @@
     "description": "Ripgrep/gitgrep source for the blink.cmp Neovim completion plugin",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-13T11:27:57Z",
-    "commits_90d": 12,
+    "commits_90d": 9,
     "releases_365d": 5,
     "median_issue_close_days": 1.494560185185185,
-    "median_pr_close_days": 0.001736111111111111,
+    "median_pr_close_days": 0.001724537037037037,
     "open_issues": 1,
     "closed_issues_sampled": 1,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13222
   },
   "slow_fetched_at": "2026-12-15T23:42:51.393239427Z",
-  "commits_etag": "\"351377854ca450b257592f79d427935b2c82093501774fcd1d3bf20124779160\"",
-  "releases_etag": "\"163e56460d8c5ed40b2368c81e668ffb5f3d1169297bd38fb4a2f52db8701d1e\""
+  "commits_etag": "\"76b3c0bf2454419201886e7974e81d9a14a6549f7fee4f358910ba0e2f07cae2\"",
+  "releases_etag": "\"f997e09a2fd81f495ea4f56c8e1a2406b38defe30c4877ce22c48b1be93fb61e\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "okram78/vahti.nvim",
-  "fetched_at": "2026-12-24T11:06:41.051263618Z",
+  "fetched_at": "2026-12-25T11:16:48.197953473Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim 0.12 vim.pack update watcher",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-11T12:30:49Z",
-    "commits_90d": 6,
+    "commits_90d": 3,
     "releases_365d": 7,
     "median_issue_close_days": 0.1103125,
     "median_pr_close_days": 0.00042245370370370375,
@@ -27,6 +27,6 @@
     "readme_len": 3413
   },
   "slow_fetched_at": "2026-12-11T20:20:18.632896046Z",
-  "commits_etag": "\"dee40bf4d3fe2236e87d96bbf51dcb88d3aac8ecf7d09c6c22e3dce11108a5ef\"",
-  "releases_etag": "\"2515851672d82f2745f269ce1e7fe32004759b5efea718df38c8c2f3ff5a2451\""
+  "commits_etag": "\"787eaff5b289104b4430e1b0b6ad204dca6efa46e22baf2a27b6b29014e7d1f8\"",
+  "releases_etag": "\"bfb88d452c73992df7853865bcfcdf6d2519bd42cb206d153d0fe01064b769ef\""
 }

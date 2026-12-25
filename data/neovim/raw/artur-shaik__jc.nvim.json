@@ -1,6 +1,6 @@
 {
   "slug": "artur-shaik/jc.nvim",
-  "fetched_at": "2026-12-24T10:27:35.629287565Z",
+  "fetched_at": "2026-12-25T10:38:28.451181297Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A Java productivity layer for Neovim on top of an externally managed jdtls: class creation, code generation, test/build runners, refactorings",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-20T06:58:56Z",
-    "commits_90d": 24,
+    "commits_90d": 23,
     "releases_365d": 13,
     "median_issue_close_days": 8.383269675925925,
     "median_pr_close_days": 0.30291666666666667,
@@ -27,6 +27,6 @@
     "readme_len": 39717
   },
   "slow_fetched_at": "2026-12-13T17:47:42.439332079Z",
-  "commits_etag": "\"951e1f239085f5958f5ab6c86cb64028531b859f03e5e54a46627cc2413ef9b7\"",
-  "releases_etag": "\"60c187fde88aca9f8bc0d4b66f2d1bf87b8b98aa7f2a75a3788ce7948a8ea7fe\""
+  "commits_etag": "\"12cbc800fa4ded806b2eb44d2ad9bd85965033f71c7b8788e8d96592f6045fd6\"",
+  "releases_etag": "\"2816704d8e28951a293f233a2af97452fa73f1bf5059faf75b03b7d319ad4795\""
 }

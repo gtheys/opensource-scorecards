@@ -1,6 +1,6 @@
 {
   "slug": "pebeto/dookie.nvim",
-  "fetched_at": "2026-12-24T11:08:13.956435234Z",
+  "fetched_at": "2026-12-25T11:18:16.263369603Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 2,
     "description": "A color scheme inspired by Plan9's acme editor, but with a personal touch.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-05-05T15:18:22Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-25T00:42:53Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 1706
   },
   "slow_fetched_at": "2026-12-11T20:22:11.898484627Z",
-  "commits_etag": "\"7e2efe9536eb6bce8227c3c2657a29b07146af411c52356201a15d3171bdc796\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"1abf29967608d19fc2f9e5d9fc27f81319e27ab32b45e3aed7694cf651efdf80\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

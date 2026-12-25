@@ -1,6 +1,6 @@
 {
   "slug": "oxidescheme/nvim",
-  "fetched_at": "2026-12-24T11:07:50.150749802Z",
+  "fetched_at": "2026-12-25T11:17:53.206200211Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A minimalist colorscheme for neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-04T16:43:57Z",
-    "commits_90d": 14,
+    "commits_90d": 10,
     "releases_365d": 0,
     "median_issue_close_days": 83.21451388888889,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 5165
   },
   "slow_fetched_at": "2026-12-11T20:21:40.784894930Z",
-  "commits_etag": "\"7f161650aab47655a2b2fe5dab9ad3dc60757958473777523833a208911280e8\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"8603b78184626e5925469e3340262d8ce9d3de08f76668a3378307bfed61990e\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

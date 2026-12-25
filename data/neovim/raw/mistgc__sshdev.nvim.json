@@ -1,10 +1,10 @@
 {
   "slug": "mistgc/sshdev.nvim",
-  "fetched_at": "2026-12-24T10:58:08.648025866Z",
+  "fetched_at": "2026-12-25T11:08:36.493308551Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "description": "Like VS Code's Remote SSH, but for Neovim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 42702
   },
   "slow_fetched_at": "2026-11-25T13:34:30.254078388Z",
-  "commits_etag": "\"535bf8f1d92c1109ced0ea1ed0b1b9ef1282199a1aa70bbb8d9fa29cc792ca59\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"0506ef35ad747ae5c692b9bf4df5729cbe24e8208fa28c81dfe826dc42575b11\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

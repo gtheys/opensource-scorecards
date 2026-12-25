@@ -1,6 +1,6 @@
 {
   "slug": "dobsontom/dbt-ft.nvim",
-  "fetched_at": "2026-12-24T10:36:58.205929521Z",
+  "fetched_at": "2026-12-25T10:47:39.633474449Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 15,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0015393518518518519,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 5639
   },
   "slow_fetched_at": "2026-12-13T17:57:35.067727285Z",
-  "commits_etag": "\"f137cece0a6e6201ea0a410e9076bd8da12d5b8b2b18ecf7d67cd4ad73a0092e\"",
-  "releases_etag": "\"be3e7222a61a006b881b1a63354851a671b61270b3e73dd80ff98ae7f6cbd518\""
+  "commits_etag": "\"8d8a6502931254f7780a15927522307a63b10de315b5b17a10854a2dcacc60ef\"",
+  "releases_etag": "\"85818e0808936d0f7be1fcca95989600b6f64105163aebb1d6c5464dff2139f7\""
 }

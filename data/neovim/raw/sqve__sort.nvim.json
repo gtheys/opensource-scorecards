@@ -1,10 +1,10 @@
 {
   "slug": "sqve/sort.nvim",
-  "fetched_at": "2026-12-24T11:18:08.959556932Z",
+  "fetched_at": "2026-12-25T11:27:44.960324833Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 214,
+    "stars": 215,
     "forks": 4,
     "description": "Sorting plugin for Neovim that supports line-wise and delimiter sorting.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 5734
   },
   "slow_fetched_at": "2026-12-12T18:59:58.737852567Z",
-  "commits_etag": "\"e465e0db9e0b7fd602df45590048385a24eee7cd584576c84a3771ea3018b149\"",
-  "releases_etag": "\"2e192b885e73e24f7dd9845f3cdc11077cced238b46dcceadcef60518afe7ff7\""
+  "commits_etag": "\"80578fcd9c066837b9d868f2a0b4100c2af8ccf08ea50239086659805b5db68c\"",
+  "releases_etag": "\"b4b263820f2ddd3b3650809b4f394039a095b35f5f6a02d0301e06c0dd96315d\""
 }

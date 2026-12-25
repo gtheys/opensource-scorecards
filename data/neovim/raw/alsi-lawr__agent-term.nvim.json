@@ -1,6 +1,6 @@
 {
   "slug": "alsi-lawr/agent-term.nvim",
-  "fetched_at": "2026-12-24T10:26:33.654331312Z",
+  "fetched_at": "2026-12-25T10:37:25.905921879Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 1,
     "description": "Run agentic TUIs inside Neovim with persistent float/panel views and editor-context helpers.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-23T01:00:05Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-24T11:25:46Z",
+    "commits_90d": 2,
     "releases_365d": 2,
     "median_issue_close_days": 0.06139467592592593,
-    "median_pr_close_days": 0.002025462962962963,
-    "open_issues": 6,
+    "median_pr_close_days": 0.0032986111111111107,
+    "open_issues": 5,
     "closed_issues_sampled": 2,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9821428571428571,
     "top_author": {
       "login": "alsi-lawr",
       "account_created_at": "2024-08-02T11:14:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 14134
   },
   "slow_fetched_at": "2026-12-13T17:46:31.401366079Z",
-  "commits_etag": "\"56f4ba55d100d6b7d32cc21587d28e2d7717e888dfe148f5752ea3106f1defbb\"",
-  "releases_etag": "\"b81c418ddf51ec4ef5fdbb0a2aaf024064f9f0f1d1bdaf87ec43c08be249e1ce\""
+  "commits_etag": "\"8723909d37f64348f514c8c3013f3c00956b3321e8b3065a66d95a67cd4dbfb4\"",
+  "releases_etag": "\"233d53fd7a334ebe7d05183ca350235d0c7723fa3f08a3c576e7dc91783c98f9\""
 }

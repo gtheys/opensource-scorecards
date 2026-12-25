@@ -1,6 +1,6 @@
 {
   "slug": "mikesmithgh/kitty-scrollback.nvim",
-  "fetched_at": "2026-12-24T10:57:44.507554524Z",
+  "fetched_at": "2026-12-25T11:08:10.800560876Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-09-23T22:37:21Z",
     "commits_90d": 0,
     "releases_365d": 10,
-    "median_issue_close_days": 11.378431712962964,
-    "median_pr_close_days": 0.32188078703703704,
-    "open_issues": 28,
-    "closed_issues_sampled": 20,
+    "median_issue_close_days": 19.49545138888889,
+    "median_pr_close_days": 0.6864351851851852,
+    "open_issues": 26,
+    "closed_issues_sampled": 23,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.4482758620689655,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 62143
   },
   "slow_fetched_at": "2026-12-15T23:43:14.065523300Z",
-  "commits_etag": "\"dd1f9b9fef39fdc2d2e6cc0fe6b18dd0db90339a03654e42d7101470cc540cfa\"",
-  "releases_etag": "\"7ab75579d712e02814e1e6c922dba4ecb33a0028bff3f459d211020452514d61\""
+  "commits_etag": "\"e4ebc8ec4e4b7f55e7710f26b1b9f224c5b2c0aa7bd329ad98872c4eb31ed4cf\"",
+  "releases_etag": "\"81ec5eccf1566db8f37099ad39a087ca545feaad54647a2768d412691d4e747f\""
 }

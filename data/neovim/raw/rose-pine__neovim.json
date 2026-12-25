@@ -1,6 +1,6 @@
 {
   "slug": "rose-pine/neovim",
-  "fetched_at": "2026-12-24T11:13:09.947627220Z",
+  "fetched_at": "2026-12-25T11:22:49.407552931Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
-      "login": "estevesnp",
-      "account_created_at": "2023-10-12T11:26:17Z",
-      "other_repos_star_sum": 12
+      "login": "bomgar",
+      "account_created_at": "2010-09-16T09:38:23Z",
+      "other_repos_star_sum": 66
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7172
   },
   "slow_fetched_at": "2026-12-11T20:28:20.160127553Z",
-  "commits_etag": "\"a533a8c08945205056042fb79bb7ceab7780d4660c86c0b8cd522ec2d4f04e54\"",
-  "releases_etag": "\"3c2e3cd59753b061043b451b24da3e8205278ca6bcf21a2b4bcce46302976ec2\""
+  "commits_etag": "\"99f33cf7cb66ad1c7ddb822247725634df2293c6a704e8dff07277e8389dc561\"",
+  "releases_etag": "\"9047a414bddafb84001212a837d069f2a10370feae009b05878393d13e59ff8e\""
 }

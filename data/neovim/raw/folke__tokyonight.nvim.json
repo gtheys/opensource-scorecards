@@ -1,10 +1,10 @@
 {
   "slug": "folke/tokyonight.nvim",
-  "fetched_at": "2026-12-24T10:41:15.403647803Z",
+  "fetched_at": "2026-12-25T10:51:42.453056925Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8366,
+    "stars": 8367,
     "forks": 559,
     "description": "🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 21125
   },
   "slow_fetched_at": "2026-12-13T18:02:38.981952923Z",
-  "commits_etag": "\"99ff1b0a118f6c3f167df3fa415a2f062c3542f6408a6151bfd91dd8df1fabba\"",
-  "releases_etag": "\"d402d8b08affe31e798a75453b9503bade920f0f20b019a1d6108784d91cf28a\""
+  "commits_etag": "\"55443d509d8f3abd796757c7fa6ba86b281ec19a521e267d25128867be192921\"",
+  "releases_etag": "\"da7d1304c91514f07c841bde0e2ca3d7590ab43650649cf19d91def4b9c5f428\""
 }

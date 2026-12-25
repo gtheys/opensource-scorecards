@@ -1,6 +1,6 @@
 {
   "slug": "kochetkov-ma/brewpage-nvim",
-  "fetched_at": "2026-12-24T10:51:20.925655178Z",
+  "fetched_at": "2026-12-25T11:01:31.087663618Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,25 @@
     "forks": 0,
     "description": "Publish buffers/selections to brewpage.app from Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-22T07:14:45Z",
-    "commits_90d": 3,
+    "last_commit_at": "2026-12-24T22:40:41Z",
+    "commits_90d": 4,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.625,
+    "top_author_commit_share": 0.5555555555555556,
     "top_author": {
       "login": "finagra-kochetkov",
       "account_created_at": "2026-10-17T18:55:34Z",
       "other_repos_star_sum": 0
     },
     "has_ci": false,
-    "has_tests": false,
-    "readme_len": 1808
+    "has_tests": true,
+    "readme_len": 2702
   },
-  "slow_fetched_at": "2026-11-24T14:19:49.039606063Z",
-  "commits_etag": "\"dd9cd45096b7d7e3bfa5f6f28b9a67373060ad234de2fe9a6c3c9fd74069b416\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "slow_fetched_at": "2026-12-25T11:01:31.087663618Z",
+  "commits_etag": "\"84c764139c0d7a2d5b402a30471cc809dc0864d884ce09780e7475b89ef64b11\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }

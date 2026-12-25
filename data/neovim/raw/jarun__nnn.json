@@ -1,19 +1,19 @@
 {
   "slug": "jarun/nnn",
-  "fetched_at": "2026-12-24T10:47:12.767580790Z",
+  "fetched_at": "2026-12-25T10:57:22.736125902Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 22210,
+    "stars": 22216,
     "forks": 838,
     "description": "n³ The unorthodox terminal file manager",
     "license_spdx": "BSD-2-Clause",
     "last_commit_at": "2026-12-12T15:54:11Z",
-    "commits_90d": 46,
+    "commits_90d": 43,
     "releases_365d": 2,
     "median_issue_close_days": 0.5181597222222222,
-    "median_pr_close_days": 1.7713657407407408,
-    "open_issues": 2,
+    "median_pr_close_days": 1.7221064814814815,
+    "open_issues": 1,
     "closed_issues_sampled": 27,
     "contributors_12mo": 16,
     "top_author_commit_share": 0.8860103626943006,
@@ -27,6 +27,6 @@
     "readme_len": 11173
   },
   "slow_fetched_at": "2026-12-15T23:29:08.120188840Z",
-  "commits_etag": "\"56b8db2b14d4b48c612dac660ff1e3d50993e85d1ea4ffa5d7ea343c9a060d3f\"",
-  "releases_etag": "\"cb0e9d1358de2caed052a66c2caeaac43e70afdadbcf0ac4697e968c85985905\""
+  "commits_etag": "\"7c2227972d5d19b9b08a464a089000af216809590a25c787a1d8cda3c7250760\"",
+  "releases_etag": "\"2465257500986b3fb0db77402ebb9d274a56d189eca8b5e081af49edc724ecd4\""
 }

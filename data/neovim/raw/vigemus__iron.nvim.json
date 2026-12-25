@@ -1,6 +1,6 @@
 {
   "slug": "vigemus/iron.nvim",
-  "fetched_at": "2026-12-24T11:22:48.043093535Z",
+  "fetched_at": "2026-12-25T11:32:34.907873252Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 113,
     "description": "Interactive Repl Over Neovim",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-11-15T17:02:44Z",
-    "commits_90d": 5,
+    "last_commit_at": "2026-12-24T23:16:30Z",
+    "commits_90d": 25,
     "releases_365d": 0,
     "median_issue_close_days": 231.51168981481482,
     "median_pr_close_days": 17.15237847222222,
     "open_issues": 55,
     "closed_issues_sampled": 26,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.8,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.8857142857142857,
     "top_author": {
       "login": "nickeisenberg",
       "account_created_at": "2020-05-06T17:45:41Z",
@@ -27,6 +27,6 @@
     "readme_len": 8826
   },
   "slow_fetched_at": "2026-12-16T14:31:35.170112199Z",
-  "commits_etag": "\"2847b9d838a5175d48af7970e8c4430351213171fef7674c21f96466e0294397\"",
-  "releases_etag": "\"c3a6fc94d6507b129ecdae3143a36d249493a6975b71e145244d6a02d2152fa7\""
+  "commits_etag": "\"71d98c5bdfcde992a2f7059139bd4029d781c6793a442e22848d4d90cbb8c677\"",
+  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
 }
