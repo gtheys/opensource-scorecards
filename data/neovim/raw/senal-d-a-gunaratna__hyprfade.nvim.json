@@ -1,6 +1,6 @@
 {
   "slug": "senal-d-a-gunaratna/hyprfade.nvim",
-  "fetched_at": "2026-12-25T11:25:29.000745166Z",
+  "fetched_at": "2026-12-26T10:41:44.865855672Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,25 @@
     "forks": 1,
     "description": "Toggle the opacity of the terminal window hosting Neovim via a keybind on Hyprland — fade it on start, flip back to opaque anytime, all from inside Neovim via the Hyprland IPC",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-23T15:03:50Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-26T06:47:40Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.02269675925925926,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9836065573770492,
+    "top_author_commit_share": 0.9838709677419355,
     "top_author": {
-      "login": "Senal-D-A-Gunaratna",
+      "login": "nerd-cat",
       "account_created_at": "2025-09-07T14:19:24Z",
-      "other_repos_star_sum": 50
+      "other_repos_star_sum": 60
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 6465
   },
   "slow_fetched_at": "2026-12-12T18:57:35.891824674Z",
-  "commits_etag": "\"6207a27defa5d3ae3aa1ba96273bf5bd54a7a619dea588ed5b3292c7057750ac\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"254ce3b4e86ff136db07dd7ad0b3a1fc7207e5cd28089929f6d57de49c0be452\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

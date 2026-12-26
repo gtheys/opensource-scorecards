@@ -1,6 +1,6 @@
 {
   "slug": "rawnly/gist.nvim",
-  "fetched_at": "2026-12-25T11:20:35.455669646Z",
+  "fetched_at": "2026-12-26T10:37:31.422579064Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,7 +10,7 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-28T20:32:20Z",
     "commits_90d": 1,
-    "releases_365d": 5,
+    "releases_365d": 4,
     "median_issue_close_days": 13.313929398148147,
     "median_pr_close_days": 0.1704513888888889,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 7007
   },
   "slow_fetched_at": "2026-12-11T20:25:14.850161554Z",
-  "commits_etag": "\"53d5be1b2e41fe858434b532e7f729a0eff6423b4a7b64d2327ab59ffcd8e456\"",
-  "releases_etag": "\"a06a9f831d166ccd801ca05c00eb17f2eabe569878a6563ff089da20075ca744\""
+  "commits_etag": "\"47c89195f202a2c87074ff3b7e0bfc59d1b60db357e4fbb642dc2c67b9983e61\"",
+  "releases_etag": "\"302de83a2c72279ca07a3681191ba553c30de04964fd94ed1f39b09e721ff0f5\""
 }

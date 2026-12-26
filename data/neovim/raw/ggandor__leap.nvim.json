@@ -1,19 +1,19 @@
 {
   "slug": "ggandor/leap.nvim",
-  "fetched_at": "2026-12-25T10:53:07.291413703Z",
+  "fetched_at": "2026-12-26T10:14:38.183991100Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 5023,
     "forks": 54,
     "description": "Neovim's answer to the mouse 🦘",
-    "license_spdx": "MIT",
-    "last_commit_at": "2026-12-11T14:47:31Z",
+    "license_spdx": null,
+    "last_commit_at": "2026-12-25T17:43:23Z",
     "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
-    "open_issues": 27,
+    "open_issues": 23,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 966
   },
   "slow_fetched_at": "2026-12-13T18:04:15.793973243Z",
-  "commits_etag": "\"af182993355b7417eb03fdeb6801161230db6338328816d739a8aab5dae57504\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"a48dd6d42b6a1be7b8ac86d309db805ca7cf316fd1d7057004808222c98e24ae\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

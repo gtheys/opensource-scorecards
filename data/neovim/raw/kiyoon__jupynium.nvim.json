@@ -1,6 +1,6 @@
 {
   "slug": "kiyoon/jupynium.nvim",
-  "fetched_at": "2026-12-25T11:01:00.390778192Z",
+  "fetched_at": "2026-12-26T10:21:13.384621887Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.0071643518518518514,
     "open_issues": 11,
     "closed_issues_sampled": 25,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.3333333333333333,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "zalt50",
       "account_created_at": "2013-03-01T07:07:48Z",
@@ -27,6 +27,6 @@
     "readme_len": 23700
   },
   "slow_fetched_at": "2026-12-15T23:33:54.113602471Z",
-  "commits_etag": "\"77651c63c06c7927910bf9e3e6bdf1e2b94a0633c7b8c86e9c3b5dd3375a72d8\"",
-  "releases_etag": "\"839e1bcd944f0052675bef12a7689e400d9b26d6076627408a3cf1e44525ce0d\""
+  "commits_etag": "\"76359a9d67c4393af777171e9aaa57d8a98462a6b8415e6cf12d066bc2a49f12\"",
+  "releases_etag": "\"9befda95f28372b5f327baa7e3f57c70088e28a4fb1dad6c2ce2651f7c31db76\""
 }

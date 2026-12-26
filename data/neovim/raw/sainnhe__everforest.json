@@ -1,6 +1,6 @@
 {
   "slug": "sainnhe/everforest",
-  "fetched_at": "2026-12-25T11:23:57.220480065Z",
+  "fetched_at": "2026-12-26T10:40:26.556135556Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -18,15 +18,15 @@
     "contributors_12mo": 3,
     "top_author_commit_share": 0.4,
     "top_author": {
-      "login": "sainnhe",
-      "account_created_at": "2018-03-18T02:18:56Z",
-      "other_repos_star_sum": 14376
+      "login": "antoineco",
+      "account_created_at": "2013-01-17T19:03:15Z",
+      "other_repos_star_sum": 313
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4631
   },
   "slow_fetched_at": "2026-12-12T18:56:00.266300179Z",
-  "commits_etag": "\"e0ca0e1290534bc0a82176989cafe10b13cb0d02760844ffbdfaa5b7a6080296\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"4e421c926a483eb04372b7a49d2b62d37e033ae0dd427aebf4fb357a81af111d\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

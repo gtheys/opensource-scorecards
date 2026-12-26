@@ -1,6 +1,6 @@
 {
   "slug": "miikanissi/modus-themes.nvim",
-  "fetched_at": "2026-12-25T11:07:49.688160956Z",
+  "fetched_at": "2026-12-26T10:26:42.876413974Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Highly accessible themes for Neovim, conforming with the highest standard for color contrast between background and foreground values (WCAG AAA). A Neovim port of the original Modus Themes built for GNU Emacs.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-09-27T04:08:35Z",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "releases_365d": 4,
     "median_issue_close_days": 10.913865740740741,
     "median_pr_close_days": 0.0008796296296296296,
@@ -27,6 +27,6 @@
     "readme_len": 11909
   },
   "slow_fetched_at": "2026-12-15T23:42:47.823097440Z",
-  "commits_etag": "\"040c1c12a95eefc8321e5d4ee5ed998a60fe7e28f83806947750c0b6039bc5d4\"",
-  "releases_etag": "\"5db8eafbb3b177318cf2d9409d7d758f77a46cc1f4ebf3b67236f9953c16b824\""
+  "commits_etag": "\"58ccb983c65b6c10ccc4f3fe10a4d5d3bec9d0b57632219f1a50ad939495bd95\"",
+  "releases_etag": "\"7c16cca651fbdc2284e7625f465c4c8eee6627446670faff4b701ae78a8229b6\""
 }

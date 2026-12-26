@@ -1,11 +1,11 @@
 {
   "slug": "nvim-telekasten/telekasten.nvim",
-  "fetched_at": "2026-12-25T11:14:56.237644917Z",
+  "fetched_at": "2026-12-26T10:32:47.644168660Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1701,
-    "forks": 102,
+    "stars": 1702,
+    "forks": 101,
     "description": "A Neovim (lua) plugin for working with a markdown zettelkasten / wiki and mixing it with a journal, based on telescope.nvim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-03-17T19:28:03Z",
@@ -27,6 +27,6 @@
     "readme_len": 16906
   },
   "slow_fetched_at": "2026-12-11T20:18:01.326725047Z",
-  "commits_etag": "\"be7bfc2f2fa2be915a815e86b0b4c69798a45937828c34e685e88d98537d4304\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"4d10540e1b5bbe54ba3a785b9111547298c001ba762c3c433b560b9c33da8890\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "drkjeff16/wezterm-types",
-  "fetched_at": "2026-12-25T10:48:20.393778593Z",
+  "fetched_at": "2026-12-26T10:10:43.695613106Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-22T19:42:02Z",
     "commits_90d": 14,
-    "releases_365d": 39,
+    "releases_365d": 38,
     "median_issue_close_days": 32.853547453703705,
     "median_pr_close_days": 0.0013368055555555555,
     "open_issues": 2,
     "closed_issues_sampled": 2,
     "contributors_12mo": 5,
-    "top_author_commit_share": 0.917004048582996,
+    "top_author_commit_share": 0.9163265306122449,
     "top_author": {
       "login": "DrKJeff16",
       "account_created_at": "2020-09-29T00:05:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 44359
   },
   "slow_fetched_at": "2026-12-13T17:58:18.210964058Z",
-  "commits_etag": "\"ce0a7ef76289401fc7bcaaaf1e4bbf754d98ca55a8f248c980eb6ea6f43e29ac\"",
-  "releases_etag": "\"197ee6f37adccbbdf5254c0c09b4b7aae5607eb19d24c8af0812e350927e62e1\""
+  "commits_etag": "\"8dd81772240e10fa85449d536fdc290165f8ca944621733c5aa6e5c36a10195d\"",
+  "releases_etag": "\"4fd0c251a8d028c30b7791ac22027f0870ceb1a90988d5e7cd72575ab0b71cd1\""
 }

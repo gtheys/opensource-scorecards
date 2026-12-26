@@ -1,6 +1,6 @@
 {
   "slug": "barrettruth/diffs.nvim",
-  "fetched_at": "2026-12-25T10:39:48.996406826Z",
+  "fetched_at": "2026-12-26T10:03:29.696790353Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "treesitter syntax highlighting for diffs",
     "license_spdx": "ISC",
     "last_commit_at": "2026-12-16T23:03:50Z",
-    "commits_90d": 63,
+    "commits_90d": 59,
     "releases_365d": 0,
     "median_issue_close_days": 0.1722511574074074,
     "median_pr_close_days": 0.002604166666666667,
@@ -27,6 +27,6 @@
     "readme_len": 5126
   },
   "slow_fetched_at": "2026-12-13T17:49:09.155885640Z",
-  "commits_etag": "\"74ebbfbc93fa8167402801b4972a4cde72a190f17c38958f74edd8ddb2e2b116\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"c76ba412290b3a5843f3a1ecfa5ee687b6847f4ac102562ad1f7fa9ef34206b5\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

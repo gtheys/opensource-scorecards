@@ -1,22 +1,22 @@
 {
   "slug": "nvimdev/lspsaga.nvim",
-  "fetched_at": "2026-12-25T11:15:54.772471239Z",
+  "fetched_at": "2026-12-26T10:33:35.120533186Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3798,
-    "forks": 309,
+    "forks": 310,
     "description": "improve neovim lsp experience",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T23:38:50Z",
-    "commits_90d": 7,
+    "last_commit_at": "2026-12-26T02:23:23Z",
+    "commits_90d": 8,
     "releases_365d": 0,
     "median_issue_close_days": 117.90644097222221,
-    "median_pr_close_days": 0.29762731481481486,
+    "median_pr_close_days": 0.27954282407407405,
     "open_issues": 94,
     "closed_issues_sampled": 22,
-    "contributors_12mo": 8,
-    "top_author_commit_share": 0.25,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.23076923076923078,
     "top_author": {
       "login": "TobinPalmer",
       "account_created_at": "2022-02-17T23:39:44Z",
@@ -27,6 +27,6 @@
     "readme_len": 770
   },
   "slow_fetched_at": "2026-12-11T20:19:09.148195150Z",
-  "commits_etag": "\"20bd3a79e54dac313c527dbae87e8bff6dc590268496e1d42c3a79f13c4a2e8b\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"10574d51757320765a77028374912ba4c642147495c0ad4619de25809b8c6ac3\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

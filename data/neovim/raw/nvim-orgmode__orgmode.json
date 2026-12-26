@@ -1,6 +1,6 @@
 {
   "slug": "nvim-orgmode/orgmode",
-  "fetched_at": "2026-12-25T11:14:46.801954190Z",
+  "fetched_at": "2026-12-26T10:32:39.829983359Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,10 +11,10 @@
     "last_commit_at": "2026-11-28T00:17:55Z",
     "commits_90d": 36,
     "releases_365d": 3,
-    "median_issue_close_days": 78.81628472222222,
-    "median_pr_close_days": 1.186238425925926,
-    "open_issues": 147,
-    "closed_issues_sampled": 7,
+    "median_issue_close_days": 92.61351273148148,
+    "median_pr_close_days": 1.279519675925926,
+    "open_issues": 146,
+    "closed_issues_sampled": 6,
     "contributors_12mo": 24,
     "top_author_commit_share": 0.3333333333333333,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 7083
   },
   "slow_fetched_at": "2026-12-11T20:17:49.810267910Z",
-  "commits_etag": "\"2219d5df7e22ad6cca6cd94c07dee20d8ac283c601d3933508a3052fbf03145a\"",
-  "releases_etag": "\"de548fcea31535e144d644c73b6532b754f91ffc0adb1c8499f5a67f92317743\""
+  "commits_etag": "\"4514c5ef13bf2eb2ca1da9d793e5b3fa632d12005a70d32426156ea6676f96a5\"",
+  "releases_etag": "\"3678f7ef8ebf08c03fa2dd97302b482afb7d04a79053d3a9d1b54bdc659e4799\""
 }

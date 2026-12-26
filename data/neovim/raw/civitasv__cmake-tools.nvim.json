@@ -1,11 +1,11 @@
 {
   "slug": "civitasv/cmake-tools.nvim",
-  "fetched_at": "2026-12-25T10:43:44.597159745Z",
+  "fetched_at": "2026-12-26T10:06:49.842355906Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 572,
-    "forks": 111,
+    "forks": 112,
     "description": "CMake integration in Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-24T10:40:40Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 48.91222800925926,
     "median_pr_close_days": 0.0009027777777777777,
-    "open_issues": 14,
+    "open_issues": 15,
     "closed_issues_sampled": 28,
     "contributors_12mo": 9,
     "top_author_commit_share": 0.2857142857142857,
@@ -27,6 +27,6 @@
     "readme_len": 11703
   },
   "slow_fetched_at": "2026-12-13T17:53:18.704743360Z",
-  "commits_etag": "\"2f367c376761596e42f1d4afef0b26fa6d850a69e63240ba2702f94eba1aa603\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"c2a15805310c5dead1d7a3e42855e473143f1ac371351eabf5d5a816141b2005\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

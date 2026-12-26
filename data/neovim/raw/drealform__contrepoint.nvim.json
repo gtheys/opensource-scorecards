@@ -1,6 +1,6 @@
 {
   "slug": "drealform/contrepoint.nvim",
-  "fetched_at": "2026-12-25T10:48:00.381741104Z",
+  "fetched_at": "2026-12-26T10:10:27.754242321Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Contrepoint for Neovim: see each planned change in your code and apply it yourself.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T13:31:29Z",
-    "commits_90d": 7,
+    "last_commit_at": "2026-12-26T07:04:45Z",
+    "commits_90d": 9,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 7437
   },
   "slow_fetched_at": "2026-12-25T10:48:00.381741104Z",
-  "commits_etag": "\"c807f0db9113d6e13506beb07045504ded3aa5eaa00f374e718a29a44b72cb2a\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"c2c6772a1f0dbc08cde7f89745e17d24f90c03b7119b32b59b81963ff95a28af\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

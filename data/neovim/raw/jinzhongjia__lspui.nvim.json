@@ -1,6 +1,6 @@
 {
   "slug": "jinzhongjia/lspui.nvim",
-  "fetched_at": "2026-12-25T10:58:20.811978327Z",
+  "fetched_at": "2026-12-26T10:18:58.895810025Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 4,
     "description": "A modern and useful UI plugin that wraps lsp operations.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-26T08:02:46Z",
-    "commits_90d": 1,
+    "last_commit_at": "2026-12-26T09:52:37Z",
+    "commits_90d": 2,
     "releases_365d": 0,
     "median_issue_close_days": 12.714039351851852,
     "median_pr_close_days": 0.8877546296296296,
-    "open_issues": 1,
+    "open_issues": 0,
     "closed_issues_sampled": 15,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 6705
   },
   "slow_fetched_at": "2026-12-15T23:30:22.647738090Z",
-  "commits_etag": "\"416bdf4db35a2060d20a5c9042b67ac02bd3f8525add515789772652ff044194\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"3ce8fb188bf9c1ef2307775e17fcc35433180462c178a74c7b0b9a810b248c2c\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

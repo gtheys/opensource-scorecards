@@ -1,6 +1,6 @@
 {
   "slug": "lumen-oss/luarocks-tag-release",
-  "fetched_at": "2026-12-25T11:04:53.280978158Z",
+  "fetched_at": "2026-12-26T10:24:19.319257088Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 2,
     "description": "GitHub workflow for automatically generating Luarocks releases from tags and running busted tests",
     "license_spdx": "AGPL-3.0",
-    "last_commit_at": "2026-12-20T12:45:22Z",
-    "commits_90d": 123,
+    "last_commit_at": "2026-12-25T12:48:03Z",
+    "commits_90d": 124,
     "releases_365d": 34,
     "median_issue_close_days": 3.1817881944444446,
     "median_pr_close_days": 0.0008912037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 11853
   },
   "slow_fetched_at": "2026-12-15T23:38:54.287238662Z",
-  "commits_etag": "\"f8d8242dd7f5d2f402ce02c2f648ef8cf03e4193e7b4cb7c20e91d5551c03792\"",
-  "releases_etag": "\"23eed353bc3d9e0dda21e918dc67cc238b512e7ef31834af8a1348ec65372bd4\""
+  "commits_etag": "\"4ab0ef56c8e0e5303fe56cadf47f9f87da9aeec25fd331962bfce25b3c64f30e\"",
+  "releases_etag": "\"dfe8fa11900cb4e3bba5ca640dc131347dc9c52d4c9d49fab69796de9125eb92\""
 }

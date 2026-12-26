@@ -1,10 +1,10 @@
 {
   "slug": "saghen/blink.lib",
-  "fetched_at": "2026-12-25T11:23:47.069162069Z",
+  "fetched_at": "2026-12-26T10:40:17.785405371Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 69,
+    "stars": 68,
     "forks": 9,
     "description": "Shared library for blink.* neovim plugins",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 13109
   },
   "slow_fetched_at": "2026-12-12T18:55:48.800330302Z",
-  "commits_etag": "\"030d18d089510db7313f6634b00463c19b70d7b1f259369dc0d63421e51b1906\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"2e656c4cd0cdd43a22b7a8921ac8be7cfe76312babc66d14fe9d4dabd18d5458\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

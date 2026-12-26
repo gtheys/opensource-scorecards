@@ -1,6 +1,6 @@
 {
   "slug": "ranger/ranger",
-  "fetched_at": "2026-12-25T11:20:19.076821959Z",
+  "fetched_at": "2026-12-26T10:37:18.827411120Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1370.4153530092592,
     "median_pr_close_days": 200.42327546296298,
-    "open_issues": 905,
+    "open_issues": 906,
     "closed_issues_sampled": 22,
     "contributors_12mo": 19,
     "top_author_commit_share": 0.3425925925925926,
@@ -27,6 +27,6 @@
     "readme_len": 7439
   },
   "slow_fetched_at": "2026-12-11T20:24:52.396328296Z",
-  "commits_etag": "\"b73cde6329e0b51adc2b6d1a182cd627883a439547da45925c52a7ec355f84bd\"",
-  "releases_etag": "\"9e55dbfef95a53e5def12ad6b2c755aa86d9db29734c69c132f0c3d5244cd274\""
+  "commits_etag": "\"72646546c90e57ed82918277881aba5d2ff710964e1c8e9b61eb6600305135e9\"",
+  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "nvim-java/nvim-java",
-  "fetched_at": "2026-12-25T11:14:00.674917613Z",
+  "fetched_at": "2026-12-26T10:31:59.516740447Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1738,
+    "stars": 1736,
     "forks": 97,
     "description": "Painless Java in Neovim",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 7,
     "top_author_commit_share": 0.18181818181818182,
     "top_author": {
-      "login": "mKrswe",
-      "account_created_at": "2015-09-29T09:16:50Z",
-      "other_repos_star_sum": 0
+      "login": "olisikh",
+      "account_created_at": "2012-03-14T21:40:00Z",
+      "other_repos_star_sum": 10
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 13449
   },
   "slow_fetched_at": "2026-12-11T20:16:54.291286300Z",
-  "commits_etag": "\"696c84e5b4cf2fe44d7e2fcad847a87e9b7a74a09b42efbe16dc46fd7e2431fa\"",
-  "releases_etag": "\"474305ac61280365222e818f91ea0b1f2e51038d1d0d3971427e86c0ca087959\""
+  "commits_etag": "\"0dccbf20cda878d105cad6ed32ad6a6c58070d9ae41e42833c54c682217eed41\"",
+  "releases_etag": "\"d88fc85643a2a5c04393f031c22f7f1d2d270ea6244a5289524592af7b389a12\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "pyman666/agent-buffer.nvim",
-  "fetched_at": "2026-12-25T11:19:33.828694215Z",
+  "fetched_at": "2026-12-26T10:36:39.819994546Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 81,
+    "stars": 94,
     "forks": 4,
     "description": "Run any CLI agent as a native terminal buffer. Multi-agent messaging, spawning, and orchestration built in",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 13959
   },
   "slow_fetched_at": "2026-12-11T20:23:54.603141822Z",
-  "commits_etag": "\"7f87605c16e4ab4e5039bad277cab71bb162865c5d25b7db742794efeb4dcb9c\"",
-  "releases_etag": "\"7035e1dc5f4954f96f6ee0c74679522ffaf6bf2a13487c0b1e79a058de749d9a\""
+  "commits_etag": "\"ac501c1ae67a5d6c0706e8e3c47314816182a5bd1c7b2e2383930e2ed7b12599\"",
+  "releases_etag": "\"ac5831d080c9f79d6450ba6c16c36eb88ea415a99aaf33d183adbf9e04d5dc2b\""
 }

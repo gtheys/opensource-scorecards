@@ -1,6 +1,6 @@
 {
   "slug": "mrcjkb/rustaceanvim",
-  "fetched_at": "2026-12-25T11:10:11.048999631Z",
+  "fetched_at": "2026-12-26T10:28:41.554849127Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 31,
     "median_issue_close_days": 191.10064814814814,
     "median_pr_close_days": 0.002060185185185185,
-    "open_issues": 20,
+    "open_issues": 21,
     "closed_issues_sampled": 2,
     "contributors_12mo": 13,
     "top_author_commit_share": 0.9438943894389439,
@@ -27,6 +27,6 @@
     "readme_len": 31617
   },
   "slow_fetched_at": "2026-12-15T23:45:53.449171724Z",
-  "commits_etag": "\"bdf8307fa83f120bf5d39763a642b0d054f0887338b71f38f9f7839c37e9da20\"",
-  "releases_etag": "\"5c384e56f824297a400ac231aaf83c6986cbb41996c94b0164ee7c2971bfd34e\""
+  "commits_etag": "\"b64ea3ba800f61100a6abe53d414706517f2e29a02ce4e5ea2b1e47252913ee4\"",
+  "releases_etag": "\"a9e3059d72294b347cc8043e1a1b0435ffc10df32161f3a2aa342e7b0200c039\""
 }
