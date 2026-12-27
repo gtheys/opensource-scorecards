@@ -1,10 +1,10 @@
 {
   "slug": "nvim-tree/nvim-web-devicons",
-  "fetched_at": "2026-12-26T10:33:05.961130269Z",
+  "fetched_at": "2026-12-27T10:55:11.991215157Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2747,
+    "stars": 2749,
     "forks": 243,
     "description": "Provides Nerd Font icons (glyphs) for use by neovim plugins",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 99.8382002314815,
     "median_pr_close_days": 1.0712962962962962,
-    "open_issues": 13,
+    "open_issues": 14,
     "closed_issues_sampled": 8,
     "contributors_12mo": 20,
     "top_author_commit_share": 0.23529411764705882,
@@ -27,6 +27,6 @@
     "readme_len": 10268
   },
   "slow_fetched_at": "2026-12-11T20:18:27.796931962Z",
-  "commits_etag": "\"8b426157a14d51be4f3eee9a94cba4759de33e1933b9dfb8f11b1bad2767e5b2\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"550ff74456389ff09bc944e01137c3c695c1c2b83aee1a8285f2c8ff0cc48713\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

@@ -1,22 +1,22 @@
 {
   "slug": "obsidian-nvim/obsidian.nvim",
-  "fetched_at": "2026-12-26T10:34:02.618386379Z",
+  "fetched_at": "2026-12-27T10:56:16.232445974Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2287,
-    "forks": 157,
+    "forks": 158,
     "description": "Obsidian 🤝 Neovim (actively maintained version)",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-25T16:10:31Z",
-    "commits_90d": 105,
+    "commits_90d": 103,
     "releases_365d": 22,
     "median_issue_close_days": 23.24986689814815,
     "median_pr_close_days": 0.004565972222222223,
     "open_issues": 42,
     "closed_issues_sampled": 12,
     "contributors_12mo": 44,
-    "top_author_commit_share": 0.778125,
+    "top_author_commit_share": 0.7774294670846394,
     "top_author": {
       "login": "neo451",
       "account_created_at": "2022-08-21T09:06:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 41086
   },
   "slow_fetched_at": "2026-12-11T20:19:54.552768912Z",
-  "commits_etag": "\"f06a723b3379af985ba0c7a4af4b99c1e6b6bf385c103da80de3084dde755813\"",
-  "releases_etag": "\"9c67dff4ebb5d57f08c9b951d96c0b082be1adc985cea6bec917d39440cf1365\""
+  "commits_etag": "\"48d3706285a0ac05406539448b5bfc4c09ab9ae044e9d5c50335e59a09565c7b\"",
+  "releases_etag": "\"d0026f47eb03a0ed9a50bf0f2cdb5ea66e6c62710c3ee09b256b16f63d645867\""
 }

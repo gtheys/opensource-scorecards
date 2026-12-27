@@ -1,32 +1,32 @@
 {
   "slug": "sbdchd/neoformat",
-  "fetched_at": "2026-12-26T10:41:16.574855235Z",
+  "fetched_at": "2026-12-27T11:04:12.803507990Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2049,
-    "forks": 178,
+    "forks": 179,
     "description": ":sparkles: A (Neo)vim plugin for formatting code.",
     "license_spdx": "BSD-2-Clause",
-    "last_commit_at": "2026-02-24T23:44:29Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-27T00:23:08Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 7.000775462962963,
-    "median_pr_close_days": 0.6359953703703703,
-    "open_issues": 131,
-    "closed_issues_sampled": 11,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "median_issue_close_days": 19.390717592592594,
+    "median_pr_close_days": 0.6328067129629629,
+    "open_issues": 130,
+    "closed_issues_sampled": 10,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "tenulty",
-      "account_created_at": "2022-11-15T03:54:37Z",
-      "other_repos_star_sum": 6
+      "login": "jayantkjais",
+      "account_created_at": "2025-12-27T16:15:50Z",
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 23426
   },
   "slow_fetched_at": "2026-12-12T18:57:03.639639969Z",
-  "commits_etag": "\"70dd28c2052b78d52de778734ebcb9fb13c4661c74e36066d239d1bf2c5f1f1f\"",
-  "releases_etag": "\"a563a4ab572d51a6ea4e3581025f0fb84f6ba81af63b9ebea6969148568c7e06\""
+  "commits_etag": "\"9d03be7809275cb0e226871a5baa81144640a04eb5056562cff07921ec782734\"",
+  "releases_etag": "\"82109d0b379327de5f9de9044b57ba80a4197f861447fe324891028442934211\""
 }

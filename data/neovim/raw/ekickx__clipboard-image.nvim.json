@@ -1,19 +1,19 @@
 {
   "slug": "ekickx/clipboard-image.nvim",
-  "fetched_at": "2026-12-26T10:11:19.435999361Z",
+  "fetched_at": "2026-12-27T10:31:00.998571237Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 335,
-    "forks": 57,
+    "forks": 56,
     "description": "Neovim Lua plugin to paste image from clipboard.",
     "license_spdx": "MIT",
     "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 4.973668981481482,
-    "median_pr_close_days": 1.484212962962963,
-    "open_issues": 9,
+    "median_pr_close_days": 1.5263599537037038,
+    "open_issues": 8,
     "closed_issues_sampled": 17,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 3835
   },
   "slow_fetched_at": "2026-12-13T17:59:10.156913105Z",
-  "commits_etag": "\"c476567ec6eb398af3c27471d9ffc85ef74c64a05567bb83cdb160f2302c4159\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"e14dd9f3bc7c7c83e644ca6a3329269d0c04ea86f2afb6aef8e6b97deeff89d5\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

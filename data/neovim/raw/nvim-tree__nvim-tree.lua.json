@@ -1,22 +1,22 @@
 {
   "slug": "nvim-tree/nvim-tree.lua",
-  "fetched_at": "2026-12-26T10:33:00.138075304Z",
+  "fetched_at": "2026-12-27T10:55:06.235490276Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8708,
+    "stars": 8710,
     "forks": 643,
     "description": "A file explorer tree for neovim written in lua",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-12-15T23:34:57Z",
-    "commits_90d": 24,
+    "last_commit_at": "2026-12-27T04:45:01Z",
+    "commits_90d": 25,
     "releases_365d": 6,
-    "median_issue_close_days": 1.8269907407407406,
-    "median_pr_close_days": 1.0644097222222222,
-    "open_issues": 111,
-    "closed_issues_sampled": 11,
+    "median_issue_close_days": 4.359305555555556,
+    "median_pr_close_days": 1.4157233796296296,
+    "open_issues": 107,
+    "closed_issues_sampled": 12,
     "contributors_12mo": 20,
-    "top_author_commit_share": 0.6,
+    "top_author_commit_share": 0.6046511627906976,
     "top_author": {
       "login": "alex-courtis",
       "account_created_at": "2012-03-06T02:59:32Z",
@@ -27,6 +27,6 @@
     "readme_len": 7611
   },
   "slow_fetched_at": "2026-12-11T20:18:21.103425236Z",
-  "commits_etag": "\"1f5ff87c86cc18ccf9c0dde2e01f9cc3aa7cce6b55ef50fe9d14289b99b4bcc8\"",
-  "releases_etag": "\"4d5a84d70bc0b2f1c03d9131198a295e3180c403a50b6f8ca272f63109fda424\""
+  "commits_etag": "\"127c05a84c38fec1ac22ac183be1b1e2d0a1e16649fd902971f967b422421bf5\"",
+  "releases_etag": "\"6e4353c454a15c0d3ffa6c0ec7c62ba9801b8d524ac5d33b095d26f6cc74c6ef\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "salorak/whaler.nvim",
-  "fetched_at": "2026-12-26T10:40:45.305111888Z",
+  "fetched_at": "2026-12-27T11:03:39.628579755Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-06-22T16:57:21Z",
     "commits_90d": 0,
-    "releases_365d": 2,
+    "releases_365d": 1,
     "median_issue_close_days": 13.914305555555556,
     "median_pr_close_days": 0.03540509259259259,
     "open_issues": 0,
     "closed_issues_sampled": 17,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.8,
+    "top_author_commit_share": 0.782608695652174,
     "top_author": {
       "login": "SalOrak",
       "account_created_at": "2022-02-15T22:57:32Z",
@@ -27,6 +27,6 @@
     "readme_len": 16952
   },
   "slow_fetched_at": "2026-12-12T18:56:22.377710106Z",
-  "commits_etag": "\"5d3d42b64d1292f87c2d137eaeaa1f2c51737919e3b1c2d7437604ff0f260e43\"",
-  "releases_etag": "\"bdda7007725f3731aa5ea363abb86450130a377556176f811b4568b595ade7cf\""
+  "commits_etag": "\"ebaab287d667a18fcf9744caeb40507ec1a820db2cde76886ef010b9a0006c00\"",
+  "releases_etag": "\"906b39bf841777159c14f4396aecf14a8e118e4c7f9dab7a439ca0221de65279\""
 }

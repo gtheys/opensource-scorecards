@@ -1,11 +1,11 @@
 {
   "slug": "chentoast/marks.nvim",
-  "fetched_at": "2026-12-26T10:05:30.807941234Z",
+  "fetched_at": "2026-12-27T10:24:29.801027998Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1189,
-    "forks": 55,
+    "forks": 56,
     "description": "A better user experience for viewing and interacting with Vim marks.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 6.455503472222222,
     "median_pr_close_days": 1.0811921296296296,
-    "open_issues": 56,
+    "open_issues": 57,
     "closed_issues_sampled": 26,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 7908
   },
   "slow_fetched_at": "2026-12-13T17:51:39.134238872Z",
-  "commits_etag": "\"76cc1c384c535951ac14f678e7b589eaa71a6d7e3ff0a5ba4dccedb941c32779\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"0a110cc082e532ddb3eeb2d521882ff774dfeb5753dfb1997cdbbd39a2400df5\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

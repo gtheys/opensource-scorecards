@@ -1,6 +1,6 @@
 {
   "slug": "drybalka/tree-climber.nvim",
-  "fetched_at": "2026-12-26T10:10:55.166822634Z",
+  "fetched_at": "2026-12-27T10:30:25.742336582Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 6,
     "description": null,
     "license_spdx": "MIT",
-    "last_commit_at": "2025-12-26T11:00:37Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 13.140659722222223,
     "median_pr_close_days": 6.003622685185185,
     "open_issues": 0,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "drybalka",
-      "account_created_at": "2017-01-06T04:45:18Z",
-      "other_repos_star_sum": 223
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": false,
     "has_tests": true,
     "readme_len": 3261
   },
   "slow_fetched_at": "2026-12-13T17:58:36.930642253Z",
-  "commits_etag": "\"5cec5d62994de6df6109bcde26a11c8125e09109e001f29fc06cb2b5352f7407\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"9424d8eaee80db655e4f6daddc13d82bdfc21a52f11a0ee85cd5d9bf12c45766\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

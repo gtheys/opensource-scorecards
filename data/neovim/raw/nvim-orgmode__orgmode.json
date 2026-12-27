@@ -1,10 +1,10 @@
 {
   "slug": "nvim-orgmode/orgmode",
-  "fetched_at": "2026-12-26T10:32:39.829983359Z",
+  "fetched_at": "2026-12-27T10:54:42.965863661Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3968,
+    "stars": 3969,
     "forks": 195,
     "description": "Org mode clone written in Lua for Neovim 0.12.0+.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 7083
   },
   "slow_fetched_at": "2026-12-11T20:17:49.810267910Z",
-  "commits_etag": "\"4514c5ef13bf2eb2ca1da9d793e5b3fa632d12005a70d32426156ea6676f96a5\"",
-  "releases_etag": "\"3678f7ef8ebf08c03fa2dd97302b482afb7d04a79053d3a9d1b54bdc659e4799\""
+  "commits_etag": "\"990c1640baf9767009364dda66f8fedd380dee33aad0472f10c4af7da00c902b\"",
+  "releases_etag": "\"e8f46233c2339b0c0955ecc1978ffd14ce2f2d758aad1a8c224b9b775e352bb7\""
 }

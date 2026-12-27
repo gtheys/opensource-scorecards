@@ -1,32 +1,32 @@
 {
   "slug": "shatur/neovim-session-manager",
-  "fetched_at": "2026-12-26T10:42:04.627607809Z",
+  "fetched_at": "2026-12-27T11:05:04.858945977Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 614,
-    "forks": 61,
+    "forks": 62,
     "description": "A simple wrapper around :mksession.",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-01-26T08:29:29Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-26T23:32:44Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 0.8770833333333333,
-    "median_pr_close_days": 0.13188078703703704,
+    "median_issue_close_days": 0.9985879629629629,
+    "median_pr_close_days": 0.11016203703703703,
     "open_issues": 17,
-    "closed_issues_sampled": 28,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "closed_issues_sampled": 27,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "LadybugRosie",
-      "account_created_at": "2025-01-02T04:00:16Z",
-      "other_repos_star_sum": 1
+      "login": "jayantkjais",
+      "account_created_at": "2025-12-27T16:15:50Z",
+      "other_repos_star_sum": 0
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 7708
   },
   "slow_fetched_at": "2026-12-12T18:57:59.930149355Z",
-  "commits_etag": "\"3b9516de8bd83b8c4eddbe2ee408813c1a881c1956a3b178b5732db08e32a34d\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"66ae95301201f80fb2d152c343f7a61330d1153f33060e2c4f1bdbfb48618d8e\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

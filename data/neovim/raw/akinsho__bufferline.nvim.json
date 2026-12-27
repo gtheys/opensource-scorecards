@@ -1,11 +1,11 @@
 {
   "slug": "akinsho/bufferline.nvim",
-  "fetched_at": "2026-12-26T10:00:45.055570358Z",
+  "fetched_at": "2026-12-27T10:19:16.842709931Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4405,
-    "forks": 240,
+    "stars": 4406,
+    "forks": 241,
     "description": "A snazzy bufferline for Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 3.327986111111111,
     "median_pr_close_days": 2.3308564814814816,
-    "open_issues": 103,
+    "open_issues": 104,
     "closed_issues_sampled": 39,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 12641
   },
   "slow_fetched_at": "2026-12-13T17:45:41.125550009Z",
-  "commits_etag": "\"f71aa8051c4232cc675c40444163c8e8a32134d865145ba3d398a31b1a10b5e9\"",
-  "releases_etag": "\"3f491a8145cd2d05941669e0e7b03e2312e92ea0e85d15de466eaac51651a060\""
+  "commits_etag": "\"f453e286042b7a41ff73928edd50d74aa30857279346cb76594ed034c11dfa0e\"",
+  "releases_etag": "\"d81d68cadce985e1d296814c9324fced00ab414c0b1297c51ec6e6894cb5ed6c\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "birdeehub/lze",
-  "fetched_at": "2026-12-26T10:04:09.885319351Z",
+  "fetched_at": "2026-12-27T10:23:03.619908762Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 134,
+    "stars": 135,
     "forks": 0,
     "description": "A lazy-loading library for neovim, inspired by, but different from, nvim-neorocks/lz.n",
     "license_spdx": "GPL-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 27880
   },
   "slow_fetched_at": "2026-12-13T17:50:00.635935721Z",
-  "commits_etag": "\"16fa11b6bba7ef5d6a7cf3c46debc640b70980d33302810a3f9ac886ef189cdc\"",
-  "releases_etag": "\"eb848c95ac30d52675723789957c85ee31a9b89e0a5578157248c936bad3c465\""
+  "commits_etag": "\"c83dcc38c749ca853c963565a19bfd0b0aac942948715272dcf804c2104d0dce\"",
+  "releases_etag": "\"4aa8a4a50fdaffcba9349bf6c5fcb80fccbf21128918228b5e45bf87a59f4bab\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "thorstenrhau/token",
-  "fetched_at": "2026-12-26T10:46:07.200154022Z",
+  "fetched_at": "2026-12-27T11:09:38.195113489Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 14,
     "description": "Neovim color scheme with terminal-wide contrib themes",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-12-24T16:41:21Z",
-    "commits_90d": 63,
+    "last_commit_at": "2026-12-26T16:32:52Z",
+    "commits_90d": 65,
     "releases_365d": 0,
     "median_issue_close_days": 3.1769791666666665,
     "median_pr_close_days": 0.33434606481481477,
     "open_issues": 0,
     "closed_issues_sampled": 3,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.9764150943396226,
+    "top_author_commit_share": 0.9766355140186916,
     "top_author": {
       "login": "ThorstenRhau",
       "account_created_at": "2016-03-07T17:22:31Z",
@@ -27,6 +27,6 @@
     "readme_len": 31176
   },
   "slow_fetched_at": "2026-12-16T14:27:59.813762965Z",
-  "commits_etag": "\"6555b6c4d4bcfbbf31ac07350984294e7e98b2b52f09b40641849d0bb00eff35\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"ffba459fcc0bd9998b1175969b9821b1940ff0b136b627fcf5cd7aa43244ab31\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

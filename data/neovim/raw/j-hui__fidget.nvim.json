@@ -1,11 +1,11 @@
 {
   "slug": "j-hui/fidget.nvim",
-  "fetched_at": "2026-12-26T10:17:41.698992496Z",
+  "fetched_at": "2026-12-27T10:37:58.328444042Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2601,
-    "forks": 84,
+    "forks": 85,
     "description": "💫  Extensible UI for Neovim notifications and LSP progress messages.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-03T00:32:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 18565
   },
   "slow_fetched_at": "2026-12-13T18:08:22.437748823Z",
-  "commits_etag": "\"1109113504ac93e88960ecccfe4012284d28cf7abacaf2441a6f4851fdad8c4a\"",
-  "releases_etag": "\"cceead2076f7552593b7ef211191d8a29abd87254b2012dbec480fe6d8b73602\""
+  "commits_etag": "\"1fc8937fef36b2933fbb86d377648f1a25cdb17e729afbd76fe61684f9062f4b\"",
+  "releases_etag": "\"115b1d3dcb4e41728186935dd9bbc2f2183bceda8d5a579874b8b03290a7497f\""
 }

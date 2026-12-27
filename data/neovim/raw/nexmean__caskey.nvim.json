@@ -1,11 +1,11 @@
 {
   "slug": "nexmean/caskey.nvim",
-  "fetched_at": "2026-12-26T10:30:26.506650680Z",
+  "fetched_at": "2026-12-27T10:52:20.533637250Z",
   "status": "ok",
   "data": {
     "archived": true,
     "stars": 66,
-    "forks": 3,
+    "forks": 4,
     "description": "Declarative keymappings configuration using cascading trees",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 4104
   },
   "slow_fetched_at": "2026-12-19T09:47:17.966644338Z",
-  "commits_etag": "\"03f06818decad07c0ebb5d0a97a42b02e8cfe57939195d6f1246ddce7985c9f9\"",
-  "releases_etag": "\"6819882de57aac1a596d244235f706cd63839744c08acfcd1798debeeaf07326\""
+  "commits_etag": "\"e33ed869b4cb5a34039726e31f69f23e8bc7650efb1ca382863e4e4b40fd5656\"",
+  "releases_etag": "\"612f1039b63973302ccad7033a2a9bd36810a7a46a06228fc440f546d0d45608\""
 }

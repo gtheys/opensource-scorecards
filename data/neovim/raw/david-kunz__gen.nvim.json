@@ -1,11 +1,11 @@
 {
   "slug": "david-kunz/gen.nvim",
-  "fetched_at": "2026-12-26T10:09:05.593658500Z",
+  "fetched_at": "2026-12-27T10:28:27.142176598Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1521,
-    "forks": 122,
+    "forks": 123,
     "description": "Neovim plugin to generate text using LLMs with customizable prompts",
     "license_spdx": "Unlicense",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 5240
   },
   "slow_fetched_at": "2026-12-13T17:56:14.140812309Z",
-  "commits_etag": "\"e03b2ee17042da90c2a32b16c6c66b8f5eda6235c144ce867ccd89f051f0263e\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"1967d2576f1cc7d024a90da3075fac49ebbb8a8356187f879f1aacb087d336f7\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "nickjvandyke/opencode.nvim",
-  "fetched_at": "2026-12-26T10:30:40.204037937Z",
+  "fetched_at": "2026-12-27T10:52:35.027298632Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3954,
-    "forks": 162,
+    "stars": 3955,
+    "forks": 163,
     "description": "Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-23T16:06:57Z",
@@ -13,7 +13,7 @@
     "releases_365d": 28,
     "median_issue_close_days": 21.686331018518516,
     "median_pr_close_days": 2.758472222222222,
-    "open_issues": 6,
+    "open_issues": 5,
     "closed_issues_sampled": 24,
     "contributors_12mo": 31,
     "top_author_commit_share": 0.8888888888888888,
@@ -27,6 +27,6 @@
     "readme_len": 12872
   },
   "slow_fetched_at": "2026-12-19T09:47:36.774513760Z",
-  "commits_etag": "\"69bb9e2b84296ca50cd9e426d5da5a6fdae76501567d00e668658c2d9b8e238a\"",
-  "releases_etag": "\"1c27660a020871f753269eda5be3f82614d639a5646bc5f2691ad8327a4e97be\""
+  "commits_etag": "\"554850f0f2bd71a9afb5b394cf5f6f2b49d010b5ce8cd50386a473cd67a0960f\"",
+  "releases_etag": "\"fbe8c999643d3e8288d2c059f364b0de2ff75d9bc1c915ff8db2c8b32109cdb7\""
 }

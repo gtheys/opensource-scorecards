@@ -1,11 +1,11 @@
 {
   "slug": "hrsh7th/cmp-buffer",
-  "fetched_at": "2026-12-26T10:16:13.423846875Z",
+  "fetched_at": "2026-12-27T10:36:28.061805155Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 666,
-    "forks": 48,
+    "forks": 47,
     "description": "nvim-cmp source for buffer words",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 6457
   },
   "slow_fetched_at": "2026-12-13T18:06:33.079463192Z",
-  "commits_etag": "\"069ee2777125fc028b31cabfa94149f3cbaff51c66b2b2e4cbacebdb676a52ef\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"3c738e2dcffdff1ccfce60a891054ad5365884400d88ef563c1a2fb28a8324e5\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

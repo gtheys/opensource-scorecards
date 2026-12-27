@@ -1,11 +1,11 @@
 {
   "slug": "muniftanjim/nui.nvim",
-  "fetched_at": "2026-12-26T10:29:27.205129329Z",
+  "fetched_at": "2026-12-27T10:51:12.451145172Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2139,
-    "forks": 85,
+    "stars": 2138,
+    "forks": 86,
     "description": "UI Component Library for Neovim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-20T19:28:44Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.353125,
     "median_pr_close_days": 2.0247569444444444,
-    "open_issues": 25,
+    "open_issues": 26,
     "closed_issues_sampled": 27,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.625,
@@ -27,6 +27,6 @@
     "readme_len": 8469
   },
   "slow_fetched_at": "2026-12-17T10:26:47.567021783Z",
-  "commits_etag": "\"fb810bfc71d36f45c3495af1f7daf9f9faac5fd2f316852c3bb3f7eed0ec3bc2\"",
-  "releases_etag": "\"ad22087daffac0d758ed460cb82eb45183ad90b1ce71ca27a5f4e3e2c0b8155a\""
+  "commits_etag": "\"4a6cf07adf89722100362d4be62e78d9dc479fcd2af94f7867cfcdb5368cc063\"",
+  "releases_etag": "\"c7365ea71ee63536bc7a47a04482e788cbe0c9970edc45c8911ad4ab1f79c1d3\""
 }

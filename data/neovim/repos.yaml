@@ -62,6 +62,7 @@ repos:
   - aileot/nvim-thyme
   - ajatdarojat45/commitmate.nvim
   - ajeetdsouza/zoxide
+  - ajmal-amirzad/neotest-kotlin
   - akasataikisiti/tablocalbuffer.nvim
   - akinsho/bufferline.nvim
   - akinsho/toggleterm.nvim
@@ -358,6 +359,8 @@ repos:
   - dstein64/nvim-scrollview
   - dtormoen/neural-open.nvim
   - duane9/nvim-rg
+  - dusk1644/agent-buffer.nvim
+  - dusk1644/loong.nvim
   - dybdeskarphet/min.nvim
   - dzfrias/arena.nvim
   - eandrju/cellular-automaton.nvim
@@ -459,7 +462,6 @@ repos:
   - ggandor/flit.nvim
   - ggandor/leap-spooky.nvim
   - ggandor/leap.nvim
-  - ggandor/lightspeed.nvim
   - gh-liu/fold_line.nvim
   - gh-liu/nvim-winterm
   - gh-tui-tools/gh-review.nvim
@@ -1062,8 +1064,6 @@ repos:
   - ptdewey/yankbank-nvim
   - pwntester/octo.nvim
   - pyeprog/termode.nvim
-  - pyman666/agent-buffer.nvim
-  - pyman666/loong.nvim
   - qaptor-nvim/chocolatier.nvim
   - quarto-dev/quarto-nvim
   - quentingruber/pomodoro.nvim
@@ -1366,6 +1366,7 @@ repos:
   - uhs-robert/sshfs.nvim
   - uloco/bluloco.nvim
   - uncleten276/dark_flat.nvim
+  - unirate-api/unirate.nvim
   - upyesp/epher.nvim
   - utilyre/barbecue.nvim
   - valenyala/cmp-forge-remappings
@@ -1404,6 +1405,7 @@ repos:
   - windwp/nvim-projectconfig
   - windwp/nvim-ts-autotag
   - windwp/windline.nvim
+  - winsdk/leaf-md.nvim
   - winston0410/commented.nvim
   - winston0410/range-highlight.nvim
   - woosaaahh/sj.nvim

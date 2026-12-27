@@ -1,10 +1,10 @@
 {
   "slug": "rmagatti/auto-session",
-  "fetched_at": "2026-12-26T10:38:52.739879421Z",
+  "fetched_at": "2026-12-27T11:01:34.304909926Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1870,
+    "stars": 1869,
     "forks": 66,
     "description": "A small automated session manager for Neovim",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 30766
   },
   "slow_fetched_at": "2026-12-11T20:27:26.641883231Z",
-  "commits_etag": "\"6256727d5c079ff074ebff82e0098fda4c74d5a5d21183545cb03636ce8e79fc\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"86a6374ad3a0ef7414b1af8fcd37efc49e8e85865900af06bd094b6af785dfa6\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

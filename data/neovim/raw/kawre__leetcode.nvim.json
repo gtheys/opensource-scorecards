@@ -1,11 +1,11 @@
 {
   "slug": "kawre/leetcode.nvim",
-  "fetched_at": "2026-12-26T10:20:29.017428134Z",
+  "fetched_at": "2026-12-27T10:41:04.920086065Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2250,
-    "forks": 135,
+    "forks": 134,
     "description": "A Neovim plugin enabling you to solve LeetCode problems.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-04-28T16:14:09Z",
@@ -27,6 +27,6 @@
     "readme_len": 12322
   },
   "slow_fetched_at": "2026-12-15T23:32:42.991098850Z",
-  "commits_etag": "\"54f446f3ea991db4520c5333cd33d5af84c1803418ba9c90f91575d5268ed2ec\"",
-  "releases_etag": "\"783f28b329aee6043b6fb81ccd9b0ed5b5a695338ff46d5a186de95d13fe1764\""
+  "commits_etag": "\"2bca1a88f1b020d3957e34f9e31e1ce20df1c0d5332aa0ac755c8d9427bc97ee\"",
+  "releases_etag": "\"4e57636cf559ca6585af184478b0b8eba458b86eb0a87fe82deb2d833ac917b9\""
 }

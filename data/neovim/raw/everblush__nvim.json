@@ -1,11 +1,11 @@
 {
   "slug": "everblush/nvim",
-  "fetched_at": "2026-12-26T10:12:05.309032835Z",
+  "fetched_at": "2026-12-27T10:31:52.281874779Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 309,
-    "forks": 18,
+    "forks": 17,
     "description": "A port of everblush.vim but written in lua",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 5512
   },
   "slow_fetched_at": "2026-12-13T18:00:14.556704920Z",
-  "commits_etag": "\"91333ed8a8b2435e264b8bc7df70ebca5c757e13c133d391d5a380f844daff7d\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"9d0e1492d5120634121a6f8596ca0785042864cadce6d2a0577419223bda88cc\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

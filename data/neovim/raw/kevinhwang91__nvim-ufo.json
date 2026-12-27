@@ -1,10 +1,10 @@
 {
   "slug": "kevinhwang91/nvim-ufo",
-  "fetched_at": "2026-12-26T10:20:53.643164618Z",
+  "fetched_at": "2026-12-27T10:41:32.259922382Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2957,
+    "stars": 2958,
     "forks": 76,
     "description": "Not UFO in the sky, but an ultra fold in Neovim.",
     "license_spdx": "BSD-3-Clause",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.7627546296296296,
     "median_pr_close_days": 2.372152777777778,
-    "open_issues": 51,
+    "open_issues": 52,
     "closed_issues_sampled": 31,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 15889
   },
   "slow_fetched_at": "2026-12-15T23:33:20.585614747Z",
-  "commits_etag": "\"c03fc2751c76b57813034f382695972c2a622de7b6130f405a66e83664ff9847\"",
-  "releases_etag": "\"f9e5e02133e727f0d0769f13ceca4d8710d40e1daefa9cc0ea7a384cb1bb79e5\""
+  "commits_etag": "\"df84b9799446294ee54ceee44eacb9ffa731fe5576715924dc0d630dbc449230\"",
+  "releases_etag": "\"98f129d9c96264a615046f92d71ecfa2a73fbae2bd7c3082be7c524e1e880347\""
 }

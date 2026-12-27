@@ -1,11 +1,11 @@
 {
   "slug": "tpope/vim-unimpaired",
-  "fetched_at": "2026-12-26T10:46:46.734818701Z",
+  "fetched_at": "2026-12-27T11:10:23.664893901Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 3462,
-    "forks": 205,
+    "forks": 206,
     "description": "unimpaired.vim: Pairs of handy bracket mappings",
     "license_spdx": null,
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 4.359450231481482,
     "median_pr_close_days": 110.06291666666667,
-    "open_issues": 57,
+    "open_issues": 58,
     "closed_issues_sampled": 28,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 2651
   },
   "slow_fetched_at": "2026-12-16T14:29:24.499033915Z",
-  "commits_etag": "\"da848cafe995cdc93f7fdd9a99aff5753dee6d715673aa828e048bd89e494e38\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"12c243a98174ede349c9a28f144874bc7b0483675f90eeeb5b2fab9408d41d59\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

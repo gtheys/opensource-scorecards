@@ -1,15 +1,15 @@
 {
   "slug": "iron-e/nvim-highlite",
-  "fetched_at": "2026-12-26T10:17:21.348027692Z",
+  "fetched_at": "2026-12-27T10:37:36.748521597Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 251,
-    "forks": 30,
+    "forks": 31,
     "description": "A colorscheme generator that is \"lite\" on logic for the developer.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-12-11T01:38:44Z",
-    "commits_90d": 3,
+    "last_commit_at": "2026-12-27T02:00:11Z",
+    "commits_90d": 7,
     "releases_365d": 0,
     "median_issue_close_days": 3.113414351851852,
     "median_pr_close_days": 0.21447916666666667,
@@ -27,6 +27,6 @@
     "readme_len": 23995
   },
   "slow_fetched_at": "2026-12-13T18:07:56.096550547Z",
-  "commits_etag": "\"10b1fa77ee6821f1fdeac496eba2b3ce9c913edde6a688fa1652f95443ebada6\"",
-  "releases_etag": "\"fa186f4926c6ef343b98d0a2957baae29058a9a24ff4f9dc5f91405f93c56115\""
+  "commits_etag": "\"413e04a7e18a784a5b5c44a40a60ad7a8945c90c6edeae4f3df0abb31b307ee0\"",
+  "releases_etag": "\"228e2abedec20c310f66a126b2b888a98f5a103b2390ad6503aee4dc2774563c\""
 }

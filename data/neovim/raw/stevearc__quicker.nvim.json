@@ -1,11 +1,11 @@
 {
   "slug": "stevearc/quicker.nvim",
-  "fetched_at": "2026-12-26T10:44:09.981046198Z",
+  "fetched_at": "2026-12-27T11:07:28.690701325Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1046,
-    "forks": 20,
+    "forks": 21,
     "description": "Improved UI and workflow for the Neovim quickfix",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-26T03:06:56Z",
@@ -13,7 +13,7 @@
     "releases_365d": 2,
     "median_issue_close_days": 3.283587962962963,
     "median_pr_close_days": 5.018113425925925,
-    "open_issues": 23,
+    "open_issues": 24,
     "closed_issues_sampled": 26,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.7,
@@ -27,6 +27,6 @@
     "readme_len": 15545
   },
   "slow_fetched_at": "2026-12-16T14:24:49.267622095Z",
-  "commits_etag": "\"6cf988b3f40b6eebffb214358ba0ce5ddeb31a8986372036b9e4e20ff6760183\"",
-  "releases_etag": "\"e066437dee319bcca50f9e932e7dabe20b6803bfc66ffbb6d5418736cb8825b8\""
+  "commits_etag": "\"886f0d2c74a9068f6cae26dcec02802a380f1b683cea68a3858a39aad970c818\"",
+  "releases_etag": "\"9e4e0f2b134b30af0bdf53ac29ca2e9a7fb2d7b754b837f1206de92385de25f0\""
 }

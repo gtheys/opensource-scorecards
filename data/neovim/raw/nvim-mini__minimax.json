@@ -1,6 +1,6 @@
 {
   "slug": "nvim-mini/minimax",
-  "fetched_at": "2026-12-26T10:32:21.725649799Z",
+  "fetched_at": "2026-12-27T10:54:22.851026629Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 40,
     "description": "Neovim config generator based on MINI",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-19T11:37:12Z",
-    "commits_90d": 25,
+    "last_commit_at": "2026-12-26T11:10:07Z",
+    "commits_90d": 26,
     "releases_365d": 0,
     "median_issue_close_days": 0.4727777777777778,
     "median_pr_close_days": 0.08148148148148149,
     "open_issues": 0,
     "closed_issues_sampled": 15,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9761904761904762,
+    "top_author_commit_share": 0.9764705882352941,
     "top_author": {
       "login": "echasnovski",
       "account_created_at": "2016-12-31T14:13:38Z",
@@ -27,6 +27,6 @@
     "readme_len": 7816
   },
   "slow_fetched_at": "2026-12-11T20:17:24.468500442Z",
-  "commits_etag": "\"3e1f40a8e811dbb7ebf6adab89cd66bb8f6e2fc8944d06bb6381ed9e05cfdf33\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"57aba00524211a3f7913f37ac5572256bdff0703650c50b0c4e6441c36b1d619\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

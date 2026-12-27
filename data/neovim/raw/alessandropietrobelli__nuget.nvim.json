@@ -1,20 +1,20 @@
 {
   "slug": "alessandropietrobelli/nuget.nvim",
-  "fetched_at": "2026-12-26T10:01:08.048306151Z",
+  "fetched_at": "2026-12-27T10:19:41.543395456Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 7,
-    "forks": 0,
+    "forks": 1,
     "description": "NuGet package manager for Neovim: browse, update, consolidate and audit the packages of a whole .NET solution in one window",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-11-14T18:26:58Z",
-    "commits_90d": 14,
-    "releases_365d": 4,
-    "median_issue_close_days": 7.209768518518518,
-    "median_pr_close_days": 0.1421527777777778,
-    "open_issues": 2,
-    "closed_issues_sampled": 2,
+    "last_commit_at": "2026-12-26T18:40:29Z",
+    "commits_90d": 17,
+    "releases_365d": 5,
+    "median_issue_close_days": 28.172702546296296,
+    "median_pr_close_days": 0.06754050925925927,
+    "open_issues": 13,
+    "closed_issues_sampled": 4,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 17149
   },
   "slow_fetched_at": "2026-12-13T17:46:08.683987171Z",
-  "commits_etag": "\"35969c59f61fad2565655f67ef45a56bd4aeabddc67b5f25aa3feaf9a11ff2ab\"",
-  "releases_etag": "\"96e0e5680633023da0fcdd07963211566ebff297852c2ec54de170c0f5e7227c\""
+  "commits_etag": "\"c84ec8e9af468240d5ecd1575d10a5dd4c56a7b736c74f716408dbe145d3b8ae\"",
+  "releases_etag": "\"753f00e08bbc1c369f8340f9dddc788a9366249d43704f5a94ed86244f2c2709\""
 }

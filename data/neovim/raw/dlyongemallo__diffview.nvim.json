@@ -1,10 +1,10 @@
 {
   "slug": "dlyongemallo/diffview.nvim",
-  "fetched_at": "2026-12-26T10:09:49.393080234Z",
+  "fetched_at": "2026-12-27T10:29:14.636276221Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 411,
+    "stars": 412,
     "forks": 43,
     "description": "Single tabpage interface for easily cycling through diffs for all modified files for any git rev (actively maintained fork).",
     "license_spdx": "NOASSERTION",
@@ -27,6 +27,6 @@
     "readme_len": 8744
   },
   "slow_fetched_at": "2026-12-13T17:57:09.000101668Z",
-  "commits_etag": "\"3a95607f34f9b09e4674d7dcf228a12c62319d09ff18e8a5420e2c1c155a8d6a\"",
-  "releases_etag": "\"ec0ff2aee9f4b9d08a555cdc4fe1871056cc263e9ce620fd204e367b41828c55\""
+  "commits_etag": "\"b641585208644d7b1063a2a56a347159729607c9457a6920ac83fb221673a294\"",
+  "releases_etag": "\"eab53ef0242c3b33fae1611f253d9edc1512b0ab4676d874b302ff4fa2d3dfb9\""
 }

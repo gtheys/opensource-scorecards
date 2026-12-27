@@ -1,6 +1,6 @@
 {
   "slug": "mozanunal/sllm.nvim",
-  "fetched_at": "2026-12-26T10:28:18.577504477Z",
+  "fetched_at": "2026-12-27T10:49:54.055354267Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-02-08T19:21:29Z",
     "commits_90d": 0,
-    "releases_365d": 2,
+    "releases_365d": 1,
     "median_issue_close_days": 12.00300925925926,
     "median_pr_close_days": 0.4441087962962963,
     "open_issues": 11,
     "closed_issues_sampled": 17,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9090909090909091,
+    "top_author_commit_share": 0.9,
     "top_author": {
       "login": "mozanunal",
       "account_created_at": "2015-07-21T19:42:15Z",
@@ -27,6 +27,6 @@
     "readme_len": 3788
   },
   "slow_fetched_at": "2026-12-15T23:45:15.921689411Z",
-  "commits_etag": "\"ff5b6dfb815036e69ae1fddc3be983dd455b81841e6177e5f463c4bdc501d8d1\"",
-  "releases_etag": "\"d74d8d913cc8f78368cf7fc764c2fa416e1333768ddd339515ae659432f98cbb\""
+  "commits_etag": "\"c31d12f1886e63a8b90eb38f418ca4be6be8078fa518479744344b41fed4d38a\"",
+  "releases_etag": "\"5e200c6b8f91851874e18b2df3fbb76237f10ce38cfb407f25a09d4c2acca76b\""
 }

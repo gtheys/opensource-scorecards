@@ -1,6 +1,6 @@
 {
   "slug": "lewistg/pesto.nvim",
-  "fetched_at": "2026-12-26T10:23:04.178312665Z",
+  "fetched_at": "2026-12-27T10:43:58.480573862Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,7 +12,7 @@
     "commits_90d": 0,
     "releases_365d": 1,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0008912037037037037,
+    "median_pr_close_days": 0.0012962962962962963,
     "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13165
   },
   "slow_fetched_at": "2026-12-15T23:36:48.965526579Z",
-  "commits_etag": "\"df38d53aac397a8e9558a9c44ffe56bdd4d8200bd1c01260dd05059f765bd2b5\"",
-  "releases_etag": "\"4b04b5a97024cada88ccffcda4c719a4483d37654a55e914715b9b033f467c52\""
+  "commits_etag": "\"18cbd584fbdcd9619e6d924ad38336820f0e3e4875041b91b8bea201cb5d93dd\"",
+  "releases_etag": "\"0f2f587b82a49a0af8661a3d3f0f5911257c8e6cb9ca843a70634f440d47e51e\""
 }

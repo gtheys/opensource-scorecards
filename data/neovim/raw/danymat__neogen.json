@@ -1,11 +1,11 @@
 {
   "slug": "danymat/neogen",
-  "fetched_at": "2026-12-26T10:08:52.794913136Z",
+  "fetched_at": "2026-12-27T10:28:12.626790963Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1655,
-    "forks": 78,
+    "forks": 79,
     "description": "A better annotation generator. Supports multiple languages and annotation conventions.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-01-10T18:00:38Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 6.611712962962963,
     "median_pr_close_days": 10.908449074074074,
-    "open_issues": 45,
+    "open_issues": 46,
     "closed_issues_sampled": 21,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
@@ -27,6 +27,6 @@
     "readme_len": 14650
   },
   "slow_fetched_at": "2026-12-16T14:23:25.353907143Z",
-  "commits_etag": "\"c93e4fd533dd4a8d959970ac31f48256d71073d759021f26c9a8a213d45caf5c\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"08fa440d2d9f0d1cf401073d56051b56df67b8f760227dc70c887f907fd0fe3d\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

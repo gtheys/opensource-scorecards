@@ -1,11 +1,11 @@
 {
   "slug": "sindrets/winshift.nvim",
-  "fetched_at": "2026-12-26T10:42:46.492251216Z",
+  "fetched_at": "2026-12-27T11:05:53.225905009Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 525,
-    "forks": 10,
+    "forks": 11,
     "description": "Rearrange your windows with ease.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 6.7596875,
     "median_pr_close_days": 0.019299768518518518,
-    "open_issues": 9,
+    "open_issues": 10,
     "closed_issues_sampled": 13,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 5092
   },
   "slow_fetched_at": "2026-12-12T18:58:47.619953798Z",
-  "commits_etag": "\"d6684430b11304dbd4b0d001a13708dcc09b78693da77fa1f0c661592ceec0f1\"",
-  "releases_etag": "\"a1b68e95e77a77a9f2889e14069f34265d1038755a86f55ae70f977375a3bcdc\""
+  "commits_etag": "\"44a1c0922b139dc4468f7911b8e82455078942e1d5323a2293c129734f811db7\"",
+  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
 }

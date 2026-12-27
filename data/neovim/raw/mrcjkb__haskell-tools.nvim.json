@@ -1,18 +1,18 @@
 {
   "slug": "mrcjkb/haskell-tools.nvim",
-  "fetched_at": "2026-12-26T10:28:31.932538191Z",
+  "fetched_at": "2026-12-27T10:50:09.825173278Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 622,
+    "stars": 623,
     "forks": 23,
     "description": " 🦥 Supercharge your Haskell experience in neovim!",
     "license_spdx": "GPL-2.0",
-    "last_commit_at": "2026-12-26T00:40:32Z",
+    "last_commit_at": "2026-12-27T00:15:53Z",
     "commits_90d": 42,
     "releases_365d": 16,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.004496527777777778,
+    "median_pr_close_days": 0.004380787037037037,
     "open_issues": 20,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 30886
   },
   "slow_fetched_at": "2026-12-15T23:45:38.680904596Z",
-  "commits_etag": "\"528c507164ac5ed9f2c987c9ebbb7f0c5ec8f892ec01c161c524022f5a37a188\"",
-  "releases_etag": "\"b0fe7c8e141f913c739841a9b5ffebcbdfa25727112527d55c42b1e9237a2d2d\""
+  "commits_etag": "\"d7d410d91acd480f09d0868e204ef84f1c4567381fe4489ffa4cff8270ee41ce\"",
+  "releases_etag": "\"7100539655bbb9302ead9674b27c25502d75467ab9ea2cd5821c7fdb93be3aa6\""
 }

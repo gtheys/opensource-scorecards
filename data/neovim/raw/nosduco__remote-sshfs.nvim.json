@@ -1,6 +1,6 @@
 {
   "slug": "nosduco/remote-sshfs.nvim",
-  "fetched_at": "2026-12-26T10:31:29.894777716Z",
+  "fetched_at": "2026-12-27T10:53:29.352380486Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 25,
     "description": "Explore, edit, and develop on a remote machine via SSHFS with Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-04-05T04:04:35Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-27T03:25:05Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 37.64413194444444,
     "median_pr_close_days": 0.06761574074074074,
-    "open_issues": 22,
+    "open_issues": 21,
     "closed_issues_sampled": 14,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 13370
   },
   "slow_fetched_at": "2026-12-11T20:16:12.812567145Z",
-  "commits_etag": "\"5b48ecad7831f6049e28614c64b34306e06555bf86d8a7e741f22abc24541f0a\"",
-  "releases_etag": "\"5bc19b10e3617ad25924f36dff24adce64eeae89c67970c9e3b9d8b472eaaed1\""
+  "commits_etag": "\"76ce3d52f62f2b6eb25589f4f40309777a8b38b7b37224cadbd939860f5e67d5\"",
+  "releases_etag": "\"decbf99c7bfb4d596864afacc59268ecb5860f9f150c96a8385036a2fa2abbd1\""
 }
