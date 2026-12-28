@@ -1,6 +1,6 @@
 {
   "slug": "salorak/whaler.nvim",
-  "fetched_at": "2026-12-27T11:03:39.628579755Z",
+  "fetched_at": "2026-12-28T12:21:11.063211525Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.03540509259259259,
     "open_issues": 0,
     "closed_issues_sampled": 17,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.782608695652174,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9230769230769231,
     "top_author": {
       "login": "SalOrak",
       "account_created_at": "2022-02-15T22:57:32Z",
@@ -27,6 +27,6 @@
     "readme_len": 16952
   },
   "slow_fetched_at": "2026-12-12T18:56:22.377710106Z",
-  "commits_etag": "\"ebaab287d667a18fcf9744caeb40507ec1a820db2cde76886ef010b9a0006c00\"",
-  "releases_etag": "\"906b39bf841777159c14f4396aecf14a8e118e4c7f9dab7a439ca0221de65279\""
+  "commits_etag": "\"d323853846d4c363f421d2100faa60e0870e9e3255179bb24c04dd648b4f9c1a\"",
+  "releases_etag": "\"6580306c5c9865d1e4ff1f29a9e666a762c4a135c10239626540719ee4542682\""
 }

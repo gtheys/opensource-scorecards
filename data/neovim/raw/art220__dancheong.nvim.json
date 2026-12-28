@@ -1,10 +1,10 @@
 {
   "slug": "art220/dancheong.nvim",
-  "fetched_at": "2026-12-27T10:20:54.218205157Z",
+  "fetched_at": "2026-12-28T11:34:12.970338057Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "description": "Neovim colorscheme drawn from dancheong, the 1,500-year-old Korean temple-painting palette. Four variants, Tree-sitter and LSP semantic tokens, contrast gated at build time.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 3939
   },
   "slow_fetched_at": "2026-12-13T17:47:33.082102895Z",
-  "commits_etag": "\"a3b4b71644f0be1c47496afbfc8b6a8a7bcc37d6ad96fdb12035dfe8e8eeeca3\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"8b29fead93f7d2ddc17af1489a1de90cd4fb40cbd231bc3fc228eb220eb8d834\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

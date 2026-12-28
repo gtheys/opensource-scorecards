@@ -1,19 +1,19 @@
 {
   "slug": "schemastore/schemastore",
-  "fetched_at": "2026-12-27T11:04:22.425951993Z",
+  "fetched_at": "2026-12-28T12:22:01.257687561Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 3909,
-    "forks": 2513,
+    "stars": 3910,
+    "forks": 2517,
     "description": "A collection of JSON schema files including full API",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-26T00:11:35Z",
-    "commits_90d": 551,
+    "commits_90d": 548,
     "releases_365d": 0,
     "median_issue_close_days": 0.049380787037037036,
     "median_pr_close_days": 0.28444444444444444,
-    "open_issues": 120,
+    "open_issues": 137,
     "closed_issues_sampled": 6,
     "contributors_12mo": 366,
     "top_author_commit_share": 0.17258883248730963,
@@ -27,6 +27,6 @@
     "readme_len": 2321
   },
   "slow_fetched_at": "2026-12-12T18:57:13.025832443Z",
-  "commits_etag": "\"fc891d89a4789a8e312560017c7c58e36c7fbe03f7cb851e60e2bdde38afcae8\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"0609d771788a369ebefda82efecc084633ab8624810afc64a23b1092ad12a390\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "stevearc/oil.nvim",
-  "fetched_at": "2026-12-27T11:07:19.200721431Z",
+  "fetched_at": "2026-12-28T12:25:05.101075987Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 7113,
-    "forks": 282,
+    "forks": 283,
     "description": "Neovim file explorer: edit your filesystem like a buffer",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-13T15:46:03Z",
@@ -15,8 +15,8 @@
     "median_pr_close_days": 4.277615740740741,
     "open_issues": 173,
     "closed_issues_sampled": 17,
-    "contributors_12mo": 18,
-    "top_author_commit_share": 0.4375,
+    "contributors_12mo": 17,
+    "top_author_commit_share": 0.45161290322580644,
     "top_author": {
       "login": "stevearc",
       "account_created_at": "2010-12-02T16:02:29Z",
@@ -27,6 +27,6 @@
     "readme_len": 17023
   },
   "slow_fetched_at": "2026-12-16T14:24:38.841584536Z",
-  "commits_etag": "\"d155a9120183bd851b7df3c23c6d146ff7a056c1b13eeecded989def12daab57\"",
-  "releases_etag": "\"8b8b5c909b0d0520dc5354a5797620830499022199a9316654f8e455770912fa\""
+  "commits_etag": "\"1ff6efc4fdd1cff40bfa70a26cdc9c381f13abea8c029494e21c1bd80abeca45\"",
+  "releases_etag": "\"3553c08508263540be19a6f8c75e64f2fa9ad3f985aa72fd33e98604d1564136\""
 }

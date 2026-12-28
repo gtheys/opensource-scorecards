@@ -1,11 +1,11 @@
 {
   "slug": "normalnvim/normalnvim",
-  "fetched_at": "2026-12-27T10:53:22.897793354Z",
+  "fetched_at": "2026-12-28T12:09:49.786901683Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 724,
-    "forks": 357,
+    "forks": 355,
     "description": "A normal Neovim distribution",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-08-17T21:47:24Z",
@@ -27,6 +27,6 @@
     "readme_len": 10885
   },
   "slow_fetched_at": "2026-12-11T20:16:05.382049978Z",
-  "commits_etag": "\"23b89f5e6658cd0f1106116776b8e5f5f85486ae5f029d236de4e583b4405cae\"",
-  "releases_etag": "\"3a346a01c38ca3f9e706c3f72521f7a3664c3d63e5819638ffe1ad7c9e9e46ef\""
+  "commits_etag": "\"a16c471edae752ed3035a3a17157489adc2f662d42e1724c4e91c993d3a5d258\"",
+  "releases_etag": "\"c300031165b65c3c7f3763683dfb226b8e69a28da6f64102d527dec5880c6945\""
 }

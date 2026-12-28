@@ -1,6 +1,6 @@
 {
   "slug": "comatory/gh-co.nvim",
-  "fetched_at": "2026-12-27T10:26:22.325407468Z",
+  "fetched_at": "2026-12-28T11:40:06.989996337Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 4,
     "description": "GIthub CODEOWNERS plugin for Neovim",
     "license_spdx": "CC0-1.0",
-    "last_commit_at": "2025-12-28T07:48:48Z",
+    "last_commit_at": null,
     "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 15.298518518518518,
     "median_pr_close_days": 0.0028472222222222223,
     "open_issues": 0,
     "closed_issues_sampled": 3,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "comatory",
-      "account_created_at": "2013-11-20T11:51:32Z",
-      "other_repos_star_sum": 52
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": false,
     "readme_len": 2293
   },
   "slow_fetched_at": "2026-12-13T17:53:47.003223201Z",
-  "commits_etag": "\"7391216d06e74a760ef3f18a06a1cd998f862884ca572f026f68f33c5b046cc7\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"33f1fa7e2096abb374ac3007a26b4af88ad6d40bb5beea3125b036ab9dceba87\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

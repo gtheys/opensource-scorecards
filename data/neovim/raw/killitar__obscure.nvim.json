@@ -1,10 +1,10 @@
 {
   "slug": "killitar/obscure.nvim",
-  "fetched_at": "2026-12-27T10:41:46.998897367Z",
+  "fetched_at": "2026-12-28T11:56:56.830906569Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 82,
+    "stars": 81,
     "forks": 1,
     "description": "A dark Neovim theme written in Lua, with support for LSP, Tree-sitter and lots of plugins.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 3379
   },
   "slow_fetched_at": "2026-12-15T23:33:41.718996086Z",
-  "commits_etag": "\"92caba30ce3378f3061eb966ec9c7b36bd00f10e6388bbcb012d7c4c7f3c7541\"",
-  "releases_etag": "\"d883867b5bc386faf1ac6e7b74b64d93d121852e038da694dba4902ce0389a4d\""
+  "commits_etag": "\"c7d3a2295640f8016ea204c8f626e67eb23c77bd0ab55102d48dc80572622e00\"",
+  "releases_etag": "\"6587682babe67ad9d5020884a817b490fbfb5e67d4aa2001507feb587e4a6d0f\""
 }

@@ -1,0 +1,32 @@
+{
+  "slug": "eddygarcas/zig-did-you-mean.nvim",
+  "fetched_at": "2026-12-28T11:45:02.643669394Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Learn Zig as you write it, in Neovim: compile errors explained step by step, unfinished lines completed from ZLS and checked by zig, and goal help with a local model (Ollama).",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-15T09:10:31Z",
+    "commits_90d": 26,
+    "releases_365d": 7,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "eddygarcas",
+      "account_created_at": "2015-07-07T13:24:46Z",
+      "other_repos_star_sum": 15
+    },
+    "has_ci": false,
+    "has_tests": true,
+    "readme_len": 17911
+  },
+  "slow_fetched_at": "2026-12-28T11:45:02.643669394Z",
+  "commits_etag": "\"08a96d6394b44351eb7be1537b488010aefe3071fe0172549286c222da20a339\"",
+  "releases_etag": "\"dbafbbc44322d9ede46bc711c39d02bd23d4894912e1960432359617e6eb2900\""
+}

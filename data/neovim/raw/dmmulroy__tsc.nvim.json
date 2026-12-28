@@ -1,10 +1,10 @@
 {
   "slug": "dmmulroy/tsc.nvim",
-  "fetched_at": "2026-12-27T10:29:22.506606958Z",
+  "fetched_at": "2026-12-28T11:43:27.837161930Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 551,
+    "stars": 552,
     "forks": 33,
     "description": "A Neovim plugin for seamless, asynchronous project-wide TypeScript type-checking using the TypeScript compiler (tsc)",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8981
   },
   "slow_fetched_at": "2026-12-13T17:57:17.869147776Z",
-  "commits_etag": "\"84206b0634bb60ebbe5ce355eee7b9e9c010727760e7614b41c15fe4ab8fb4b2\"",
-  "releases_etag": "\"aa60b0568a10d44064d44d5ad6734f7ee6a535590cde8861314756231392dbeb\""
+  "commits_etag": "\"e3637b9ca7f0a7948e02fc2503f199b482aa6fe8f254ed2cca681e547e0c3d02\"",
+  "releases_etag": "\"c34d6b42cb7e0979f736726897b4a18350cd3c928bd368a591fc5b3fdc847627\""
 }

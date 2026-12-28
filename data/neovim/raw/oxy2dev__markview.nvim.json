@@ -1,6 +1,6 @@
 {
   "slug": "oxy2dev/markview.nvim",
-  "fetched_at": "2026-12-27T10:57:43.721238844Z",
+  "fetched_at": "2026-12-28T12:14:43.572724301Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 0.09262731481481482,
     "open_issues": 8,
     "closed_issues_sampled": 26,
-    "contributors_12mo": 13,
-    "top_author_commit_share": 0.8670886075949367,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.8717948717948718,
     "top_author": {
       "login": "OXY2DEV",
       "account_created_at": "2023-01-18T04:51:04Z",
@@ -27,6 +27,6 @@
     "readme_len": 20565
   },
   "slow_fetched_at": "2026-12-11T20:21:55.393159323Z",
-  "commits_etag": "\"05116c25dd203bbdef1c396af30064ded85d4bd672e59661dee5a805ff609b48\"",
-  "releases_etag": "\"86c8a885bce13e4d8787e0a03b98475d2e5cc1a6d0ccbcd761763ee103b7abf8\""
+  "commits_etag": "\"834f83f81a21cf6dedc812e41997d7a2cfd6be66418dd77b552b75ec750906bf\"",
+  "releases_etag": "\"62e7dba23fcc7b640851ce8b28065696547cdfca66c3f5604e68f767214f9bcb\""
 }

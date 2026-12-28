@@ -1,6 +1,6 @@
 {
   "slug": "julouellet/bzl.nvim",
-  "fetched_at": "2026-12-27T10:40:20.196546450Z",
+  "fetched_at": "2026-12-28T11:55:24.841451316Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "Neovim plugin for browsing, running, testing, and building Bazel targets, with streaming output and Python LSP support.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-09-24T01:05:30Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-27T22:01:15Z",
+    "commits_90d": 1,
     "releases_365d": 6,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0761400462962963,
+    "median_pr_close_days": 0.04137731481481482,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13972
   },
   "slow_fetched_at": "2026-12-15T23:31:42.168970563Z",
-  "commits_etag": "\"6c3d764ae37fbceefee2f7edf74706174df6582294eedc52eda424310877b793\"",
-  "releases_etag": "\"7fdaed1a90b449e3005423c0776e24689f86c1fdcfa39ddd9434e497ebeac386\""
+  "commits_etag": "\"6febfbee4bf2a1bcbdc6264ff684718b041977142a7adb3bd7757ae333ade335\"",
+  "releases_etag": "\"87bf849713b76cc52a8a70a347869f9aea46ee09a1be49ff858561700704dba7\""
 }

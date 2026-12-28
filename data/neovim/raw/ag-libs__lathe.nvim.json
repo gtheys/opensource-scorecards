@@ -1,6 +1,6 @@
 {
   "slug": "ag-libs/lathe.nvim",
-  "fetched_at": "2026-12-27T10:18:55.064866472Z",
+  "fetched_at": "2026-12-28T11:32:05.825927506Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim client for Lathe, the Java language server that learns your project from its Maven, Gradle or OpenJDK build.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-22T07:14:38Z",
-    "commits_90d": 19,
+    "commits_90d": 18,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 3184
   },
   "slow_fetched_at": "2026-12-13T17:45:19.317477915Z",
-  "commits_etag": "\"4b5acbddf1211fc83bd2a983d6dfb7cf6c186c32a1402daa42ff1d320b7f229b\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"6c83d3e19d4581b6d4a3d92d6e1c9b8aef84ae60f74ef403036312f0a774ae80\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

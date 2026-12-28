@@ -1,6 +1,6 @@
 {
   "slug": "julian/lean.nvim",
-  "fetched_at": "2026-12-27T10:40:11.755399488Z",
+  "fetched_at": "2026-12-28T11:55:15.342830710Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,10 +13,10 @@
     "releases_365d": 1,
     "median_issue_close_days": 7.928333333333334,
     "median_pr_close_days": 0.9475231481481482,
-    "open_issues": 45,
+    "open_issues": 46,
     "closed_issues_sampled": 11,
     "contributors_12mo": 12,
-    "top_author_commit_share": 0.8986175115207373,
+    "top_author_commit_share": 0.8979118329466357,
     "top_author": {
       "login": "Julian",
       "account_created_at": "2010-07-12T17:03:40Z",
@@ -27,6 +27,6 @@
     "readme_len": 6121
   },
   "slow_fetched_at": "2026-12-15T23:31:31.830547197Z",
-  "commits_etag": "\"b633715c1f9bdd7d27224783c0aa128827412154f6a70424f7022a5f0f254c28\"",
-  "releases_etag": "\"761a0b82858ca7e03059ca1030bcb53b17a0f47204626d47b444b03fed2614e1\""
+  "commits_etag": "\"cd7b4943d9df707adcad9fbaa19daeafc4505b1cef369ff9340e9c16cee91c85\"",
+  "releases_etag": "\"3111be333c9fb2ca65b206dd08a2329079c06e9dd2bf4fddf5a6ce279195f94b\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "bird-chinese-community/bird.nvim",
-  "fetched_at": "2026-12-27T10:23:01.988246814Z",
+  "fetched_at": "2026-12-28T11:36:30.644498486Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "Neovim plugin for BIRD 2 and BIRD 3 syntax highlighting, filetype detection, and editor support",
     "license_spdx": "MPL-2.0",
-    "last_commit_at": "2026-09-28T06:29:28Z",
-    "commits_90d": 0,
-    "releases_365d": 6,
+    "last_commit_at": "2026-12-27T14:27:30Z",
+    "commits_90d": 3,
+    "releases_365d": 7,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.01960648148148148,
-    "open_issues": 1,
+    "median_pr_close_days": 0.02795138888888889,
+    "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 5932
   },
   "slow_fetched_at": "2026-12-13T17:49:58.518135499Z",
-  "commits_etag": "\"d71ea26a86e7eb8dd1792ccdf41e43f3747215f854552b88a889d3405b8b678b\"",
-  "releases_etag": "\"804329af6a3b2ceb75ba2c34fa9f5eb4f8f929d261ed5d8598f62d20fb06f171\""
+  "commits_etag": "\"4eb6c455269a4dbf771fc05de48f6cf37c3d560785d16f5d5e67fd984d435177\"",
+  "releases_etag": "\"26a20dc140cdcaf7aed014f293ace7c53a20b4d977811e1bb6dceddfe2b2d538\""
 }

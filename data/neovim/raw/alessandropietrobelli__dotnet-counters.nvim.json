@@ -1,6 +1,6 @@
 {
   "slug": "alessandropietrobelli/dotnet-counters.nvim",
-  "fetched_at": "2026-12-27T10:19:38.157645639Z",
+  "fetched_at": "2026-12-28T11:32:52.497306601Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,9 +8,9 @@
     "forks": 0,
     "description": "Live .NET runtime metrics (CPU, memory, GC, HTTP) in a Neovim side panel, next to nvim-dap",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-26T22:28:03Z",
-    "commits_90d": 19,
-    "releases_365d": 4,
+    "last_commit_at": "2026-12-27T11:32:43Z",
+    "commits_90d": 20,
+    "releases_365d": 5,
     "median_issue_close_days": 7.436481481481482,
     "median_pr_close_days": 0.10547453703703703,
     "open_issues": 0,
@@ -27,6 +27,6 @@
     "readme_len": 11652
   },
   "slow_fetched_at": "2026-12-13T17:46:04.798506916Z",
-  "commits_etag": "\"b3f5c2ae99b23ea6b489d582402c2e0f5b5f54ce7ecadba016c3a1f79a52c16c\"",
-  "releases_etag": "\"932a10cf23c7fd6b64a07ea89c8cda80b3e10f78c9d4d5faeaad4ff30825cffa\""
+  "commits_etag": "\"aaaca4c80b3358183c05d14c3a1c6fafbb4a15d0593007b26df5cd81daa4eddc\"",
+  "releases_etag": "\"a60ef83d4b2a8ae4fbb1438cd2990bd53fdc10232275fc69473e72408be6d9a6\""
 }

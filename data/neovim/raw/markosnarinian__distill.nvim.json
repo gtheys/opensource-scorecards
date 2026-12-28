@@ -1,6 +1,6 @@
 {
   "slug": "markosnarinian/distill.nvim",
-  "fetched_at": "2026-12-27T10:46:37.307325169Z",
+  "fetched_at": "2026-12-28T12:02:24.061805216Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Automatically fold logging and debug-print statements in Neovim to declutter your code. Works with nvim-origami.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-30T10:33:20Z",
-    "commits_90d": 7,
+    "commits_90d": 4,
     "releases_365d": 3,
     "median_issue_close_days": null,
     "median_pr_close_days": 95.99621527777778,
@@ -27,6 +27,6 @@
     "readme_len": 12244
   },
   "slow_fetched_at": "2026-12-15T23:40:40.110649722Z",
-  "commits_etag": "\"c3a87ff5276a96082b09fe357049e9660c577909a9ef808b0aa5c540e48dedce\"",
-  "releases_etag": "\"8f3f127700db3b9703e3ca3812e29ae34113665f0240a138f1d9345a33eba0a9\""
+  "commits_etag": "\"363eb9e096ccdf6fb5f7c0ec2469f8a78bc83d91de2a2a438134b94f6f5f7c2a\"",
+  "releases_etag": "\"29b7037e5135c0bbac7ad8644d4c15d1560500659aed2201219b716f8a05e515\""
 }

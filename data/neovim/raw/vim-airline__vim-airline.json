@@ -1,22 +1,22 @@
 {
   "slug": "vim-airline/vim-airline",
-  "fetched_at": "2026-12-27T11:11:31.517293807Z",
+  "fetched_at": "2026-12-28T12:29:32.289420858Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 17951,
-    "forks": 1100,
+    "forks": 1101,
     "description": "lean & mean status/tabline for vim that's light as air",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-27T10:04:51Z",
-    "commits_90d": 10,
+    "last_commit_at": "2026-12-27T17:02:01Z",
+    "commits_90d": 13,
     "releases_365d": 1,
-    "median_issue_close_days": 826.9936631944445,
-    "median_pr_close_days": 3.3869502314814817,
-    "open_issues": 38,
-    "closed_issues_sampled": 24,
-    "contributors_12mo": 14,
-    "top_author_commit_share": 0.48717948717948717,
+    "median_issue_close_days": 857.6358449074074,
+    "median_pr_close_days": 1.5301041666666666,
+    "open_issues": 35,
+    "closed_issues_sampled": 25,
+    "contributors_12mo": 15,
+    "top_author_commit_share": 0.4523809523809524,
     "top_author": {
       "login": "chrisbra",
       "account_created_at": "2010-04-15T19:04:25Z",
@@ -27,6 +27,6 @@
     "readme_len": 18586
   },
   "slow_fetched_at": "2026-12-16T14:31:46.082814516Z",
-  "commits_etag": "\"ce21af69263aa799163cd12fd28a2b5cfbb2d3cbdb24a04932c6b1691da82731\"",
-  "releases_etag": "\"1b9d85176d3cc4f8805f60c1fb8003e8d63a6321e7d58454ee8abdc05f929d93\""
+  "commits_etag": "\"f89559f7dc89cc8cb74b54a341ce7b67b2f93ebf2f3b1fdc0019a92a2aec828f\"",
+  "releases_etag": "\"84df9caa854c03e369161065bba3a9207affdc985fa54959d37425b541d1c86c\""
 }

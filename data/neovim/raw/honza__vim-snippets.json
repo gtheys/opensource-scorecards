@@ -1,11 +1,11 @@
 {
   "slug": "honza/vim-snippets",
-  "fetched_at": "2026-12-27T10:36:23.097016445Z",
+  "fetched_at": "2026-12-28T11:51:03.737934909Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 4879,
-    "forks": 1969,
+    "forks": 1970,
     "description": "vim-snipmate default snippets (Previously snipmate-snippets)",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 70.71127314814815,
     "median_pr_close_days": 0.5825462962962963,
-    "open_issues": 82,
+    "open_issues": 83,
     "closed_issues_sampled": 9,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 9943
   },
   "slow_fetched_at": "2026-12-13T18:06:28.074804662Z",
-  "commits_etag": "\"07c2f2fbcf3552b516d881571d778f4488c660aa4caa9c693249712b44a6e4cb\"",
-  "releases_etag": "\"3214656c6781405d1cf2c4e92e33ea25ad285320e50c9888fd1cc406f268aaeb\""
+  "commits_etag": "\"3f21e97f352e885eee51fb64c05fb7e392e10c1336ce2be752106ea3deea9e8b\"",
+  "releases_etag": "\"72fc3a104a7e8fffe7a518a3732a746b8a9fc17957ca7de7de0c7df5f0be8e5b\""
 }

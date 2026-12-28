@@ -1,6 +1,6 @@
 {
   "slug": "ray-x/navigator.lua",
-  "fetched_at": "2026-12-27T11:00:21.459954819Z",
+  "fetched_at": "2026-12-28T12:17:43.087814963Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Code analysis & navigation plugin for Neovim. Navigate codes like a breeze🎐  Exploring LSP and 🌲Treesitter symbols a piece of 🍰  Take control like a boss 🦍",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-12T09:53:18Z",
-    "commits_90d": 2,
+    "commits_90d": 1,
     "releases_365d": 1,
     "median_issue_close_days": 2.3286284722222224,
     "median_pr_close_days": 0.9525868055555555,
@@ -27,6 +27,6 @@
     "readme_len": 35130
   },
   "slow_fetched_at": "2026-12-11T20:25:41.493126019Z",
-  "commits_etag": "\"1c524299719177569abaa4c0b2278997e9d152bbe61534d37bf038b2b448d5bf\"",
-  "releases_etag": "\"9c86884bed6c8dbb0ddc6b99141050d3f5ed389e3588cbe4d9e69d6701c91744\""
+  "commits_etag": "\"cf548403da409068bc9637b624f273eefe84869f0ae5ea2e685e6ed970b2a8a4\"",
+  "releases_etag": "\"afbe710113f0b060cf43ea7b7b43de8ef051e8b7d258b4044180220082a240b4\""
 }

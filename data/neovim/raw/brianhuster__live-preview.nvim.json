@@ -1,10 +1,10 @@
 {
   "slug": "brianhuster/live-preview.nvim",
-  "fetched_at": "2026-12-27T10:23:34.170434830Z",
+  "fetched_at": "2026-12-28T11:37:06.274486595Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 462,
+    "stars": 463,
     "forks": 39,
     "description": "A Live Preview Plugin for Neovim that allows you to view Markdown, HTML (along with CSS, JavaScript), AsciiDoc, SVG files in a web browser with live updates.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 6365
   },
   "slow_fetched_at": "2026-12-13T17:50:37.046887369Z",
-  "commits_etag": "\"887d2fa4b0e6ae504876a579667b90be35d6db548795b9c9052e2bb081399565\"",
-  "releases_etag": "\"5f29adb9a731e9a473329a446e9596212e625aa0a96e406558d957a11e90d2b1\""
+  "commits_etag": "\"1789663ad7ea28800a30a72f561750149095139cdc1feb77d82a9038f6cc4814\"",
+  "releases_etag": "\"0bc3bf4e6bd82ca3caa427a8ea56f045fe5721d36151be21c3e2b451e0bdd791\""
 }

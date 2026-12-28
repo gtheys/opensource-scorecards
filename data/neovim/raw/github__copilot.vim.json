@@ -1,6 +1,6 @@
 {
   "slug": "github/copilot.vim",
-  "fetched_at": "2026-12-27T10:34:57.240719770Z",
+  "fetched_at": "2026-12-28T11:49:31.203833369Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 2.428234953703704,
     "median_pr_close_days": null,
-    "open_issues": 89,
+    "open_issues": 90,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 2292
   },
   "slow_fetched_at": "2026-12-13T18:04:38.893602064Z",
-  "commits_etag": "\"611464e91451f275ed0092ef8ec48e5c0fa955c83975cf82d3e489c3251ae7ad\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"fc3a7328b99f9b39ae07b862ef18fc52c3faeb5bec3824bfa51ebe96580ecba6\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

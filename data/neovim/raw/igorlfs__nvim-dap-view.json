@@ -1,6 +1,6 @@
 {
   "slug": "igorlfs/nvim-dap-view",
-  "fetched_at": "2026-12-27T10:37:02.690791660Z",
+  "fetched_at": "2026-12-28T11:51:49.414724809Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 3,
     "closed_issues_sampled": 31,
     "contributors_12mo": 10,
-    "top_author_commit_share": 0.9366197183098591,
+    "top_author_commit_share": 0.9361702127659575,
     "top_author": {
       "login": "igorlfs",
       "account_created_at": "2021-05-23T01:35:09Z",
@@ -27,6 +27,6 @@
     "readme_len": 2729
   },
   "slow_fetched_at": "2026-12-13T18:07:13.039640261Z",
-  "commits_etag": "\"3190e4b3d2428a291a8382b588a952372b97356754a350759560468892950ffb\"",
-  "releases_etag": "\"baf9e63bbec57ad4d5a5ea6304e4fec4f437710563f887f8ed9a703bbd67b7c7\""
+  "commits_etag": "\"85a9493df17337b0c17d7949388775d57fc5a5966df031a5195f570c983059b7\"",
+  "releases_etag": "\"681ba69d5a0d645a4e2d7353f8d59f35f169b9045398c5e9ee1f849210712cb4\""
 }

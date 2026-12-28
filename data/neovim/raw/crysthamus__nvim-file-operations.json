@@ -1,6 +1,6 @@
 {
   "slug": "crysthamus/nvim-file-operations",
-  "fetched_at": "2026-12-27T10:27:16.870914581Z",
+  "fetched_at": "2026-12-28T11:41:07.392043Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 2,
     "description": "Neovim plugin that adds support for file operations using LSPs.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-03T07:08:55Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-28T10:22:14Z",
+    "commits_90d": 18,
     "releases_365d": 0,
     "median_issue_close_days": 62.53759837962963,
     "median_pr_close_days": 0.0867824074074074,
     "open_issues": 0,
     "closed_issues_sampled": 2,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.8888888888888888,
+    "top_author_commit_share": 0.9444444444444444,
     "top_author": {
       "login": "Crysthamus",
       "account_created_at": "2025-04-14T16:27:10Z",
@@ -27,6 +27,6 @@
     "readme_len": 3905
   },
   "slow_fetched_at": "2026-12-13T17:54:50.995338749Z",
-  "commits_etag": "\"0fceaa8ee813b4d029b345a1ef04e3de33b5830d3e5f52e9dfdb085f25150f32\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"3747cdb8cc30dab0941552797ede0601f4bde118be2833ab5f667b1595ede702\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

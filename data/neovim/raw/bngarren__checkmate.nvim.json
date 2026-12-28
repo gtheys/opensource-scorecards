@@ -1,6 +1,6 @@
 {
   "slug": "bngarren/checkmate.nvim",
-  "fetched_at": "2026-12-27T10:23:20.384471215Z",
+  "fetched_at": "2026-12-28T11:36:50.658456511Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -11,9 +11,9 @@
     "last_commit_at": "2026-04-25T18:59:00Z",
     "commits_90d": 0,
     "releases_365d": 1,
-    "median_issue_close_days": 23.15946759259259,
+    "median_issue_close_days": 32.34184027777778,
     "median_pr_close_days": 0.01898726851851852,
-    "open_issues": 8,
+    "open_issues": 7,
     "closed_issues_sampled": 8,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8571428571428571,
@@ -27,6 +27,6 @@
     "readme_len": 36560
   },
   "slow_fetched_at": "2026-12-13T17:50:20.091501333Z",
-  "commits_etag": "\"ea7a5cfde05faae0800fb47e9143e93f5cda2915bf7f6e8f458c875877277256\"",
-  "releases_etag": "\"156831ba98d57cbfae7653a018cb560667763f004c752e42accbfdb0a75f2766\""
+  "commits_etag": "\"45c2e6871c2275952ea4917350b5296e8829d7a4c43eec24a23e33f06a6007f4\"",
+  "releases_etag": "\"7b0a9530f83f6147dc27c6272421ee24e88addc055f896faaa0ce3716f49987f\""
 }

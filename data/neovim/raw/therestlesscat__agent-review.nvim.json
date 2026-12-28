@@ -1,6 +1,6 @@
 {
   "slug": "therestlesscat/agent-review.nvim",
-  "fetched_at": "2026-12-27T11:09:28.985985801Z",
+  "fetched_at": "2026-12-28T12:27:23.870371461Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "Review what Claude Code or Codex changed, side by side in Neovim, and have the agent answer each comment.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-20T18:50:29Z",
-    "commits_90d": 191,
+    "last_commit_at": "2026-12-27T18:53:11Z",
+    "commits_90d": 217,
     "releases_365d": 2,
-    "median_issue_close_days": 2.6389872685185187,
+    "median_issue_close_days": 2.7975578703703707,
     "median_pr_close_days": null,
-    "open_issues": 9,
+    "open_issues": 3,
     "closed_issues_sampled": 50,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 31844
   },
   "slow_fetched_at": "2026-12-16T14:27:46.707263115Z",
-  "commits_etag": "\"0dce8c776caddf0d524564be212aad31cca51ca36b33b71507e1175e10680369\"",
-  "releases_etag": "\"079afafa7ebf95e3491cfdb25ca6f5fa0366cb9cefd839581f547a73868fe882\""
+  "commits_etag": "\"33dc83c26e522f70f7fd8ac1398aca13f249004729c1c729583f3f67bb426145\"",
+  "releases_etag": "\"e6a576796f776ce5bc0f26643111c558c4123c5b49ac50d4efdf23209a65688f\""
 }

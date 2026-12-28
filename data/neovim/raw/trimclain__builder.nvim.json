@@ -1,6 +1,6 @@
 {
   "slug": "trimclain/builder.nvim",
-  "fetched_at": "2026-12-27T11:10:28.494427776Z",
+  "fetched_at": "2026-12-28T12:28:25.904692180Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Simple building plugin for neovim written 100% in lua",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-18T17:57:00Z",
-    "commits_90d": 11,
+    "commits_90d": 3,
     "releases_365d": 0,
     "median_issue_close_days": 32.01649305555556,
     "median_pr_close_days": 0.0014236111111111112,
@@ -27,6 +27,6 @@
     "readme_len": 5195
   },
   "slow_fetched_at": "2026-12-16T14:29:30.503924009Z",
-  "commits_etag": "\"1035ef6e8656a323941e8d96e0d91473da2b270939b116b289445f3bc1975bb5\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"92e2bc0da735553ba747f9e0ef6616fa6e4655faa19e19c10e7464c7112db5be\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

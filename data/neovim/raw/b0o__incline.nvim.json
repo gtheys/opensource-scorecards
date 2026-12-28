@@ -1,11 +1,11 @@
 {
   "slug": "b0o/incline.nvim",
-  "fetched_at": "2026-12-27T10:21:54.777088686Z",
+  "fetched_at": "2026-12-28T11:35:19.609908495Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1054,
-    "forks": 20,
+    "forks": 21,
     "description": "🎈 Floating statuslines for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-07T13:15:39Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 10.91318287037037,
     "median_pr_close_days": 4.033136574074074,
-    "open_issues": 11,
+    "open_issues": 12,
     "closed_issues_sampled": 39,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 8982
   },
   "slow_fetched_at": "2026-12-13T17:48:43.349615168Z",
-  "commits_etag": "\"1db6b8292db2724ab509d94ca4ae0bf918ae17be53d8f974ecb243cead3668ed\"",
-  "releases_etag": "\"dfc1921de5340e73d0faa457f2dc1ce1ea6f31aae781719dc6186e799887b27e\""
+  "commits_etag": "\"bc90b5ec928b4b2d05fd28eb65ade4a3ad4ecfef3690c89a757aaae3a632c455\"",
+  "releases_etag": "\"f6d2ea916f18399eb06561c5134872bdb02c058eba5995725c25202226d3d3ab\""
 }

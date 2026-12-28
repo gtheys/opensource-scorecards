@@ -1,6 +1,6 @@
 {
   "slug": "kaiser-yang/blink-cmp-git",
-  "fetched_at": "2026-12-27T10:40:46.381973634Z",
+  "fetched_at": "2026-12-28T11:55:51.319118595Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Git source for blink.cmp",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-19T17:46:30Z",
-    "commits_90d": 9,
+    "commits_90d": 8,
     "releases_365d": 0,
     "median_issue_close_days": 0.9424363425925926,
     "median_pr_close_days": 0.6396006944444445,
@@ -27,6 +27,6 @@
     "readme_len": 23271
   },
   "slow_fetched_at": "2026-12-15T23:32:18.590715905Z",
-  "commits_etag": "\"92e1506f607f20041cad4389e0b307deff078feb72d03ccceb054cf18fee26b8\"",
-  "releases_etag": "\"0f2dd2d501853652c5aade2eb2e232a28d66d64e5dff1733b4f715239db1b0f2\""
+  "commits_etag": "\"4571350a8c053cf939be16c56031a9b925fa720bdcdf2b8f13ce4ca76ca37c80\"",
+  "releases_etag": "\"de6d41b057cdda43bd7bb44cfd67fc9f1f9eb10ee3f82abdee1c7de0c75b986d\""
 }

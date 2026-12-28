@@ -1,6 +1,6 @@
 {
   "slug": "leblocks/hopcsharp.nvim",
-  "fetched_at": "2026-12-27T10:43:23.567243916Z",
+  "fetched_at": "2026-12-28T11:58:40.946516987Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 6,
     "median_issue_close_days": 52.330219907407404,
     "median_pr_close_days": 1.792349537037037,
-    "open_issues": 8,
+    "open_issues": 9,
     "closed_issues_sampled": 27,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 7149
   },
   "slow_fetched_at": "2026-12-15T23:35:58.576347688Z",
-  "commits_etag": "\"26c33c136ff92c3eccdce17306f5d50e9eca76675f7e8cf02bd62cc0cdd4ab65\"",
-  "releases_etag": "\"9fa6a387aba85769e15557a17304385d63903bf1ab75762a244a6cd3b4470fe9\""
+  "commits_etag": "\"cf5e7141450d5713b93d10aec9639e4afa5218c6b68eba840e9d6319def5f586\"",
+  "releases_etag": "\"2bca7254f6524b1ef6340d1d638bdad916f94a52e372783a2956261021e81f66\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "smiteshp/nvim-navic",
-  "fetched_at": "2026-12-27T11:06:07.381474218Z",
+  "fetched_at": "2026-12-28T12:23:49.722387337Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 2.204953703703704,
     "open_issues": 32,
     "closed_issues_sampled": 23,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
       "login": "SmiteshP",
       "account_created_at": "2018-09-10T16:58:40Z",
@@ -27,6 +27,6 @@
     "readme_len": 16817
   },
   "slow_fetched_at": "2026-12-12T18:59:01.201936862Z",
-  "commits_etag": "\"796cd982051e73be48ba64fa1a43c6d6b0919f38727858c1ffd16fe02a5ef02e\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"f342a01895d461e43b7984575ea42732ce75c9d54617d760ec4562384487e0dc\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

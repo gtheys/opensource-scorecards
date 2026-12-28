@@ -286,6 +286,7 @@ repos:
   - cwood-sdf/pineapple
   - cwood-sdf/spaceport.nvim
   - cxwx/cxmathpreview.nvim
+  - cxwx/cxrefine.nvim
   - cxwx/keysound.nvim
   - cxwx/lazyurlupdate.nvim
   - cxwx/rslime.nvim
@@ -367,6 +368,7 @@ repos:
   - echaya/neowiki.nvim
   - ecthelionvi/neocolumn.nvim
   - ecthelionvi/neocomposer.nvim
+  - eddygarcas/zig-did-you-mean.nvim
   - edeneast/nightfox.nvim
   - edluffy/hologram.nvim
   - ekickx/clipboard-image.nvim
@@ -770,6 +772,7 @@ repos:
   - mamb0z/project-manager.nvim
   - mangelozzi/rgflow.nvim
   - marchamamji/runner.nvim
+  - mardsoul/sh-runner.nvim
   - marekh19/meowsoot.nvim
   - marilari88/twoslash-queries.nvim
   - markgandolfo/dartboard.nvim

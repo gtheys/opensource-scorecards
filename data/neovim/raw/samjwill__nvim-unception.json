@@ -1,10 +1,10 @@
 {
   "slug": "samjwill/nvim-unception",
-  "fetched_at": "2026-12-27T11:03:47.158687820Z",
+  "fetched_at": "2026-12-28T12:21:19.825842856Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 245,
+    "stars": 246,
     "forks": 8,
     "description": "A plugin that leverages Neovim's built-in RPC functionality to simplify opening files from within Neovim's terminal emulator without nesting sessions.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4365
   },
   "slow_fetched_at": "2026-12-12T18:56:32.074681716Z",
-  "commits_etag": "\"65303aaa6a52246652043b42471c481654a9715a6563cf28ba3095756f5f7c6e\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"fd4ead21f4d9a5e20361861dbf6f5d45db2a2df6f65c5cd1837b0b27cc632dcf\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

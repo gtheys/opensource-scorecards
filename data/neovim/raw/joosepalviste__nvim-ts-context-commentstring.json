@@ -1,11 +1,11 @@
 {
   "slug": "joosepalviste/nvim-ts-context-commentstring",
-  "fetched_at": "2026-12-27T10:39:43.078062700Z",
+  "fetched_at": "2026-12-28T11:54:45.269149377Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1302,
-    "forks": 47,
+    "forks": 48,
     "description": "Neovim treesitter plugin for setting the commentstring based on the cursor location in a file.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-04-04T17:54:42Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 13.387991898148147,
     "median_pr_close_days": 6.000798611111112,
-    "open_issues": 23,
+    "open_issues": 24,
     "closed_issues_sampled": 20,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8333333333333334,
@@ -27,6 +27,6 @@
     "readme_len": 4167
   },
   "slow_fetched_at": "2026-12-15T23:30:51.020830703Z",
-  "commits_etag": "\"74ae36beef0189bd8257f9862fddf0c9a5e8bf2b8566816e42307bab4ee9e75a\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"9007a2ebc0e6fce1ee0afcb4d76054b03d59b42a35a84681691149f96f84b166\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

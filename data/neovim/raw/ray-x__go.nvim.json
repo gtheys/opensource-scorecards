@@ -1,11 +1,11 @@
 {
   "slug": "ray-x/go.nvim",
-  "fetched_at": "2026-12-27T11:00:08.695565631Z",
+  "fetched_at": "2026-12-28T12:17:30.381119326Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2665,
-    "forks": 163,
+    "forks": 164,
     "description": "G'day Nvimer, Joyful Gopher: Explore the Feature-Packed Go Plugin for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-25T23:33:53Z",
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 45.083703703703705,
     "median_pr_close_days": 3.916412037037037,
-    "open_issues": 93,
+    "open_issues": 94,
     "closed_issues_sampled": 27,
     "contributors_12mo": 15,
     "top_author_commit_share": 0.7848101265822784,
@@ -27,6 +27,6 @@
     "readme_len": 10795
   },
   "slow_fetched_at": "2026-12-11T20:25:23.938754019Z",
-  "commits_etag": "\"330f057c7eed6e2572c670f484507837348f99c04ed4978e090028ec8d34d5f7\"",
-  "releases_etag": "\"61eb4483fb72e5bbea2163528b0ea4cf6397861a519d92990c5e4794c9339208\""
+  "commits_etag": "\"4514df7959a3b36612cead105e5bd5072790f17a5fed9836c328971768a37f48\"",
+  "releases_etag": "\"62ef5b10a0a063faac6797c4aef9c9cb00410fc7d746d18a51e8d6c6c3cb9025\""
 }

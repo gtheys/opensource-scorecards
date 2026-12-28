@@ -1,6 +1,6 @@
 {
   "slug": "marko-cerovac/material.nvim",
-  "fetched_at": "2026-12-27T10:46:33.817208046Z",
+  "fetched_at": "2026-12-28T12:02:19.193251463Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,18 +15,18 @@
     "median_pr_close_days": 1.9766898148148146,
     "open_issues": 6,
     "closed_issues_sampled": 24,
-    "contributors_12mo": 3,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
-      "login": "okuuva",
-      "account_created_at": "2012-11-15T10:56:07Z",
-      "other_repos_star_sum": 334
+      "login": "marko-cerovac",
+      "account_created_at": "2020-12-25T15:31:18Z",
+      "other_repos_star_sum": 1105
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 11237
   },
   "slow_fetched_at": "2026-12-15T23:40:35.161990190Z",
-  "commits_etag": "\"f4b2be907fcd2f5a70adc1dd488dbff240f51a392ac618889680761e28d2903f\"",
-  "releases_etag": "\"71ec866b1cdc7fb3f2a305b6cc9d74f2f13951f9964eba173039824f0d7deb96\""
+  "commits_etag": "\"7b94b6e58d313f3e61ab1998846732806f97cdae382a55509ffd2e1a17efc8e7\"",
+  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "kevinhwang91/nvim-ufo",
-  "fetched_at": "2026-12-27T10:41:32.259922382Z",
+  "fetched_at": "2026-12-28T11:56:39.564179439Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,25 @@
     "forks": 76,
     "description": "Not UFO in the sky, but an ultra fold in Neovim.",
     "license_spdx": "BSD-3-Clause",
-    "last_commit_at": "2026-01-11T10:47:32Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-28T05:07:06Z",
+    "commits_90d": 3,
     "releases_365d": 0,
-    "median_issue_close_days": 0.7627546296296296,
-    "median_pr_close_days": 2.372152777777778,
-    "open_issues": 52,
-    "closed_issues_sampled": 31,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "median_issue_close_days": 0.8310011574074074,
+    "median_pr_close_days": 7.902326388888889,
+    "open_issues": 49,
+    "closed_issues_sampled": 30,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "c-y-p-e",
-      "account_created_at": "2015-07-16T22:19:54Z",
-      "other_repos_star_sum": 0
+      "login": "Andy-Zi",
+      "account_created_at": "2013-12-18T20:36:08Z",
+      "other_repos_star_sum": 3
     },
     "has_ci": true,
     "has_tests": false,
     "readme_len": 15889
   },
   "slow_fetched_at": "2026-12-15T23:33:20.585614747Z",
-  "commits_etag": "\"df84b9799446294ee54ceee44eacb9ffa731fe5576715924dc0d630dbc449230\"",
-  "releases_etag": "\"98f129d9c96264a615046f92d71ecfa2a73fbae2bd7c3082be7c524e1e880347\""
+  "commits_etag": "\"c5d3f79ec515635990ea505b3662ab8cff5476c1ccd2ef7a3f4232667b4b72f7\"",
+  "releases_etag": "\"a68761966d8f1d79df80d699de7946a57d41ece8c57f9fc7f9802b6d5f4716df\""
 }

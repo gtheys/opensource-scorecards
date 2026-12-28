@@ -1,11 +1,11 @@
 {
   "slug": "lewis6991/pckr.nvim",
-  "fetched_at": "2026-12-27T10:43:49.182166352Z",
+  "fetched_at": "2026-12-28T11:59:07.944898648Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 343,
-    "forks": 17,
+    "forks": 18,
     "description": "Spiritual successor of https://github.com/wbthomason/packer.nvim",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 13.9509375,
     "median_pr_close_days": 0.14252314814814815,
-    "open_issues": 8,
+    "open_issues": 9,
     "closed_issues_sampled": 19,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 9797
   },
   "slow_fetched_at": "2026-12-15T23:36:37.738911702Z",
-  "commits_etag": "\"fb6865f684d17a6a62bf218a8bafefedd508dbed75b9d87c4c35c20f8410c70e\"",
-  "releases_etag": "\"9beaed4416f2e9b310e2f3f6da18f5d43c91372fd62c1f0893cc92bbca9ffeca\""
+  "commits_etag": "\"b5de4e11ca0bbb75fe511e17b9572b9f2cb654a4fbdc863b529ee7ae099b1b84\"",
+  "releases_etag": "\"130de86fc897dc6ba926fc0f28b5b4dc09f018d231c6e13b90ec64f17b3ba95f\""
 }
