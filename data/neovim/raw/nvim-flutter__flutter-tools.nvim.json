@@ -1,10 +1,10 @@
 {
   "slug": "nvim-flutter/flutter-tools.nvim",
-  "fetched_at": "2026-12-28T12:10:20.992396914Z",
+  "fetched_at": "2026-12-29T11:36:58.002300426Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1430,
+    "stars": 1431,
     "forks": 122,
     "description": "Tools to help create flutter apps in neovim using the native lsp",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 23370
   },
   "slow_fetched_at": "2026-12-11T20:16:41.203296971Z",
-  "commits_etag": "\"a78d68c53777257e0ab10a4a0552797722e4e1a83fdd0511a9e2f2d4fcde22c3\"",
-  "releases_etag": "\"c34b977b340bea3c421b65150a0ca40d6b7516ce34e6875ac5dceff07eb85ddf\""
+  "commits_etag": "\"34529e58542da38601806a29120f62e2d2864fdc0a44b4b233b5128cb020297f\"",
+  "releases_etag": "\"449511611492998154b2b7c92b7c697f959f51ed675d039474d198ab21b2a416\""
 }

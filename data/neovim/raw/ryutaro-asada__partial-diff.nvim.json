@@ -1,10 +1,10 @@
 {
   "slug": "ryutaro-asada/partial-diff.nvim",
-  "fetched_at": "2026-12-28T12:20:09.738635905Z",
+  "fetched_at": "2026-12-29T11:46:30.050443106Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 8,
+    "stars": 9,
     "forks": 0,
     "description": "Neovim plugin for show diffs on selected code regions. Inspired by ryu1kn/vscode-partial-diff",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 5962
   },
   "slow_fetched_at": "2026-12-12T18:55:19.816225962Z",
-  "commits_etag": "\"69e2ef89237e772d0a45619ebd01198f2f3ed269d1090fc883a422e53387ca74\"",
-  "releases_etag": "\"a95ee61c3c3830cd8bbd3ecfd27f906ced6d9d82853fa8632e06f0d1d4aa8d0e\""
+  "commits_etag": "\"8987c9da05692ab1dcc808954f49d8e01b3be6cf9bee53b1faf4774b9a205381\"",
+  "releases_etag": "\"d857e7e009b6a9687dcf9e15643dc863908dd25d0cc45755db6246b84625666b\""
 }

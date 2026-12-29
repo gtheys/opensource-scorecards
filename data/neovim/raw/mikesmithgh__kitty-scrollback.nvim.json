@@ -1,22 +1,22 @@
 {
   "slug": "mikesmithgh/kitty-scrollback.nvim",
-  "fetched_at": "2026-12-28T12:04:26.164859589Z",
+  "fetched_at": "2026-12-29T11:31:22.413844549Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 941,
+    "stars": 939,
     "forks": 27,
     "description": "😽 Open your Kitty scrollback buffer with Neovim. Ameowzing!",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-09-23T22:37:21Z",
-    "commits_90d": 0,
-    "releases_365d": 10,
-    "median_issue_close_days": 19.49545138888889,
-    "median_pr_close_days": 0.6864351851851852,
-    "open_issues": 26,
-    "closed_issues_sampled": 23,
-    "contributors_12mo": 6,
-    "top_author_commit_share": 0.4482758620689655,
+    "last_commit_at": "2026-12-29T03:11:21Z",
+    "commits_90d": 11,
+    "releases_365d": 14,
+    "median_issue_close_days": 625.2852372685185,
+    "median_pr_close_days": 1.365462962962963,
+    "open_issues": 12,
+    "closed_issues_sampled": 26,
+    "contributors_12mo": 9,
+    "top_author_commit_share": 0.425,
     "top_author": {
       "login": "mikesmithgh",
       "account_created_at": "2014-12-09T22:48:54Z",
@@ -27,6 +27,6 @@
     "readme_len": 62143
   },
   "slow_fetched_at": "2026-12-15T23:43:14.065523300Z",
-  "commits_etag": "\"79a4afe53a1a04b6b724efbc7ed44a2fb53d4a20bd27f3463909b5b35f063211\"",
-  "releases_etag": "\"6d7d298bc4ed63cc3d6ac025e539760098d084273219f087555621ebf55ca12e\""
+  "commits_etag": "\"e7a58385b1231f9221c3023972ecae908430d865ab2c985be25d18162a2074f1\"",
+  "releases_etag": "\"5a66bc7d75419e2ae81c13b4a528aa19b3d52921fe40b918cbd440f56d48ebba\""
 }

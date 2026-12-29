@@ -1,6 +1,6 @@
 {
   "slug": "dobsontom/dbt-ft.nvim",
-  "fetched_at": "2026-12-28T11:43:43.266754389Z",
+  "fetched_at": "2026-12-29T11:11:32.285714069Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 0,
     "description": "Jinja-aware filetype for dbt models in Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-11T15:57:17Z",
-    "commits_90d": 115,
+    "last_commit_at": "2026-12-29T08:22:21Z",
+    "commits_90d": 116,
     "releases_365d": 15,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0015393518518518519,
-    "open_issues": 1,
+    "median_pr_close_days": 0.001851851851851852,
+    "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 5639
   },
   "slow_fetched_at": "2026-12-13T17:57:35.067727285Z",
-  "commits_etag": "\"541e283285320a35180e6db2d95787c9433c57e6d30bad7aa62c931cd450386a\"",
-  "releases_etag": "\"c3f6ca40008de7d182a80834a8b4bad757b785a4b403f73d0e598a652a2bf8d1\""
+  "commits_etag": "\"208d26b240f7f3ccf13ce2e61417e3572000620de6bbbf4768c8465b4fece710\"",
+  "releases_etag": "\"0a07d214a97c82a6157f8a4dbfb1c3404fbd53d32206ec7f1add5c66b42da157\""
 }

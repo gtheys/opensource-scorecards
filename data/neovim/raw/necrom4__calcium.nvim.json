@@ -1,32 +1,32 @@
 {
   "slug": "necrom4/calcium.nvim",
-  "fetched_at": "2026-12-28T12:08:01.506391607Z",
+  "fetched_at": "2026-12-29T11:34:46.993209839Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 71,
-    "forks": 2,
+    "forks": 3,
     "description": "Neovim plugin to calculate mathematical expressions within a buffer with visual mode, functions and variable support.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-24T14:02:13Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-12-28T17:56:15Z",
+    "commits_90d": 6,
     "releases_365d": 0,
-    "median_issue_close_days": 2.0519502314814813,
-    "median_pr_close_days": 0.5968518518518519,
+    "median_issue_close_days": 1.8224421296296296,
+    "median_pr_close_days": 0.38517939814814817,
     "open_issues": 0,
-    "closed_issues_sampled": 2,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "closed_issues_sampled": 3,
+    "contributors_12mo": 3,
+    "top_author_commit_share": 0.6666666666666666,
     "top_author": {
-      "login": "ilovemikael",
-      "account_created_at": "2022-05-19T11:31:28Z",
-      "other_repos_star_sum": 2
+      "login": "Necrom4",
+      "account_created_at": "2024-03-06T13:26:08Z",
+      "other_repos_star_sum": 504
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 3761
   },
   "slow_fetched_at": "2026-12-17T10:27:29.586259049Z",
-  "commits_etag": "\"5f67cf190994a45f26fcf8c76f71db3e3d7183c798925b622cc925ccb71d4070\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"ddf211273e7a2ab67929a079e4eef250b4370f8ade993d3dc087d2d60e7b873a\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

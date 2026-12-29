@@ -1,0 +1,32 @@
+{
+  "slug": "digi-lab-io/neovim-coder",
+  "fetched_at": "2026-12-29T11:10:58.003061629Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Open a Coder workspace from Neovim. The plugin downloads the CLI, starts the workspace, and registers one SSH host.",
+    "license_spdx": "Apache-2.0",
+    "last_commit_at": "2026-12-23T07:53:52Z",
+    "commits_90d": 12,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "4F2E4A2E",
+      "account_created_at": "2009-03-18T13:59:24Z",
+      "other_repos_star_sum": 0
+    },
+    "has_ci": false,
+    "has_tests": true,
+    "readme_len": 6129
+  },
+  "slow_fetched_at": "2026-12-29T11:10:58.003061629Z",
+  "commits_etag": "\"afc56c61a4ca98604befcc8a15d38849eaf8f44ca96b1ff94e8b0a73e3a39c00\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+}

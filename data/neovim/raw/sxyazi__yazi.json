@@ -1,22 +1,22 @@
 {
   "slug": "sxyazi/yazi",
-  "fetched_at": "2026-12-28T12:25:43.455340429Z",
+  "fetched_at": "2026-12-29T11:51:51.873831518Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 44362,
-    "forks": 1097,
+    "stars": 44378,
+    "forks": 1098,
     "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-27T06:15:17Z",
-    "commits_90d": 58,
-    "releases_365d": 6,
-    "median_issue_close_days": 2.026261574074074,
+    "commits_90d": 56,
+    "releases_365d": 5,
+    "median_issue_close_days": 1.1910648148148149,
     "median_pr_close_days": 0.008888888888888889,
-    "open_issues": 53,
+    "open_issues": 54,
     "closed_issues_sampled": 27,
     "contributors_12mo": 42,
-    "top_author_commit_share": 0.85,
+    "top_author_commit_share": 0.8495297805642633,
     "top_author": {
       "login": "sxyazi",
       "account_created_at": "2016-02-28T05:29:56Z",
@@ -27,6 +27,6 @@
     "readme_len": 7290
   },
   "slow_fetched_at": "2026-12-16T14:25:27.341082016Z",
-  "commits_etag": "\"b3f1a9e71d29a724b0b03e8e1437ccf219d5dd8fa471543cbd1148754289c9b4\"",
-  "releases_etag": "\"bdffcc2448346ae719be9527566e37cdc5b316d100f9c2f07679cdf1c84907b5\""
+  "commits_etag": "\"17c268ef893fb8e7645d1aed0c39a70534b8e7bb38ff36414724648f9ebebca4\"",
+  "releases_etag": "\"8540dfbeb1f747b3462907d0f38d6863849f9f7f2f1cf357c957db06f15cbd95\""
 }

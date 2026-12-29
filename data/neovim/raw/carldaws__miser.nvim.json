@@ -1,10 +1,10 @@
 {
   "slug": "carldaws/miser.nvim",
-  "fetched_at": "2026-12-28T11:37:30.658368798Z",
+  "fetched_at": "2026-12-29T11:05:31.578252132Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 39,
+    "stars": 38,
     "forks": 0,
     "description": "A Mason alternative powered by mise. Declare tools in mise.toml and get LSPs, formatters, and tasks wired up automatically.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 12471
   },
   "slow_fetched_at": "2026-12-13T17:51:03.573285104Z",
-  "commits_etag": "\"7a7508b78659f33fa87c484ecfd242d41434c857295320637cc95f5c5d00aa32\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"45deb8e978905d641ac04c7e760b9083b8ab36163e533b8979484c5c59391cd0\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "attilarepka/header.nvim",
-  "fetched_at": "2026-12-28T11:34:49.672141866Z",
+  "fetched_at": "2026-12-29T11:02:51.657673748Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Add or update copyright and license headers in any source file—right from Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-29T14:01:14Z",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 0.10850694444444445,
     "median_pr_close_days": 0.0054745370370370364,
@@ -27,6 +27,6 @@
     "readme_len": 9147
   },
   "slow_fetched_at": "2026-12-13T17:48:09.196321190Z",
-  "commits_etag": "\"1cf4a7ee26e56ba979e98777c49127c8f9c9ab48a832f4d9d68cef92c7cce8ae\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"402de887f5829392c05293ae7056f07cdf880b44b04b05a5f696db2f96e1285f\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

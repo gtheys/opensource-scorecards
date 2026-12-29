@@ -1,10 +1,10 @@
 {
   "slug": "shellraining/hlchunk.nvim",
-  "fetched_at": "2026-12-28T12:22:55.648921702Z",
+  "fetched_at": "2026-12-29T11:49:05.274780185Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 923,
+    "stars": 924,
     "forks": 48,
     "description": "This is the lua implementation of nvim-hlchunk, you can use this neovim plugin to highlight your indent line and the current chunk (context) your cursor stayed",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 5991
   },
   "slow_fetched_at": "2026-12-12T18:58:08.098450907Z",
-  "commits_etag": "\"8f7371189e2a6d459721f624df36063f58614d7c56a30870e086a973fe848b0e\"",
-  "releases_etag": "\"dd2c727c0b420c12e15b12a451c58abf383cc0248dd37e7a02c7d5f58bece54c\""
+  "commits_etag": "\"388f624b7a78a2abca7134aad1a3f58b091bfe79a46e9607e2b78c53342664c6\"",
+  "releases_etag": "\"c1d5454d328d0e8c22e250f2fced07a80818a6676874490524c2207d1e8fad68\""
 }

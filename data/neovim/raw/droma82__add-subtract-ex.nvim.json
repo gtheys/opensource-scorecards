@@ -1,15 +1,15 @@
 {
   "slug": "droma82/add-subtract-ex.nvim",
-  "fetched_at": "2026-12-28T11:44:31.467523188Z",
+  "fetched_at": "2026-12-29T11:12:18.583613535Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 16,
+    "stars": 15,
     "forks": 0,
     "description": null,
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-01T15:30:42Z",
-    "commits_90d": 10,
+    "commits_90d": 8,
     "releases_365d": 5,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 12895
   },
   "slow_fetched_at": "2026-12-13T17:58:31.435162584Z",
-  "commits_etag": "\"3204a73e2b1f7a942a667525c4458ce51e19fdd1a78d754c5f34cd838fe46ee4\"",
-  "releases_etag": "\"8ca421c24fcc083ddfb2f5d323275a8b471a7e7a94ac78ec09d778551a21d5b9\""
+  "commits_etag": "\"af899da4f2aba29b4b715a49f88fe82337d9597bdc1ef41342dd8f4aaf890271\"",
+  "releases_etag": "\"c653b87e01efd338806b738b5d639528da1f2d447b362fa6040b4551b5928625\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "nickjvandyke/opencode.nvim",
-  "fetched_at": "2026-12-28T12:08:57.446674380Z",
+  "fetched_at": "2026-12-29T11:35:40.446799967Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,10 +13,10 @@
     "releases_365d": 28,
     "median_issue_close_days": 21.686331018518516,
     "median_pr_close_days": 2.758472222222222,
-    "open_issues": 5,
+    "open_issues": 6,
     "closed_issues_sampled": 24,
-    "contributors_12mo": 31,
-    "top_author_commit_share": 0.8909657320872274,
+    "contributors_12mo": 30,
+    "top_author_commit_share": 0.89375,
     "top_author": {
       "login": "nickjvandyke",
       "account_created_at": "2015-10-26T09:17:51Z",
@@ -27,6 +27,6 @@
     "readme_len": 12872
   },
   "slow_fetched_at": "2026-12-19T09:47:36.774513760Z",
-  "commits_etag": "\"1f6e5a2a88e4c795ae6308c2ccb7cb25f5b31574a1d4397a9ae6ce6b100903c8\"",
-  "releases_etag": "\"dff76e6b58d71db566d412512f238ae5538c58c7c3158b58badf7e7acb7a721c\""
+  "commits_etag": "\"3422b76447f335f2946ea34061253376195dc8cef3ea0c9ce22202f41f20f394\"",
+  "releases_etag": "\"179c77f6e94fdd2f701aaa972dfb427e8c66fdb0f2b5cce09f11b53e11a8a5ee\""
 }

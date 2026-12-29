@@ -1,6 +1,6 @@
 {
   "slug": "plutowang/nvim.pack",
-  "fetched_at": "2026-12-28T12:15:41.367498928Z",
+  "fetched_at": "2026-12-29T11:42:08.400546236Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Neovim 0.12+ native vim.pack package management",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-19T19:31:24Z",
-    "commits_90d": 22,
+    "last_commit_at": "2026-12-28T19:05:58Z",
+    "commits_90d": 24,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.003449074074074074,
@@ -27,6 +27,6 @@
     "readme_len": 19214
   },
   "slow_fetched_at": "2026-12-11T20:23:04.322633506Z",
-  "commits_etag": "\"a355d6a8b84c1bbb07c25a4ae64dbcc3de22ef222208752e608a050fef868c2c\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"b90531799b04b4bf8d972b04c58a74a3b3b43d22291bd83fc3a784c16dcc5ce9\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "dtormoen/neural-open.nvim",
-  "fetched_at": "2026-12-28T11:44:44.599646058Z",
+  "fetched_at": "2026-12-29T11:12:29.951588753Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 69,
+    "stars": 70,
     "forks": 3,
     "description": "A smart picker for Snacks.nvim that trains a neural network with your file picking preferences.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 14000
   },
   "slow_fetched_at": "2026-12-13T17:58:45.385751549Z",
-  "commits_etag": "\"99ce61286bd471a863525099529c6559c04cb5ba2f9a0d21e2bc22a1a4d31ea2\"",
-  "releases_etag": "\"460df428b50fb3b3589ef63cf4f022aabff6cb64bb562160f3446682f9fda4e3\""
+  "commits_etag": "\"4ffd2c02e94140e13f66603bf580f339012aef7a30f24cc3b90e23b6d3085961\"",
+  "releases_etag": "\"dd31329bbd493e8ecb2e9a532b48626d84b6980c51fa57354f43dc6bc15c56b4\""
 }

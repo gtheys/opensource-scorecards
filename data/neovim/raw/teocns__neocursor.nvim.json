@@ -1,10 +1,10 @@
 {
   "slug": "teocns/neocursor.nvim",
-  "fetched_at": "2026-12-28T12:26:42.689066670Z",
+  "fetched_at": "2026-12-29T11:52:49.662682895Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 82,
+    "stars": 83,
     "forks": 10,
     "description": "Cursor's Tab Tab in Neovim — the only maintained plugin on Cursor's real backend. Next-edit predictions, cursor jumps & ghost text. A Copilot / Supermaven / Codeium alternative.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 11050
   },
   "slow_fetched_at": "2026-12-16T14:26:47.534147204Z",
-  "commits_etag": "\"27eefabbe9213dca9dffd17ca7851010499e8700b0d1186cde8e4222fbf9bd5b\"",
-  "releases_etag": "\"6bedf8d4e0e86891bb2a8c4778b5ea952c5847e496049eb24c3846f7e2970c06\""
+  "commits_etag": "\"662d2c71d2dfefb133ea809a580c16336a3a7dd79bec03b82d05528ea8e21748\"",
+  "releases_etag": "\"66f3249e3a9d834e5dd9e41068d50ae808d1b66ee19eca4cd993434956cae949\""
 }

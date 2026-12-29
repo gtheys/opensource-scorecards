@@ -1,6 +1,6 @@
 {
   "slug": "letieu/jira.nvim",
-  "fetched_at": "2026-12-28T11:58:59.291722401Z",
+  "fetched_at": "2026-12-29T11:26:15.415995072Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-09-26T02:56:04Z",
     "commits_90d": 0,
-    "releases_365d": 19,
+    "releases_365d": 16,
     "median_issue_close_days": 15.655972222222223,
     "median_pr_close_days": 0.006273148148148148,
     "open_issues": 4,
     "closed_issues_sampled": 14,
     "contributors_12mo": 8,
-    "top_author_commit_share": 0.8181818181818182,
+    "top_author_commit_share": 0.75,
     "top_author": {
       "login": "letieu",
       "account_created_at": "2019-08-01T10:14:14Z",
@@ -27,6 +27,6 @@
     "readme_len": 7878
   },
   "slow_fetched_at": "2026-12-15T23:36:26.412577684Z",
-  "commits_etag": "\"d9215b1cdd1711c281756f87dbe266478c127529aece40ab92a756461b429c48\"",
-  "releases_etag": "\"cd6d68a194a93d2deed6bdb8a4fafe2bfd98a6cd0594f71596b66409e83b86c1\""
+  "commits_etag": "\"b516a0c80b9d6dd65c2681d703d9d291da76f1bc74f2ff058105c32073ff762b\"",
+  "releases_etag": "\"355ac74cac4c04c2194b419ba03c0799d9826d44d8d8fe9b5debd4faa4271ba9\""
 }

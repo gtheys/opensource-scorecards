@@ -1,10 +1,10 @@
 {
   "slug": "refine-sh/refine.nvim",
-  "fetched_at": "2026-12-28T12:18:13.413270681Z",
+  "fetched_at": "2026-12-29T11:44:37.013101427Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 9,
+    "stars": 10,
     "forks": 0,
     "description": "Local-first AI grammar checker and writing assistant for Neovim. Private, offline grammar and fluency suggestions from an on-device LLM, powered by Refine for macOS.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 11875
   },
   "slow_fetched_at": "2026-12-11T20:26:23.805911142Z",
-  "commits_etag": "\"6488d10ddd843a839267536659f807829fcd828739621b3f208d23741277240b\"",
-  "releases_etag": "\"4f078232e99b4190844edf8fe5e5bf52ee414fd09ce2a829ffc89419547afd42\""
+  "commits_etag": "\"b66d773cf82331d0d480dc4ad2027edb6f90820a5cb8981b3cd7991f653bfe69\"",
+  "releases_etag": "\"ced6b4f69828b934e7095f19ba98f112c70f76be0b117e01414a034dda080c43\""
 }

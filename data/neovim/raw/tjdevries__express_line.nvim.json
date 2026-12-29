@@ -1,11 +1,11 @@
 {
   "slug": "tjdevries/express_line.nvim",
-  "fetched_at": "2026-12-28T12:27:48.510572923Z",
+  "fetched_at": "2026-12-29T11:53:54.267119703Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 317,
-    "forks": 23,
+    "forks": 24,
     "description": "WIP: Statusline written in pure lua. Supports co-routines, functions and jobs.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 17.03121527777778,
     "median_pr_close_days": 5.681412037037037,
-    "open_issues": 18,
+    "open_issues": 20,
     "closed_issues_sampled": 29,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 4629
   },
   "slow_fetched_at": "2026-12-16T14:28:34.368230280Z",
-  "commits_etag": "\"0fcdc8bcaad88c425117357e0bd8c91ae67e3909da0f7e4b863411cc354c5712\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"e4bc0dfdbc1011492af2f719f8918bcc2da485f31ba14d651a5d3a8faf8e0238\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

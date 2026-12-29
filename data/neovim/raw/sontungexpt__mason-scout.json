@@ -1,6 +1,6 @@
 {
   "slug": "sontungexpt/mason-scout",
-  "fetched_at": "2026-12-28T12:24:12.699244228Z",
+  "fetched_at": "2026-12-29T11:50:23.469182026Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "A smart Neovim plugin that discovers and recommends Mason packages based on your development workflow. Automatically detects missing LSP servers, formatters, and linters, helping you find the right tools for your project without manually maintaining package mappings.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-13T10:59:23Z",
-    "commits_90d": 52,
+    "last_commit_at": "2026-12-28T14:14:58Z",
+    "commits_90d": 55,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 4178
   },
   "slow_fetched_at": "2026-12-12T18:59:29.363929489Z",
-  "commits_etag": "\"b0b56980ce8d7197f3a8c97c7142d9d2f2ddce843b2e774befbaa62fcca095b3\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"81ffaf6e1dad134bb2941e427e4c23a05c8969d8cd7bde11958f4c4b03a79523\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

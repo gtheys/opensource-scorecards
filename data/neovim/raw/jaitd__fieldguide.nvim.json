@@ -1,6 +1,6 @@
 {
   "slug": "jaitd/fieldguide.nvim",
-  "fetched_at": "2026-12-28T11:53:04.064584648Z",
+  "fetched_at": "2026-12-29T11:20:31.129766219Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "A field guide to your Neovim",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-10-03T20:15:52Z",
-    "commits_90d": 16,
+    "commits_90d": 15,
     "releases_365d": 1,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.03537037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 18585
   },
   "slow_fetched_at": "2026-12-13T18:08:35.534840301Z",
-  "commits_etag": "\"e83491b48f06de5fda515df410aa0d2bb34c60bf4124393f3edf1fae1b7ae89d\"",
-  "releases_etag": "\"ebf695844fcdfb253781b5f61d87ca8497ebfa4824ab5be2bf481a4db0e4df15\""
+  "commits_etag": "\"c96af163e49ff767fa1e346548df320fefca9cfee726649bd80b970b194784ce\"",
+  "releases_etag": "\"764fd519904b9fd361158a00ef5e5414b8e285698b1d72fff52513343fba5065\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "maxandron/goplements.nvim",
-  "fetched_at": "2026-12-28T12:03:06.479037461Z",
+  "fetched_at": "2026-12-29T11:30:03.052569870Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 91,
-    "forks": 3,
+    "forks": 4,
     "description": "Visualize Go struct and interface implementations",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.24318865740740742,
     "median_pr_close_days": 4.004444444444444,
-    "open_issues": 4,
+    "open_issues": 5,
     "closed_issues_sampled": 2,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 1916
   },
   "slow_fetched_at": "2026-12-15T23:41:33.771249928Z",
-  "commits_etag": "\"24d147016edf27b254919e1434f05fe1343ab9908797e9cc113c895aa860195c\"",
-  "releases_etag": "\"4afab7c63a79f3ba20c9f283ea59fc942179cc47efa38159b6057cd5fd34a1e7\""
+  "commits_etag": "\"2c4aced8ecfc951e2e29f599dc97434452755db9afff49f30ddf974d346146af\"",
+  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
 }

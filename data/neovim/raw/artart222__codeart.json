@@ -1,10 +1,10 @@
 {
   "slug": "artart222/codeart",
-  "fetched_at": "2026-12-28T11:34:14.147306458Z",
+  "fetched_at": "2026-12-29T11:02:19.735258358Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 905,
+    "stars": 904,
     "forks": 33,
     "description": "A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, tests), a setup wizard, safe updates. Neovim 0.12+.",
     "license_spdx": "GPL-3.0",
@@ -13,7 +13,7 @@
     "releases_365d": 23,
     "median_issue_close_days": 1377.5630092592592,
     "median_pr_close_days": 0.028645833333333332,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 7,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9974093264248705,
@@ -27,6 +27,6 @@
     "readme_len": 17506
   },
   "slow_fetched_at": "2026-12-13T17:47:34.715121250Z",
-  "commits_etag": "\"48ebf34029aa03fdb76e9b872a87e3fa0fa5487a2391c22baf3ab6004c0474be\"",
-  "releases_etag": "\"93921e2e170169fec6cfa28e67feff98f4c96cec2b1ba6f44447797617be9c65\""
+  "commits_etag": "\"82c8637df9ee85d271912872a956adf3867c92d8d9f45886632b9d8086b0fd86\"",
+  "releases_etag": "\"65cbfb848643c884736d9225aa39283ecc02b2a694f1f3459984b31e909fccff\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "sphamba/smear-cursor.nvim",
-  "fetched_at": "2026-12-28T12:24:34.442561113Z",
+  "fetched_at": "2026-12-29T11:50:45.362545324Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "🌠 Neovim plugin to animate the cursor with a smear effect in all terminals",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-13T21:35:37Z",
-    "commits_90d": 3,
+    "commits_90d": 2,
     "releases_365d": 2,
     "median_issue_close_days": 5.297199074074074,
     "median_pr_close_days": 0.0036689814814814814,
@@ -27,6 +27,6 @@
     "readme_len": 9384
   },
   "slow_fetched_at": "2026-12-12T18:59:53.657667195Z",
-  "commits_etag": "\"6630faa62c830bca2f0ed4720c85edd95bd3d61fb2117f79e88bb7737ac29234\"",
-  "releases_etag": "\"76129cb2d1928b84a65f312797c38bc1e0eb63dccc074966ac3e64af64ab46d6\""
+  "commits_etag": "\"a284bac1b39f3953ff23e9fc923406ddd2e6634df511ebf773a6fb025a8c67a3\"",
+  "releases_etag": "\"92fea9cd3dff8d8d3d2047cf5b4a57bc9f007590765898215a5d72fad169bb12\""
 }

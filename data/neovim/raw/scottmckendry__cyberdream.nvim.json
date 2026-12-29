@@ -1,22 +1,22 @@
 {
   "slug": "scottmckendry/cyberdream.nvim",
-  "fetched_at": "2026-12-28T12:22:10.198109134Z",
+  "fetched_at": "2026-12-29T11:48:21.135223650Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1450,
+    "stars": 1451,
     "forks": 61,
     "description": "🤖💤 High-contrast, Futuristic & Vibrant Neovim Colorscheme",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-18T06:59:46Z",
-    "commits_90d": 17,
+    "last_commit_at": "2026-12-28T21:20:18Z",
+    "commits_90d": 18,
     "releases_365d": 2,
-    "median_issue_close_days": 2.1589814814814816,
-    "median_pr_close_days": 0.31375,
-    "open_issues": 4,
-    "closed_issues_sampled": 15,
+    "median_issue_close_days": 4.430208333333334,
+    "median_pr_close_days": 0.30008101851851854,
+    "open_issues": 2,
+    "closed_issues_sampled": 16,
     "contributors_12mo": 8,
-    "top_author_commit_share": 0.7936507936507936,
+    "top_author_commit_share": 0.796875,
     "top_author": {
       "login": "scottmckendry",
       "account_created_at": "2018-05-21T09:15:43Z",
@@ -27,6 +27,6 @@
     "readme_len": 21210
   },
   "slow_fetched_at": "2026-12-12T18:57:21.131248766Z",
-  "commits_etag": "\"ce9442992f52463677ddd8fbcbafe7fa81a152c6a3a20381ef6c93e8eeea58e6\"",
-  "releases_etag": "\"c55bc512041e0103d70145b24180a037b2f64f70b61fd2125c27e38ead5e4506\""
+  "commits_etag": "\"dcc5371440258196c275e265278ce1c3a9ee2e50376ea4684df4d81e9a4d5011\"",
+  "releases_etag": "\"287f8d4bf4bfb5ba80ec8248beb586ccffeffabf7d3148501760478b9097b4fc\""
 }
