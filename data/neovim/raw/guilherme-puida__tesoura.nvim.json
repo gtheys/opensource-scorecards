@@ -1,10 +1,10 @@
 {
   "slug": "guilherme-puida/tesoura.nvim",
-  "fetched_at": "2026-12-29T11:17:30.657972920Z",
+  "fetched_at": "2026-12-30T11:03:56.650958292Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 27,
+    "stars": 28,
     "forks": 0,
     "description": "A flexible snippet system using Neovim's new snippet api.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2818
   },
   "slow_fetched_at": "2026-12-13T18:05:10.864876665Z",
-  "commits_etag": "\"bc6f99c749212bcc991d305a024d63687c9fe8b74f6a8c12bc32c01d9948fd92\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"20eeef132257773b9c58e2fa7552fedc4f71440417f1a9976e539275b97837f0\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

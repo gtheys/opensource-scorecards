@@ -1,6 +1,6 @@
 {
   "slug": "jarndev/autodap.nvim",
-  "fetched_at": "2026-12-29T11:20:51.826573209Z",
+  "fetched_at": "2026-12-30T11:07:15.546129624Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 0,
     "description": "Zero-config debugging for Neovim — a thin layer over nvim-dap that configures the debugger from your project (monorepo-aware; Node/Python/C-C++).",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-10-15T19:33:40Z",
-    "commits_90d": 34,
+    "last_commit_at": "2026-12-29T20:28:59Z",
+    "commits_90d": 37,
     "releases_365d": 3,
     "median_issue_close_days": null,
-    "median_pr_close_days": 2.0930787037037035,
+    "median_pr_close_days": 1.518449074074074,
     "open_issues": 0,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13882
   },
   "slow_fetched_at": "2026-12-15T23:29:05.685662205Z",
-  "commits_etag": "\"c1daaa75b2fe0982c9d7c5647ed452ba086459d63042523014005c2904983da4\"",
-  "releases_etag": "\"5ffbff251a49c6641bad697d6388136ceff4bf23141d5aa3ff63de1eab3960d8\""
+  "commits_etag": "\"2dd13c59630a6a6b5e4e762c0e417f6cb8401f9cf59e98716ca62c53213bb3b1\"",
+  "releases_etag": "\"c28d8c92d21fb9854688061e1d97610040359e093d9ccbf24bc8d1f69e5c30a0\""
 }

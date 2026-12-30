@@ -1,6 +1,6 @@
 {
   "slug": "pewpewnor/pilot.nvim",
-  "fetched_at": "2026-12-29T11:41:40.148666518Z",
+  "fetched_at": "2026-12-30T11:27:33.382212876Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 1.0049479166666666,
     "open_issues": 0,
     "closed_issues_sampled": 2,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.989010989010989,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
       "login": "pewpewnor",
       "account_created_at": "2023-02-16T09:01:16Z",
@@ -27,6 +27,6 @@
     "readme_len": 14736
   },
   "slow_fetched_at": "2026-12-11T20:22:26.849438374Z",
-  "commits_etag": "\"c500ec6377b3b2db6a2217b5f193dcd6baae62fc8dab671b456d094ee5e80e0b\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"90748b6ec8a53bb2ddbf669a61da3272876cccea6be986a0e46ceb9959835ed5\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

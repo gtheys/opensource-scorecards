@@ -1,6 +1,6 @@
 {
   "slug": "sontungexpt/witch",
-  "fetched_at": "2026-12-29T11:50:33.300543707Z",
+  "fetched_at": "2026-12-30T11:36:25.601813222Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 2,
     "description": "The main theme for stinvim  Easy to use, easy to config, easy to extend.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-29T11:28:47Z",
-    "commits_90d": 59,
+    "last_commit_at": "2026-12-30T07:56:19Z",
+    "commits_90d": 60,
     "releases_365d": 3,
     "median_issue_close_days": 595.2264351851852,
     "median_pr_close_days": 0.0002662037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 37340
   },
   "slow_fetched_at": "2026-12-12T18:59:42.080847888Z",
-  "commits_etag": "\"b593936dd1a58651db570d15ffefbb8c33b319f2716b4b5cec4a9423ca19a47a\"",
-  "releases_etag": "\"87cb0f00aabb792f4a915228b6be031fe8ce9a6a2922097201914dd25e090551\""
+  "commits_etag": "\"6df0cbb8e49ec4c24de22fa378e00ba2e39d5cf8049d8d4b70142207d4d51dfb\"",
+  "releases_etag": "\"e9bd2d1fdd3ea0401268d824448cf2a896dcf657fea324cabc5ae44da2fbbddb\""
 }

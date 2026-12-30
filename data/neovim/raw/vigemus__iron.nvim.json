@@ -1,6 +1,6 @@
 {
   "slug": "vigemus/iron.nvim",
-  "fetched_at": "2026-12-29T11:55:29.974096961Z",
+  "fetched_at": "2026-12-30T11:41:21.810063148Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,8 +15,8 @@
     "median_pr_close_days": 17.15237847222222,
     "open_issues": 55,
     "closed_issues_sampled": 26,
-    "contributors_12mo": 5,
-    "top_author_commit_share": 0.8857142857142857,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.9117647058823529,
     "top_author": {
       "login": "nickeisenberg",
       "account_created_at": "2020-05-06T17:45:41Z",
@@ -27,6 +27,6 @@
     "readme_len": 8826
   },
   "slow_fetched_at": "2026-12-16T14:31:35.170112199Z",
-  "commits_etag": "\"492daa76781cebc0e2e00fbb19d3f2cad4446c24106f1a3b8f5bae4a71ce33e6\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"5f0d5b227b43df723e249fbc18e3a277ac2d4c56d2ccaa859bdc7e2b206daf61\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

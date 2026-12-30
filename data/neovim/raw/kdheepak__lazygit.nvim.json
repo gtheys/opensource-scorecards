@@ -1,10 +1,10 @@
 {
   "slug": "kdheepak/lazygit.nvim",
-  "fetched_at": "2026-12-29T11:23:39.726639800Z",
+  "fetched_at": "2026-12-30T11:10:02.031390108Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 2396,
+    "stars": 2397,
     "forks": 95,
     "description": "Plugin for calling lazygit from within neovim.",
     "license_spdx": "MIT",
@@ -18,15 +18,15 @@
     "contributors_12mo": 2,
     "top_author_commit_share": 0.5,
     "top_author": {
-      "login": "soulshined",
-      "account_created_at": "2015-02-28T09:00:34Z",
-      "other_repos_star_sum": 111
+      "login": "romek-codes",
+      "account_created_at": "2021-09-01T08:43:09Z",
+      "other_repos_star_sum": 52
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 9342
   },
   "slow_fetched_at": "2026-12-15T23:32:51.374400296Z",
-  "commits_etag": "\"cad7abf6f51f3702c02e4f367e19c82b14d622eaac5e1bb23032f46133261558\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"45a33e5050870bd0ae997e004a10a1fa07a6e6f8a81ac988d47a4a49e38effd4\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

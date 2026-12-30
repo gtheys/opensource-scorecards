@@ -1,6 +1,6 @@
 {
   "slug": "nvim-telekasten/telekasten.nvim",
-  "fetched_at": "2026-12-29T11:38:10.130263417Z",
+  "fetched_at": "2026-12-30T11:24:10.026636660Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 65,
     "closed_issues_sampled": 18,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.42857142857142855,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "sarahyack",
       "account_created_at": "2023-08-30T19:44:08Z",
@@ -27,6 +27,6 @@
     "readme_len": 16906
   },
   "slow_fetched_at": "2026-12-11T20:18:01.326725047Z",
-  "commits_etag": "\"db55188288ea09d4128315205843ef298e6b1753db6b60967bfa434adb3c8741\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"943dac6c3501325b9b747820e6868576c4ca5e055f87283496cf5ecd345a719f\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

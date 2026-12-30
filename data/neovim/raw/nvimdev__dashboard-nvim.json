@@ -1,6 +1,6 @@
 {
   "slug": "nvimdev/dashboard-nvim",
-  "fetched_at": "2026-12-29T11:38:54.060444881Z",
+  "fetched_at": "2026-12-30T11:24:54.408548740Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,18 +8,18 @@
     "forks": 199,
     "description": "vim dashboard",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-29T02:58:13Z",
-    "commits_90d": 2,
+    "last_commit_at": "2026-12-30T00:31:24Z",
+    "commits_90d": 3,
     "releases_365d": 0,
-    "median_issue_close_days": 44.96864583333333,
-    "median_pr_close_days": 0.527962962962963,
-    "open_issues": 70,
-    "closed_issues_sampled": 26,
+    "median_issue_close_days": 70.60533564814814,
+    "median_pr_close_days": 0.5166435185185185,
+    "open_issues": 69,
+    "closed_issues_sampled": 25,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.25,
+    "top_author_commit_share": 0.4,
     "top_author": {
-      "login": "jayantkjais",
-      "account_created_at": "2025-12-27T16:15:50Z",
+      "login": "guirbmuller",
+      "account_created_at": "2020-10-01T01:15:23Z",
       "other_repos_star_sum": 0
     },
     "has_ci": true,
@@ -27,6 +27,6 @@
     "readme_len": 6596
   },
   "slow_fetched_at": "2026-12-11T20:18:51.990221407Z",
-  "commits_etag": "\"ff84680a69fe9ba6a19c9335a863abe7a30054d3456d7384edc0529c58f125df\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"dca2437943376694cf6b426d2ae3bc5922b0c808641ad8bb7449c4404cc6bef7\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

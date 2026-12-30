@@ -1,10 +1,10 @@
 {
   "slug": "dnlhc/glance.nvim",
-  "fetched_at": "2026-12-29T11:11:29.861700461Z",
+  "fetched_at": "2026-12-30T10:57:52.178830320Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 928,
+    "stars": 927,
     "forks": 31,
     "description": "Peek preview window for LSP locations in Neovim",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 10973
   },
   "slow_fetched_at": "2026-12-13T17:57:32.341864833Z",
-  "commits_etag": "\"5290b79e615a9d33c3b084aac744bcba890c212e959483d491bc3fe2ffb1fe1b\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"d46eb41432536e831b3cad0f5eac33c8879ed260743951fffc4ac275928ea96b\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

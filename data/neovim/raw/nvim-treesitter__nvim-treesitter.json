@@ -1,22 +1,22 @@
 {
   "slug": "nvim-treesitter/nvim-treesitter",
-  "fetched_at": "2026-12-29T11:38:37.662745532Z",
+  "fetched_at": "2026-12-30T11:24:37.871012216Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 14731,
-    "forks": 1458,
+    "stars": 14732,
+    "forks": 1460,
     "description": "Nvim Treesitter configurations and abstraction layer",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-29T10:33:23Z",
-    "commits_90d": 147,
+    "last_commit_at": "2026-12-30T10:45:36Z",
+    "commits_90d": 152,
     "releases_365d": 0,
-    "median_issue_close_days": 1580.603449074074,
-    "median_pr_close_days": 0.10271990740740741,
-    "open_issues": 111,
-    "closed_issues_sampled": 19,
+    "median_issue_close_days": 1578.8917708333333,
+    "median_pr_close_days": 0.05534722222222222,
+    "open_issues": 110,
+    "closed_issues_sampled": 17,
     "contributors_12mo": 44,
-    "top_author_commit_share": 0.7722419928825622,
+    "top_author_commit_share": 0.7797202797202797,
     "top_author": {
       "login": "clason",
       "account_created_at": "2012-09-17T09:05:34Z",
@@ -27,6 +27,6 @@
     "readme_len": 7741
   },
   "slow_fetched_at": "2026-12-11T20:18:32.093790802Z",
-  "commits_etag": "\"9239878675ce274f70ba420bde749cab88889423c0d4bc84ba1841a2722152b4\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"9bda32dee669d47d63ac6826af40eda11ca69743a6ac96fa065eec5936ff9f40\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "polirritmico/telescope-lazy-plugins.nvim",
-  "fetched_at": "2026-12-29T11:42:18.398302861Z",
+  "fetched_at": "2026-12-30T11:28:09.190562178Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "🧭 A Telescope extension to quickly access configurations of plugins managed by lazy.nvim.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-01T01:37:12Z",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "releases_365d": 0,
     "median_issue_close_days": 1.4193171296296296,
     "median_pr_close_days": 0.614375,
@@ -27,6 +27,6 @@
     "readme_len": 23671
   },
   "slow_fetched_at": "2026-12-11T20:23:17.318469746Z",
-  "commits_etag": "\"c0bc165ecbc7adf54a768b5be529a8e944e1a1f5c6131cec2504cad9127389b7\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"daa1a7fe9413c5ab34ecacd4e5390dd0e93a69b6086817af98e2d7ddb2bca8d1\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

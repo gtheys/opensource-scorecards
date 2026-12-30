@@ -1,6 +1,6 @@
 {
   "slug": "cstsunfu/.sea.nvim",
-  "fetched_at": "2026-12-29T11:09:07.190863962Z",
+  "fetched_at": "2026-12-30T10:55:39.335828755Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "21st-century NeoVim. Personal IDE. Mainly implemented by Lua.",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-06T13:54:38Z",
-    "commits_90d": 60,
+    "commits_90d": 47,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 13240
   },
   "slow_fetched_at": "2026-12-13T17:54:57.798648983Z",
-  "commits_etag": "\"4e80c286ba03ce8fbb4d6ec9d481c21b2d2629e52cf1b31a51410511a3501932\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"3db5e3163d0025da0952cf910be07707702cbe98c9001358b9dc0cd7d0560a87\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

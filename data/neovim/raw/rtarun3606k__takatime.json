@@ -1,6 +1,6 @@
 {
   "slug": "rtarun3606k/takatime",
-  "fetched_at": "2026-12-29T11:46:14.322336670Z",
+  "fetched_at": "2026-12-30T11:32:08.740705321Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,7 +8,7 @@
     "forks": 26,
     "description": "TakaTime is a blazingly fast, privacy-first coding activity tracker and the open-source, self-hosted alternative to WakaTime.  Track your development activity across Neovim, VS Code, JetBrains IDEs, and Antigravity while generating rich analytics, beautiful dashboards, and GitHub profile statistics—all powered by your own MongoDB database.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-29T00:11:53Z",
+    "last_commit_at": "2026-12-30T00:10:49Z",
     "commits_90d": 636,
     "releases_365d": 14,
     "median_issue_close_days": 6.617228009259259,
@@ -27,6 +27,6 @@
     "readme_len": 8666
   },
   "slow_fetched_at": "2026-12-11T20:28:37.277781130Z",
-  "commits_etag": "\"b2a33fcb9f17fe0ed29d3ce804ed795a884c45e8baecc40a2463174a68fb23db\"",
-  "releases_etag": "\"ae4f4eaf56db6e4b9d2753557169e14adba4a57792e8d9bf6fb3645e07966ec7\""
+  "commits_etag": "\"1c480888bfccf316584a4b763999784bd9f63988f67ef2865e584cf916649243\"",
+  "releases_etag": "\"328396829526c68a8ac9e514d02868854bc83c699ff046dd30285824b23ff0cc\""
 }

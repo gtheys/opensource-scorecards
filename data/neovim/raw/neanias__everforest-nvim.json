@@ -1,22 +1,22 @@
 {
   "slug": "neanias/everforest-nvim",
-  "fetched_at": "2026-12-29T11:34:43.804058263Z",
+  "fetched_at": "2026-12-30T11:20:51.662721364Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 474,
-    "forks": 43,
+    "forks": 44,
     "description": "A Lua port of the Everforest colour scheme",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-07-27T09:33:19Z",
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-29T18:16:20Z",
+    "commits_90d": 1,
     "releases_365d": 0,
-    "median_issue_close_days": 0.7633969907407407,
-    "median_pr_close_days": 0.8021296296296296,
-    "open_issues": 8,
-    "closed_issues_sampled": 26,
-    "contributors_12mo": 4,
-    "top_author_commit_share": 0.6666666666666666,
+    "median_issue_close_days": 0.8396527777777778,
+    "median_pr_close_days": 0.590300925925926,
+    "open_issues": 7,
+    "closed_issues_sampled": 27,
+    "contributors_12mo": 5,
+    "top_author_commit_share": 0.625,
     "top_author": {
       "login": "neanias",
       "account_created_at": "2013-10-27T13:44:37Z",
@@ -27,6 +27,6 @@
     "readme_len": 13023
   },
   "slow_fetched_at": "2026-12-17T10:27:25.484316317Z",
-  "commits_etag": "\"5ec24019fa315bfa9483d20db9ea41cdfefc204f6253339fb73728d65fd67332\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"f2412fbce17e2a6bfc47c53c6a9db05c576991c5c2f1df83525f045dcb2511d7\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

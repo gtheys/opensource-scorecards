@@ -1,15 +1,15 @@
 {
   "slug": "dusk1644/agent-buffer.nvim",
-  "fetched_at": "2026-12-29T11:12:32.853536515Z",
+  "fetched_at": "2026-12-30T10:58:55.995377154Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 133,
+    "stars": 158,
     "forks": 4,
     "description": "Run any CLI agent as a native terminal bufferr, with built-in agent-to-agent messaging and coordination",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-28T03:23:52Z",
-    "commits_90d": 58,
+    "last_commit_at": "2026-12-29T08:35:04Z",
+    "commits_90d": 59,
     "releases_365d": 5,
     "median_issue_close_days": 5.814895833333333,
     "median_pr_close_days": 0.40913194444444445,
@@ -27,6 +27,6 @@
     "readme_len": 32655
   },
   "slow_fetched_at": "2026-12-27T10:30:36.228630204Z",
-  "commits_etag": "\"53231e495519d87b3ea57759fb8fc868ca6be2dac4f378d8c6fb034a952eaba2\"",
-  "releases_etag": "\"cfd7d4925f8a8f7e246bc3c4fa56f84a99206b77665af53193f1f67ca70e8cd8\""
+  "commits_etag": "\"e3a18a75ffbe0eaca62cafaa6c8ffe81699641e614daf7727f2adc36f4b82a23\"",
+  "releases_etag": "\"9cb90e883d0e4554c32ec7a21ef122633f3846fcc44eb3425997b2b3d617d1bd\""
 }

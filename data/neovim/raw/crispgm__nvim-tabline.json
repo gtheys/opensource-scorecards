@@ -1,10 +1,10 @@
 {
   "slug": "crispgm/nvim-tabline",
-  "fetched_at": "2026-12-29T11:08:42.338219681Z",
+  "fetched_at": "2026-12-30T10:55:15.251327076Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 101,
+    "stars": 102,
     "forks": 19,
     "description": "nvim port of tabline.vim with Lua",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 2173
   },
   "slow_fetched_at": "2026-12-13T17:54:28.746634264Z",
-  "commits_etag": "\"f742ace8a230d0712b652498c696743245f6c8ddfce6f92e0efcc63ec51bcc74\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"dcebe28294fd7f86fafcb34ba6694544ec46e4542bfb710c6db4bf811731bc45\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

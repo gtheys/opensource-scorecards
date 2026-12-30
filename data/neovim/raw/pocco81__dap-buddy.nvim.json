@@ -1,11 +1,11 @@
 {
   "slug": "pocco81/dap-buddy.nvim",
-  "fetched_at": "2026-12-29T11:42:12.659005217Z",
+  "fetched_at": "2026-12-30T11:28:03.664759804Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 390,
-    "forks": 46,
+    "forks": 45,
     "description": "🐞 Debug Adapter Protocol manager for Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 2407
   },
   "slow_fetched_at": "2026-12-11T20:23:09.177890848Z",
-  "commits_etag": "\"27838debaf1263eb93aa9a133fbb0706b785538d0bbceb9085005131a2433960\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"1cafbc4121e55d599ad0ee9c951e2eb13059776d52431632361921d8b493ef18\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

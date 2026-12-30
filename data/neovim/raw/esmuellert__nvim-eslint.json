@@ -1,10 +1,10 @@
 {
   "slug": "esmuellert/nvim-eslint",
-  "fetched_at": "2026-12-29T11:13:43.196655729Z",
+  "fetched_at": "2026-12-30T11:00:04.468178939Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 91,
+    "stars": 90,
     "forks": 3,
     "description": "An ESLint plugin for Neovim, using VSCode ESLint LSP and native nvim LSP client",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 15725
   },
   "slow_fetched_at": "2026-12-13T18:00:06.862914820Z",
-  "commits_etag": "\"8b27eb0f4b7f6915b3392e4034a032653e0331b8395ed471b81db349ae2b6f00\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"fa054dc1b4fefbea3fa06864a478c0e9e788ddcc7c072038567764e6fc53cda9\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

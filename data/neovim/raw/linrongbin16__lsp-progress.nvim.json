@@ -1,10 +1,10 @@
 {
   "slug": "linrongbin16/lsp-progress.nvim",
-  "fetched_at": "2026-12-29T11:27:10.354354570Z",
+  "fetched_at": "2026-12-30T11:13:28.816219877Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 240,
+    "stars": 241,
     "forks": 8,
     "description": "A performant lsp progress status for Neovim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8212
   },
   "slow_fetched_at": "2026-12-15T23:37:39.962182720Z",
-  "commits_etag": "\"918a13b1c2ad4c050ea43cf1a6ea48b45fdbc161abd29f4e2875b7631b1c7bd7\"",
-  "releases_etag": "\"a99a272007523b5aa369d6e02f7c4663026eacc274864628cfd96aebe1f3a24a\""
+  "commits_etag": "\"68fe93937e6f594f778ae21c164eee15dff914a5eb4071ec47906e69359ee87a\"",
+  "releases_etag": "\"ba55b59971bf78524736a4408fe572e99915e03ed2f528c0370ffa9bb2c74f4c\""
 }

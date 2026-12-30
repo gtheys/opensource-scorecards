@@ -1,10 +1,10 @@
 {
   "slug": "sang-it/fluoride",
-  "fetched_at": "2026-12-29T11:47:41.325757056Z",
+  "fetched_at": "2026-12-30T11:33:34.420413579Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 59,
+    "stars": 60,
     "forks": 0,
     "description": "A Neovim plugin that lets you view, reorder, and rename top-level code declarations through a floating window. Powered by Treesitter and LSP.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 9879
   },
   "slow_fetched_at": "2026-12-12T18:56:38.018284809Z",
-  "commits_etag": "\"e1e4d69908e122f4ba32350181dd47a63d85266fb95910d59ff4e9740636e1b6\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"9d404927231a55a62a5033149ae22a8c586b82dff502ce1d7d218cfd3300a5a0\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

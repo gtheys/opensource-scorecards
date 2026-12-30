@@ -1,11 +1,11 @@
 {
   "slug": "aznhe21/actions-preview.nvim",
-  "fetched_at": "2026-12-29T11:03:15.503413284Z",
+  "fetched_at": "2026-12-30T10:50:00.109183034Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 520,
-    "forks": 20,
+    "forks": 21,
     "description": "Fully customizable previewer for LSP code actions.",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-04-22T17:18:05Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 17.926556712962963,
     "median_pr_close_days": 0.003883101851851852,
-    "open_issues": 10,
+    "open_issues": 11,
     "closed_issues_sampled": 24,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8,
@@ -27,6 +27,6 @@
     "readme_len": 8015
   },
   "slow_fetched_at": "2026-12-13T17:48:34.564838624Z",
-  "commits_etag": "\"8f75d5c8cd64e30bc2752ca0546952ab01cb21631433895402154299cbfb70ec\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"ce046e5f85bc44cd2d2bc278a27e7c120df1cf67b04a2a0845ae3db04d8b1d57\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }

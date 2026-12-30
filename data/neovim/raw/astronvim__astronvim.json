@@ -1,6 +1,6 @@
 {
   "slug": "astronvim/astronvim",
-  "fetched_at": "2026-12-29T11:02:37.769183774Z",
+  "fetched_at": "2026-12-30T10:49:25.863093018Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-23T18:24:17Z",
     "commits_90d": 43,
-    "releases_365d": 17,
+    "releases_365d": 16,
     "median_issue_close_days": 2.7914814814814815,
     "median_pr_close_days": 0.009293981481481481,
     "open_issues": 0,
     "closed_issues_sampled": 13,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.6962962962962963,
+    "top_author_commit_share": 0.696969696969697,
     "top_author": {
       "login": "mehalter",
       "account_created_at": "2012-03-30T21:27:18Z",
@@ -27,6 +27,6 @@
     "readme_len": 10913
   },
   "slow_fetched_at": "2026-12-13T17:47:55.062234386Z",
-  "commits_etag": "\"3fa2fdf357218b921ad99f2415d3b86494787678d75a4fc2ab504617bd97e021\"",
-  "releases_etag": "\"1646f9bc314e03bb476e65c57df0a18da3724b282ce0032c3772316062c7872d\""
+  "commits_etag": "\"44e8eda7302d84a02ac3742c802b979976f2dc3c031c7028fa53d4452686d371\"",
+  "releases_etag": "\"0cd60f79acd9a1bfd3c56b85c9490df9feff19452c1a786758e629b5eb3936c1\""
 }

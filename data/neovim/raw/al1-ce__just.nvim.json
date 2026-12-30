@@ -1,6 +1,6 @@
 {
   "slug": "al1-ce/just.nvim",
-  "fetched_at": "2026-12-29T11:00:51.089533639Z",
+  "fetched_at": "2026-12-30T10:47:43.192477174Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,18 +15,18 @@
     "median_pr_close_days": 0.006267361111111111,
     "open_issues": 6,
     "closed_issues_sampled": 21,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "deepakk0xyz",
-      "account_created_at": "2024-04-12T07:57:28Z",
-      "other_repos_star_sum": 0
+      "login": "nxuv",
+      "account_created_at": "2020-02-12T22:08:05Z",
+      "other_repos_star_sum": 81
     },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 4465
   },
   "slow_fetched_at": "2026-12-13T17:45:55.385191483Z",
-  "commits_etag": "\"5280f816ab29cdc8c0feddeb8969d82782e8fef8005c905cc2527b5c6ed846be\"",
-  "releases_etag": "\"2c61277b5c961b844261d8c3dab261a5bd7521fba2606e8d332f30ed018cd992\""
+  "commits_etag": "\"d15e62d06a1de7cca435a7b8150b23f3ec870812e4059fe058d3bb8098fc8a06\"",
+  "releases_etag": "\"473f3ff76c7061d2276eeb5a66037bf337388568e348fbce016e7ed1f2124d45\""
 }

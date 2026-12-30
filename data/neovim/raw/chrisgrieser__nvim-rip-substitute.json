@@ -1,10 +1,10 @@
 {
   "slug": "chrisgrieser/nvim-rip-substitute",
-  "fetched_at": "2026-12-29T11:06:48.702446679Z",
+  "fetched_at": "2026-12-30T10:53:23.842881300Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 328,
+    "stars": 329,
     "forks": 13,
     "description": "Search & replace in the current buffer or workspace with incremental preview, a convenient UI, and modern regex syntax.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 9716
   },
   "slow_fetched_at": "2026-12-13T17:52:28.223196635Z",
-  "commits_etag": "\"d07beb55ab7519533041e8ca685c9cbeb1ce575dab0b7d1542392349176a35d9\"",
-  "releases_etag": "\"faad9a6239b98ae378d94d5ee2b8d026ff799bb7528117a38b1df5f04b633f39\""
+  "commits_etag": "\"54d8b8b106e4642b8fc62f1920fbbaeac3dd753296b675bf8eede3682e571260\"",
+  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
 }
