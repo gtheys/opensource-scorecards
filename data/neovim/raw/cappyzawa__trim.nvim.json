@@ -1,6 +1,6 @@
 {
   "slug": "cappyzawa/trim.nvim",
-  "fetched_at": "2026-12-30T10:52:06.045263376Z",
+  "fetched_at": "2026-12-31T11:02:14.534669190Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,25 +8,21 @@
     "forks": 17,
     "description": "This plugin trims trailing whitespace and lines.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2025-12-30T14:47:26Z",
+    "last_commit_at": null,
     "commits_90d": 0,
-    "releases_365d": 1,
+    "releases_365d": 0,
     "median_issue_close_days": 2.7766377314814816,
     "median_pr_close_days": 1.7170023148148148,
     "open_issues": 3,
     "closed_issues_sampled": 12,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
-    "top_author": {
-      "login": "cappyzawa",
-      "account_created_at": "2015-05-15T04:48:58Z",
-      "other_repos_star_sum": 76
-    },
+    "contributors_12mo": 0,
+    "top_author_commit_share": 0.0,
+    "top_author": null,
     "has_ci": true,
     "has_tests": true,
     "readme_len": 1835
   },
   "slow_fetched_at": "2026-12-13T17:50:59.759783415Z",
-  "commits_etag": "\"a3f0241359c69c1fca8be2afecd48263469d9b093040e5f0d2581f468dc7c540\"",
-  "releases_etag": "\"a43fa9ab66956e6931d6d4b940779657ee4ec381449dbd73f235062659357614\""
+  "commits_etag": "\"3054a4c2ddf382f9b3d8c8f90da4f33d35dde2b2521d99a00cd9ade80d80eb8f\"",
+  "releases_etag": "\"d8f0abb7e0105029f8624efe99942a42ff43aa75585a2c386053dd50578f253e\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "fredrikaverpil/godoc.nvim",
-  "fetched_at": "2026-12-30T11:02:28.231569976Z",
+  "fetched_at": "2026-12-31T11:12:47.513317706Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,12 +8,12 @@
     "forks": 7,
     "description": "Fuzzy search Go packages/symbols and view docs from within Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-23T18:02:37Z",
-    "commits_90d": 5,
+    "last_commit_at": "2026-12-30T15:09:55Z",
+    "commits_90d": 7,
     "releases_365d": 2,
     "median_issue_close_days": 0.01119212962962963,
-    "median_pr_close_days": 0.009594907407407408,
-    "open_issues": 6,
+    "median_pr_close_days": 0.019710648148148147,
+    "open_issues": 4,
     "closed_issues_sampled": 3,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 11857
   },
   "slow_fetched_at": "2026-12-13T18:03:10.924559852Z",
-  "commits_etag": "\"0bbf0929ae6dfbd9182be2e4bc73914c6521a7583064b597c321418c5b3bdb45\"",
-  "releases_etag": "\"92301e788de64d3a0f8c6fe806111eebfaa769ee15f53c91b48abc137a8e3c6b\""
+  "commits_etag": "\"26f86e971aff601ab1ab83174f90a2eb5658bb6990eac2581aa198b9d6840357\"",
+  "releases_etag": "\"e7ba79364768d4214b5d9883494d9906d9c1fcef46da5cfecbb4bc2c71cbdb7d\""
 }

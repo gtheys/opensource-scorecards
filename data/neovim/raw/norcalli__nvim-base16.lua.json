@@ -1,11 +1,11 @@
 {
   "slug": "norcalli/nvim-base16.lua",
-  "fetched_at": "2026-12-30T11:22:35.140420845Z",
+  "fetched_at": "2026-12-31T11:33:12.591649132Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 79,
-    "forks": 257,
+    "forks": 256,
     "description": "Programmatic lua library for setting base16 themes in Neovim.",
     "license_spdx": "NOASSERTION",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 2961
   },
   "slow_fetched_at": "2026-12-11T20:16:00.857969788Z",
-  "commits_etag": "\"f074016d244da30dba2282d6b5d357612888955eb037791127882976d1b964d7\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"ed6a124d2f8c1436427fb17472798b4d8a15611080bb1ea464885b1049e34a8f\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

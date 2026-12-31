@@ -1,11 +1,11 @@
 {
   "slug": "nvim-treesitter/nvim-treesitter-textobjects",
-  "fetched_at": "2026-12-30T11:24:47.325969133Z",
+  "fetched_at": "2026-12-31T11:35:29.083945743Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 2832,
-    "forks": 273,
+    "forks": 274,
     "description": null,
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-22T09:53:59Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 1.9685590277777778,
     "median_pr_close_days": 6.908350694444445,
-    "open_issues": 133,
+    "open_issues": 134,
     "closed_issues_sampled": 14,
     "contributors_12mo": 13,
     "top_author_commit_share": 0.2222222222222222,
@@ -27,6 +27,6 @@
     "readme_len": 9400
   },
   "slow_fetched_at": "2026-12-11T20:18:42.211577021Z",
-  "commits_etag": "\"5a8625bf0068943a6f351c0ccac1aad5ae793a51a381fb5b6831f7fa6dbb12b7\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"595dc23d5da23060a2eaf791bfdcb5bedf25e70be7b2344167fee97d63156847\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "stevearc/overseer.nvim",
-  "fetched_at": "2026-12-30T11:37:12.420064131Z",
+  "fetched_at": "2026-12-31T11:48:08.207658109Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,10 +13,10 @@
     "releases_365d": 1,
     "median_issue_close_days": 13.565497685185186,
     "median_pr_close_days": 20.000920138888887,
-    "open_issues": 96,
+    "open_issues": 97,
     "closed_issues_sampled": 14,
-    "contributors_12mo": 13,
-    "top_author_commit_share": 0.45454545454545453,
+    "contributors_12mo": 12,
+    "top_author_commit_share": 0.47619047619047616,
     "top_author": {
       "login": "stevearc",
       "account_created_at": "2010-12-02T16:02:29Z",
@@ -27,6 +27,6 @@
     "readme_len": 10615
   },
   "slow_fetched_at": "2026-12-16T14:24:43.084248129Z",
-  "commits_etag": "\"ef8cd60fd786d461760831796b0ef7e3c41e5d4539d644f467b46f7e782b1c17\"",
-  "releases_etag": "\"009c1e925fb87774fd64a3b2bd1265523f4df9c6cf912430bc4cc58aca71fa90\""
+  "commits_etag": "\"5e40ccd9ee6940529b72042977410cd6854f71028e8d3c54f44e1ad53c78764c\"",
+  "releases_etag": "\"0f2986aa0ad866841fd9d0830a3ab2c8d57a968f0ba2f612a8901f48ae30ef1a\""
 }

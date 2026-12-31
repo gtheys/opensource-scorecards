@@ -1,11 +1,11 @@
 {
   "slug": "simonw/llm",
-  "fetched_at": "2026-12-30T11:35:30.114079552Z",
+  "fetched_at": "2026-12-31T11:46:24.762164321Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 13000,
-    "forks": 1241,
+    "stars": 13009,
+    "forks": 1246,
     "description": "Access large language models from the command-line",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-14T15:48:15Z",
@@ -13,7 +13,7 @@
     "releases_365d": 21,
     "median_issue_close_days": 82.46048611111111,
     "median_pr_close_days": 10.910202546296297,
-    "open_issues": 997,
+    "open_issues": 1002,
     "closed_issues_sampled": 8,
     "contributors_12mo": 55,
     "top_author_commit_share": 0.8131313131313131,
@@ -27,6 +27,6 @@
     "readme_len": 33019
   },
   "slow_fetched_at": "2026-12-12T18:58:40.108266761Z",
-  "commits_etag": "\"da765f2474165c46a06f34b598c765eeddec5158ba3d605f7254122b74ac1c2f\"",
-  "releases_etag": "\"919a53ee5c3d63097e95d2ef50027d5ddb26b4df26cf4f2a69db35000a9bce87\""
+  "commits_etag": "\"05b32802237e95cbd97bca4941c2c08fd3eaab97a373cf0a669c4d396690f730\"",
+  "releases_etag": "\"53355349542b04d4c6fa61688fcb06b6276a6b5e8ca7c9d258dfa72ba95305a1\""
 }

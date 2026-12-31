@@ -1,11 +1,11 @@
 {
   "slug": "mirsmog/real-icons.nvim",
-  "fetched_at": "2026-12-30T11:17:52.861738909Z",
+  "fetched_at": "2026-12-31T11:28:21.738657559Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 102,
-    "forks": 6,
+    "forks": 7,
     "description": "Real PNG and SVG file icons for Neovim explorers, pickers, statuslines, and tablines.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-14T11:54:39Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 26.617077546296297,
     "median_pr_close_days": 0.0003356481481481481,
-    "open_issues": 0,
+    "open_issues": 1,
     "closed_issues_sampled": 4,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.9,
@@ -27,6 +27,6 @@
     "readme_len": 8851
   },
   "slow_fetched_at": "2026-12-15T23:43:36.341592498Z",
-  "commits_etag": "\"1f4c41772dc7da8cd921a139e76fa23117061c9026127de3ba7c00da5dd22d33\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"dd0b5469bd79117def4338e53dc1d709bcb6e23f328476d8015cef665ccc4e48\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

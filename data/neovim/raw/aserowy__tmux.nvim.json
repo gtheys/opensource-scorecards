@@ -1,10 +1,10 @@
 {
   "slug": "aserowy/tmux.nvim",
-  "fetched_at": "2026-12-30T10:49:17.399331111Z",
+  "fetched_at": "2026-12-31T10:59:14.206988395Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 812,
+    "stars": 813,
     "forks": 53,
     "description": "tmux integration for nvim features pane movement and resizing from within nvim.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 14092
   },
   "slow_fetched_at": "2026-12-13T17:47:44.960899821Z",
-  "commits_etag": "\"30e0a01031023503f175b9981e7150f3dd9ec7bc35377927c045904b166be85a\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"87adeb7e82df94caae0599cf7d344931384990a8f98ec0610733cc204bda266a\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

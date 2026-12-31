@@ -1,6 +1,6 @@
 {
   "slug": "sazardev/leader",
-  "fetched_at": "2026-12-30T11:33:51.663557602Z",
+  "fetched_at": "2026-12-31T11:44:42.987571082Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,8 +12,8 @@
     "commits_90d": 367,
     "releases_365d": 26,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.016527777777777777,
-    "open_issues": 1,
+    "median_pr_close_days": 3.507158564814815,
+    "open_issues": 2,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 41930
   },
   "slow_fetched_at": "2026-12-12T18:56:57.784634971Z",
-  "commits_etag": "\"6d32d473a2f3e91f3640223ad6e794216c5f2dcf5b8096e8b2f4f1bfeded23ae\"",
-  "releases_etag": "\"72cc06e72d85568ed8e782dad833980f5c819ff0368667ba8e26979200f78787\""
+  "commits_etag": "\"f05c613f8b3dd360a698d3db35222b3e7c030992cd21b1648766cc1622c30cd9\"",
+  "releases_etag": "\"b26e561d4b26584c7b7d63a7c53147f9c5d0df6d41eb7dc9dd36231816b3b4d3\""
 }

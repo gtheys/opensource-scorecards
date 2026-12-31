@@ -1,22 +1,22 @@
 {
   "slug": "folke/snacks.nvim",
-  "fetched_at": "2026-12-30T11:01:45.199481283Z",
+  "fetched_at": "2026-12-31T11:12:05.796731095Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 8291,
-    "forks": 549,
+    "forks": 550,
     "description": "🍿 A collection of QoL plugins for Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-24T07:09:13Z",
-    "commits_90d": 12,
+    "last_commit_at": "2026-12-31T08:00:45Z",
+    "commits_90d": 14,
     "releases_365d": 2,
     "median_issue_close_days": 38.12314814814815,
     "median_pr_close_days": 115.96577546296297,
-    "open_issues": 190,
+    "open_issues": 193,
     "closed_issues_sampled": 40,
     "contributors_12mo": 3,
-    "top_author_commit_share": 0.9333333333333333,
+    "top_author_commit_share": 0.9375,
     "top_author": {
       "login": "folke",
       "account_created_at": "2010-05-31T14:14:10Z",
@@ -27,6 +27,6 @@
     "readme_len": 17544
   },
   "slow_fetched_at": "2026-12-13T18:02:29.439112335Z",
-  "commits_etag": "\"bfdfbe6e3b2b2c834fec48751f0e76506fb1763276c9280876b0012f7da28d87\"",
-  "releases_etag": "\"b76c1d95f3888ad00253451239caee78d1e9ddecd99663641c0defcaac5805be\""
+  "commits_etag": "\"8d3957719eb39604df14bc49a6320faeb767a2fe4ac40b4f668b4a8090ed8a39\"",
+  "releases_etag": "\"7789ca016bec66faca65d183b7b832b37d05d1be1249e17029e1bcb095d9cfdb\""
 }

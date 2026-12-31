@@ -1,10 +1,10 @@
 {
   "slug": "hkupty/nvimux",
-  "fetched_at": "2026-12-30T11:04:55.380216614Z",
+  "fetched_at": "2026-12-31T11:15:15.369711879Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 450,
+    "stars": 449,
     "forks": 16,
     "description": "Neovim as a TMUX replacement",
     "license_spdx": "Apache-2.0",
@@ -23,6 +23,6 @@
     "readme_len": 1761
   },
   "slow_fetched_at": "2026-12-13T18:06:23.010282392Z",
-  "commits_etag": "\"4df41b1b29a36c2a95b2860de30c8eafb7346753ba33c99fd3f2d762c38aacc9\"",
-  "releases_etag": "\"47c8a3356a48e29e20c9cacdec4ca564e0f4f6392d65f5482caf2b5f38d2cf54\""
+  "commits_etag": "\"5498725f4fcae3855a2879000766b502664f7c02177370162ab8f33d86288f5a\"",
+  "releases_etag": "\"f9b28a470db35cfd4bfbb9628861f3c3d9f6e5143292a76fb49cdb4ef0127b58\""
 }

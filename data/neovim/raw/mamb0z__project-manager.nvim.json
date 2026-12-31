@@ -1,6 +1,6 @@
 {
   "slug": "mamb0z/project-manager.nvim",
-  "fetched_at": "2026-12-30T11:15:23.706817396Z",
+  "fetched_at": "2026-12-31T11:25:54.587446819Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Project sessions and project-wide multi-server LSP queries for Neovim",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-04T14:03:33Z",
-    "commits_90d": 7,
+    "commits_90d": 3,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 6495
   },
   "slow_fetched_at": "2026-12-08T15:02:26.946819709Z",
-  "commits_etag": "\"73e5a227a1dc06f73539c1cac2eb51bf9647c09daff5f0a5e05616fc03042415\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"99618356a9bdccaee18f7862bfd0db1354a22c3abb73a60a0ff404f05b7308f7\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

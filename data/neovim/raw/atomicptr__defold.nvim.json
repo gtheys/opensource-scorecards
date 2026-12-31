@@ -1,6 +1,6 @@
 {
   "slug": "atomicptr/defold.nvim",
-  "fetched_at": "2026-12-30T10:49:34.916368812Z",
+  "fetched_at": "2026-12-31T10:59:32.181155141Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Batteries-included development environment for the Defold game engine, powered by Neovim",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-11-16T08:40:47Z",
-    "commits_90d": 57,
+    "commits_90d": 55,
     "releases_365d": 41,
     "median_issue_close_days": 2.1120949074074074,
     "median_pr_close_days": 0.0025810185185185185,
@@ -27,6 +27,6 @@
     "readme_len": 17333
   },
   "slow_fetched_at": "2026-12-13T17:48:05.035763858Z",
-  "commits_etag": "\"2a82e0b990d47531ad8e97c06e56769e3c7d48a28623547ec0534f9390826c5d\"",
-  "releases_etag": "\"5d3f0be3c945e221dd369beb1ba34f08f6643ae4fe9283911e27d66778704256\""
+  "commits_etag": "\"57221653430cbea2fee708f1f93befa806737e53dda69a4f62d9c9a2eb777422\"",
+  "releases_etag": "\"960deb0b35fcf15e47049c6cda7d80fcb4a462eb60358688d68262c2aad37fca\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "terrortylor/nvim-comment",
-  "fetched_at": "2026-12-30T11:38:46.436983865Z",
+  "fetched_at": "2026-12-31T11:49:41.827995871Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 494,
+    "stars": 493,
     "forks": 20,
     "description": "A comment toggler for Neovim, written in Lua",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 5252
   },
   "slow_fetched_at": "2026-12-16T14:26:52.114207779Z",
-  "commits_etag": "\"3be79e5a5393a894866d82ae6d1c51cb40dbd30ce2ee31ada551424269bd1eea\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"eb4bec068bf1c03930fc7b444d2162093168d87149db6ab4e7c852387f651181\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

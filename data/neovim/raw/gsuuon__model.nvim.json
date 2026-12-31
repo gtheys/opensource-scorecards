@@ -1,10 +1,10 @@
 {
   "slug": "gsuuon/model.nvim",
-  "fetched_at": "2026-12-30T11:03:52.070187812Z",
+  "fetched_at": "2026-12-31T11:14:13.776541039Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 400,
+    "stars": 399,
     "forks": 29,
     "description": "Neovim plugin for interacting with LLM's and building editor integrated prompts.",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 36333
   },
   "slow_fetched_at": "2026-12-13T18:05:05.993230346Z",
-  "commits_etag": "\"6a2c180378bcc3e644488843801ba74498c25240133de601ea2c2d0ecc8ab323\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"0e4a185c2b7abad1152813dbe6431248aaf50297cc8622f95d34f4dbb2558a7b\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

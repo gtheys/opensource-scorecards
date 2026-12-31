@@ -56,6 +56,7 @@ repos:
   - adriancmiranda/glimpse.nvim
   - aejkatappaja/cendre
   - aejkatappaja/sora
+  - aekn/shout
   - ag-libs/lathe.nvim
   - ahkohd/buffer-sticks.nvim
   - aikhe/wrapped.nvim
@@ -285,6 +286,7 @@ repos:
   - cwood-sdf/banana.nvim
   - cwood-sdf/pineapple
   - cwood-sdf/spaceport.nvim
+  - cxwx/cxbuild.nvim
   - cxwx/cxmathpreview.nvim
   - cxwx/cxrefine.nvim
   - cxwx/keysound.nvim
@@ -713,6 +715,7 @@ repos:
   - leo-alvarenga/quoth.nvim
   - leolaurindo/tunnelvision.nvim
   - leonheidelbach/trailblazer.nvim
+  - lesnik2u/herald.nvim
   - letieu/jira.nvim
   - lewis6991/gitsigns.nvim
   - lewis6991/pckr.nvim
@@ -1193,6 +1196,7 @@ repos:
   - sbdchd/neoformat
   - scalameta/nvim-metals
   - schemastore/schemastore
+  - schleg/agent-send.nvim
   - scjangra/table-nvim
   - scottmckendry/cyberdream.nvim
   - sdras/night-owl-vscode-theme

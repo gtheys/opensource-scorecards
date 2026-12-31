@@ -1,10 +1,10 @@
 {
   "slug": "superbo/fugit2.nvim",
-  "fetched_at": "2026-12-30T11:37:32.976741339Z",
+  "fetched_at": "2026-12-31T11:48:28.936728092Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 476,
+    "stars": 475,
     "forks": 19,
     "description": "Neovim git GUI powered by libgit2",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 8150
   },
   "slow_fetched_at": "2026-12-16T14:25:10.733552102Z",
-  "commits_etag": "\"5322cb42e94f18342f33bc7895369818bdec76b91e5de8cea09fd54ec471dddb\"",
-  "releases_etag": "\"01cbc131fdf4d8f313c199d44cdc8d5c29c402c8bbcb8ccccffad115bd6f43fa\""
+  "commits_etag": "\"2dda4b69972a006ceb060c4a8a20d7e3256b7585ca8493e28274f60a7c55df3e\"",
+  "releases_etag": "\"6191a32ebd42d49f914f64e30d1e67f2b7f4c2f90ff1596fdaa88bcf1c25a42b\""
 }

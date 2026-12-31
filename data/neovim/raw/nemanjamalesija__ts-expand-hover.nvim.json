@@ -1,10 +1,10 @@
 {
   "slug": "nemanjamalesija/ts-expand-hover.nvim",
-  "fetched_at": "2026-12-30T11:21:02.251779244Z",
+  "fetched_at": "2026-12-31T11:31:38.730365696Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 84,
+    "stars": 83,
     "forks": 4,
     "description": "Expandable TypeScript type hover for Neovim (vtsls and TypeScript 7)",
     "license_spdx": null,
@@ -27,6 +27,6 @@
     "readme_len": 5318
   },
   "slow_fetched_at": "2026-12-17T10:27:41.249376319Z",
-  "commits_etag": "\"e83e078f6791e636d0e6cdcc692d2fa8ad8b4b2056905f6f0bf2237b69ea3656\"",
-  "releases_etag": "\"89e7470d317c347394df4584c6c556f7a063082b4a2e6b14d45b9085e20e3b6d\""
+  "commits_etag": "\"9dacdfba52aa1e4088e508596d28edc28e61bd797920d201f1a93387b3518c25\"",
+  "releases_etag": "\"1bbd353e8231b94d8ddf439cca5dceefddc2749639a84b85092a2c2ce82007aa\""
 }

@@ -1,10 +1,10 @@
 {
   "slug": "rachartier/tiny-inline-diagnostic.nvim",
-  "fetched_at": "2026-12-30T11:28:56.978168875Z",
+  "fetched_at": "2026-12-31T11:39:46.058708735Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1761,
+    "stars": 1759,
     "forks": 37,
     "description": "A Neovim plugin for displaying inline diagnostic messages with customizable styles and icons.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 16776
   },
   "slow_fetched_at": "2026-12-11T20:24:22.478418053Z",
-  "commits_etag": "\"9867366e5187025e43263935806058dd4e4c793d821e00913a7580acf2e86e92\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"804285155926f8e3c9f1bd3bd021cac8837bf32912aaf4ce9b6d866a8b94dcf4\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

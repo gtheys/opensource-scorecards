@@ -1,10 +1,10 @@
 {
   "slug": "tamago324/nlsp-settings.nvim",
-  "fetched_at": "2026-12-30T11:38:15.467001168Z",
+  "fetched_at": "2026-12-31T11:49:09.769293698Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 334,
+    "stars": 335,
     "forks": 20,
     "description": "A plugin for setting Neovim LSP with JSON or YAML files",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 4927
   },
   "slow_fetched_at": "2026-12-16T14:26:08.238572275Z",
-  "commits_etag": "\"305828bb52e1dfec8d78002fabea135e26459647ae9ad5ccf8ed2faecad7d817\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"4046777113f5f8ae2f7628f775dba4f71ed193540fff4a33f2def6851d4e5ae6\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

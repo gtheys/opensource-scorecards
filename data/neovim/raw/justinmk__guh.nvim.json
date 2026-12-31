@@ -1,11 +1,11 @@
 {
   "slug": "justinmk/guh.nvim",
-  "fetched_at": "2026-12-30T11:09:27.493110682Z",
+  "fetched_at": "2026-12-31T11:19:47.681159599Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 279,
-    "forks": 13,
+    "stars": 280,
+    "forks": 14,
     "description": "Work with GitHub in Neovim 🌊",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-15T17:39:18Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 7.89396412037037,
     "median_pr_close_days": 0.012436342592592593,
-    "open_issues": 21,
+    "open_issues": 22,
     "closed_issues_sampled": 12,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.982078853046595,
@@ -27,6 +27,6 @@
     "readme_len": 2870
   },
   "slow_fetched_at": "2026-12-15T23:32:02.499623715Z",
-  "commits_etag": "\"15a50dae0f5da2ac4212e89f2f17956844476b9838cfbbf434f9b589a42fb41a\"",
-  "releases_etag": "\"916f8482ccbcb72b3f86464dd164f5ed161f73af46ea95422df1c8f4ebe0d8fa\""
+  "commits_etag": "\"a4a75f81d393533a51c790eb08a7d14f6ade11879751df6f1aed60b5417c3d68\"",
+  "releases_etag": "\"fd5cd04c30dbfa46124f15f79affbd54a20597ea5a9434ae55084cc610125a18\""
 }

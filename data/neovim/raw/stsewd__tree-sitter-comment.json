@@ -1,10 +1,10 @@
 {
   "slug": "stsewd/tree-sitter-comment",
-  "fetched_at": "2026-12-30T11:37:22.194330896Z",
+  "fetched_at": "2026-12-31T11:48:17.575058412Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 173,
+    "stars": 172,
     "forks": 22,
     "description": "Tree-sitter grammar for comment tags like TODO, FIXME(user).",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 3165
   },
   "slow_fetched_at": "2026-12-16T14:24:54.603513472Z",
-  "commits_etag": "\"6f3ad722c6932aa5016d6ffb2810033dca3c4aab22af3ab46649bcff9905432f\"",
-  "releases_etag": "\"07415261d3c52592f8e73cf0899c59ec555508ba95cfde48e10995bee6e49230\""
+  "commits_etag": "\"cb1bb54fda86959f9a72a7bec3f5c1ae2cca60cfd760dc9c62226648cf1f8c7a\"",
+  "releases_etag": "\"a39e10ba8dbc981deb31e8560a489096f9d65069a1fee0663722d018dec6fa28\""
 }

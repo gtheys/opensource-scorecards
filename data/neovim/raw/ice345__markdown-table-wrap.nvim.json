@@ -1,6 +1,6 @@
 {
   "slug": "ice345/markdown-table-wrap.nvim",
-  "fetched_at": "2026-12-30T11:05:37.350879460Z",
+  "fetched_at": "2026-12-31T11:15:56.499746168Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Source-safe Markdown pipe-table wrapping for Neovim with Reader, Inline, and Float views.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-17T13:41:12Z",
-    "commits_90d": 7,
+    "commits_90d": 6,
     "releases_365d": 21,
     "median_issue_close_days": 2.613935185185185,
     "median_pr_close_days": 1.1914236111111112,
@@ -27,6 +27,6 @@
     "readme_len": 16590
   },
   "slow_fetched_at": "2026-12-19T09:32:36.160215158Z",
-  "commits_etag": "\"71406bdffeedbc1f4e766c189475d93743318ec698904302ee543bbf3bcf5ef7\"",
-  "releases_etag": "\"38b3fb81f2bdd0c63bec6375ce108faa781079ca6e09966e907ee080ba7ca291\""
+  "commits_etag": "\"5809351e863143b957d3f086b5a987d027ac4219339fa760c78a5e64d2c471b0\"",
+  "releases_etag": "\"0d28a351af399aabb4e65c02bced26aeebe0e0c15cc696759fe4f9c5905bafd3\""
 }

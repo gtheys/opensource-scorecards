@@ -1,10 +1,10 @@
 {
   "slug": "ms-jpq/chadtree",
-  "fetched_at": "2026-12-30T11:20:00.006728052Z",
+  "fetched_at": "2026-12-31T11:30:34.305704611Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1688,
+    "stars": 1687,
     "forks": 62,
     "description": "File manager for Neovim. Better than NERDTree.",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 5257
   },
   "slow_fetched_at": "2026-12-15T23:46:28.004984713Z",
-  "commits_etag": "\"250a6953344e34446d668abadc1ad9339d8d23c20ac1266c3ebce5487efa2387\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"019cfc34296785aed3ccedc2d1638aeb0e7cf339663ef7e0f2955f3e1d449eb8\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

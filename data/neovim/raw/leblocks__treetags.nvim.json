@@ -1,6 +1,6 @@
 {
   "slug": "leblocks/treetags.nvim",
-  "fetched_at": "2026-12-30T11:12:25.370967707Z",
+  "fetched_at": "2026-12-31T11:22:49.806540194Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "cached locals treesitter query for ctags like experience",
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-12-23T06:51:01Z",
-    "commits_90d": 95,
+    "commits_90d": 93,
     "releases_365d": 6,
     "median_issue_close_days": 5.424265046296297,
     "median_pr_close_days": 0.5087037037037037,
@@ -27,6 +27,6 @@
     "readme_len": 14922
   },
   "slow_fetched_at": "2026-12-15T23:36:04.408745342Z",
-  "commits_etag": "\"8c1b71e62339a31f2aeb697e4a2f039ef66b80023e14f53072c2646942b26399\"",
-  "releases_etag": "\"f41778bebf7b4697f2687de4e68586d24c742d73388fe1e613009415fe367c4c\""
+  "commits_etag": "\"178f47bebf9fabd09857428482bf12470d459ff787337efb9bf11d0212a4a6f5\"",
+  "releases_etag": "\"6227f40147c7d468b7206aa2c7af8c88e638b0d0ab6e3c88b1d5a4a08ed1d543\""
 }

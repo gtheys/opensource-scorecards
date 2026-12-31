@@ -1,10 +1,10 @@
 {
   "slug": "nmac427/guess-indent.nvim",
-  "fetched_at": "2026-12-30T11:22:29.544672357Z",
+  "fetched_at": "2026-12-31T11:33:06.389050647Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 672,
+    "stars": 671,
     "forks": 19,
     "description": "Automatic indentation style detection for Neovim",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 3086
   },
   "slow_fetched_at": "2026-12-11T20:15:53.549242402Z",
-  "commits_etag": "\"25a61f6b7a828df57749a80dc1d84778b44789537566f0b465349b90a1ca58c5\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"181e040099050de55041f5ef686571179648c92594f20cab1bdf53ab6036cefc\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

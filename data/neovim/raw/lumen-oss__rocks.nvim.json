@@ -1,10 +1,10 @@
 {
   "slug": "lumen-oss/rocks.nvim",
-  "fetched_at": "2026-12-30T11:14:33.322381043Z",
+  "fetched_at": "2026-12-31T11:25:05.079971702Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1077,
+    "stars": 1076,
     "forks": 19,
     "description": "🌒 Neovim plugin management inspired by Cargo, powered by luarocks",
     "license_spdx": "GPL-3.0",
@@ -27,6 +27,6 @@
     "readme_len": 19543
   },
   "slow_fetched_at": "2026-12-15T23:39:10.181252741Z",
-  "commits_etag": "\"590cf94dcbcc262911dbd8c90f8e69bc05990c17e26ce6ce8963782408556185\"",
-  "releases_etag": "\"932f28bf81aacec48dfc3c86b558002670e0cf7ef4f676e92ec9b0e3d2a5aad6\""
+  "commits_etag": "\"e94f50e27100b60a397e4085d6bd0ebde8562d2bb29a69beb28c4748ed00e1b1\"",
+  "releases_etag": "\"1ea1dc8439bc49e9d9fd52c45166351cb5b895b058b8e054dcba42b54fda5c97\""
 }

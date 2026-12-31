@@ -1,0 +1,32 @@
+{
+  "slug": "schleg/agent-send.nvim",
+  "fetched_at": "2026-12-31T11:45:03.073709182Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 1,
+    "forks": 0,
+    "description": "Send code from Neovim to an AI agent CLI in a tmux pane or Rex block",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-12T07:01:47Z",
+    "commits_90d": 10,
+    "releases_365d": 3,
+    "median_issue_close_days": null,
+    "median_pr_close_days": null,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "schleg",
+      "account_created_at": "2008-10-01T06:58:07Z",
+      "other_repos_star_sum": 1
+    },
+    "has_ci": false,
+    "has_tests": true,
+    "readme_len": 13555
+  },
+  "slow_fetched_at": "2026-12-31T11:45:03.073709182Z",
+  "commits_etag": "\"1d1b24cb84f122567b96d3b5e65fc0809bb91b80bffc005cf3589ed6316cf51a\"",
+  "releases_etag": "\"002f7fd6d601049a58915a47779b46c4c044e4aaf5a4fb2365a1405d8965503f\""
+}

@@ -1,6 +1,6 @@
 {
   "slug": "mordechaihadad/bob",
-  "fetched_at": "2026-12-30T11:18:48.131970398Z",
+  "fetched_at": "2026-12-31T11:29:19.194550277Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 9,
     "closed_issues_sampled": 37,
     "contributors_12mo": 4,
-    "top_author_commit_share": 0.9606299212598425,
+    "top_author_commit_share": 0.9565217391304348,
     "top_author": {
       "login": "MordechaiHadad",
       "account_created_at": "2017-11-10T12:43:50Z",
@@ -27,6 +27,6 @@
     "readme_len": 19001
   },
   "slow_fetched_at": "2026-12-15T23:44:53.925580981Z",
-  "commits_etag": "\"40fd29b0bd37268b23cd60f6bd7cdbcaf3cecc141682f583284e7e76398986d9\"",
-  "releases_etag": "\"a7ad5f4c11f8d73d39220e39f6e353f37ea47d80f9e6903ff1dbd87dcd74f6d2\""
+  "commits_etag": "\"9e7b4a2f68858eae5874fe2caff853145538867623fcb1b1fd52861a1b464e30\"",
+  "releases_etag": "\"14b3262350db947a967f3cf5dbcc3ca62895586da76428baa321251acd65f8ae\""
 }

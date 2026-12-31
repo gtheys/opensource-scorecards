@@ -1,6 +1,6 @@
 {
   "slug": "nvzone/minty",
-  "fetched_at": "2026-12-30T11:25:25.864541069Z",
+  "fetched_at": "2026-12-31T11:36:09.338496678Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 0.7118518518518518,
     "median_pr_close_days": 0.5254745370370371,
-    "open_issues": 2,
+    "open_issues": 3,
     "closed_issues_sampled": 11,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 1169
   },
   "slow_fetched_at": "2026-12-11T20:19:30.840661486Z",
-  "commits_etag": "\"1a9ede3c8d2cf81f69a881f0d18ea49f7e395902f038bca161fae7c00d0e2168\"",
-  "releases_etag": "\"ec9968359f5695cfae6b76501cf25b1bfc68b1bef0f9c9e8374f5707b07c120d\""
+  "commits_etag": "\"99b77a4454a3d0462a4366ea49778da6315a5ec17f24fdea27b3b61991c995db\"",
+  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
 }

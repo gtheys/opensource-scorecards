@@ -1,11 +1,11 @@
 {
   "slug": "tenxsoydev/karen-yank.nvim",
-  "fetched_at": "2026-12-30T11:38:38.727917881Z",
+  "fetched_at": "2026-12-31T11:49:34.113693707Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 94,
-    "forks": 1,
+    "forks": 2,
     "description": "Neovim Lua plugin to improve register handling with delete, cut and yank mappings.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 6180
   },
   "slow_fetched_at": "2026-12-16T14:26:40.872943294Z",
-  "commits_etag": "\"41413d252c99d22599d4483aa3579d975a4c8f6001185b692e6a2ad1fc45ff59\"",
-  "releases_etag": "\"aa82f5a8d86ab39e9e45531368a2f869a7a7c652f183993406bac8b87e7797e5\""
+  "commits_etag": "\"ad2d16bce271758851d6602663f11062ec73caaf5552bacab867fbe5204131d5\"",
+  "releases_etag": "\"6855e595102c67973d90429b1c31ee090b307a952e1a86c72a9991594535d39c\""
 }
