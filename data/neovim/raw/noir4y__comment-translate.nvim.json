@@ -1,6 +1,6 @@
 {
   "slug": "noir4y/comment-translate.nvim",
-  "fetched_at": "2026-12-31T11:33:07.904264688Z",
+  "fetched_at": "2027-01-01T11:43:41.243361939Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,11 +10,11 @@
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-31T08:36:32Z",
     "commits_90d": 233,
-    "releases_365d": 21,
-    "median_issue_close_days": 0.8122280092592593,
-    "median_pr_close_days": 0.014375,
+    "releases_365d": 22,
+    "median_issue_close_days": 0.7375578703703703,
+    "median_pr_close_days": 0.015486111111111112,
     "open_issues": 0,
-    "closed_issues_sampled": 24,
+    "closed_issues_sampled": 25,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
     "top_author": {
@@ -27,6 +27,6 @@
     "readme_len": 14374
   },
   "slow_fetched_at": "2026-12-11T20:15:55.765746965Z",
-  "commits_etag": "\"7d07bd882c11986566a2e0ea78a92045ea7786c33eb9bd289b33a044c208e61a\"",
-  "releases_etag": "\"cf217407da134522bf80725712279c2fceb36b663fb8ca41eeca771d8d0bca81\""
+  "commits_etag": "\"ce50172e6feb60d1e8b2574f34879947949677a664dceaf44f3d83f10cab2d51\"",
+  "releases_etag": "\"b93d10e2a7c38576d4c53cc6d342f46f078f6753131fc9a1d0430ea674a8ccc4\""
 }

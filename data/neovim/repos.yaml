@@ -879,6 +879,7 @@ repos:
   - ms-jpq/chadtree
   - ms-jpq/coq_nvim
   - ms-jpq/sad
+  - mudiadamz/git-monitor.nvim
   - muniftanjim/nougat.nvim
   - muniftanjim/nui.nvim
   - muniftanjim/prettier.nvim
@@ -903,6 +904,9 @@ repos:
   - neogitorg/neogit
   - neolooong/whichpy.nvim
   - neovim/nvim-lspconfig
+  - nerd-cat/hyprfade.nvim
+  - nerd-cat/matugen.nvim
+  - nerd-cat/swapson.nvim
   - netmute/foldchanged.nvim
   - netmute/foldsigns.nvim
   - neur1n/hyphen.nvim
@@ -1204,9 +1208,6 @@ repos:
   - seandewar/killersheep.nvim
   - seandewar/nvimesweeper
   - sektant1/executioner.nvim
-  - senal-d-a-gunaratna/hyprfade.nvim
-  - senal-d-a-gunaratna/matugen.nvim
-  - senal-d-a-gunaratna/swapson.nvim
   - sengoku11/commitpad.nvim
   - serenevoid/kiwi.nvim
   - sergioribera/cmp-dotenv

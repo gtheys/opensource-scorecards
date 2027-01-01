@@ -1,6 +1,6 @@
 {
   "slug": "rodrigoscc/nurl.nvim",
-  "fetched_at": "2026-12-31T11:42:20.577045630Z",
+  "fetched_at": "2027-01-01T11:52:48.265147240Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "HTTP client for Neovim with requests in pure Lua. Programmable, composable, extensible.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-04T08:08:29Z",
-    "commits_90d": 13,
+    "commits_90d": 11,
     "releases_365d": 8,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.3041261574074074,
@@ -27,6 +27,6 @@
     "readme_len": 40771
   },
   "slow_fetched_at": "2026-12-11T20:27:52.212822291Z",
-  "commits_etag": "\"9016f4566396deb8298e3da0fef7243ec4138aaf7f9b062d3c0497080cb652ca\"",
-  "releases_etag": "\"07d1f23fa76153798f7449da55c2dad711ba3a295e53d2fbe32f22785ea5b941\""
+  "commits_etag": "\"9f7a008ac8385d872655da67a30c8ef79687cc8f69277cd2dd441a370c437b7a\"",
+  "releases_etag": "\"23f8164e0f9ce9e294c852808b0ddcbed5ff1c803a0fd1a894bc44cc12b087f6\""
 }

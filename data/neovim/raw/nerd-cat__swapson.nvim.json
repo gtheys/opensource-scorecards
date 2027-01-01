@@ -1,0 +1,32 @@
+{
+  "slug": "nerd-cat/swapson.nvim",
+  "fetched_at": "2027-01-01T11:42:29.179904493Z",
+  "status": "ok",
+  "data": {
+    "archived": false,
+    "stars": 12,
+    "forks": 1,
+    "description": "A companion plugin for mason.nvim that installs packages through faster alternatives (bun and uv), and runs npm-sourced packages with bun instead of node",
+    "license_spdx": "MIT",
+    "last_commit_at": "2026-12-26T06:47:03Z",
+    "commits_90d": 1,
+    "releases_365d": 0,
+    "median_issue_close_days": null,
+    "median_pr_close_days": 0.8163888888888889,
+    "open_issues": 0,
+    "closed_issues_sampled": 0,
+    "contributors_12mo": 2,
+    "top_author_commit_share": 0.9661016949152542,
+    "top_author": {
+      "login": "nerd-cat",
+      "account_created_at": "2025-09-07T14:19:24Z",
+      "other_repos_star_sum": 61
+    },
+    "has_ci": true,
+    "has_tests": false,
+    "readme_len": 9471
+  },
+  "slow_fetched_at": "2027-01-01T11:42:29.179904493Z",
+  "commits_etag": "\"c92b69bcb2e75443c81cd4b532e0b77131dbb9e2f9b3ecea4fca0b134f0b78d6\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+}

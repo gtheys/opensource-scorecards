@@ -1,6 +1,6 @@
 {
   "slug": "sontungexpt/witch-colors",
-  "fetched_at": "2026-12-31T11:47:23.438395126Z",
+  "fetched_at": "2027-01-01T11:57:39.745470009Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "Highlight any colors in Neovim",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-12-29T12:39:31Z",
-    "commits_90d": 95,
+    "last_commit_at": "2027-01-01T00:40:42Z",
+    "commits_90d": 98,
     "releases_365d": 3,
     "median_issue_close_days": null,
     "median_pr_close_days": 0.0001388888888888889,
@@ -27,6 +27,6 @@
     "readme_len": 12376
   },
   "slow_fetched_at": "2026-12-20T10:13:45.077910126Z",
-  "commits_etag": "\"02d88178322f0c0b2310f82ccfd75bf515bfe1c5a564eb346f4784474916c04b\"",
-  "releases_etag": "\"24bcb43949396e6b8cf2cc7ed6f676dbf81a21b3077b5f07517c2896cc7d43f2\""
+  "commits_etag": "\"a0521867f55afcab10f61a561d543dd5eb9a8fa8c048265ac635f46c8a52f803\"",
+  "releases_etag": "\"444a830b41d25a07f7597e1a80ba966750308c257438cecd6ffc456b48fbf31a\""
 }

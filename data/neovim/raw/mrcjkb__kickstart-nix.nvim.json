@@ -1,11 +1,11 @@
 {
   "slug": "mrcjkb/kickstart-nix.nvim",
-  "fetched_at": "2026-12-31T11:30:01.094705942Z",
+  "fetched_at": "2027-01-01T11:40:19.692883074Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 415,
-    "forks": 18,
+    "forks": 19,
     "description": "❄️ A dead simple Nix flake template repository for Neovim derivations [maintainer=@mrcjkb]",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-09-20T18:28:09Z",
@@ -27,6 +27,6 @@
     "readme_len": 12434
   },
   "slow_fetched_at": "2026-12-15T23:45:49.428478776Z",
-  "commits_etag": "\"164562b55b09ebaab8825a4d104ecd7ced59966d1056066f66c8cbb046d1f204\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"fb1128abfdbd83a60e098877eb2a610ba8d18c5e396e7c42bdf737e0b3f0fdbd\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

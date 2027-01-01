@@ -1,6 +1,6 @@
 {
   "slug": "mikavilpas/blink-ripgrep.nvim",
-  "fetched_at": "2026-12-31T11:27:47.019708590Z",
+  "fetched_at": "2027-01-01T11:38:04.133950977Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -12,7 +12,7 @@
     "commits_90d": 11,
     "releases_365d": 7,
     "median_issue_close_days": null,
-    "median_pr_close_days": 0.0016898148148148148,
+    "median_pr_close_days": 0.001701388888888889,
     "open_issues": 1,
     "closed_issues_sampled": 0,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 13222
   },
   "slow_fetched_at": "2026-12-15T23:42:51.393239427Z",
-  "commits_etag": "\"1960a26515aa98b4c651e630539e8b44dc6e57d566a25504461def23a53c4dcb\"",
-  "releases_etag": "\"80f82480acf78375e6caf36e7fe4766333c91a10ef166ede61cd65fd118b6b29\""
+  "commits_etag": "\"04b203b5217e26f8c62ce1e4ebdffd9e1e825219a5eafd45cd3c5addd2521839\"",
+  "releases_etag": "\"d7a9898082089d41836713fa4d807ad5d0f265cdcd6cb729a54d4a63820b492d\""
 }

@@ -1,11 +1,11 @@
 {
   "slug": "hrsh7th/cmp-cmdline",
-  "fetched_at": "2026-12-31T11:15:27.392842634Z",
+  "fetched_at": "2027-01-01T11:25:33.463305084Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 619,
-    "forks": 59,
+    "forks": 58,
     "description": "nvim-cmp source for vim's cmdline",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 1124
   },
   "slow_fetched_at": "2026-12-13T18:06:35.220677528Z",
-  "commits_etag": "\"e61134f7f53ec754c70812b0e4d532f4a50b311c533aa697a89f2075b8822995\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"438d4a251e0d1ef243d35131cfb6bc43208ae722184bcacf8c2487674bcbdb9d\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

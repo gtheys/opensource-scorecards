@@ -1,10 +1,10 @@
 {
   "slug": "numtostr/fterm.nvim",
-  "fetched_at": "2026-12-31T11:33:40.045515811Z",
+  "fetched_at": "2027-01-01T11:44:12.441123534Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 804,
+    "stars": 805,
     "forks": 28,
     "description": ":fire: No-nonsense floating terminal plugin for neovim :fire:",
     "license_spdx": "MIT",
@@ -23,6 +23,6 @@
     "readme_len": 7503
   },
   "slow_fetched_at": "2026-12-11T20:16:35.993463033Z",
-  "commits_etag": "\"3b312ad8623e9d94a544cf3aa85b276d23d8b2d7f8134f93a87f7b26bc51b5d9\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"b0d4208b4c003b964a2d715a849caaf7d0a2070ee40acbbf0d669423be381a95\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "liangxianzhe/nap.nvim",
-  "fetched_at": "2026-12-31T11:23:37.734986441Z",
+  "fetched_at": "2027-01-01T11:33:51.942517953Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,21 +8,25 @@
     "forks": 5,
     "description": "Quickly move between next and previous NeoVim buffer, tab, file, quickfix, diagnostic, etc.",
     "license_spdx": "MIT",
-    "last_commit_at": null,
-    "commits_90d": 0,
+    "last_commit_at": "2026-12-31T21:50:28Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 0.08505787037037037,
     "median_pr_close_days": 0.02693287037037037,
     "open_issues": 1,
     "closed_issues_sampled": 6,
-    "contributors_12mo": 0,
-    "top_author_commit_share": 0.0,
-    "top_author": null,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
+    "top_author": {
+      "login": "liangxianzhe",
+      "account_created_at": "2012-01-16T21:12:05Z",
+      "other_repos_star_sum": 1095
+    },
     "has_ci": false,
     "has_tests": false,
     "readme_len": 7733
   },
   "slow_fetched_at": "2026-12-15T23:37:09.337598583Z",
-  "commits_etag": "\"42ee577748259a677485d82ca98ea723b7307a0a13d2e2a5e7af7e4261654f34\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"72f831f3550fbd6af933ffe967759734fa55e9e1307d540396a186a1aee70351\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

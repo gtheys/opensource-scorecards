@@ -1,6 +1,6 @@
 {
   "slug": "nvimdev/indentmini.nvim",
-  "fetched_at": "2026-12-31T11:35:47.859609659Z",
+  "fetched_at": "2027-01-01T11:46:14.101258848Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -15,18 +15,18 @@
     "median_pr_close_days": 0.7338194444444444,
     "open_issues": 2,
     "closed_issues_sampled": 33,
-    "contributors_12mo": 2,
-    "top_author_commit_share": 0.5,
+    "contributors_12mo": 1,
+    "top_author_commit_share": 1.0,
     "top_author": {
-      "login": "savchenko",
-      "account_created_at": "2010-06-08T18:39:06Z",
-      "other_repos_star_sum": 3
+      "login": "glepnir",
+      "account_created_at": "2018-07-25T07:57:39Z",
+      "other_repos_star_sum": 2436
     },
     "has_ci": true,
     "has_tests": true,
     "readme_len": 2756
   },
   "slow_fetched_at": "2026-12-11T20:19:05.705715111Z",
-  "commits_etag": "\"e8e9821c9bbb8538a349810fc924942f38dbdcf98bbfa7e93edfba454ef06341\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"950d2ddd5e5bcdc589aacfc54fd45c2ee482f0e3cd68be1a62ebf3875b5ab0e8\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

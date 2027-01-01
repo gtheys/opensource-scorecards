@@ -1,6 +1,6 @@
 {
   "slug": "pwntester/octo.nvim",
-  "fetched_at": "2026-12-31T11:39:17.409595954Z",
+  "fetched_at": "2027-01-01T11:49:44.717324469Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -16,7 +16,7 @@
     "open_issues": 262,
     "closed_issues_sampled": 14,
     "contributors_12mo": 34,
-    "top_author_commit_share": 0.3790322580645161,
+    "top_author_commit_share": 0.3821138211382114,
     "top_author": {
       "login": "williambdean",
       "account_created_at": "2019-11-13T23:01:45Z",
@@ -27,6 +27,6 @@
     "readme_len": 64468
   },
   "slow_fetched_at": "2026-12-11T20:23:47.391849815Z",
-  "commits_etag": "\"35726021641568aae409c970ed9bf83c473e2c0034a0e4a27734a51c7c5e890c\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"055233811d4478273fd3e34ffa1f97dedb7ec0aa3047f4574f93983b97d27b93\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

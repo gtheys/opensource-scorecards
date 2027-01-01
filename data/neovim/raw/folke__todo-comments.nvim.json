@@ -1,11 +1,11 @@
 {
   "slug": "folke/todo-comments.nvim",
-  "fetched_at": "2026-12-31T11:12:13.385531167Z",
+  "fetched_at": "2027-01-01T11:22:16.267617720Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 4233,
-    "forks": 146,
+    "stars": 4234,
+    "forks": 147,
     "description": "✅  Highlight, list and search todo comments in your projects",
     "license_spdx": "Apache-2.0",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 39.597945601851855,
     "median_pr_close_days": 142.10827546296298,
-    "open_issues": 29,
+    "open_issues": 30,
     "closed_issues_sampled": 44,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 6912
   },
   "slow_fetched_at": "2026-12-13T18:02:35.551224033Z",
-  "commits_etag": "\"4d96b7a397884783b27f302bcbc9919047a747d32cf75d59ffd3a23d1963f89c\"",
-  "releases_etag": "\"f3583b8e8d68012c1c77795082c41ef928bbefbfeb137accdcb024482273eeaa\""
+  "commits_etag": "\"25fc6bed7f0727ab399c144d6c74186174f93a3cf5ad70f71fa31047fdcc908f\"",
+  "releases_etag": "\"b6435d9c4b4af7bf04fc0bf459d8e35c7c44e956ebabb087da3763146ede4b4c\""
 }

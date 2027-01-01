@@ -1,11 +1,11 @@
 {
   "slug": "inlyne-project/inlyne",
-  "fetched_at": "2026-12-31T11:16:30.597818695Z",
+  "fetched_at": "2027-01-01T11:26:37.536339831Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1365,
-    "forks": 54,
+    "forks": 55,
     "description": "a GPU powered yet browserless tool to view markdown files in the blink of an eye",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-28T03:35:21Z",
@@ -13,7 +13,7 @@
     "releases_365d": 4,
     "median_issue_close_days": 32.8512037037037,
     "median_pr_close_days": 0.008912037037037038,
-    "open_issues": 69,
+    "open_issues": 70,
     "closed_issues_sampled": 9,
     "contributors_12mo": 4,
     "top_author_commit_share": 0.9111111111111111,
@@ -27,6 +27,6 @@
     "readme_len": 5353
   },
   "slow_fetched_at": "2026-12-13T18:07:45.091077817Z",
-  "commits_etag": "\"bdad99f18ea86125f23c32a260617f311ea5b2007e7d9587d70201f1abaa4046\"",
-  "releases_etag": "\"f8b601aef91549fa54230bdece8e70c746897996ee94935cf73796d728f8d385\""
+  "commits_etag": "\"147f24dfacb872ab63a399ad54eeddd5f520f5cb989ed45e466c5c5f7e443ef3\"",
+  "releases_etag": "\"b3903bdadd63db356538e7c0c484d0964b00a1e8d3a6aaa0482901490fcd71b5\""
 }

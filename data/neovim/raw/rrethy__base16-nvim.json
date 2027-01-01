@@ -1,15 +1,15 @@
 {
   "slug": "rrethy/base16-nvim",
-  "fetched_at": "2026-12-31T11:42:46.868363287Z",
+  "fetched_at": "2027-01-01T11:53:14.407857333Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 662,
+    "stars": 663,
     "forks": 94,
     "description": "Neovim plugin for building a sync base16 colorscheme. Includes support for Treesitter and LSP highlight groups.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-25T05:51:00Z",
-    "commits_90d": 8,
+    "commits_90d": 7,
     "releases_365d": 0,
     "median_issue_close_days": 24.672256944444445,
     "median_pr_close_days": 7.126666666666667,
@@ -27,6 +27,6 @@
     "readme_len": 9446
   },
   "slow_fetched_at": "2026-12-11T20:28:26.996543219Z",
-  "commits_etag": "\"ac1d0bd7bdd1fbed5c10f791bf19ea7bd340b216258baa071d41709ff6915c18\"",
-  "releases_etag": "\"e7276550d02c3e98a159d277e3332b6fb50b2b420a4d72d8211c9aa845627f71\""
+  "commits_etag": "\"02a3500d5329d9a923079ed049774d8db60f416d3decc1356d5f60b300f2e5a4\"",
+  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
 }

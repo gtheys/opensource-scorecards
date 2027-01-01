@@ -1,6 +1,6 @@
 {
   "slug": "dybdeskarphet/min.nvim",
-  "fetched_at": "2026-12-31T11:09:26.082739120Z",
+  "fetched_at": "2027-01-01T11:19:27.309361679Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -10,13 +10,13 @@
     "license_spdx": "GPL-3.0",
     "last_commit_at": "2026-11-15T14:38:28Z",
     "commits_90d": 7,
-    "releases_365d": 9,
+    "releases_365d": 8,
     "median_issue_close_days": 1.324565972222222,
     "median_pr_close_days": 0.21807291666666667,
     "open_issues": 0,
     "closed_issues_sampled": 2,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9402985074626866,
+    "top_author_commit_share": 0.9384615384615385,
     "top_author": {
       "login": "dybdeskarphet",
       "account_created_at": "2018-08-13T22:31:13Z",
@@ -27,6 +27,6 @@
     "readme_len": 4647
   },
   "slow_fetched_at": "2026-12-17T10:04:42.452678888Z",
-  "commits_etag": "\"a31e9d79cf24d3342df0bf016f077c98136348f47c29ca721f0d54f8c34daec4\"",
-  "releases_etag": "\"dedd37396e8744fe2064537af0ad122851e2e9a12387465529af3dc70637acea\""
+  "commits_etag": "\"29d0f16a21ab665a0dbba653116ec731fb7c1c2c585d63a574390bdda36549ea\"",
+  "releases_etag": "\"b59ccefb3321908a70d40124b83ae21d13ddcb0998191085998b858eddfc204d\""
 }

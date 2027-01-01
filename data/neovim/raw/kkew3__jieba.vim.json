@@ -1,6 +1,6 @@
 {
   "slug": "kkew3/jieba.vim",
-  "fetched_at": "2026-12-31T11:21:23.151249561Z",
+  "fetched_at": "2027-01-01T11:31:37.341164587Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 7,
     "median_issue_close_days": 7.35699074074074,
     "median_pr_close_days": 0.09413194444444445,
-    "open_issues": 2,
+    "open_issues": 3,
     "closed_issues_sampled": 10,
     "contributors_12mo": 5,
     "top_author_commit_share": 0.9852125693160814,
@@ -27,6 +27,6 @@
     "readme_len": 10946
   },
   "slow_fetched_at": "2026-12-15T23:34:14.312441422Z",
-  "commits_etag": "\"917167771b069c58163aa62056578d30b07ab8f2ab8b05d040c3c1260dde6ca4\"",
-  "releases_etag": "\"a3ea8b21a762d81ed18b60d3139b0beba9797a845911a17bed49e03a74d79b62\""
+  "commits_etag": "\"307a890457e4405ef432856e14aa2b59756b9ba888c69c6a1620ef50583daa78\"",
+  "releases_etag": "\"90f688a94cc86b543d2c956420324c1ca4fcbd2fba611601c5db07ff13f4ad49\""
 }

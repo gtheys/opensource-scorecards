@@ -1,10 +1,10 @@
 {
   "slug": "akinsho/toggleterm.nvim",
-  "fetched_at": "2026-12-31T10:57:30.175836615Z",
+  "fetched_at": "2027-01-01T11:07:14.766104072Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5627,
+    "stars": 5626,
     "forks": 206,
     "description": "A neovim lua plugin to help easily manage multiple terminal windows",
     "license_spdx": "GPL-3.0",
@@ -23,6 +23,6 @@
     "readme_len": 22502
   },
   "slow_fetched_at": "2026-12-13T17:45:46.098633124Z",
-  "commits_etag": "\"3278b166bf59eedd2fdfac6e2c48ec518122337b314606c712a4d609c32296d8\"",
-  "releases_etag": "\"7214b9d283fa54bcdb1f43d066b2427d59badcd5433dd35ad7c8ec8a79aa2aaf\""
+  "commits_etag": "\"588a1bd310b194c7e01c8c9a2bd852366295fb460a3935857715f10b9f54d54f\"",
+  "releases_etag": "\"f619074c7f941c5e51eb9813cee21ffa2e2aac7840a900030dd9b4ae6cb94681\""
 }
