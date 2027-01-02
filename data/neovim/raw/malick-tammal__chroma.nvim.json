@@ -1,11 +1,11 @@
 {
   "slug": "malick-tammal/chroma.nvim",
-  "fetched_at": "2027-01-01T11:36:08.832521855Z",
+  "fetched_at": "2027-01-02T10:53:27.599439902Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 108,
-    "forks": 0,
+    "stars": 109,
+    "forks": 1,
     "description": "Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.",
     "license_spdx": "NOASSERTION",
     "last_commit_at": "2026-11-27T21:29:39Z",
@@ -27,6 +27,6 @@
     "readme_len": 9236
   },
   "slow_fetched_at": "2026-12-25T11:05:54.226934410Z",
-  "commits_etag": "\"0ca650c72e98296f5db8547077a9a634b2fb49d3973624bdafffade8ee54f040\"",
-  "releases_etag": "\"349edcc0899f7858ee8fc99a88696d8f4c73d3ac2aa33ecd5ca5ac4874565d63\""
+  "commits_etag": "\"69ff408f60e492530200ff8ee3eda5c48eaf3e3ded03ac504fd0e97dbf5686dd\"",
+  "releases_etag": "\"7d9d0ee3ebfed0365b5c1a1f6c38f80710031a75165bd37a4c2cb97f2774206f\""
 }

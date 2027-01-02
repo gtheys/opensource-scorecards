@@ -1,6 +1,6 @@
 {
   "slug": "serhez/teide.nvim",
-  "fetched_at": "2027-01-01T11:55:52.149493921Z",
+  "fetched_at": "2027-01-02T11:12:27.078702965Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 6,
     "description": "A Neovim theme. Forked from folke's TokyoNight.",
     "license_spdx": "Apache-2.0",
-    "last_commit_at": "2026-01-12T01:00:53Z",
-    "commits_90d": 0,
+    "last_commit_at": "2027-01-01T16:29:41Z",
+    "commits_90d": 1,
     "releases_365d": 0,
     "median_issue_close_days": 4.394548611111111,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 20906
   },
   "slow_fetched_at": "2026-12-12T18:57:48.352078161Z",
-  "commits_etag": "\"d08c0e84c3a7823621466cb30fe4d3310b5e58086d20b6918ebf025032211540\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"220d98894c7beb488f189c7d3a03b3c90842c00bd4ee4b7e329da73d60de636f\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

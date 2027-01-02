@@ -1,10 +1,10 @@
 {
   "slug": "t-troebst/perfanno.nvim",
-  "fetched_at": "2027-01-01T11:59:08.557762048Z",
+  "fetched_at": "2027-01-02T11:15:35.691850852Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 378,
+    "stars": 379,
     "forks": 6,
     "description": "NeoVim lua plugin that annotates source code with profiling information from perf, LuaJIT, or other profilers.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 14572
   },
   "slow_fetched_at": "2026-12-16T14:25:39.685759535Z",
-  "commits_etag": "\"36d72c999534a1d7265d5bccbc4a8346550df92bf5a24b468e0d2d926a2bd05e\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"a8b93aff595c7358f5b65f1086ad2b1f4ccc6fa76c213c4c5ac6e713c85d9d91\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

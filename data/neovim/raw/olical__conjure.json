@@ -1,6 +1,6 @@
 {
   "slug": "olical/conjure",
-  "fetched_at": "2027-01-01T11:47:20.783512771Z",
+  "fetched_at": "2027-01-02T11:04:17.422455881Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,14 +9,14 @@
     "description": "Interactive evaluation for Neovim (Clojure, Fennel, Scheme, Python, JavaScript, PHP, R, Lua, Rust and more!)",
     "license_spdx": "Unlicense",
     "last_commit_at": "2026-11-08T17:13:40Z",
-    "commits_90d": 16,
+    "commits_90d": 14,
     "releases_365d": 2,
     "median_issue_close_days": 19.515219907407406,
     "median_pr_close_days": 4.324600694444444,
     "open_issues": 89,
     "closed_issues_sampled": 32,
     "contributors_12mo": 9,
-    "top_author_commit_share": 0.6956521739130435,
+    "top_author_commit_share": 0.7129629629629629,
     "top_author": {
       "login": "Olical",
       "account_created_at": "2010-06-26T14:39:48Z",
@@ -27,6 +27,6 @@
     "readme_len": 13456
   },
   "slow_fetched_at": "2026-12-11T20:20:32.522139156Z",
-  "commits_etag": "\"3465271e9a0e84a9097d58d25986639cde451681278509afe99c46a10a594fea\"",
-  "releases_etag": "\"2a7f9e6246ef72a83f0f845b1f581c636406c04032fa515735d41077b35d4078\""
+  "commits_etag": "\"e3f72807dd2264e294280c368247cb00001a1c261ee94055742a1a64c56a31b9\"",
+  "releases_etag": "\"833e8fe13835e05e9799790c551d223dfdb394730662deeea40e61ed222bc165\""
 }

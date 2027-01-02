@@ -1,11 +1,11 @@
 {
   "slug": "mofiqul/vscode.nvim",
-  "fetched_at": "2027-01-01T11:39:23.932161288Z",
+  "fetched_at": "2027-01-02T10:56:39.708545283Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1017,
-    "forks": 142,
+    "forks": 143,
     "description": "Neovim/Vim color scheme inspired by Dark+ and Light+ theme in Visual Studio Code",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-03T07:08:32Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 310.42764467592593,
     "median_pr_close_days": 6.082725694444444,
-    "open_issues": 53,
+    "open_issues": 54,
     "closed_issues_sampled": 10,
     "contributors_12mo": 3,
     "top_author_commit_share": 0.5454545454545454,
@@ -27,6 +27,6 @@
     "readme_len": 8505
   },
   "slow_fetched_at": "2026-12-15T23:44:37.528322933Z",
-  "commits_etag": "\"c1b420f2a02474170428d1c61b2e5add59f9aad3551b364e5efd88029a352a61\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"aced724154866c602b7246eb20e4592b01b850d388d1fe8c7330edce8869debe\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

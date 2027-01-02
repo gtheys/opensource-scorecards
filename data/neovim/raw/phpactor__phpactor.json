@@ -1,10 +1,10 @@
 {
   "slug": "phpactor/phpactor",
-  "fetched_at": "2027-01-01T11:48:57.961691068Z",
+  "fetched_at": "2027-01-02T11:05:55.254023467Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 1940,
+    "stars": 1939,
     "forks": 178,
     "description": "Mainly a PHP Language Server with more features than you can shake a stick at",
     "license_spdx": "MIT",
@@ -13,7 +13,7 @@
     "releases_365d": 9,
     "median_issue_close_days": 221.28760416666668,
     "median_pr_close_days": 0.18710069444444444,
-    "open_issues": 300,
+    "open_issues": 299,
     "closed_issues_sampled": 14,
     "contributors_12mo": 18,
     "top_author_commit_share": 0.4827586206896552,
@@ -27,6 +27,6 @@
     "readme_len": 3626
   },
   "slow_fetched_at": "2026-12-11T20:22:42.508522662Z",
-  "commits_etag": "\"b7278bcf35b9d73cb12b4909c502258e4c054e446ad8f3658712a4f5d6d55524\"",
-  "releases_etag": "\"3b6ea471c39b0fb0cd5062645e7672894d677da68ea70f3cd1339a5638ea64e0\""
+  "commits_etag": "\"36127393aa9d30834b325d70f5b780d8a491dc1645f7bd62d076dccaa63bad1b\"",
+  "releases_etag": "\"4ee2591e155b0cf40596247b1d9706b32c4bd073cd3d81af3bba765a10942057\""
 }

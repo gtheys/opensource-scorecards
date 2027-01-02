@@ -1,10 +1,10 @@
 {
   "slug": "artemave/workspace-diagnostics.nvim",
-  "fetched_at": "2027-01-01T11:09:02.264200726Z",
+  "fetched_at": "2027-01-02T10:27:25.083225345Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 267,
+    "stars": 266,
     "forks": 7,
     "description": "Populate diagnostics for _all_ projects files, not just opened ones.",
     "license_spdx": "MIT",
@@ -27,6 +27,6 @@
     "readme_len": 3443
   },
   "slow_fetched_at": "2026-12-13T17:47:40.558889678Z",
-  "commits_etag": "\"32d5bb959d75fb7916cf46b75c4601d1af558f96fddd07d3b3ccb95dd9661f8a\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"829c407f82ee1d583943a8842d725c30d76c47ff6d0e55891f8dd02d8cee3f6e\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

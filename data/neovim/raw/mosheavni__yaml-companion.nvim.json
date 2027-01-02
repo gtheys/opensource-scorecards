@@ -1,11 +1,11 @@
 {
   "slug": "mosheavni/yaml-companion.nvim",
-  "fetched_at": "2027-01-01T11:39:44.364189519Z",
+  "fetched_at": "2027-01-02T10:56:58.327642445Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 24,
-    "forks": 2,
+    "forks": 3,
     "description": "Get, set and autodetect YAML schemas in your buffers.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-08-28T10:08:08Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 87.08914351851851,
     "median_pr_close_days": 0.0032060185185185186,
-    "open_issues": 1,
+    "open_issues": 2,
     "closed_issues_sampled": 3,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 13465
   },
   "slow_fetched_at": "2026-12-15T23:45:01.211345025Z",
-  "commits_etag": "\"1d9615cfcdb2c433fdd8f55829cbea2ba719a53fd172c8ddb7d539e26c7bb540\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"1ef96df5dac48c15aeb73e35100f19b6cabb904c5ddd6e8b3a8fedb470e778b1\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

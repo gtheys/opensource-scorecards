@@ -1,10 +1,10 @@
 {
   "slug": "simifalaye/minibuffer.nvim",
-  "fetched_at": "2027-01-01T11:56:37.307910735Z",
+  "fetched_at": "2027-01-02T11:13:11.604846969Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 148,
+    "stars": 147,
     "forks": 12,
     "description": "A minimal, extensible minibuffer interface for Neovim. Provides an interactive input area for commands, prompts, and UI interactions, fully scriptable in Lua.",
     "license_spdx": "GPL-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 9649
   },
   "slow_fetched_at": "2026-12-12T18:58:34.837786578Z",
-  "commits_etag": "\"07fe7f566a45585c12f637359ec1ee816619529efeb3c10c1ab75c746540abbe\"",
-  "releases_etag": "\"e19f823e9cc0c56b452c142fca59152c9d9a38b4fedc28abf8b6174cbd08ccc2\""
+  "commits_etag": "\"82af5f39406eab074fcde679cfa7d24726894a026c9d26537ee76e8fad07052a\"",
+  "releases_etag": "\"13b211036eb7506276668db24cea710e57b53effba285fff1b6596425cf1d4a1\""
 }

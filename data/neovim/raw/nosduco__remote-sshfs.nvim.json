@@ -1,6 +1,6 @@
 {
   "slug": "nosduco/remote-sshfs.nvim",
-  "fetched_at": "2027-01-01T11:43:55.483450050Z",
+  "fetched_at": "2027-01-02T11:00:52.542458160Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 25,
     "description": "Explore, edit, and develop on a remote machine via SSHFS with Neovim",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-27T03:25:05Z",
-    "commits_90d": 1,
-    "releases_365d": 0,
-    "median_issue_close_days": 37.64413194444444,
-    "median_pr_close_days": 0.06761574074074074,
-    "open_issues": 21,
-    "closed_issues_sampled": 14,
-    "contributors_12mo": 1,
-    "top_author_commit_share": 1.0,
+    "last_commit_at": "2027-01-02T04:11:05Z",
+    "commits_90d": 36,
+    "releases_365d": 7,
+    "median_issue_close_days": 550.089837962963,
+    "median_pr_close_days": 0.0007638888888888889,
+    "open_issues": 7,
+    "closed_issues_sampled": 9,
+    "contributors_12mo": 4,
+    "top_author_commit_share": 0.9210526315789473,
     "top_author": {
       "login": "nosduco",
       "account_created_at": "2011-10-18T22:00:54Z",
@@ -27,6 +27,6 @@
     "readme_len": 13370
   },
   "slow_fetched_at": "2026-12-11T20:16:12.812567145Z",
-  "commits_etag": "\"59870235582fb3ad7c52ec109cb65edce0af23456aa6e6bfff933f07d70f8511\"",
-  "releases_etag": "\"792c216c397bdd9d5ddf849ecf2c530ba10514aea0787b5345c56a08fad2b3d2\""
+  "commits_etag": "\"b60529ad3e233c793f8dbb6edd84d3ee68dda5b1b45dc00bc355fab7a0930731\"",
+  "releases_etag": "\"f04d965c2892ef8934d8773b381850d8ac8564b30afc6b2a2193a790ffb848a6\""
 }

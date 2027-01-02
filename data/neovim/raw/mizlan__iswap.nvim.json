@@ -1,11 +1,11 @@
 {
   "slug": "mizlan/iswap.nvim",
-  "fetched_at": "2027-01-01T11:39:08.743070788Z",
+  "fetched_at": "2027-01-02T10:56:23.213014603Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 525,
-    "forks": 21,
+    "forks": 22,
     "description": "Interactively select and swap function arguments, list elements, and much more. Powered by tree-sitter.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-05-29T02:09:06Z",
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 86.49595486111112,
     "median_pr_close_days": 0.8264814814814815,
-    "open_issues": 10,
+    "open_issues": 11,
     "closed_issues_sampled": 20,
     "contributors_12mo": 2,
     "top_author_commit_share": 0.8,
@@ -27,6 +27,6 @@
     "readme_len": 2994
   },
   "slow_fetched_at": "2026-12-15T23:44:15.372069437Z",
-  "commits_etag": "\"570cd0afd9e6a5fbcb552232b900b6b51094d9e27b2f85f646e637e320406f82\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"da9d3ef934980e965828b6aabf2e400f09bd0c1f6f0919473b9832908dbc849a\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

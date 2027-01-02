@@ -1,19 +1,19 @@
 {
   "slug": "dandavison/delta",
-  "fetched_at": "2027-01-01T11:16:39.181827901Z",
+  "fetched_at": "2027-01-02T10:34:40.909380555Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 33189,
-    "forks": 742,
+    "stars": 33196,
+    "forks": 744,
     "description": "An interface for git, diff, blame, grep/ripgrep, and local code review",
     "license_spdx": "MIT",
     "last_commit_at": "2026-12-30T21:45:47Z",
-    "commits_90d": 217,
+    "commits_90d": 214,
     "releases_365d": 14,
     "median_issue_close_days": 10.609467592592592,
     "median_pr_close_days": 4.7636111111111115,
-    "open_issues": 451,
+    "open_issues": 454,
     "closed_issues_sampled": 14,
     "contributors_12mo": 50,
     "top_author_commit_share": 0.717948717948718,
@@ -27,6 +27,6 @@
     "readme_len": 12761
   },
   "slow_fetched_at": "2026-12-13T17:55:51.340259224Z",
-  "commits_etag": "\"f129c1671963b5e50372fe237d79c69b00ea58b63b461aec4f07d3bbdcb385be\"",
-  "releases_etag": "\"26f4ba00a52a6bdc7434babf53cdd5994e95296d49d81f52e50069d925f5b9b4\""
+  "commits_etag": "\"d6161e0e885821aae2726f7aceab4635ceb6a711983914380f199547ba469c72\"",
+  "releases_etag": "\"2f3c5c3645675bb121b7dcc9b4a701a6824cf32acd591663e22b7bffa0b22d20\""
 }

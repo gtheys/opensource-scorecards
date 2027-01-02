@@ -1,22 +1,22 @@
 {
   "slug": "saghen/blink.cmp",
-  "fetched_at": "2027-01-01T11:53:53.626921189Z",
+  "fetched_at": "2027-01-02T11:10:34.778148827Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 6726,
-    "forks": 378,
+    "stars": 6729,
+    "forks": 379,
     "description": "Performant, batteries-included completion plugin for Neovim ",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-31T11:09:34Z",
-    "commits_90d": 37,
+    "last_commit_at": "2027-01-01T12:16:07Z",
+    "commits_90d": 38,
     "releases_365d": 5,
     "median_issue_close_days": 31.94144675925926,
     "median_pr_close_days": 2.4687384259259257,
-    "open_issues": 116,
+    "open_issues": 115,
     "closed_issues_sampled": 25,
     "contributors_12mo": 54,
-    "top_author_commit_share": 0.4985507246376812,
+    "top_author_commit_share": 0.5,
     "top_author": {
       "login": "soifou",
       "account_created_at": "2014-04-22T20:29:05Z",
@@ -27,6 +27,6 @@
     "readme_len": 5104
   },
   "slow_fetched_at": "2026-12-12T18:55:37.298952271Z",
-  "commits_etag": "\"d672321a4ffe243966f3562ea2ad930f8f6b90a6b31af0e4019710ebfdc95133\"",
-  "releases_etag": "\"e29778aa658870c6d352475043a1b38539c5e6967f30fe11b3e662978363c0e8\""
+  "commits_etag": "\"33dfc65463d84c7571fabbbd0b3992fcb9f0e59f0ae9bfdacfefe0bb23e21006\"",
+  "releases_etag": "\"7bf1ca310d9397534e797310b84333118bf0cd22e078679f3af62f95b8022d30\""
 }

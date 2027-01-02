@@ -1,11 +1,11 @@
 {
   "slug": "thiago4532/mdmath.nvim",
-  "fetched_at": "2027-01-01T12:00:46.518385724Z",
+  "fetched_at": "2027-01-02T11:17:07.295999142Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 246,
-    "forks": 19,
+    "forks": 20,
     "description": "A Neovim plugin for inline LaTeX equation previews in Markdown.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 3.9330555555555557,
     "median_pr_close_days": 0.00035300925925925924,
-    "open_issues": 14,
+    "open_issues": 15,
     "closed_issues_sampled": 5,
     "contributors_12mo": 0,
     "top_author_commit_share": 0.0,
@@ -23,6 +23,6 @@
     "readme_len": 3764
   },
   "slow_fetched_at": "2026-12-16T14:27:57.396804255Z",
-  "commits_etag": "\"527eba6b573326d5ea47c84fc17132e801a26c99e8ae7eb2a1102a538ea44ef5\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"4d86f6ce3d1fd2a98b216c725be69c79f935e4b61929b034590821170fb660df\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

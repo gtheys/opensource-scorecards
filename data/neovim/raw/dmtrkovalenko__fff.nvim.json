@@ -1,22 +1,22 @@
 {
   "slug": "dmtrkovalenko/fff.nvim",
-  "fetched_at": "2027-01-01T11:18:09.879227228Z",
+  "fetched_at": "2027-01-02T10:36:05.286660343Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 11396,
+    "stars": 11400,
     "forks": 495,
     "description": "The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-29T22:12:47Z",
-    "commits_90d": 105,
+    "last_commit_at": "2027-01-02T08:15:07Z",
+    "commits_90d": 113,
     "releases_365d": 100,
-    "median_issue_close_days": 28.141273148148148,
-    "median_pr_close_days": 4.089606481481482,
-    "open_issues": 100,
+    "median_issue_close_days": 35.12289351851852,
+    "median_pr_close_days": 5.71443287037037,
+    "open_issues": 131,
     "closed_issues_sampled": 16,
-    "contributors_12mo": 90,
-    "top_author_commit_share": 0.5372549019607843,
+    "contributors_12mo": 95,
+    "top_author_commit_share": 0.5308880308880309,
     "top_author": {
       "login": "dmtrKovalenko",
       "account_created_at": "2016-01-27T19:57:58Z",
@@ -27,6 +27,6 @@
     "readme_len": 54572
   },
   "slow_fetched_at": "2026-12-13T17:57:24.620534127Z",
-  "commits_etag": "\"b5cea3031336d29c755d2205678e78710296ce6c2e83ed34777ab3b8ca46944a\"",
-  "releases_etag": "\"5cc14372c540b46d0064bf9a89a8b7ecb40f824d9b834d3b7e31865b3eca956e\""
+  "commits_etag": "\"62b5d37761ec29d2d338465bfc87ae8bb93ed3d187120515a2159590a735f738\"",
+  "releases_etag": "\"d6677548db1bcb135a3ae1d6a0b9b12f1c98d26e568467c491a6ff0f9ca18c17\""
 }

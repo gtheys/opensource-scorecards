@@ -1,11 +1,11 @@
 {
   "slug": "edluffy/hologram.nvim",
-  "fetched_at": "2027-01-01T11:19:44.030202767Z",
+  "fetched_at": "2027-01-02T10:37:37.337012792Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1435,
-    "forks": 34,
+    "forks": 35,
     "description": "👻 A cross platform terminal image viewer for Neovim. Extensible and fast, written in Lua and C. Works on macOS and Linux.",
     "license_spdx": "MIT",
     "last_commit_at": null,
@@ -23,6 +23,6 @@
     "readme_len": 4843
   },
   "slow_fetched_at": "2026-12-13T17:59:07.718210536Z",
-  "commits_etag": "\"abd9a482dfb88b6beb762c670c19e20b95f77910b025c8154d5badb551f40ae7\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"40423254ff08d0ff5b4ac772e256b946221664147323f8d9ace8cbeb1ab8e2ce\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

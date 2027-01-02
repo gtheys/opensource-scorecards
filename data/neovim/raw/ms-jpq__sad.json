@@ -1,6 +1,6 @@
 {
   "slug": "ms-jpq/sad",
-  "fetched_at": "2027-01-01T11:41:06.666948093Z",
+  "fetched_at": "2027-01-02T10:58:16.309466544Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 1,
     "median_issue_close_days": 54.59924189814815,
     "median_pr_close_days": 7.521284722222222,
-    "open_issues": 30,
+    "open_issues": 31,
     "closed_issues_sampled": 2,
     "contributors_12mo": 1,
     "top_author_commit_share": 1.0,
@@ -27,6 +27,6 @@
     "readme_len": 6761
   },
   "slow_fetched_at": "2026-12-17T10:26:36.718947497Z",
-  "commits_etag": "\"ec17185d7595bc53803a5114d5630a7df73259d15db590ff711f69f0814eda69\"",
-  "releases_etag": "\"44954bf20dee540b55db926527354c1928428b16051c3cd1d1767862c2d58e8c\""
+  "commits_etag": "\"31864f263a614c0d03e36585f7503d8c9038ee49d43657a584141c74220391be\"",
+  "releases_etag": "\"d7f5e3132a7ea3d10be448237b9010bf628c7216976af32a5603118b99fc21e3\""
 }

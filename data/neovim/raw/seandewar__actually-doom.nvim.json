@@ -1,11 +1,11 @@
 {
   "slug": "seandewar/actually-doom.nvim",
-  "fetched_at": "2027-01-01T11:55:40.719522955Z",
+  "fetched_at": "2027-01-02T11:12:16.802441315Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 143,
-    "forks": 3,
+    "forks": 4,
     "description": "Play DOOM in Neovim v0.11+ on Linux & macOS",
     "license_spdx": "GPL-2.0",
     "last_commit_at": "2026-04-15T08:49:40Z",
@@ -27,6 +27,6 @@
     "readme_len": 3828
   },
   "slow_fetched_at": "2026-12-12T18:57:27.953358160Z",
-  "commits_etag": "\"793c67f9e483d82343cd258888eaa1cea3dec380355e6c2c9042eb7f26f0e67b\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"531ca80e802adbc12db17f31c05575d900a38a024799fb13355a2e0796225769\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

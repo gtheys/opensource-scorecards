@@ -1,10 +1,10 @@
 {
   "slug": "topaxi/pipeline.nvim",
-  "fetched_at": "2027-01-01T12:01:27.920745671Z",
+  "fetched_at": "2027-01-02T11:17:44.951620299Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 183,
+    "stars": 184,
     "forks": 13,
     "description": "See status of ci/cd pipeline runs directly in neovim. Currently supports GitHub Actions and GitLab CI.",
     "license_spdx": null,
@@ -27,6 +27,6 @@
     "readme_len": 6523
   },
   "slow_fetched_at": "2026-12-16T14:29:13.070307529Z",
-  "commits_etag": "\"9ce31f6999d31a3ad3cb8400ebea99b292e3c7b0752a06bc9ec47f72fe7df18d\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"9290b0f99f99e03d166bb2f38fc4e84b53becefa279b6e5c240fbcc8216c9d5b\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

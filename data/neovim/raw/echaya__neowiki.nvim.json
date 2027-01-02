@@ -1,6 +1,6 @@
 {
   "slug": "echaya/neowiki.nvim",
-  "fetched_at": "2027-01-01T11:19:32.719438473Z",
+  "fetched_at": "2027-01-02T10:37:24.034889260Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 11,
     "description": "neowiki.nvim: full-featured minimalist Vimwiki successor for instant notes & GTD 🚀📝",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-11-21T10:08:34Z",
-    "commits_90d": 3,
-    "releases_365d": 1,
+    "last_commit_at": "2027-01-02T06:19:56Z",
+    "commits_90d": 4,
+    "releases_365d": 2,
     "median_issue_close_days": 0.9185590277777778,
     "median_pr_close_days": 0.6229629629629629,
     "open_issues": 0,
     "closed_issues_sampled": 12,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9615384615384616,
+    "top_author_commit_share": 0.9642857142857143,
     "top_author": {
       "login": "echaya",
       "account_created_at": "2017-12-04T22:57:10Z",
@@ -27,6 +27,6 @@
     "readme_len": 11410
   },
   "slow_fetched_at": "2026-12-13T17:58:55.791828377Z",
-  "commits_etag": "\"37ffea2cec1ec680154be29378554297ca68dc6734ccc62377d0fa5731826ac7\"",
-  "releases_etag": "\"f1b271c33ffe59acc94b1a7dedc975bccd2318f7a80da4f44aaeb86845196b40\""
+  "commits_etag": "\"5f3796bdd266ae8e35636d2b88be999d31231fbb129dd9d715909a2de96070cc\"",
+  "releases_etag": "\"d2a7a506e33ad39dd81577e363b620f9b6181efa3babf45e95325c8d2d5ea38c\""
 }

@@ -1,15 +1,15 @@
 {
   "slug": "dam9000/kickstart-modular.nvim",
-  "fetched_at": "2027-01-01T11:16:31.871880316Z",
+  "fetched_at": "2027-01-02T10:34:34.048216849Z",
   "status": "ok",
   "data": {
     "archived": false,
     "stars": 1022,
-    "forks": 1958,
+    "forks": 1959,
     "description": "A launch point for your personal nvim configuration",
     "license_spdx": "MIT",
     "last_commit_at": "2026-11-01T18:05:16Z",
-    "commits_90d": 6,
+    "commits_90d": 5,
     "releases_365d": 0,
     "median_issue_close_days": 24.850023148148146,
     "median_pr_close_days": 0.0008564814814814815,
@@ -27,6 +27,6 @@
     "readme_len": 13261
   },
   "slow_fetched_at": "2026-12-13T17:55:43.314551119Z",
-  "commits_etag": "\"a8c0fbd2bfb06e7bd04f60b007077548966e33f7b47b2dd9c81eff282464c749\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"e5891b4c036f66c6c03e215b88ec3a2a7e55773172701d0dc10511298e3bff0e\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

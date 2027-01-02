@@ -1,6 +1,6 @@
 {
   "slug": "copilotc-nvim/copilotchat.nvim",
-  "fetched_at": "2027-01-01T11:14:44.322734998Z",
+  "fetched_at": "2027-01-02T10:32:50.193510384Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 177,
     "description": "Chat with GitHub Copilot in Neovim",
     "license_spdx": "GPL-3.0",
-    "last_commit_at": "2026-08-30T06:25:14Z",
-    "commits_90d": 0,
+    "last_commit_at": "2027-01-02T01:24:06Z",
+    "commits_90d": 3,
     "releases_365d": 0,
-    "median_issue_close_days": 22.835150462962964,
-    "median_pr_close_days": 0.0017997685185185185,
-    "open_issues": 30,
-    "closed_issues_sampled": 18,
-    "contributors_12mo": 12,
-    "top_author_commit_share": 0.5666666666666667,
+    "median_issue_close_days": 32.460208333333334,
+    "median_pr_close_days": 0.04778356481481481,
+    "open_issues": 23,
+    "closed_issues_sampled": 14,
+    "contributors_12mo": 15,
+    "top_author_commit_share": 0.5151515151515151,
     "top_author": {
       "login": "deathbeam",
       "account_created_at": "2013-07-29T19:31:04Z",
@@ -27,6 +27,6 @@
     "readme_len": 53087
   },
   "slow_fetched_at": "2026-12-13T17:53:48.938763022Z",
-  "commits_etag": "\"db2c2cb2c776e1fc6bebfc529b84aee9aa792448ecc7bfb0fb3cefd0c71f1a53\"",
-  "releases_etag": "\"924c36e4c31577e8a7503ccc58baedb091f973861cd44913011d44241cf110e0\""
+  "commits_etag": "\"74922374530957d7dbf722a45c8428a19be51e006eeec3c2c418dd550cfe750c\"",
+  "releases_etag": "\"aea2afe63034ab2e8633fbfe4d9540b9eaeb5fac2029a984f4722dd83d2c5072\""
 }

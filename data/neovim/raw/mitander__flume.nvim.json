@@ -1,6 +1,6 @@
 {
   "slug": "mitander/flume.nvim",
-  "fetched_at": "2027-01-01T11:38:59.776403736Z",
+  "fetched_at": "2027-01-02T10:56:14.805406298Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 1,
     "description": "A moody nvim theme with four palettes. Uses semantic coloring to make code more readable.",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-16T22:55:08Z",
-    "commits_90d": 85,
+    "last_commit_at": "2027-01-01T22:44:10Z",
+    "commits_90d": 87,
     "releases_365d": 4,
     "median_issue_close_days": 7.547916666666667,
     "median_pr_close_days": 0.708738425925926,
     "open_issues": 0,
     "closed_issues_sampled": 2,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.9844961240310077,
+    "top_author_commit_share": 0.9847328244274809,
     "top_author": {
       "login": "mitander",
       "account_created_at": "2018-10-22T14:18:01Z",
@@ -27,6 +27,6 @@
     "readme_len": 7549
   },
   "slow_fetched_at": "2026-12-15T23:44:03.580314100Z",
-  "commits_etag": "\"80413ec6e3a065d9e5a5eee1a6c8eff8ad8178584b4de7c0d2d89f7be9e1a492\"",
-  "releases_etag": "\"8282fd03d4d43098c14d8b1a7df052a8cb25fb1c29bddc43c6ff0ed3c46cba5b\""
+  "commits_etag": "\"12a3d1254accd1f6185ef62198882fc3c002bb12a46c59ddb33bca0783ccc1df\"",
+  "releases_etag": "\"8ab3cfc060d67dbfd78ee97567015901ce6792ea213d6df367d0fed1c981d6d2\""
 }

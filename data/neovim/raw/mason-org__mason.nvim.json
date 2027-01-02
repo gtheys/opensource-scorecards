@@ -1,10 +1,10 @@
 {
   "slug": "mason-org/mason.nvim",
-  "fetched_at": "2027-01-01T11:36:31.245758690Z",
+  "fetched_at": "2027-01-02T10:53:49.077671353Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 10628,
+    "stars": 10630,
     "forks": 356,
     "description": "Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.",
     "license_spdx": "Apache-2.0",
@@ -13,7 +13,7 @@
     "releases_365d": 4,
     "median_issue_close_days": 91.75585069444445,
     "median_pr_close_days": 2.3768923611111115,
-    "open_issues": 282,
+    "open_issues": 283,
     "closed_issues_sampled": 18,
     "contributors_12mo": 6,
     "top_author_commit_share": 0.6521739130434783,
@@ -27,6 +27,6 @@
     "readme_len": 16466
   },
   "slow_fetched_at": "2026-12-15T23:40:47.030001891Z",
-  "commits_etag": "\"850f5db0271401aa457e554c338f25a730afcfe836a5fcceed259e06a4cac3af\"",
-  "releases_etag": "\"d16f3d0d088b1fd6410349877170e93efacf13cb65ec7c800cc3b7bbb825c16e\""
+  "commits_etag": "\"9219d8dec481e7e983251500117335cebf691b48f9e87264be78b23ea27264b6\"",
+  "releases_etag": "\"d3bcb1dabb684739ff3ea586cb355fc9cc1f474c8793ea834ecd48776c5cf46f\""
 }

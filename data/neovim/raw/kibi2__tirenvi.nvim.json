@@ -1,6 +1,6 @@
 {
   "slug": "kibi2/tirenvi.nvim",
-  "fetched_at": "2027-01-01T11:31:07.405515856Z",
+  "fetched_at": "2027-01-02T10:48:34.300685426Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Edit Markdown and CSV tables in Neovim with lossless round-trip.",
     "license_spdx": "MIT",
     "last_commit_at": "2026-10-14T06:05:04Z",
-    "commits_90d": 4,
+    "commits_90d": 3,
     "releases_365d": 11,
     "median_issue_close_days": 5.415983796296296,
     "median_pr_close_days": 0.011400462962962963,
@@ -27,6 +27,6 @@
     "readme_len": 11856
   },
   "slow_fetched_at": "2026-12-15T23:33:29.827792295Z",
-  "commits_etag": "\"35d77cd8cfa498ef2b849fc24fc7431b7c94c160ec2aa21b8fc9ca9569277696\"",
-  "releases_etag": "\"823b444cf81d63245a3d4619e624cf455bfa2032ca934d8a780e6f6a9ca76c21\""
+  "commits_etag": "\"11ed44a2770fa5396afd136a9992b922f444a0bc46189fdd64d97a10042f533b\"",
+  "releases_etag": "\"6fef0633b7e8b1882c226a0147776db41d0515b0a7f9407a41b93640165420ee\""
 }

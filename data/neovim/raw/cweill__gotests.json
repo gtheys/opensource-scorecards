@@ -1,10 +1,10 @@
 {
   "slug": "cweill/gotests",
-  "fetched_at": "2027-01-01T11:16:00.809084544Z",
+  "fetched_at": "2027-01-02T10:34:03.984861909Z",
   "status": "ok",
   "data": {
     "archived": false,
-    "stars": 5349,
+    "stars": 5348,
     "forks": 361,
     "description": "Automatically generate Go test boilerplate from your source code.",
     "license_spdx": "Apache-2.0",
@@ -27,6 +27,6 @@
     "readme_len": 13658
   },
   "slow_fetched_at": "2026-12-13T17:55:11.508744010Z",
-  "commits_etag": "\"108c0ed657f08b6d996be2f15da2e5e4810a93d190f7254b3ecaf77bb8b85bb9\"",
-  "releases_etag": "\"54147ea2c406005ad9a096bc798a19c2581557a01e682e120431f5c7030ec8fb\""
+  "commits_etag": "\"39a2b513600ac1e3a84e98498224264df0566860c72fd11dee002306df1edc12\"",
+  "releases_etag": "\"72af4944267e3ec81795cb30a78c6241abd40a510602aebbba22071b3c659ab2\""
 }

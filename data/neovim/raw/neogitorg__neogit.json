@@ -1,6 +1,6 @@
 {
   "slug": "neogitorg/neogit",
-  "fetched_at": "2027-01-01T11:42:07.908455216Z",
+  "fetched_at": "2027-01-02T10:59:10.848580960Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -13,7 +13,7 @@
     "releases_365d": 0,
     "median_issue_close_days": 100.41909722222222,
     "median_pr_close_days": 1.2398726851851851,
-    "open_issues": 228,
+    "open_issues": 231,
     "closed_issues_sampled": 12,
     "contributors_12mo": 60,
     "top_author_commit_share": 0.5387755102040817,
@@ -27,6 +27,6 @@
     "readme_len": 21417
   },
   "slow_fetched_at": "2026-12-17T10:27:49.777346623Z",
-  "commits_etag": "\"317ce1d1483b2349765873aef649d2cd885c88cb93ac80c21833131e2aba99b9\"",
-  "releases_etag": "\"a3db36fc98f258c35401f59403605b7869f39f1333f2f475171e6de3d7c2c79f\""
+  "commits_etag": "\"a7bc161a7236456bc38075edf7a18b3fb3139d94d0ff8eb3d81103bd0f5d767b\"",
+  "releases_etag": "\"081baf0170275c0860d03f7d6d9c728d8289c833ec7886c938f2050af0dc55b7\""
 }

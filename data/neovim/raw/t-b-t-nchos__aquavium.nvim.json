@@ -1,6 +1,6 @@
 {
   "slug": "t-b-t-nchos/aquavium.nvim",
-  "fetched_at": "2027-01-01T11:59:04.507077153Z",
+  "fetched_at": "2027-01-02T11:15:31.715814924Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,15 +8,15 @@
     "forks": 3,
     "description": "Aquarium color scheme on Neovim. Designed for use with a transparent terminal background. // 透過背景のターミナル向けにデザインされた水族館風Neovimカラースキーム。// #Aquavium",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-26T16:50:14Z",
-    "commits_90d": 39,
+    "last_commit_at": "2027-01-02T08:39:47Z",
+    "commits_90d": 40,
     "releases_365d": 0,
     "median_issue_close_days": 6.5926736111111115,
     "median_pr_close_days": 0.021168981481481483,
     "open_issues": 0,
     "closed_issues_sampled": 9,
     "contributors_12mo": 2,
-    "top_author_commit_share": 0.993421052631579,
+    "top_author_commit_share": 0.9934640522875817,
     "top_author": {
       "login": "T-b-t-nchos",
       "account_created_at": "2024-12-21T03:09:55Z",
@@ -27,6 +27,6 @@
     "readme_len": 11206
   },
   "slow_fetched_at": "2026-12-16T14:25:33.847792841Z",
-  "commits_etag": "\"c2676dc10eadbc594682fd43d0b5b2f8919726b5a5020fe2babb5790431c14f8\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"1c2902967d35d622941ca53b951bcd6fd814cad31c09ea4664f4bd82df90bdae\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

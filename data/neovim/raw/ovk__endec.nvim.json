@@ -1,6 +1,6 @@
 {
   "slug": "ovk/endec.nvim",
-  "fetched_at": "2027-01-01T11:48:06.580762690Z",
+  "fetched_at": "2027-01-02T11:05:04.719926030Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,11 +8,11 @@
     "forks": 2,
     "description": "Neovim encoder/decoder plugin for Base64, Base64URL, URL (percent encoding)",
     "license_spdx": "MIT",
-    "last_commit_at": "2026-12-31T18:17:22Z",
-    "commits_90d": 6,
+    "last_commit_at": "2027-01-01T19:35:11Z",
+    "commits_90d": 7,
     "releases_365d": 0,
     "median_issue_close_days": 7.656782407407407,
-    "median_pr_close_days": 0.0008391203703703703,
+    "median_pr_close_days": 0.0007986111111111112,
     "open_issues": 1,
     "closed_issues_sampled": 1,
     "contributors_12mo": 1,
@@ -27,6 +27,6 @@
     "readme_len": 3557
   },
   "slow_fetched_at": "2026-12-11T20:21:31.946791741Z",
-  "commits_etag": "\"a3f4a11e13588f15e35c46a39fbb8f867b4d9d8480f11c4eb7a21bd11496f958\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"77b8b1d7a7f60d82c07f012b3715f97da39b36d956acfb9c34268290753dfa9f\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }

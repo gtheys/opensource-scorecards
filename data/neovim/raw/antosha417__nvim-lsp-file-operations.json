@@ -1,6 +1,6 @@
 {
   "slug": "antosha417/nvim-lsp-file-operations",
-  "fetched_at": "2027-01-01T11:08:40.571017067Z",
+  "fetched_at": "2027-01-02T10:27:04.493094826Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -9,7 +9,7 @@
     "description": "Neovim plugin that adds support for file operations using built-in LSP",
     "license_spdx": "Apache-2.0",
     "last_commit_at": "2026-12-29T05:09:47Z",
-    "commits_90d": 55,
+    "commits_90d": 47,
     "releases_365d": 8,
     "median_issue_close_days": 409.0186689814815,
     "median_pr_close_days": 3.156458333333333,
@@ -27,6 +27,6 @@
     "readme_len": 8322
   },
   "slow_fetched_at": "2026-12-13T17:47:15.294258885Z",
-  "commits_etag": "\"75558ecfc2afec06a26475816c54d8ab236e9b187a59bedf281ef559166d3963\"",
-  "releases_etag": "\"9d87fc22c2c5ac5cfbae1e730c7e036bd20dd8aeddc32c005dbe8b8891e309bc\""
+  "commits_etag": "\"c72ae7dd1743834c3a44c8d56bf4c7eaaa1f674607c6bc16d093e1e5aeffe86f\"",
+  "releases_etag": "\"65fa18d87cf3559cb43dffc4bb198a6823137caf113bcd6f8212a78f625300d8\""
 }

@@ -1,6 +1,6 @@
 {
   "slug": "aekn/shout",
-  "fetched_at": "2027-01-01T11:06:47.053153535Z",
+  "fetched_at": "2027-01-02T10:25:20.346271661Z",
   "status": "ok",
   "data": {
     "archived": false,
@@ -8,8 +8,8 @@
     "forks": 0,
     "description": "An asynchronous shell command runner for Neovim.",
     "license_spdx": "NOASSERTION",
-    "last_commit_at": "2026-12-30T22:13:44Z",
-    "commits_90d": 28,
+    "last_commit_at": "2027-01-02T08:22:30Z",
+    "commits_90d": 29,
     "releases_365d": 0,
     "median_issue_close_days": null,
     "median_pr_close_days": null,
@@ -27,6 +27,6 @@
     "readme_len": 463
   },
   "slow_fetched_at": "2026-12-31T10:57:04.549597349Z",
-  "commits_etag": "\"6af781a68e5e1e695e7bcf70d64a2ad593c58a1aaca3c6d6c7d848511b7d5259\"",
-  "releases_etag": "\"6fd17683648ba42062908d39dfc966b182ace679ffd2cdefb8b2d74a7adefae0\""
+  "commits_etag": "\"e91db0a3f8bb4fc7edc4d39b553e79fd54523010d8cbed7d7b5057afdad7d82d\"",
+  "releases_etag": "\"1a899c050f2a6ee52438ce044069fe95e40cf68faff603332dd29a22ae652429\""
 }
